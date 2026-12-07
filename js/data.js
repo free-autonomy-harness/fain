@@ -1,4 +1,8 @@
-const WORKER_URL = "https://fain-worker.weraktesau.workers.dev/";
+const NEWS_DATA_URL = "./data/news.json";
+const SUPPORTED_LANGUAGES = ["ru", "en", "zh"];
+const SUPPORTED_THEMES = ["dark", "light", "amber", "phosphor"];
+const SUPPORTED_ASCII_VALUES = ["on", "off"];
+const ACCORDION_SECTION_IDS = ["interface", "language", "other"];
 
 export const STORAGE_KEYS = {
   ITEMS_BASE: "fain_cached_items_v2",
@@ -13,6 +17,31 @@ export const STORAGE_KEYS = {
 
 export function getCacheKey(base, lang) {
   return `${base}_${lang}`;
+}
+
+export function normalizePreferences(preferences = {}, fallbackLang = "ru") {
+  const lang = SUPPORTED_LANGUAGES.includes(preferences.lang)
+    ? preferences.lang
+    : (SUPPORTED_LANGUAGES.includes(fallbackLang) ? fallbackLang : "ru");
+
+  return {
+    lang,
+    theme: SUPPORTED_THEMES.includes(preferences.theme) ? preferences.theme : "dark",
+    ascii: SUPPORTED_ASCII_VALUES.includes(preferences.ascii) ? preferences.ascii : "on",
+    customCss: typeof preferences.customCss === "string" ? preferences.customCss : ""
+  };
+}
+
+export function normalizeAccordionState(value) {
+  if (!Array.isArray(value)) return ["interface"];
+  return [...new Set(value.filter(id => ACCORDION_SECTION_IDS.includes(id)))];
+}
+
+export function updateAccordionState(openSections, id, shouldOpen) {
+  const sections = normalizeAccordionState(openSections);
+  if (!ACCORDION_SECTION_IDS.includes(id)) return sections;
+  if (shouldOpen) return sections.includes(id) ? sections : [...sections, id];
+  return sections.filter(sectionId => sectionId !== id);
 }
 
 export function migrateCacheIfNeeded() {
@@ -225,10 +254,10 @@ export const I18N = {
 export function getUserLang() {
   try {
     const saved = localStorage.getItem(STORAGE_KEYS.LANG);
-    if (saved && I18N[saved]) return saved;
+    if (SUPPORTED_LANGUAGES.includes(saved)) return saved;
   } catch {}
 
-  const nav = (navigator.language || navigator.userLanguage || "ru").toLowerCase();
+  const nav = (globalThis.navigator?.language || globalThis.navigator?.userLanguage || "ru").toLowerCase();
   if (nav.startsWith("zh")) return "zh";
   if (nav.startsWith("en")) return "en";
   if (nav.startsWith("ru") || nav.startsWith("uk") || nav.startsWith("be") || nav.startsWith("kk")) {
@@ -238,7 +267,7 @@ export function getUserLang() {
 }
 
 export function setUserLang(lang) {
-  if (!I18N[lang]) return;
+  if (!SUPPORTED_LANGUAGES.includes(lang)) return;
   try {
     localStorage.setItem(STORAGE_KEYS.LANG, lang);
   } catch {}
@@ -249,22 +278,17 @@ export function t() {
 }
 
 export function getUserPreferences() {
-  let theme = "dark";
-  let ascii = "on";
-  let customCss = "";
+  let stored = {};
 
   try {
-    theme = localStorage.getItem(STORAGE_KEYS.THEME) || "dark";
-    ascii = localStorage.getItem(STORAGE_KEYS.ASCII) || "on";
-    customCss = localStorage.getItem(STORAGE_KEYS.CUSTOM_CSS) || "";
+    stored = {
+      theme: localStorage.getItem(STORAGE_KEYS.THEME),
+      ascii: localStorage.getItem(STORAGE_KEYS.ASCII),
+      customCss: localStorage.getItem(STORAGE_KEYS.CUSTOM_CSS)
+    };
   } catch {}
 
-  return {
-    lang: getUserLang(),
-    theme,
-    ascii,
-    customCss
-  };
+  return normalizePreferences({ ...stored, lang: getUserLang() });
 }
 
 export function loadJson(key, fallback) {
@@ -284,15 +308,10 @@ export function saveJson(key, value) {
   }
 }
 
-const ACCORDION_SECTION_IDS = ["interface", "language", "other"];
-
 export function loadAccordionState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEYS.SETTINGS_SECTIONS);
-    if (!raw) return ["interface"];
-    const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return ["interface"];
-    return parsed.filter(id => ACCORDION_SECTION_IDS.includes(id));
+    return normalizeAccordionState(raw ? JSON.parse(raw) : null);
   } catch {
     return ["interface"];
   }
@@ -300,17 +319,21 @@ export function loadAccordionState() {
 
 export function saveAccordionState(ids) {
   try {
-    localStorage.setItem(STORAGE_KEYS.SETTINGS_SECTIONS, JSON.stringify(ids));
+    const normalized = normalizeAccordionState(ids);
+    localStorage.setItem(STORAGE_KEYS.SETTINGS_SECTIONS, JSON.stringify(normalized));
   } catch {}
 }
 
 export function getLocalCacheState(now = Date.now()) {
   migrateCacheIfNeeded();
   const lang = getUserLang();
-  
+
   let cachedItems = loadJson(getCacheKey(STORAGE_KEYS.ITEMS_BASE, lang), []);
   let readMap = loadJson(STORAGE_KEYS.READ_IDS, {});
-  const lastUpdated = localStorage.getItem(getCacheKey(STORAGE_KEYS.LAST_UPDATED_BASE, lang)) || null;
+  let lastUpdated = null;
+  try {
+    lastUpdated = localStorage.getItem(getCacheKey(STORAGE_KEYS.LAST_UPDATED_BASE, lang)) || null;
+  } catch {}
 
   cachedItems = filterRecentItems(cachedItems, now);
   readMap = cleanOldReadIds(readMap, now);
@@ -318,34 +341,41 @@ export function getLocalCacheState(now = Date.now()) {
   return { cachedItems, readMap, lastUpdated };
 }
 
-export async function fetchAndSyncNews(cachedItems, readMap, now = Date.now()) {
+export async function fetchAndSyncNews(cachedItems, readMap, now = Date.now(), previousLastUpdated = null) {
   const lang = getUserLang();
-  const url = `${WORKER_URL}?lang=${encodeURIComponent(lang)}`;
-
-  const response = await fetch(url, { method: "GET" });
+  const response = await fetch(NEWS_DATA_URL, {
+    method: "GET",
+    cache: "no-store",
+    headers: { "Accept": "application/json" }
+  });
   if (!response.ok) {
     throw new Error(`HTTP error: ${response.status}`);
   }
 
   const remoteData = await response.json();
   if (!remoteData || !Array.isArray(remoteData.items)) {
-    throw new Error("Некорректный формат ответа воркера");
+    throw new Error("Некорректный формат data/news.json");
   }
 
   const updatedItems = mergeNewsItems(cachedItems, remoteData.items, now);
-  const lastUpdated = remoteData.lastUpdated || new Date().toISOString();
+  const lastUpdated = typeof remoteData.updated_at === "string"
+    ? remoteData.updated_at
+    : previousLastUpdated;
 
   saveJson(getCacheKey(STORAGE_KEYS.ITEMS_BASE, lang), updatedItems);
   saveJson(STORAGE_KEYS.READ_IDS, readMap);
   try {
-    localStorage.setItem(getCacheKey(STORAGE_KEYS.LAST_UPDATED_BASE, lang), lastUpdated);
+    if (lastUpdated) {
+      localStorage.setItem(getCacheKey(STORAGE_KEYS.LAST_UPDATED_BASE, lang), lastUpdated);
+    }
   } catch {}
 
   return { updatedItems, lastUpdated };
 }
 
 export function markNewsIdAsRead(id) {
-  const readMap = loadJson(STORAGE_KEYS.READ_IDS, {});
+  const stored = loadJson(STORAGE_KEYS.READ_IDS, {});
+  const readMap = stored && typeof stored === "object" && !Array.isArray(stored) ? stored : {};
   readMap[id] = Date.now();
   saveJson(STORAGE_KEYS.READ_IDS, readMap);
 }
@@ -353,22 +383,33 @@ export function markNewsIdAsRead(id) {
 function mergeNewsItems(localItems, remoteItems, now) {
   const byId = new Map();
 
-  for (const item of localItems) {
-    if (item && item.id) byId.set(item.id, item);
+  for (const item of Array.isArray(localItems) ? localItems : []) {
+    if (isValidNewsItem(item)) byId.set(item.id, item);
   }
-  for (const item of remoteItems) {
-    if (item && item.id) byId.set(item.id, item);
+  for (const item of Array.isArray(remoteItems) ? remoteItems : []) {
+    if (isValidNewsItem(item)) byId.set(item.id, item);
   }
 
-  const merged = Array.from(byId.values());
-  return filterRecentItems(merged, now)
-    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
-    .slice(0, 50);
+  return filterRecentItems(Array.from(byId.values()), now)
+    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+}
+
+function isValidNewsItem(item) {
+  return Boolean(
+    item &&
+    (typeof item.id === "string" || typeof item.id === "number") &&
+    typeof item.title === "string" &&
+    typeof item.url === "string" &&
+    typeof item.source === "string" &&
+    typeof item.summary === "string" &&
+    typeof item.publishedAt === "string"
+  );
 }
 
 function filterRecentItems(items, now) {
+  if (!Array.isArray(items)) return [];
   return items.filter(item => {
-    if (!item || !item.publishedAt) return false;
+    if (!isValidNewsItem(item)) return false;
     const timestamp = new Date(item.publishedAt).getTime();
     return !Number.isNaN(timestamp) && (now - timestamp) <= THIRTY_DAYS_MS;
   });
@@ -376,8 +417,9 @@ function filterRecentItems(items, now) {
 
 function cleanOldReadIds(readMap, now) {
   const cleaned = {};
+  if (!readMap || typeof readMap !== "object" || Array.isArray(readMap)) return cleaned;
   for (const [id, readAt] of Object.entries(readMap)) {
-    if (now - Number(readAt) <= THIRTY_DAYS_MS) {
+    if (Number.isFinite(Number(readAt)) && now - Number(readAt) <= THIRTY_DAYS_MS) {
       cleaned[id] = readAt;
     }
   }
