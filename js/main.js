@@ -35,27 +35,35 @@ async function initNewsFeed() {
   const now = Date.now();
   const { cachedItems, readMap, lastUpdated } = getLocalCacheState(now);
 
+  let renderedFromCache = false;
+
   // Мгновенно показываем закэшированные непрочитанные новости
   if (cachedItems.length > 0) {
     renderFeed(cachedItems, readMap);
     updateFooterTimestamp(lastUpdated);
+    renderedFromCache = true;
   }
 
-  // Запрашиваем свежие новости у воркера и объединяем с локальным кэшем
+  // Запрашиваем свежие новости из data/news.json и объединяем с локальным кэшем
   try {
     const { updatedItems, lastUpdated: newTimestamp } = await fetchAndSyncNews(
       cachedItems,
       readMap,
       now
     );
-    renderFeed(updatedItems, readMap);
-    updateFooterTimestamp(newTimestamp);
+    if (updatedItems.length > 0) {
+      renderFeed(updatedItems, readMap);
+      updateFooterTimestamp(newTimestamp);
+    } else if (!renderedFromCache) {
+      // Пустой JSON — честный empty-state, а не «все новости прочитаны»
+      showEmptyFeedStatus();
+    }
     return;
   } catch (err) {
-    console.warn("Воркер недоступен, используем локальный кэш:", err);
+    console.warn("Источник ленты недоступен, используется локальный кэш:", err);
   }
 
-  if (cachedItems.length === 0) {
+  if (!renderedFromCache) {
     showEmptyFeedStatus();
   }
 }
