@@ -1,0 +1,7 @@
+# npm ci
+node v26.12.1, npm 12.2.2
+
+
+up to date, audited 1 package in 265ms
+
+found 0 vulnerabilities
