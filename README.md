@@ -49,12 +49,52 @@ node scripts/update_news.mjs
 - `GEMINI_KEYS` берётся только из переменных окружения; без ключей работает в режиме «без ИИ-анализа» (`summary` — текст из RSS),
 - падение одного источника не валит обновление (`Promise.allSettled`).
 
+## Публикация в Telegram: `scripts/publish_telegram.mjs`
+
+Node 22+, без npm-зависимостей. Читает `data/news.json` и постит **новые** новости (id которых ещё нет в `data/tg_state.json`) в Telegram-канал через Bot API (`sendMessage`).
+
+```
+node scripts/publish_telegram.mjs        # или npm run publish:telegram
+```
+
+Формат поста — обычный текст (без parse_mode, нечему ломаться об экранирование): заголовок (≤200 символов) + короткое описание (≤500 символов, обрезается с «…») + ссылка на источник (если есть). Итоговое сообщение всегда ≤4096 символов.
+
+### Переменные окружения
+
+| Переменная | Обязательна | Назначение |
+| --- | --- | --- |
+| `TELEGRAM_BOT_TOKEN` | да | токен бота из BotFather; только env/GitHub Secrets, не хардкодить |
+| `TELEGRAM_CHAT_ID` | да | `@channelname` или числовой id канала |
+| `TELEGRAM_BOOTSTRAP` | нет | `send` — при первом запуске реально отправить накопившуюся ленту |
+| `TELEGRAM_MAX_POSTS` | нет | максимум постов за один запуск (по умолчанию 20) |
+
+### Состояние и дедуп: `data/tg_state.json`
+
+Git-файл с полями `version`, `initialized`, `last_sent_id`, `last_sent_at`, `sent_ids` (последние 1000 id). Состояние пишется **только за успешно отправленные** item — частичный успех не теряет очередь и не создаёт дублей при повторном запуске. Файл публикуется на GitHub Pages вместе с `data/`, но содержит только id и даты — никаких секретов там нет и быть не может.
+
+Первый запуск — **bootstrap**: скрипт помечает всю текущую ленту как отправленную и ничего не постит, чтобы не вылить весь архив в канал. Заполненную ленту реально отправить можно так:
+
+```
+TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
+```
+
+### Fail-soft
+
+- нет секретов → warning в лог, пропуск, exit 0;
+- недоступный/битый `data/news.json` → пропуск, exit 0;
+- ошибка API (429 с `retry_after`, сеть, `ok:false`) → warning, отправка продолжается со следующего item, exit 0 — cron-задачу это не роняет;
+- между постами пауза ~1.1 с (rate limit Bot API); при 429 — один повтор с учётом `retry_after`;
+- токен никогда не выводится в лог (в том числе в текстах сетевых ошибок).
+
+Тесты: `test/publish_telegram.test.js` (форматирование, дедуп, частичный успех, 429/сеть, отсутствие секретов в логе).
+
 ## npm-скрипты
 
 - `npm ci` — установка зависимостей по `package-lock.json`;
 - `npm run typecheck` — `node --check` по всем JS-файлам (`js/`, `scripts/`);
-- `npm test` — `node --test` (unit-тесты парсера/слияния ленты и логики настроек);
-- `npm run build` — копирует `index.html`, `settings.html`, `css/`, `js/`, `data/`, логотипы в `dist/`.
+- `npm test` — `node --test` (unit-тесты парсера/слияния ленты, настроек и публикации в Telegram);
+- `npm run build` — копирует `index.html`, `settings.html`, `css/`, `js/`, `data/`, логотипы в `dist/`;
+- `npm run publish:telegram` — публикация новых новостей в Telegram-канал.
 
 ## Настройки (`settings.html`)
 
@@ -70,6 +110,24 @@ node scripts/update_news.mjs
 ## Что делает оператор
 
 Добавляет в репозиторий GitHub Actions workflow с часовым cron (`0 * * * *`), который запускает `node scripts/update_news.mjs` и коммитит обновлённый `data/news.json`. Workflow-файл создаётся оператором после первого merge (в этой задаче его создавать нельзя).
+
+### Чек-лист владельца: включить публикацию в Telegram
+
+1. Создать бота у [@BotFather](https://t.me/BotFather) → `/newbot` → получить `TELEGRAM_BOT_TOKEN`.
+2. Добавить бота администратором в канал (для постинга нужны права «Публиковать сообщения»).
+3. Определить `TELEGRAM_CHAT_ID`: для публичного канала — `@имя_канала`, для приватного — числовой id (например через `getUpdates` или `@userinfobot`; для приватных каналов id имеет вид `-100…`).
+4. В репозитории: Settings → Secrets and variables → Actions → добавить secrets `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`.
+5. В workflow (создаётся владельцем) после шага обновления ленты добавить шаг публикации:
+
+```yaml
+- name: Publish to Telegram
+  env:
+    TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+    TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  run: node scripts/publish_telegram.mjs
+```
+
+6. Первое включение: по умолчанию первый запуск только помечает ленту отправленной (bootstrap). Если архив нужно выложить в канал — один раз запустить с `TELEGRAM_BOOTSTRAP=send`, затем убрать эту переменную.
 
 ## Локальная разработка
 

@@ -8,8 +8,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "typecheck": "node --check js/data.js && node --check js/feed.js && node --check js/main.js && node --check js/settings.js && node --check js/ui.js && node --check scripts/update_news.mjs",
+    "typecheck": "node --check js/data.js && node --check js/feed.js && node --check js/main.js && node --check js/settings.js && node --check js/ui.js && node --check scripts/update_news.mjs && node --check scripts/publish_telegram.mjs",
     "test": "node --test test/",
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "publish:telegram": "node scripts/publish_telegram.mjs"
   }
 }
