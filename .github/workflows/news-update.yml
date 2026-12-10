@@ -26,14 +26,19 @@ jobs:
         env:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
         run: node scripts/update_news.mjs
+      - name: Publish to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/publish_telegram.mjs
       - name: Commit news
         run: |
-          if git diff --quiet -- data/news.json; then
-            echo "No news changes"
+          if git diff --quiet -- data/news.json data/tg_state.json; then
+            echo "No news/state changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/news.json
+          git add -- data/news.json data/tg_state.json
           git commit -m "news: hourly update"
           git push
