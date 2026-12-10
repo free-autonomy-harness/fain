@@ -9,6 +9,7 @@ const REPO_ROOT = new URL("../", SCRIPT_DIR);
 const NEWS_FILE = new URL("data/news.json", REPO_ROOT);
 
 const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
+const MAX_ITEMS = 50;
 const FETCH_TIMEOUT_MS = 15000;
 
 // Источники перенесены из worker.js (референс Cloudflare Worker).
@@ -274,7 +275,7 @@ export function filterRecentItems(items, now) {
 }
 
 // Слияние старых и новых предметов по канонической ссылке.
-// Старые item не теряются, применяется TTL 30 дней, сортировка по publishedAt desc.
+// Применяются TTL 30 дней, сортировка по publishedAt desc и лимит 50 item.
 export function mergeNewsItems(existing, incoming, now) {
   const byUrl = new Map();
   for (const item of Array.isArray(existing) ? existing : []) {
@@ -286,9 +287,11 @@ export function mergeNewsItems(existing, incoming, now) {
     if (!key) continue;
     byUrl.set(key, item);
   }
-  return filterRecentItems(Array.from(byUrl.values()), now).sort(
-    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
-  );
+  return filterRecentItems(Array.from(byUrl.values()), now)
+    .sort(
+      (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+    )
+    .slice(0, MAX_ITEMS);
 }
 
 function loadNews(filePath) {

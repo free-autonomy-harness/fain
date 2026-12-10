@@ -143,6 +143,58 @@ describe("mergeNewsItems", () => {
     assert.strictEqual(merged[1].title, "Новая");
   });
 
+  it("оставляет только 50 самых свежих item после слияния", () => {
+    const items = Array.from({ length: 60 }, (_, index) => ({
+      id: `fain_${index}`,
+      title: `Новость ${index}`,
+      url: `https://example.com/news/${index}`,
+      source: "S",
+      summary: "summary",
+      publishedAt: new Date(NOW - index * 60 * 60 * 1000).toISOString()
+    }));
+
+    const merged = mergeNewsItems(items, [], NOW);
+
+    assert.strictEqual(merged.length, 50);
+    assert.deepEqual(
+      merged.map(item => item.id),
+      Array.from({ length: 50 }, (_, index) => `fain_${index}`)
+    );
+  });
+
+  it("сохраняет дедупликацию и TTL 30 дней при применении лимита", () => {
+    const existing = Array.from({ length: 55 }, (_, index) => ({
+      id: `fain_limit_${index}`,
+      title: `Новость ${index}`,
+      url: `https://example.com/limit/${index}`,
+      source: "S",
+      summary: "summary",
+      publishedAt: new Date(NOW - index * 60 * 60 * 1000).toISOString()
+    }));
+    const duplicate = {
+      ...existing[0],
+      id: "fain_replacement",
+      title: "Обновлённый дубль",
+      url: "HTTPS://EXAMPLE.COM/LIMIT/0/"
+    };
+    const expired = {
+      ...existing[54],
+      id: "fain_expired_over_limit",
+      url: "https://example.com/expired-over-limit",
+      publishedAt: new Date(NOW - 31 * 24 * 60 * 60 * 1000).toISOString()
+    };
+
+    const merged = mergeNewsItems(existing, [duplicate, expired], NOW);
+    const normalizedUrls = merged.map(item => normalizeUrl(item.url));
+
+    assert.strictEqual(merged.length, 50);
+    assert.strictEqual(new Set(normalizedUrls).size, 50);
+    assert.ok(!normalizedUrls.includes(normalizeUrl(expired.url)));
+    assert.strictEqual(merged[0].id, "fain_replacement");
+    assert.strictEqual(merged[0].title, "Обновлённый дубль");
+    assert.ok(!merged.some(item => item.id === "fain_limit_54"));
+  });
+
   it("не теряет старые item без совпадений во входящих", () => {
     const now = new Date("2026-12-07T12:00:00Z").getTime();
     const existing = [{
