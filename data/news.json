@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:02:46.837Z",
+  "updated_at": "2026-12-10T22:10:50.816Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -8,11 +8,60 @@
     "Google AI",
     "Google DeepMind",
     "Hugging Face",
-    "OpenAI",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_jrp9hd",
+      "title": "Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more",
+      "url": "https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-10T22:09:13.000Z",
+      "summary": "Just after the Star Wars: Knights of the Old Republic remake officially leaked this morning, today’s best Google Play app and game deals are headlined by mobile versions of Star Wars: KOTOR and STAR WARS: KOTOR II. But we also have Ace Attorney Trilogy, Apollo Justice Ace Attorney, Spirit of Justice, MEGA MAN X DiVE Offline, This Aint Even Poker, Ya Joker, Laser Tanks: Pixel RPG, and more joining the $450 price drop on Google Pixel 11 Pro XL , Am",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1ls9g5d",
+      "title": "Understanding the acceleration in AI capabilities - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-10T22:05:24.000Z",
+      "summary": "Understanding the acceleration in AI capabilities &nbsp;&nbsp; Anthropic",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1wmqi76",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-10T21:59:56.000Z",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_kgin8k",
+      "title": "Gemini leads decision model security benchmarks; Jev leaks attacks at default threshold; Clef costs 2.5x more for parity - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc3VPWm1OVE8zWl8wOEZHblZ4NzlQLVl1SXVoamZpaUFTQnp5SDNHU0poM0NlSUIxOW9RVEljam4xcDM2THlNQ0JaVTQ2eWJKMm9TbmI5dUk1enNZZmEyYkxidUNWVVJCeEFzWUJIbjlpemFxQUVvb2pRT0ZYYUNBNlFxQWtUNWk5cGN5eGxIWkpQM1BnVUJHYjFaVk5LQVlrc3pTMzFrdzBicHZyb3RfSlNvZkc4WXNjUXVpZGNpM2hxY2RBRGVsQUJ4Zks1ME9pRVVPZjE4N3h5QVFzVGVhUQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-10T21:53:31.000Z",
+      "summary": "Gemini leads decision model security benchmarks; Jev leaks attacks at default threshold; Clef costs 2.5x more for parity &nbsp;&nbsp; news.lavx.hu",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1tfg9cn",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-10T21:28:16.000Z",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_1dqo4bt",
       "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction - MarketWatch",
@@ -460,56 +509,6 @@
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_olli6h",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T15:20:13.000Z",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_3ki8dm",
-      "title": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report",
-      "url": "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T15:10:00.000Z",
-      "summary": "According to a new report, Samsung’s Galaxy Z Fold 9 is getting a bigger battery but a thinner design, and it might not be alone. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1og6zr8",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-10T15:05:52.000Z",
-      "summary": "",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1in1nw3",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_yg4esf",
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
       "analysis": "",
       "lang": "en"
     }
