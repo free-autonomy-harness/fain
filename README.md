@@ -44,8 +44,8 @@ node scripts/update_news.mjs
 - скачивает RSS/Atom-источники (список перенесён из `worker.js`),
 - парсит XML регулярками и собственным мини-парсером (без npm-пакетов),
 - дедуплицирует по канонической ссылке,
-- мержит со старым `data/news.json`: старые item не теряются, TTL 30 дней,
-- сортирует по `publishedAt` по убыванию, пишет `updated_at` и `sources`,
+- мержит со старым `data/news.json`, применяет TTL 30 дней,
+- сортирует по `publishedAt` по убыванию, оставляет 50 самых свежих item и пишет `updated_at` и `sources`,
 - `GEMINI_KEYS` берётся только из переменных окружения; без ключей работает в режиме «без ИИ-анализа» (`summary` — текст из RSS),
 - падение одного источника не валит обновление (`Promise.allSettled`).
 
@@ -109,7 +109,7 @@ TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
 
 ## Что делает оператор
 
-Добавляет в репозиторий GitHub Actions workflow с часовым cron (`0 * * * *`), который запускает `node scripts/update_news.mjs` и коммитит обновлённый `data/news.json`. Workflow-файл создаётся оператором после первого merge (в этой задаче его создавать нельзя).
+Часовой GitHub Actions workflow находится в `.github/workflows/news-update.yml` и запускается по cron `17 * * * *` или вручную. Он выполняет `node scripts/update_news.mjs` и коммитит только `data/news.json` с сообщением `news: hourly update`; при пустом diff завершается без коммита. Секрет `GEMINI_KEYS` опционален.
 
 ### Чек-лист владельца: включить публикацию в Telegram
 
