@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      bootstrap:
+        description: "Telegram bootstrap: отправить не более 5 последних новостей"
+        required: false
+        default: "off"
+        type: choice
+        options:
+          - "off"
+          - "send"
 
 permissions:
   contents: write
@@ -30,6 +39,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOOTSTRAP: ${{ inputs.bootstrap }}
         run: node scripts/publish_telegram.mjs
       - name: Commit news
         run: |

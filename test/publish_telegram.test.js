@@ -446,6 +446,116 @@ describe("runPublish", () => {
     rmSync(dir, { recursive: true, force: true });
   });
 
+  it("bootstrap=send после тихого bootstrap: 5 последних от старых к новым и без повторов", async () => {
+    const dir = makeTempDir();
+    const newsPath = join(dir, "news.json");
+    const statePath = join(dir, "tg_state.json");
+    const newest = Date.parse("2026-12-10T12:00:00Z");
+    const items = Array.from({ length: 50 }, (_, index) =>
+      makeItem(`fain_${index}`, new Date(newest - index * 60 * 60 * 1000).toISOString())
+    );
+    writeJson(newsPath, { updated_at: null, sources: [], items });
+    // Точное состояние после проблемного живого запуска: весь архив помечен,
+    // хотя ни один item фактически не публиковался.
+    writeJson(statePath, {
+      initialized: true,
+      last_sent_id: "fain_0",
+      last_sent_at: "2026-12-10T13:00:00.000Z",
+      sent_ids: items.map(item => item.id).reverse()
+    });
+
+    const calls = [];
+    const logs = [];
+    const logger = {
+      info: msg => logs.push(String(msg)),
+      warn: msg => logs.push(String(msg)),
+      error: msg => logs.push(String(msg))
+    };
+    const first = await runPublish({
+      newsPath, statePath, maxPosts: 50,
+      token: TOKEN, chatId: CHAT_ID, bootstrap: "send",
+      fetchImpl: mockFetchOk(calls), sleep: NO_SLEEP, logger,
+      now: () => new Date("2026-12-10T14:00:00.000Z")
+    });
+
+    assert.strictEqual(first.status, "ok");
+    assert.strictEqual(first.posted, 5);
+    assert.strictEqual(calls.length, 5);
+    const postedIds = calls.map(call => {
+      const text = JSON.parse(call.init.body).text;
+      return text.split("\n")[0].replace("Новость ", "");
+    });
+    assert.deepEqual(postedIds, ["fain_4", "fain_3", "fain_2", "fain_1", "fain_0"]);
+    assert.ok(logs.some(line => line.includes("bootstrap=send: отправлено 5")));
+    assert.ok(!logs.join("\n").includes(TOKEN));
+    assert.ok(!logs.join("\n").includes(CHAT_ID));
+
+    const state = readJson(statePath);
+    assert.strictEqual(state.sent_ids.length, 50);
+    assert.strictEqual(new Set(state.sent_ids).size, 50);
+    assert.deepEqual(state.published_ids, postedIds);
+    assert.strictEqual(state.last_sent_id, "fain_0");
+    assert.strictEqual(state.last_sent_at, "2026-12-10T14:00:00.000Z");
+
+    // Обычный повторный запуск не отправляет ни один старый item.
+    const regularCalls = [];
+    const second = await runPublish({
+      newsPath, statePath,
+      token: TOKEN, chatId: CHAT_ID,
+      fetchImpl: mockFetchOk(regularCalls), sleep: NO_SLEEP, logger: SILENT_LOGGER
+    });
+    assert.strictEqual(second.posted, 0);
+    assert.strictEqual(regularCalls.length, 0);
+
+    // Даже ошибочно повторённый bootstrap не дублирует посты и не берёт следующие 5.
+    const bootstrapCalls = [];
+    const third = await runPublish({
+      newsPath, statePath,
+      token: TOKEN, chatId: CHAT_ID, bootstrap: "send",
+      fetchImpl: mockFetchOk(bootstrapCalls), sleep: NO_SLEEP, logger: SILENT_LOGGER
+    });
+    assert.strictEqual(third.posted, 0);
+    assert.strictEqual(bootstrapCalls.length, 0);
+    assert.deepEqual(readJson(statePath).published_ids, postedIds);
+    rmSync(dir, { recursive: true, force: true });
+  });
+
+  it("bootstrap=send на чистом state не оставляет старый архив для обычного запуска", async () => {
+    const dir = makeTempDir();
+    const newsPath = join(dir, "news.json");
+    const statePath = join(dir, "tg_state.json");
+    const newest = Date.parse("2026-12-10T12:00:00Z");
+    const items = Array.from({ length: 8 }, (_, index) =>
+      makeItem(`fain_${index}`, new Date(newest - index * 60 * 60 * 1000).toISOString())
+    );
+    writeJson(newsPath, { updated_at: null, sources: [], items });
+
+    const calls = [];
+    const first = await runPublish({
+      newsPath, statePath,
+      token: TOKEN, chatId: CHAT_ID, bootstrap: "send",
+      fetchImpl: mockFetchOk(calls), sleep: NO_SLEEP, logger: SILENT_LOGGER
+    });
+    assert.strictEqual(first.posted, 5);
+    assert.strictEqual(calls.length, 5);
+
+    const state = readJson(statePath);
+    assert.strictEqual(state.initialized, true);
+    assert.strictEqual(state.sent_ids.length, items.length);
+    assert.strictEqual(new Set(state.sent_ids).size, items.length);
+    assert.deepEqual(state.published_ids, ["fain_4", "fain_3", "fain_2", "fain_1", "fain_0"]);
+
+    const regularCalls = [];
+    const second = await runPublish({
+      newsPath, statePath,
+      token: TOKEN, chatId: CHAT_ID,
+      fetchImpl: mockFetchOk(regularCalls), sleep: NO_SLEEP, logger: SILENT_LOGGER
+    });
+    assert.strictEqual(second.posted, 0);
+    assert.strictEqual(regularCalls.length, 0);
+    rmSync(dir, { recursive: true, force: true });
+  });
+
   it("maxPosts ограничивает число постов за запуск, остаток уходит на следующий", async () => {
     const dir = makeTempDir();
     const newsPath = join(dir, "news.json");
