@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-11T10:23:27.169Z",
+  "updated_at": "2026-12-11T14:24:26.147Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
-    "Ars Technica AI",
     "Gemini & Frontier Radar",
     "Hugging Face",
     "Microsoft AI Research",
@@ -12,6 +11,96 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1fcl1eh",
+      "title": "Some official Fitbit Air bands are now heavily discounted on Amazon",
+      "url": "https://9to5google.com/2026/12/11/some-official-fitbit-air-bands-are-now-heavily-discounted-on-amazon/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-11T14:12:35.000Z",
+      "summary": "If you really want an official strap for your Fitbit Air, these sale prices are hard to argue with. On Amazon right now, the sweat- and water-resistant silicone Fitbit Air Active Bands, normally $34.99, are down to $16.75 in Berry and $19.88 in Fog for the “Small” size. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1t6oftm",
+      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
+      "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-11T14:03:39.000Z",
+      "summary": "Unexpectedly early, Google has started rolling out its major Android Auto redesign to drivers – just not to everyone. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_33q4sn",
+      "title": "OpenClaw’s Gemini Integration Tests the Multi-Model Thesis - The Futurum Group",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnY2b09wNVVldTU2Z1hNUzF5VHdkVXpvWWhvOXZYaFhwTUxjc0xmLWU1NXRuNjk0QWQtbERjUkdRa3JZMVNoOWx2andDQnBkU2V4NGZ6SGtUZExuS1k2T3Q2RzlQeE9QVW5aRWVUZ0gxRjdYUnpVb3lSZFAxLWJMY3UxUFBZRkE0OHF6STduNFN3VnVqcldJ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T13:03:13.000Z",
+      "summary": "OpenClaw’s Gemini Integration Tests the Multi-Model Thesis &nbsp;&nbsp; The Futurum Group",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_hdzq7w",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_eol7y3",
+      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1dladjf",
+      "title": "Anthropic raises AI research risk to 'uncertain,' delays next model training - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EYWJUR1B3ZlA0S0N6dEh1Vlo3UXpabUcxdWJOVDNDXzRtVWh3SEtNYl9rM2ZSazFqbHhtRnZ2YWdzYW5qQzcxVGRFZS02SDdhS0FDT3FocnhuZmlSN0hwQktHZVhvUUs2YkQ1LWhOaWt3U2RPOU5LR2xHdFRDcEE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T12:21:19.000Z",
+      "summary": "Anthropic raises AI research risk to 'uncertain,' delays next model training &nbsp;&nbsp; Quartz",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_5pt8zs",
+      "title": "Better AI Stock for 2027: SpaceX vs. Anthropic - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXSk5uMkZWRUZBZ3ZjREhTVVpEdFIteW9hS0NyX2l1ZzhKZHFDclV2U2JPOWFwS1FUVTIxSFlweGlrYTFkeHJhcXNsSjNRaUk4SGd2Uzd1a2xvNXhkcFFXSFJRTEtUeTJYNktsWF9hNWtUVHcxdTJUU3dPQkY?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T12:05:00.000Z",
+      "summary": "Better AI Stock for 2027: SpaceX vs. Anthropic &nbsp;&nbsp; Nasdaq",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_snxfln",
+      "title": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFpaNDA5ZzRscDhDMXYzZ1l1SXFyTVFlVnpHVFlRNHZTejREenZTMElhck5Ra3hBMkZuV1UwV3RsbmhsVW9PTkRET25aM0Y3azJ5Z1I2blgwNUFuOUcyOFNSYjVOejNrQmhrX3ZiTVo0WGFmeHJqWUVCWFd3Q0JUVlNieEVkTzl4by03aXgtbWtDVkdXaEZ3U3FTT04xOW5kdGc?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T11:04:02.000Z",
+      "summary": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches &nbsp;&nbsp; Yahoo Finance",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_5hk1l",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Euronext Markets: Real-time Stock Market Data | live",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEtjQnJFV3I5dXNEUVU1dlM5MGJTMFVVZlg0d1h6STdIaFVENTE0YTVMbXpoU3piTnpGSWpqYWNtaDltTF9IbHRrNmJvYUI3enlfdFZ5enQta3JpOFphcG9NVkRvM1lVdnRMam54UUh1Y0Jldzg2TlJjNTZxSmZILVM5c0ZzUWVneVIzRXFQTmRnX1pRSGRXWmlIdG43U0toSVV5NXVVbE8wTl9wekhDY3hDeHBTS0ZCUUVxZA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T10:25:40.000Z",
+      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_1paaykq",
       "title": "After outcry, Chamberlain decides it doesn’t own your data",
@@ -49,6 +138,16 @@
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11T07:41:20.000Z",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1b0ales",
+      "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOall3b1M1M25yNlZQcENWTlZMMWwzTURmSFdOYVpIN0xvcTRzUXNVNDNjdmZQYi1kLWp5cFFRdi1RVno4ZVZLVTJaVW9jc0NuamljQjh2NGY4S1htd3NrMWx0aGlQTHlkdFZYRlZncVVpU1ROU1dKYjhVWTQyU0wtRFNLVk1BZ1VwajFyRmx6U2J1eS1CWG1LdVNhUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T06:56:00.000Z",
+      "summary": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI &nbsp;&nbsp; Yahoo Finance",
       "analysis": "",
       "lang": "en"
     },
@@ -149,6 +248,36 @@
       "source": "Anthropic & Claude Radar",
       "publishedAt": "2026-12-11T00:33:45.000Z",
       "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1imz1ab",
+      "title": "Anthropic traces Claude 'I HATE YOU' output to pretraining data - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWZ5TWFFUmVHZFdRYzRDU04yNHdvem5RLUVoRWFsQi16YTl4cFZBbV9uR1E3SElfdWg2SjhJWlRFaXZXbFdMbXRQdmo3LXlCelVVY1cwSk1NZjlCS3FocktrdkQ0WGp5UjJoSVB2TjZMSDhFQzU5Y1FGQ3ZYQUV5RWRybGcwMnBzUWs1T24xdl9vUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T00:12:02.000Z",
+      "summary": "Anthropic traces Claude 'I HATE YOU' output to pretraining data &nbsp;&nbsp; AI Weekly",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_18qzmi0",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_2nd8l3",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "",
       "analysis": "",
       "lang": "en"
     },
@@ -379,136 +508,6 @@
       "source": "9to5Google",
       "publishedAt": "2026-12-10T20:01:00.000Z",
       "summary": "Guess who’s back, back again? Moto’s back! Tell a friend (about the Motorola Signature 27). more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_o7ebr5",
-      "title": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
-      "url": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T19:59:24.000Z",
-      "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_lv12o3",
-      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T19:57:45.000Z",
-      "summary": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch &nbsp;&nbsp; Bloomberg",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_own98r",
-      "title": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball",
-      "url": "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T19:55:00.000Z",
-      "summary": "Google is rolling out a new Fitbit Air update that adds a dozen new workout types – including pickleball – as well as improving overall stat accuracy. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1upbp7s",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-10T19:48:22.000Z",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1yqqlmd",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-10T19:29:32.000Z",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_5fwhs8",
-      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3lLSFhINURjR2dmcXZrOTQ1b2IwakJSRDNqcnktSjYzbHk0by15Y1B2VllGTFExNkg4b2kxUGZnN0Zid1N1TFl0WmpxSUZmLXRvWThLSXQ3c1E2dGo4Y3pNSGdLRjY0S1NDUGZJNXREUHpnUzNVNUVybkZwQ1FKb0M3dnlub0J6MGtLNGYydjk?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T19:16:03.000Z",
-      "summary": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins &nbsp;&nbsp; Decrypt",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_f0yhkf",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-10T19:15:09.000Z",
-      "summary": "",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1w6bywz",
-      "title": "Google Health sending out $30 off Fitbit Edge coupon code, discounts Pokémon Fitbit Air",
-      "url": "https://9to5google.com/2026/12/10/fitbit-edge-discount-coupon/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T18:58:16.000Z",
-      "summary": "The Fitbit Edge didn’t see any traditional Black Friday, Cyber Monday, or other holiday sales this year, but Google Health is now emailing a coupon code. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1p8xb3o",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T18:49:39.000Z",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_st9kbr",
-      "title": "My favorite Xreal XR glasses are back down to their $254 Black Friday price",
-      "url": "https://9to5google.com/2026/12/10/my-favorite-xreal-xr-glasses-are-back-down-to-their-254-black-friday-price/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T18:46:00.000Z",
-      "summary": "Xreal xbx a01+ is a complicated name for a simple product, and it’s now on sale again ahead of Christmas. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1rvftq3",
-      "title": "AI rivals OpenAI, Anthropic pledge $200 million for affordable housing in San Francisco, including Treasure Island project - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVzQtemtJV2VpMnlMX2dLWUFOanFjbTgyS1ZpT2ZQM0lOdUt0elFUVjktYkFlbzBBRHdmSHVoUXhtbEw3aFdoTl9BUEdSd3JBMno0TnFuMjBRTjNUbzkwSHB0eHJLUlEwSC04ejdwTzFaUzhPYXNEVzRnVmVXT3M2amhkY3NtRVVDSjAzekFMZHJSYUdKWnVBdkgwYUxJMUtlMTROekp4U0xlSmMzMGUyTWVHVEhoRThIYUwxV0VRS2vSAcYBQVVfeXFMUEtzSHY4WG1xQ2MtTURKbVNoMGNSdVBCN0xQcFZ1UTJUcjBxYmlUYl9pVVhKQVR6bFpRaTdIV243VWw0Vzg3Yl8wNnA1d0o1ek12NFU2ZXFMU0hOVzFPbE9Ecmg1LVBoZFBrMmJuU2hoOFotaTkzd2QzWTJ4dUM4dS1IUndoNU1OWG9BWk1GMlNoTDFFa3B6NWdIYlhaUmtpMEt3dmdvLUc2cGpYVnZYa3ZCTHlvREVScF9rSkxXeWJTRDJoeFVn?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T18:33:45.000Z",
-      "summary": "AI rivals OpenAI, Anthropic pledge $200 million for affordable housing in San Francisco, including Treasure Island project &nbsp;&nbsp; ABC7 Bay Area",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_97qcli",
-      "title": "Google DeepMind Launches Two Gemini Speech-to-Text Models - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSU5VWFU2QjlPS0tuOFdWaGdfSTUybmNrS00wZVBpRzNCXzRTSWxPN0d4OFNKeEN0ekNSMkZacE1saFVrNTNOU3dSRmJkMXhYQTQ3RnFmMExSaGhqR0tNRlZmUlA5emtoNnlOUzVCeC16OWctZDNhZ3VNUHdqeXNZTE5MeDg5VVlCYnhjSEpKV0JZUGRIU2c?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T18:31:16.000Z",
-      "summary": "Google DeepMind Launches Two Gemini Speech-to-Text Models &nbsp;&nbsp; The Defiant",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_vmfir",
-      "title": "AI rivals OpenAI, Anthropic pledge $200M for affordable housing projects in San Francisco - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZTEVRSTgzUTJ2Z2JLa1BnMVlRMk5YTVlQYlg3aTJkdkZ1eEs1czNSMDNFS3JQUE5RQVdwZXVwR1Z0elVTZHpxOWxhbnlsdXhMYkE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T18:28:15.000Z",
-      "summary": "AI rivals OpenAI, Anthropic pledge $200M for affordable housing projects in San Francisco &nbsp;&nbsp; ABC7 Bay Area",
       "analysis": "",
       "lang": "en"
     }
