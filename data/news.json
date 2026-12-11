@@ -1,17 +1,137 @@
 {
-  "updated_at": "2026-12-11T00:43:27.356Z",
+  "updated_at": "2026-12-11T08:42:34.359Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Gemini & Frontier Radar",
-    "Google DeepMind",
     "Hugging Face",
+    "Microsoft AI Research",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_mttu4p",
+      "title": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkg1VWhfX29JLVdSaGNQMGhhZkRnSmtacW1ZTi05MjRfdDJrN0FFOUo0WWpORVZmaGRoWE5yb3hPRkF1Ui02WF9ic01IYWRHZ1BBcGxIdVFLVWMwOVdTRHdDakpUUzVqQlJRMU1nV1Rrd3MyV1l2NW40b0YxSVgxS3d3WlptdG5yMVM2eFRwTjA1OEZSVmNKZmJoQUtKVDZoSTRFQTdB?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T08:37:00.000Z",
+      "summary": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. &nbsp;&nbsp; Business Insider",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_5lrmrg",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-11T08:30:19.000Z",
+      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_skj4zc",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_15gyc5w",
+      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T06:33:35.000Z",
+      "summary": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment &nbsp;&nbsp; Al Jazeera",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_sv3x3r",
+      "title": "Google adds Gemini 4 to Gemini Notebook, cuts AI hallucinations 93 percent - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWhDRnlmOGVoTnhVMW9DdWstYWdVNTZjYjVwcTdSV21rZ2hVeVpYdEJsajZjWkJQNGdXTC1QSUZDdDllSS10dGpNMXFkMFprRllwd3loSXhDcm1uUFFUZlluTlpBUl80VG9kUWhOU0FTdkg5T1JrTWxNZWFLQjhpUC1ObGdCSXpFTE0ybTFFcF8xVHMwZV9kTHdneXREVVhtU28yeE52ZUU4SEJiaFJsa1JLQXZOWXRhRXNN?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T05:53:41.000Z",
+      "summary": "Google adds Gemini 4 to Gemini Notebook, cuts AI hallucinations 93 percent &nbsp;&nbsp; 디지털투데이",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_windkt",
+      "title": "Gemini 4 Hydrogen Review: 54 at $3.16, and 154K Tokens - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0VXZ0NEN5YTEyejlwS1JNNm0xMVp0MnR4eTRiem5STzJqemxrRFN6TUVvd1l0a00wcnFDeGw5M1ROZmoyU2JMYmQ3YnBuZzhmM3BJNXpDcW9qdjRxYWFMOGpKQzZXUQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T05:41:36.000Z",
+      "summary": "Gemini 4 Hydrogen Review: 54 at $3.16, and 154K Tokens &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1jgw2e3",
+      "title": "How to Use Gemini 4 Hydrogen: Setup, Effort Levels and Cost - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jT2tvTVgzZ3huYlFTTzhIVU1SMUhsVXZMd0dBSmxrbTFOb0JBMUVwclVIYWpVdVhrZlJia2Q5S2RuWWcyemdKX1A0VjRZNy15RkhlbVdNd0tVcG5XbnJ2VTlOZ1dESzRnSHgw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T05:41:26.000Z",
+      "summary": "How to Use Gemini 4 Hydrogen: Setup, Effort Levels and Cost &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1vp1dx",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T04:38:53.000Z",
+      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Reuters",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_sn86fw",
+      "title": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1 for speech-to-text - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXlTT0ozNEc1ZFJSOUF6cDhTcmlMbC1sMUpYSHpaSWVLbXFKVUZHbGxMMVZZTmJ5VC1RZDVlYWFuRG1tYUFseDJac3M1TmhlbDBoRC0wUTJrSVdBMnRpUmlQOGlYQm0xRlZlUV9FWW1Kd00yREdlNXpfclBuR0YtLWhJdldqUXIybHZDdlN1WG52T3JYSmZNZVc3LTYyQ0tqRzVoQ3c2YUMxT3pXQm1mMTBn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T03:35:41.000Z",
+      "summary": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1 for speech-to-text &nbsp;&nbsp; news.lavx.hu",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1u91mjc",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "source": "Microsoft AI Research",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning fronti",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_fp2njq",
+      "title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering - CNET",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTndOSElUVWdDaGp6QXZiZWs3blRERk5iRWEwY2dlS3hUdTgxQjg2XzR5MFVHdFp5SE9ubWV0cS1LaHp3SUpja2tyWW8xR2dyOFVmX0NuR1VPaEZ2cTQzNTZOb0xXMUFselFLQWI1MFlXY1VEdG12ek5Cd1Vsajl4RWhTUmRlYkpkRnE1SkZ2NjIxRlZWeC13YU9fSmRZQQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T01:14:12.000Z",
+      "summary": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering &nbsp;&nbsp; CNET",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_9ead4q",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T00:55:42.000Z",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_1uok3bo",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
@@ -223,6 +343,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_14eys8u",
+      "title": "ChatGPT and Google Gemini among AI tools fueling mass production of antisemitic propaganda, report finds - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0tzd0VkWGZ4N1Q2R0RwQnJmT1dkOW5YekhuRTVzckpTcl94OU92enhGd192b0Vya2t0Qy1pNkV4eHgzWk4zaFhrX3VXaXVzNmY1WXBGV3JaOWktTWlBaUdnVDY0VFYzMEFBSWhoNm45NDJ4UW5mNWZQTnQtSkZ0U1c5c1c3RFZiWmlDRE0tQkRRZDlYbGRsNkNIempxZDFaVmZod2Z4ZUR2SEx2VHlVZ001cW1ab28?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-10T20:06:38.000Z",
+      "summary": "ChatGPT and Google Gemini among AI tools fueling mass production of antisemitic propaganda, report finds &nbsp;&nbsp; Newswav",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_19hlmf3",
       "title": "Motorola Signature 27 review: The OnePlus 16 we’ll never get",
       "url": "https://9to5google.com/2026/12/10/motorola-signature-27-review/",
@@ -279,6 +409,16 @@
       "source": "The Verge AI",
       "publishedAt": "2026-12-10T19:29:32.000Z",
       "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_5fwhs8",
+      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3lLSFhINURjR2dmcXZrOTQ1b2IwakJSRDNqcnktSjYzbHk0by15Y1B2VllGTFExNkg4b2kxUGZnN0Zid1N1TFl0WmpxSUZmLXRvWThLSXQ3c1E2dGo4Y3pNSGdLRjY0S1NDUGZJNXREUHpnUzNVNUVybkZwQ1FKb0M3dnlub0J6MGtLNGYydjk?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-10T19:16:03.000Z",
+      "summary": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins &nbsp;&nbsp; Decrypt",
       "analysis": "",
       "lang": "en"
     },
@@ -369,146 +509,6 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-10T18:06:31.000Z",
       "summary": "Google Launches Gemini Transcribe 1 with 8-Hour Audio Processing &nbsp;&nbsp; The Tech Buzz",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1l0mhdg",
-      "title": "Google Search Live adds on-screen visual answers powered by Gemini 4 Live - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaXU1d1dCYVpGRTBBWnNIWW9wbWt0NUlGVnU2c2ZhVW5jZnJQZVpIMnY1S3ZOd01jR0RYOGozbFpLRTMzZmF5MFgwRWFzRGdVWlVhRU56UVJGNE54UEl4MFgzNVlEVjZmQ2lZbkJlSkZKMXdTLW9lUUo4eXVlRktybFNRUVlJc19UWmJaU1hUNTl3Nll1SUhMWWpn?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T18:01:34.000Z",
-      "summary": "Google Search Live adds on-screen visual answers powered by Gemini 4 Live &nbsp;&nbsp; MLQ.ai",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_5b1ert",
-      "title": "Google says Gemini Notebook upgrade cuts hallucinations by 93% - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PdkRsXzJFOEJHT0pWbkZXbVBSS2dzdlcxMVcxSE8wN3ViVk9FeVNoZEJseHVsRGItR0V4YmhmcnZmLUpYY3doSk9qcUk2UzhzcDJzZVhEcmtaTktKVm5DbUpRd2ZRWXVRWDgwQV8zTUVnMVJJTkE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T17:50:33.000Z",
-      "summary": "Google says Gemini Notebook upgrade cuts hallucinations by 93% &nbsp;&nbsp; Crypto Briefing",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_fsp7hb",
-      "title": "Cryptography for normies",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-10T17:37:01.000Z",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_oig4rj",
-      "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday - Malwarebytes",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTTJKcGxGSlRRNXdvcUM2NXhFTlNyN0VzV00tRTZEUE9xQmxOOVhxM0RXOTlFQWJDWFBmQVlBekViejVwcWRYMk51Z2pYOGV2NE1QNzMwTDFIYjRnZkRuZ1F2SVRzTmFoVGsyV0VWdkFFWlAxSTZMUDRPVk15U3FSbW1RQUx5ak1EOXFPR1FWTmt0cENKM1JHUk5naF9aWFg1Qjl2WXhwVWszbFV1bV90Z0ZCVmlhS2p5TnQxZF9Ucw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T17:36:55.000Z",
-      "summary": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday &nbsp;&nbsp; Malwarebytes",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_s0wvtl",
-      "title": "Google partially modernizes what appears after tapping the Pixel Launcher search bar",
-      "url": "https://9to5google.com/2026/12/10/pixel-google-search-bar/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T17:34:43.000Z",
-      "summary": "Last December , the Google app replaced Pixel Launcher device search. The interface you get when tapping the search bar at the bottom of your Pixel’s homescreen is finally getting a slight modernization. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1gznwfk",
-      "title": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
-      "url": "https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T17:32:40.000Z",
-      "summary": "Music generated with AI will no longer be eligible for subscription payouts on YouTube and YouTube Music. The change is accompanied by a new voice detection tool to prevent artist dupes. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_aid3op",
-      "title": "Google Releases Nano Banana 3 With Image Layers, Transparent Backgrounds and 8K Upscaling - gHacks",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmFwYUY2bEVPOFJkTHpJaG13d0E0OE5PR0xZZ0Q5VjJVS3VPcUE3RkJJeHF5djhNMnJ6aHpZWkRDNUpMbTJZaTJXRmNSQWZuTDBjX2hKOUZCSWY5MmJtOEhnSldKMzI4TS1jeEVMdXBIdGF5Vm9LbFN4a3Rkb0xXSG5PdTkxbGMta1pqcUhFM2w2LURvYWtrTUVBbnZDTFZCYW0weTBFRWlDc0NBV05zWFloVndCR2pWd25ISHM1eHo?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T17:31:39.000Z",
-      "summary": "Google Releases Nano Banana 3 With Image Layers, Transparent Backgrounds and 8K Upscaling &nbsp;&nbsp; gHacks",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_4xm4mh",
-      "title": "DeepMind ships Gemini Transcribe 1 audio-to-text lineup spanning 93 languages and 1,000 custom terms - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk1uT0lCczR4dG9xZXVhVzV0Ml9id1RqNDNfYTJob0VtSFFVbEl0TEtqX09WaU1hVDBZM001bnFmSlNmcVF4UmI3dTF6YUhqNmtiZmdlMl8xeVk0b3ZwTmxSUlY5d3ZaQWowOVZ4dUNCQ1dsZElWeTNxMWoyQnJoZ2p6Wjh6akZpYndDdGFXZi1LYXZGMHpsUkNuRkFpenZiVWFtcUloRTVvU3RmVGdQcE0zeUFwSEZxY3RPbg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T17:27:27.000Z",
-      "summary": "DeepMind ships Gemini Transcribe 1 audio-to-text lineup spanning 93 languages and 1,000 custom terms &nbsp;&nbsp; MLQ.ai",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1b3y6p7",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-10T17:25:57.000Z",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_luw0qh",
-      "title": "Gemini blocks the most hijacked agent tool calls in Latent Space decision model test - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CY0llRWEyUUJydGl2eEtGYVl0d3FTT1ZLcEFtTjFRLS02Z0d5YUJ4M25rbjFFbkY1LUtKbHg5eFNJQkU0c3hNbUhnZnduVXZfLS11OEVicFlESXRqVXJRVFdjNTJZeG9OdlhjOGhNWlNxc0hUMmE5N3VQOU4?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T17:18:20.000Z",
-      "summary": "Gemini blocks the most hijacked agent tool calls in Latent Space decision model test &nbsp;&nbsp; Crypto Briefing",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_vid3ha",
-      "title": "Android Auto update tests redesign for when you talk to Gemini, and you might not like it",
-      "url": "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T17:15:00.000Z",
-      "summary": "Google is giving Android Auto a new look for when you’re talking to Gemini, with a new waveform popping up to show the assistant hears you. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1jfnxul",
-      "title": "Accurate, robust transcription for real-world audio - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSi1XdERaeC15cDhCMFVJUUtnYkQyR044SVhHMUNlb05wQlJVUC1USkczLUljVmhkZGZzMTdiLWR3eHFfQ2FkcmhieWc5cUcweHBtVTNYOHRoTE40TFM5Sk1kSWpPbW9wcnJzdkpHSHlJWTk1c1d2X0NNTGVNaE92akJkSmo1NURsYUltNUkyNFRCSUE3VVJN?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T17:12:31.000Z",
-      "summary": "Accurate, robust transcription for real-world audio &nbsp;&nbsp; blog.google",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_zi5kvu",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "publishedAt": "2026-12-10T17:06:40.000Z",
-      "summary": "",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1m6qs62",
-      "title": "Google lets AI Ultra users run Gemini 4 in OpenClaw and 6 other agents - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVNKa2w5cmM4MjJRZjRza3NZUHlLaFVCUzVMMTFLVmtKZmMyUDBxb25hRDVJUG9TYkdNQ2laYzFPRXdhUXF5R2xwODNLdF9BTHlSRFQydVpJQWM1T1ZoRXNPbzdna3FOYjhuYk5jN0czTkVzWUNvT0dVVXdWSm5Sc1ZscWFZSlNEYWRLTXpYaTBZRHQ3OHc?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T17:03:45.000Z",
-      "summary": "Google lets AI Ultra users run Gemini 4 in OpenClaw and 6 other agents &nbsp;&nbsp; MLQ.ai",
       "analysis": "",
       "lang": "en"
     }
