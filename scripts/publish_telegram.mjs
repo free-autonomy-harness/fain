@@ -146,31 +146,58 @@ export function selectBootstrapItems(items, state) {
 
 export function truncate(text, maxChars) {
   const str = String(text ?? "");
+  if (maxChars <= 0) return "";
   if (str.length <= maxChars) return str;
-  return `${str.slice(0, Math.max(0, maxChars - 1)).trimEnd()}…`;
+  return `${str.slice(0, maxChars - 1).trimEnd()}…`;
 }
 
-// Заголовок + короткое описание + ссылка (если есть). Обычный текст без
-// parse_mode — без экранирования разметки. Жёсткий лимит Telegram — 4096.
+// Обычный текст без parse_mode: RSS- и LLM-текст не требует HTML-экранирования.
+// При нехватке места сначала сокращаются summary/analysis; URL сохраняется целиком.
 export function formatPost(item, options = {}) {
   const titleMax = options.titleMaxChars ?? TITLE_MAX_CHARS;
   const summaryMax = options.summaryMaxChars ?? SUMMARY_MAX_CHARS;
   const hardLimit = options.hardLimit ?? MESSAGE_HARD_LIMIT;
-
-  const title = truncate(String(item.title || "").trim(), titleMax);
-  const summary = truncate(String(item.summary || "").replace(/\s+/g, " ").trim(), summaryMax);
+  const analysisMax = options.analysisMaxChars ?? hardLimit;
   const url = typeof item.url === "string" ? item.url.trim() : "";
 
-  let summaryRoom = summaryMax;
-  if (url) {
-    summaryRoom = Math.min(summaryMax, hardLimit - title.length - url.length - 4);
-  }
-  const summaryFit = truncate(summary, Math.max(0, summaryRoom));
+  let titleFit = truncate(String(item.title || "").trim(), titleMax);
+  let summaryFit = truncate(String(item.summary || "").replace(/\s+/g, " ").trim(), summaryMax);
+  let analysisFit = truncate(String(item.analysis || "").replace(/\s+/g, " ").trim(), analysisMax);
+  let sourceFit = String(item.source || "").replace(/\s+/g, " ").trim();
 
-  const parts = [title];
-  if (summaryFit) parts.push("", summaryFit);
-  if (url) parts.push("", url);
-  return parts.join("\n");
+  const render = () => {
+    const sections = [titleFit ? `📰 ${titleFit}` : "📰"];
+    if (summaryFit) sections.push(summaryFit);
+    if (analysisFit) sections.push(`🤖 ${analysisFit}`);
+    const footer = [sourceFit ? `Источник: ${sourceFit}` : "", url].filter(Boolean);
+    if (footer.length) sections.push(footer.join("\n"));
+    return sections.join("\n\n");
+  };
+
+  let text = render();
+  while (text.length > hardLimit && (summaryFit || analysisFit)) {
+    const useAnalysis = analysisFit.length >= summaryFit.length;
+    const current = useAnalysis ? analysisFit : summaryFit;
+    const shortened = truncate(current, Math.max(0, current.length - (text.length - hardLimit)));
+    if (useAnalysis) analysisFit = shortened;
+    else summaryFit = shortened;
+    text = render();
+  }
+  if (text.length > hardLimit && titleFit) {
+    titleFit = truncate(titleFit, Math.max(0, titleFit.length - (text.length - hardLimit)));
+    text = render();
+  }
+  if (text.length > hardLimit && sourceFit) {
+    sourceFit = truncate(sourceFit, Math.max(0, sourceFit.length - (text.length - hardLimit)));
+    text = render();
+  }
+
+  // Для чрезвычайно длинного title/source остаётся безопасный вариант — только URL.
+  if (text.length > hardLimit && url && url.length <= hardLimit) return url;
+  if (text.length > hardLimit) {
+    throw new RangeError("Невозможно сохранить полную ссылку в пределах лимита Telegram");
+  }
+  return text;
 }
 
 // ---------- Отправка через Bot API ----------
