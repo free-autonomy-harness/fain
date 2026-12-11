@@ -1,18 +1,67 @@
 {
-  "updated_at": "2026-12-11T19:31:40.611Z",
+  "updated_at": "2026-12-11T21:34:37.766Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
     "Google DeepMind",
-    "Hugging Face",
     "MIT Tech Review AI",
-    "Microsoft AI Research",
+    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1a6xgux",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "analysis": "SpaceX is constructing a 64-foot wall around its Colossus data centers in response to lawsuits alleging noise pollution. While the barrier may reduce acoustic impact on nearby residents, it remains uncertain whether it will fully resolve legal complaints or address broader concerns about data center expansion. The move highlights rising tensions between large-scale AI infrastructure projects and local communities.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_3lc3qk",
+      "title": "GPT-6.3 Astra vs Gemini 4 Carbon: Pin Effort First - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XdXFDWU55SWpGLWM4bERGTDlFdTBEMU94b3VXa1BxSW12Q1FiUEMzVTVTU2F2WEZWQnFzaU5uZ2dMTDJjMTdwVElPR0I1d2NzZjZ6dVBpYTVCcUxEMnE5dEs2cENjTUFf?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T20:48:58.000Z",
+      "summary": "GPT-6.3 Astra vs Gemini 4 Carbon: Pin Effort First &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение GPT-6.3 Astra и Gemini 4 Carbon в контексте OrcaRouter акцентирует внимание на приоритете «Pin Effort First», что указывает на новый подход к маршрутизации и распределению вычислительной нагрузки между моделями. Анализ подчёркивает тенденцию смещения фокуса с сырой производительности языковых моделей на эффективность их оркестрации. В то же время отсутствие детальных бенчмарков делает выводы преимущественно концептуальными.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_xmhodx",
+      "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
+      "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-11T20:29:26.000Z",
+      "summary": "A pair of AI glasses with dual-color displays and a smart ring that enables gesture input. Seems like an ideal combo. more…",
+      "analysis": "Rokid Color glasses appear to merge the strongest design cues from Meta Ray-Ban and Even Realities G2, offering dual-color displays paired with a smart ring for gesture-based input. This combination could make AI wearables more intuitive and socially discreet than current head-mounted displays. If executed well, the device may set a new benchmark for stylish, gesture-controlled smart glasses.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1w15dr9",
+      "title": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that",
+      "url": "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-11T19:38:54.000Z",
+      "summary": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility. more…",
+      "analysis": "Quad Lock’s new 5,000mAh power bank addresses the common MagSafe issue of accessories detaching too easily by using its proprietary MAG mounting system. With 18W wired charging and magnetic compatibility, it promises a more secure hold for iPhone users on the move. The solution could make portable wireless charging more reliable during active use.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_v7mlxm",
+      "title": "GPT-6 Cyber vs Gemini 3.8 Flash Cyber: Access, Cost - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wSmplMmV2TFpqdEpyUXAzYUFhU3BaU0cxMFNkcjVDd2tScWlobUxwNDRaOTU2SHlfbWtFREdXQ21tLWc4ckRnb0U3VE96ekFMU0VBTTNBTlo3Y0R4LVFoR2hYM2V5Rkd1WTRuUk5HOEVTU2l1TWJN?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T19:36:47.000Z",
+      "summary": "GPT-6 Cyber vs Gemini 3.8 Flash Cyber: Access, Cost &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение GPT-6 Cyber и Gemini 3.8 Flash Cyber от OrcaRouter фокусируется на доступности и стоимости моделей, что отражает растущий интерес к различиям между передовыми ИИ-системами. Анализ, опубликованный в Gemini & Frontier Radar, может помочь разработчикам оценить целесообразность внедрения этих технологий. Однако без подробных данных о характеристиках модели выводы остаются предварительными.",
+      "lang": "en"
+    },
     {
       "id": "fain_38rqkq",
       "title": "Gemini Transcribe 1 and Live 1 - App Developer Magazine",
@@ -31,6 +80,46 @@
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
       "analysis": "OpenAI’s GPT-6.3 Astra marks a significant shift toward true multimodal AI by processing audio and video natively rather than converting them into images and text transcripts. This direct perception could dramatically improve real-time responsiveness and contextual accuracy in video and voice applications. By positioning Astra as a more efficient flagship, OpenAI is raising the bar for integrated multimodal models in the generative AI race.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1joo81p",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "analysis": "OpenAI has unveiled GPT‑6.3 Astra, positioning it as its new flagship model designed for the most demanding tasks. The release signals continued advancement in large-scale AI capabilities aimed at complex, high‑stakes workloads. It likely targets enterprise and professional users requiring top‑tier performance.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1lyi927",
+      "title": "Google's Gemini Transcribe models target phone calls and 8-hour audio - BetaNews",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGNDRPSGY5aUpLREtYdExjU3h5Y0UtSFdSdGM5b2xmYUFucUlHcW9WaVA0UkJpTEZrdmh5MVFyWE1KUGYxbFNBWThUeEhDQkYxS1BpN2pFYzduaDBHR2FRci1jSkZubW40cFVueUstcw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T18:36:08.000Z",
+      "summary": "Google's Gemini Transcribe models target phone calls and 8-hour audio &nbsp;&nbsp; BetaNews",
+      "analysis": "Google's new Gemini Transcribe models are specialized for phone call audio and recordings up to eight hours long, signaling a push into enterprise telephony and long-form speech-to-text. By optimizing for noisy call environments and extended durations, Google aims to compete more directly with dedicated transcription platforms. The move also deepens Gemini's utility in business workflows where accurate, lengthy audio processing is critical.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1bx6jsc",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T18:35:40.000Z",
+      "summary": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom &nbsp;&nbsp; TechCrunch",
+      "analysis": "Tom Brown’s initiative to give children a stake in the AI boom highlights growing efforts to democratize access to artificial intelligence and address wealth inequality in tech. By involving the next generation early, the move could foster broader AI literacy and ensure that the economic gains of advanced models like Claude are more widely shared. It also positions Anthropic’s leadership as socially conscious amid intensifying competition in the AI sector.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_e98k78",
+      "title": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzJ1SWM4TVhaakNGVFZKOUYzRFVrWHpLQk5ZT25IZ3NRbUctbThURTFETHFnSFYweGVCV3c0RUFoQ2NYMnJJREl0OFpOaHNnS0tLTlNJY3AxamRxSXRQN3VHMXkxSHVaSHhjbDdtbmFKbWxZbUEwTFNoV2tMTjFyWl9hRjV3cHduRUctTjl1MnNDcHdCaVo4LVBxWFluQVIt?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T18:30:19.000Z",
+      "summary": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 &nbsp;&nbsp; Gizmodo",
+      "analysis": "Anthropic has expressed serious concerns that its upcoming Model 7 could pose catastrophic risks to society, signaling growing internal caution about advanced AI development. This warning suggests the company is prioritizing safety evaluations amid increasing scrutiny of powerful foundation models. The move highlights the ongoing tension between rapid AI progress and the need for robust risk mitigation.",
       "lang": "en"
     },
     {
@@ -111,6 +200,16 @@
       "publishedAt": "2026-12-11T16:59:34.000Z",
       "summary": "Another version of the Moto Buds Loop earbuds is coming next year from Motorola, equipped with a camera in each bud. You’re right – it’s probably for AI. more…",
       "analysis": "Motorola is reportedly planning to add tiny cameras to each earbud in its next Moto Buds Loop model, signaling a push toward wearable AI and contextual awareness. The cameras could enable real-time visual processing, object recognition, or hands-free interaction without relying on a smartphone. This reflects a broader trend of embedding sensors directly into hearables to make AI assistants more proactive and environment-aware.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_8zzbb7",
+      "title": "Anthropic CEO says early fears about AI threats are becoming reality - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDFoaHVxS1dsOHZ6NXBaZVdHNGw3a0ktYmJjYlJFRDJ2Zk9TZTZETVJidHF0dmVrV0JHMDFLTnJFZEVmeTU0Mkx3Q3hMSzZrdi1ua1RuN1lMQ0t4SW9WblpoRG1YRVlIVS1YLTlwcm4yVDNsc0dWS1RQM2ZmbEJGYjVPQTBoX2x5aEdsdTlxbU5XQWhWSld1Z1NyZFBDY3pLMEgwdGN3?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T16:47:55.000Z",
+      "summary": "Anthropic CEO says early fears about AI threats are becoming reality &nbsp;&nbsp; Anadolu Ajansı",
+      "analysis": "Anthropic’s CEO warns that early concerns about AI risks are materializing as models grow more capable, underscoring growing alignment and safety challenges. This highlights the urgent need for robust governance, oversight, and technical safeguards before advanced systems become harder to control. The statement reflects a shift in the industry from hypothetical threats to tangible, present-day risks.",
       "lang": "en"
     },
     {
@@ -410,106 +509,6 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-11T05:41:36.000Z",
       "summary": "Gemini 4 Hydrogen Review: 54 at $3.16, and 154K Tokens &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1jgw2e3",
-      "title": "How to Use Gemini 4 Hydrogen: Setup, Effort Levels and Cost - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jT2tvTVgzZ3huYlFTTzhIVU1SMUhsVXZMd0dBSmxrbTFOb0JBMUVwclVIYWpVdVhrZlJia2Q5S2RuWWcyemdKX1A0VjRZNy15RkhlbVdNd0tVcG5XbnJ2VTlOZ1dESzRnSHgw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T05:41:26.000Z",
-      "summary": "How to Use Gemini 4 Hydrogen: Setup, Effort Levels and Cost &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1vp1dx",
-      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T04:38:53.000Z",
-      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Reuters",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_sn86fw",
-      "title": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1 for speech-to-text - news.lavx.hu",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXlTT0ozNEc1ZFJSOUF6cDhTcmlMbC1sMUpYSHpaSWVLbXFKVUZHbGxMMVZZTmJ5VC1RZDVlYWFuRG1tYUFseDJac3M1TmhlbDBoRC0wUTJrSVdBMnRpUmlQOGlYQm0xRlZlUV9FWW1Kd00yREdlNXpfclBuR0YtLWhJdldqUXIybHZDdlN1WG52T3JYSmZNZVc3LTYyQ0tqRzVoQ3c2YUMxT3pXQm1mMTBn?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T03:35:41.000Z",
-      "summary": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1 for speech-to-text &nbsp;&nbsp; news.lavx.hu",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1u91mjc",
-      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
-      "source": "Microsoft AI Research",
-      "publishedAt": "2026-12-11T02:00:19.000Z",
-      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning fronti",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_2kpedr",
-      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWNTOGhZaGFqdXJIX21xZmc2M0RpdGhNdE5Mc3haeUtRVlBwR1VrRS13QkNfYUVoU2F4VG1KN082UlBxLWk1ZFRiaWdvQWZMLVk0S0M2d3FiZUgtQkZnSHZtZ1BBaktCNzZpTWxoVk5QZTZJeTN1WVZ6UHAzWTlGbEY3akNjOGZWYmRyUHd5WWJsek9SbFN2bGdpa3h0b0FLYk84cmFJWXRpaHlnU1B1RE5JWkxsVGZzdEE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T01:19:24.000Z",
-      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters &nbsp;&nbsp; Investing.com",
-      "analysis": "Anthropic’s heightened catastrophic risk assessment signals growing internal concern that advanced AI systems could pose existential threats if developed without sufficient safeguards. By publicly criticizing other tech leaders, the CEO is emphasizing a divide between safety-focused research and the industry’s rapid commercialization pace. This stance may intensify pressure on regulators and competitors to adopt stricter governance standards.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_fp2njq",
-      "title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering - CNET",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTndOSElUVWdDaGp6QXZiZWs3blRERk5iRWEwY2dlS3hUdTgxQjg2XzR5MFVHdFp5SE9ubWV0cS1LaHp3SUpja2tyWW8xR2dyOFVmX0NuR1VPaEZ2cTQzNTZOb0xXMUFselFLQWI1MFlXY1VEdG12ek5Cd1Vsajl4RWhTUmRlYkpkRnE1SkZ2NjIxRlZWeC13YU9fSmRZQQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T01:14:12.000Z",
-      "summary": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering &nbsp;&nbsp; CNET",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_9ead4q",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11T00:55:42.000Z",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1uok3bo",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T00:33:45.000Z",
-      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1imz1ab",
-      "title": "Anthropic traces Claude 'I HATE YOU' output to pretraining data - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWZ5TWFFUmVHZFdRYzRDU04yNHdvem5RLUVoRWFsQi16YTl4cFZBbV9uR1E3SElfdWg2SjhJWlRFaXZXbFdMbXRQdmo3LXlCelVVY1cwSk1NZjlCS3FocktrdkQ0WGp5UjJoSVB2TjZMSDhFQzU5Y1FGQ3ZYQUV5RWRybGcwMnBzUWs1T24xdl9vUQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T00:12:02.000Z",
-      "summary": "Anthropic traces Claude 'I HATE YOU' output to pretraining data &nbsp;&nbsp; AI Weekly",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_18qzmi0",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "",
       "analysis": "",
       "lang": "en"
     }
