@@ -1,8 +1,8 @@
 // Скрипт обновления ленты fain: RSS/Atom -> data/news.json
-// Node 22+, без npm-зависимостей. Секреты (GEMINI_KEYS) только из окружения.
+// Node 22+, без npm-зависимостей. NVIDIA_API_KEY берётся только из окружения.
 // Запуск: node scripts/update_news.mjs
 
-import { readFileSync, writeFileSync, cpSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 
 const SCRIPT_DIR = new URL(".", import.meta.url);
 const REPO_ROOT = new URL("../", SCRIPT_DIR);
@@ -201,52 +201,88 @@ async function fetchFeed(source, now) {
   }
 }
 
-// ---------- Ключи ИИ (только из env) ----------
+// ---------- Опциональный ИИ-анализ через NVIDIA (ключ только из env) ----------
 
-export function getGeminiKeys() {
-  const raw = process.env.GEMINI_KEYS;
-  if (!raw) return [];
-  return String(raw)
-    .split(",")
-    .map(key => key.replace(/[\s"'\\n\\r]+/g, ""))
-    .filter(Boolean);
-}
+const NVIDIA_ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions";
+const NVIDIA_DEFAULT_MODEL = "nvidia/nemotron-3.5-super-vl-120b-a12b";
+const NVIDIA_TIMEOUT_MS = 20000;
+const MAX_NVIDIA_CALLS = 10;
 
-async function fetchGemini(apiKey, model, prompt) {
+export async function fetchNvidia(apiKey, prompt, options = {}) {
+  const key = String(apiKey || "").trim();
+  if (!key) return null;
+
+  const {
+    model = process.env.NVIDIA_MODEL || NVIDIA_DEFAULT_MODEL,
+    fetchImpl = fetch,
+    timeoutMs = NVIDIA_TIMEOUT_MS,
+    logger = console
+  } = options;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 20000);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+
   try {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
-    const response = await fetch(endpoint, {
+    const response = await fetchImpl(NVIDIA_ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${key}`
+      },
       signal: controller.signal,
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+      body: JSON.stringify({
+        model,
+        messages: [{ role: "user", content: prompt }]
+      })
     });
-    if (!response.ok) return null;
+    if (!response.ok) {
+      logger?.warn?.(`NVIDIA запрос не удался: HTTP ${response.status}`);
+      return null;
+    }
     const data = await response.json();
-    return data?.candidates?.[0]?.content?.parts?.[0]?.text || null;
+    const text = data?.choices?.[0]?.message?.content;
+    return typeof text === "string" && text.trim() ? text.trim() : null;
   } catch (err) {
-    console.warn(`Gemini запрос не удался (${model}): ${err.message}`);
+    // Не выводим err.message: ответ/ошибка fetch может содержать заголовок Authorization.
+    const reason = err?.name === "AbortError" ? "таймаут" : "сеть или некорректный ответ";
+    logger?.warn?.(`NVIDIA запрос не удался (${reason})`);
     return null;
   } finally {
     clearTimeout(timer);
   }
 }
 
-// Опциональное ИИ-улучшение анализа. Без GEMINI_KEYS — режим «без ИИ»:
-// summary берётся из RSS-описания, analysis остаётся пустым.
-async function enhanceWithGemini(items, keys) {
-  if (!keys.length) return items;
-  const model = process.env.GEMINI_MODEL || "gemini-3.1-flash-lite";
-  for (const item of items) {
-    if (item.analysis && item.analysis.trim() !== "") continue;
+// Без NVIDIA_API_KEY summary остаётся текстом RSS, а analysis — пустым.
+// Анализируются не более 10 самых свежих новых item за один прогон.
+export async function enhanceWithNvidia(items, options = {}) {
+  const apiKey = String(options.apiKey ?? process.env.NVIDIA_API_KEY ?? "").trim();
+  if (!apiKey) return items;
+
+  const candidates = (Array.isArray(items) ? items : [])
+    .map((item, index) => ({ item, index }))
+    .filter(({ item }) => {
+      if (!item) return false;
+      return typeof item.analysis === "string"
+        ? item.analysis.trim() === ""
+        : !item.analysis;
+    })
+    .sort((a, b) => {
+      const byDate = Date.parse(b.item.publishedAt) - Date.parse(a.item.publishedAt);
+      return Number.isNaN(byDate) || byDate === 0 ? a.index - b.index : byDate;
+    })
+    .slice(0, Math.max(0, options.maxCalls ?? MAX_NVIDIA_CALLS));
+
+  for (const { item } of candidates) {
     const prompt =
       `Напиши краткий ИИ-анализ новости (2-3 предложения) на языке новости.\n\n` +
       `Заголовок: ${item.title}\nИсточник: ${item.source}\nТекст: ${item.summary}\n` +
       `Верни только текст анализа.`;
-    const text = await fetchGemini(keys[0], model, prompt);
-    if (text) item.analysis = text.trim();
+    const text = await fetchNvidia(apiKey, prompt, {
+      model: options.model,
+      fetchImpl: options.fetchImpl,
+      timeoutMs: options.timeoutMs,
+      logger: options.logger
+    });
+    if (text) item.analysis = text;
   }
   return items;
 }
@@ -332,7 +368,7 @@ async function main() {
   }
 
   const built = incoming.map(item => buildItem(item, item.source)).filter(Boolean);
-  await enhanceWithGemini(built, getGeminiKeys());
+  await enhanceWithNvidia(built);
 
   const merged = mergeNewsItems(news.items, built, now);
   const sources = [...new Set(merged.map(item => item.source).filter(Boolean))].sort();
@@ -357,4 +393,10 @@ if (import.meta.main) {
   });
 }
 
-export { EMPTY_SEED, RSS_SOURCES };
+export {
+  EMPTY_SEED,
+  RSS_SOURCES,
+  NVIDIA_DEFAULT_MODEL,
+  NVIDIA_TIMEOUT_MS,
+  MAX_NVIDIA_CALLS
+};

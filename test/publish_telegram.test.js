@@ -63,22 +63,44 @@ const NO_SLEEP = async () => {};
 // ---------- Форматирование ----------
 
 describe("formatPost", () => {
-  it("заголовок + описание + ссылка", () => {
-    const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z"));
-    const lines = text.split("\n");
-    assert.strictEqual(lines[0], "Новость fain_1");
-    assert.ok(lines.includes("Описание новости fain_1"));
-    assert.strictEqual(lines[lines.length - 1], "https://example.com/fain_1");
+  it("собирает заголовок, summary, ИИ-анализ, источник и полную ссылку", () => {
+    const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z", {
+      analysis: "Это важно для разработчиков."
+    }));
+    assert.strictEqual(
+      text,
+      "📰 Новость fain_1\n\n" +
+      "Описание новости fain_1\n\n" +
+      "🤖 Это важно для разработчиков.\n\n" +
+      "Источник: Test Source\n" +
+      "https://example.com/fain_1"
+    );
   });
 
-  it("без url — ссылка не добавляется", () => {
+  it("без analysis оставляет остальные секции и не добавляет 🤖", () => {
+    const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z"));
+    assert.strictEqual(
+      text,
+      "📰 Новость fain_1\n\n" +
+      "Описание новости fain_1\n\n" +
+      "Источник: Test Source\n" +
+      "https://example.com/fain_1"
+    );
+    assert.ok(!text.includes("🤖"));
+  });
+
+  it("без url — ссылка не добавляется, источник остаётся", () => {
     const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z", { url: "" }));
     assert.ok(!text.includes("https://"));
+    assert.ok(text.endsWith("Источник: Test Source"));
   });
 
-  it("без summary — только заголовок и ссылка", () => {
+  it("без summary — заголовок, источник и ссылка", () => {
     const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z", { summary: "" }));
-    assert.strictEqual(text, "Новость fain_1\n\nhttps://example.com/fain_1");
+    assert.strictEqual(
+      text,
+      "📰 Новость fain_1\n\nИсточник: Test Source\nhttps://example.com/fain_1"
+    );
   });
 
   it("обрезает длинный summary до лимита с многоточием", () => {
@@ -89,24 +111,48 @@ describe("formatPost", () => {
     assert.ok(summaryLine.endsWith("…"));
   });
 
-  it("сжимает переводы строк в summary (пост одноабзацный)", () => {
-    const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z", { summary: "строка1\n\nстрока2   слова" }));
-    const summaryLine = text.split("\n")[2];
-    assert.strictEqual(summaryLine, "строка1 строка2 слова");
+  it("сжимает переводы строк в summary и analysis", () => {
+    const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z", {
+      summary: "строка1\n\nстрока2   слова",
+      analysis: "анализ1\nанализ2"
+    }));
+    const lines = text.split("\n");
+    assert.strictEqual(lines[2], "строка1 строка2 слова");
+    assert.strictEqual(lines[4], "🤖 анализ1 анализ2");
   });
 
-  it("итоговое сообщение не превышает лимит Telegram 4096", () => {
+  it("plain text сохраняет HTML-подобный RSS/LLM-текст без parse_mode", () => {
+    const text = formatPost(makeItem("fain_1", "2026-12-07T10:00:00Z", {
+      title: "<b>Заголовок</b> & текст",
+      summary: "<i>Summary</i> & текст",
+      analysis: "<u>Анализ</u> & текст"
+    }));
+    assert.ok(text.includes("📰 <b>Заголовок</b> & текст"));
+    assert.ok(text.includes("<i>Summary</i> & текст"));
+    assert.ok(text.includes("🤖 <u>Анализ</u> & текст"));
+  });
+
+  it("при лимите 4096 сначала урезает summary/analysis и не обрезает URL", () => {
+    const url = `https://example.com/${"u".repeat(3000)}`;
+    const title = "т".repeat(100);
     const text = formatPost({
-      title: "т".repeat(100),
+      title,
       summary: "ы".repeat(5000),
-      url: `https://example.com/${"u".repeat(2000)}`
+      analysis: "а".repeat(5000),
+      source: "Test Source",
+      url
     });
     assert.ok(text.length <= 4096);
+    assert.ok(text.endsWith(url));
+    assert.ok(text.includes(`📰 ${title}`));
+    assert.ok(!text.includes("ы".repeat(500)));
+    assert.ok(!text.includes("а".repeat(1000)));
   });
 
   it("truncate обрезает с многоточием, короткие не трогает", () => {
     assert.strictEqual(truncate("короткий", 20), "короткий");
     assert.strictEqual(truncate("abcdef", 4), "abc…");
+    assert.strictEqual(truncate("abcdef", 0), "");
     assert.strictEqual(truncate("", 5), "");
     assert.strictEqual(truncate(null, 5), "");
   });
@@ -483,7 +529,7 @@ describe("runPublish", () => {
     assert.strictEqual(calls.length, 5);
     const postedIds = calls.map(call => {
       const text = JSON.parse(call.init.body).text;
-      return text.split("\n")[0].replace("Новость ", "");
+      return text.split("\n")[0].replace("📰 Новость ", "");
     });
     assert.deepEqual(postedIds, ["fain_4", "fain_3", "fain_2", "fain_1", "fain_0"]);
     assert.ok(logs.some(line => line.includes("bootstrap=send: отправлено 5")));

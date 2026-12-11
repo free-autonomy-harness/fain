@@ -33,7 +33,7 @@ jobs:
           node-version: 22
       - name: Update news
         env:
-          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: node scripts/update_news.mjs
       - name: Publish to Telegram
         env:

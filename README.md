@@ -21,8 +21,8 @@ Cloudflare Worker (`worker.js`, `wrangler.toml`) оставлен только �
       "url": "https://источник.ру/новость/",
       "source": "OpenAI",
       "publishedAt": "2026-12-07T10:00:00.000Z",
-      "summary": "Текст из RSS (или ИИ-сажмари, если заданы GEMINI_KEYS)",
-      "analysis": "ИИ-анализ (пусто, если ключей нет)",
+      "summary": "Текст из RSS",
+      "analysis": "ИИ-анализ (пусто без NVIDIA_API_KEY или при ошибке NVIDIA)",
       "lang": "ru"
     }
   ]
@@ -46,7 +46,9 @@ node scripts/update_news.mjs
 - дедуплицирует по канонической ссылке,
 - мержит со старым `data/news.json`, применяет TTL 30 дней,
 - сортирует по `publishedAt` по убыванию, оставляет 50 самых свежих item и пишет `updated_at` и `sources`,
-- `GEMINI_KEYS` берётся только из переменных окружения; без ключей работает в режиме «без ИИ-анализа» (`summary` — текст из RSS),
+- один `NVIDIA_API_KEY` берётся только из переменных окружения; модель задаётся через `NVIDIA_MODEL` (по умолчанию `nvidia/nemotron-3.5-super-vl-120b-a12b`),
+- без ключа лента работает в режиме «без ИИ-анализа» (`summary` — текст из RSS); сетевые/HTTP-ошибки и таймаут NVIDIA 20 секунд также не валят обновление,
+- ИИ вызывается не более чем для 10 самых свежих новых item за прогон; уже заполненный `analysis` не перезаписывается,
 - падение одного источника не валит обновление (`Promise.allSettled`).
 
 ## Публикация в Telegram: `scripts/publish_telegram.mjs`
@@ -57,7 +59,7 @@ Node 22+, без npm-зависимостей. Читает `data/news.json` и 
 node scripts/publish_telegram.mjs        # или npm run publish:telegram
 ```
 
-Формат поста — обычный текст (без parse_mode, нечему ломаться об экранирование): заголовок (≤200 символов) + короткое описание (≤500 символов, обрезается с «…») + ссылка на источник (если есть). Итоговое сообщение всегда ≤4096 символов.
+Формат поста — обычный текст без `parse_mode`: `📰` и заголовок (≤200 символов), короткое RSS-описание (≤500 символов), секция `🤖` с ИИ-анализом при наличии, затем `Источник: <source>` и полная ссылка. При нехватке места сначала сокращаются summary/analysis с «…»; ссылка не обрезается. Итоговое сообщение ≤4096 символов.
 
 ### Переменные окружения
 
@@ -88,7 +90,7 @@ TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
 - между постами пауза ~1.1 с (rate limit Bot API); при 429 — один повтор с учётом `retry_after`;
 - токен никогда не выводится в лог (в том числе в текстах сетевых ошибок).
 
-Тесты: `test/publish_telegram.test.js` (форматирование, дедуп, bootstrap-лимит и порядок, частичный успех, 429/сеть, отсутствие секретов в логе).
+Тесты: `test/publish_telegram.test.js` (форматирование с анализом и без, лимит 4096, дедуп, bootstrap-лимит и порядок, частичный успех, 429/сеть, отсутствие секретов в логе) и `test/nvidia.test.js` (request, модель, timeout, ошибки, отсутствие ключа и кап 10 вызовов).
 
 ## npm-скрипты
 
@@ -111,7 +113,7 @@ TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
 
 ## Что делает оператор
 
-Часовой GitHub Actions workflow находится в `.github/workflows/news-update.yml` и запускается по cron `17 * * * *` или вручную. Он выполняет `node scripts/update_news.mjs`, затем `node scripts/publish_telegram.mjs` и коммитит только `data/news.json` + `data/tg_state.json` с сообщением `news: hourly update`; при пустом diff завершается без коммита. Секрет `GEMINI_KEYS` опционален.
+Часовой GitHub Actions workflow находится в `.github/workflows/news-update.yml` и запускается по cron `17 * * * *` или вручную. Он выполняет `node scripts/update_news.mjs`, затем `node scripts/publish_telegram.mjs` и коммитит только `data/news.json` + `data/tg_state.json` с сообщением `news: hourly update`; при пустом diff завершается без коммита. Для ИИ-анализа владельцу нужно один раз добавить секрет `NVIDIA_API_KEY` в Settings → Secrets and variables → Actions. Секрет опционален: до его добавления и при недоступности модели workflow успешно публикует ленту и Telegram-посты без секции 🤖.
 
 ### Чек-лист владельца: включить публикацию в Telegram
 
