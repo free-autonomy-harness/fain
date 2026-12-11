@@ -1,18 +1,88 @@
 {
-  "updated_at": "2026-12-11T17:57:08.324Z",
+  "updated_at": "2026-12-11T19:31:40.611Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
     "Google DeepMind",
     "Hugging Face",
+    "MIT Tech Review AI",
     "Microsoft AI Research",
-    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_38rqkq",
+      "title": "Gemini Transcribe 1 and Live 1 - App Developer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xQ2R0MS1VSmJWamNQLWhKYzhLUVRLdWF1ejk5Z3JodjBUMjJfa29FYmZuVW4ydnUtRk51cGl0SzhfVGoyT3k0WGR4N2lPMW95bV9lLUNMbnplTTdFWUtqNXpsOXUtNlc4YS03eUY4Q0hlQQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T19:00:51.000Z",
+      "summary": "Gemini Transcribe 1 and Live 1 &nbsp;&nbsp; App Developer Magazine",
+      "analysis": "Google is expanding its Gemini ecosystem with specialized transcription and live processing capabilities under the \"Transcribe 1\" and \"Live 1\" labels. These tools appear aimed at developers building real-time voice and audio applications, positioning Gemini more directly against competitors in speech-to-text and live AI interaction. The release signals a broader push to embed Gemini into developer workflows beyond standard chatbot use cases.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1sf5zzk",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+      "analysis": "OpenAI’s GPT-6.3 Astra marks a significant shift toward true multimodal AI by processing audio and video natively rather than converting them into images and text transcripts. This direct perception could dramatically improve real-time responsiveness and contextual accuracy in video and voice applications. By positioning Astra as a more efficient flagship, OpenAI is raising the bar for integrated multimodal models in the generative AI race.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1yu4pbr",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+      "analysis": "The article draws a parallel between 1980s automotive manufacturing and modern software development, arguing that the industry must abandon a volume-first, fix-at-the-end mindset in favor of built-in quality and precision. Just as Lexus revolutionized car production through rigorous engineering standards, software teams should prioritize upstream quality control over post-production debugging. This shift suggests that AI-augmented, minimally supervised “dim” software factories could become the new standard for reliable code delivery.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1ihdwp1",
+      "title": "Anthropic Warns ‘Catastrophic’ AI Risks Have Grown - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGZxYjVMTENpZGp4T0JNcUNSNGliMmxmSEY3UG5MQ2ljZUd6RVVXTlpEQlNxRzZYN3RFazZ2dFFheXFxUjVLVjhLYThPaXpnQTB4bk55ZjZtWFJxVkFqekc5Q1FqdDAyZF8yUTJUTmNVRVNYWUx6eE5OeTJDWXN4RGVnR2JQU2RiN1E?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T18:23:00.000Z",
+      "summary": "Anthropic Warns ‘Catastrophic’ AI Risks Have Grown &nbsp;&nbsp; Newsweek",
+      "analysis": "Anthropic has warned that the risks of catastrophic outcomes from artificial intelligence are increasing as AI systems become more capable. The company stresses the urgent need for stronger safety measures and governance to prevent potentially severe societal harm. This alert reflects mounting concern among leading AI developers that technological advancement is outpacing risk mitigation.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_hfhj9x",
+      "title": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note",
+      "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-11T18:13:00.000Z",
+      "summary": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right. more…",
+      "analysis": "The iPhone Duo’s hidden screen-shift feature appears to solve a long-standing ergonomic issue with foldable phone cases by creating just enough clearance for a proper fit. This 1.4mm adjustment highlights how minor hardware tolerances can significantly impact accessory compatibility. Android manufacturers may benefit from adopting similar design considerations to improve foldable ecosystem support.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1e0n9m5",
+      "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android",
+      "url": "https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-11T18:05:43.000Z",
+      "summary": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens. more…",
+      "analysis": "YouTube Music is rolling out a redesigned Now Playing screen for Android that introduces a split view for Lyrics alongside playback controls. This update improves multitasking by letting users view song lyrics without leaving the current track interface. The change signals Google's continued focus on refining music discovery and engagement within the app.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1s3ojvk",
+      "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
+      "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-11T18:00:00.000Z",
+      "summary": "After users started seeing the update go live this morning, Google has confirmed the Android Auto redesign is rolling out in beta, as well as details around what updates you’ll need and what’s up with widgets. more…",
+      "analysis": "Google has confirmed the Android Auto redesign is rolling out in beta, requiring specific app updates to access the new interface. While the update is going live now, widgets are still not included in this release. The staged rollout suggests Google is testing stability before expanding the redesign to all users.",
+      "lang": "en"
+    },
     {
       "id": "fain_1vdrtxe",
       "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
@@ -21,6 +91,16 @@
       "publishedAt": "2026-12-11T17:31:00.000Z",
       "summary": "Following the last release at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update. more…",
       "analysis": "Google is rolling out Android 17 QPR3 Beta 5.1 as a patch update for Pixel devices, continuing the beta cycle that began in early December. The incremental release indicates ongoing refinements to stability and features ahead of the wider Android 17 rollout. Pixel owners remain the first to receive these experimental builds under Google’s hardware-software integration strategy.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1hs6c15",
+      "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from codebreaking is riskier in the long-term - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T17:30:00.000Z",
+      "summary": "Scientists call out Anthropic, OpenAI, saying preventing AI from codebreaking is riskier in the long-term &nbsp;&nbsp; Scientific American",
+      "analysis": "Scientists are criticizing Anthropic and OpenAI for limiting AI’s ability to perform codebreaking, arguing that such restrictions could be riskier over the long term. They contend that preventing legitimate AI-driven cryptanalysis leaves defenders less prepared to find and fix vulnerabilities than malicious actors who ignore such rules. Allowing controlled AI involvement in codebreaking may ultimately strengthen security and transparency.",
       "lang": "en"
     },
     {
@@ -374,6 +454,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_2kpedr",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWNTOGhZaGFqdXJIX21xZmc2M0RpdGhNdE5Mc3haeUtRVlBwR1VrRS13QkNfYUVoU2F4VG1KN082UlBxLWk1ZFRiaWdvQWZMLVk0S0M2d3FiZUgtQkZnSHZtZ1BBaktCNzZpTWxoVk5QZTZJeTN1WVZ6UHAzWTlGbEY3akNjOGZWYmRyUHd5WWJsek9SbFN2bGdpa3h0b0FLYk84cmFJWXRpaHlnU1B1RE5JWkxsVGZzdEE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T01:19:24.000Z",
+      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters &nbsp;&nbsp; Investing.com",
+      "analysis": "Anthropic’s heightened catastrophic risk assessment signals growing internal concern that advanced AI systems could pose existential threats if developed without sufficient safeguards. By publicly criticizing other tech leaders, the CEO is emphasizing a divide between safety-focused research and the industry’s rapid commercialization pace. This stance may intensify pressure on regulators and competitors to adopt stricter governance standards.",
+      "lang": "en"
+    },
+    {
       "id": "fain_fp2njq",
       "title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering - CNET",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTndOSElUVWdDaGp6QXZiZWs3blRERk5iRWEwY2dlS3hUdTgxQjg2XzR5MFVHdFp5SE9ubWV0cS1LaHp3SUpja2tyWW8xR2dyOFVmX0NuR1VPaEZ2cTQzNTZOb0xXMUFselFLQWI1MFlXY1VEdG12ek5Cd1Vsajl4RWhTUmRlYkpkRnE1SkZ2NjIxRlZWeC13YU9fSmRZQQ?oc=5",
@@ -420,96 +510,6 @@
       "source": "Hugging Face",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_2nd8l3",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_qqlv84",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ghopgf",
-      "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
-      "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T23:30:40.000Z",
-      "summary": "Following the last release at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_158ovp8",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-10T23:29:13.000Z",
-      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Ta",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1bz08py",
-      "title": "sqlite-utils 4.3",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-10T23:17:18.000Z",
-      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it mea",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_fgmm0y",
-      "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T22:50:00.000Z",
-      "summary": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist &nbsp;&nbsp; SiliconANGLE",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1huuugz",
-      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
-      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T22:25:00.000Z",
-      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_jrp9hd",
-      "title": "Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more",
-      "url": "https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T22:09:13.000Z",
-      "summary": "Just after the Star Wars: Knights of the Old Republic remake officially leaked this morning, today’s best Google Play app and game deals are headlined by mobile versions of Star Wars: KOTOR and STAR WARS: KOTOR II. But we also have Ace Attorney Trilogy, Apollo Justice Ace Attorney, Spirit of Justice, MEGA MAN X DiVE Offline, This Aint Even Poker, Ya Joker, Laser Tanks: Pixel RPG, and more joining the $450 price drop on Google Pixel 11 Pro XL , Am",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ls9g5d",
-      "title": "Understanding the acceleration in AI capabilities - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T22:05:24.000Z",
-      "summary": "Understanding the acceleration in AI capabilities &nbsp;&nbsp; Anthropic",
       "analysis": "",
       "lang": "en"
     }
