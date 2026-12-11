@@ -1,17 +1,77 @@
 {
-  "updated_at": "2026-12-10T22:10:50.816Z",
+  "updated_at": "2026-12-11T00:43:27.356Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Gemini & Frontier Radar",
-    "Google AI",
     "Google DeepMind",
     "Hugging Face",
+    "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1uok3bo",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T00:33:45.000Z",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1ghopgf",
+      "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
+      "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-10T23:30:40.000Z",
+      "summary": "Following the last release at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_158ovp8",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-10T23:29:13.000Z",
+      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Ta",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1bz08py",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-10T23:17:18.000Z",
+      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it mea",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_fgmm0y",
+      "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-10T22:50:00.000Z",
+      "summary": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist &nbsp;&nbsp; SiliconANGLE",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1huuugz",
+      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
+      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-10T22:25:00.000Z",
+      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_jrp9hd",
       "title": "Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more",
@@ -49,6 +109,16 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-10T21:53:31.000Z",
       "summary": "Gemini leads decision model security benchmarks; Jev leaks attacks at default threshold; Clef costs 2.5x more for parity &nbsp;&nbsp; news.lavx.hu",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_oyjg6h",
+      "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1 - TestingCatalog AI News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEdXcUh6LTY0MzJkWUVDN1NGd2FNQWNuanR1YjFnMFJ5aVpkTlU1RGJLQ3pVeHpiYW52YkpuM0E5Mm9wVXduenAxN1A1VnpoMGRMeFJyN3Zqa3MtSWl1QmJYVmtqakduVHI0YXhVWlZRaG8weUN1WmNRWUZPcTJWandTbWJBOS1QRnpyaWJUVmhNU0U?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-10T21:34:20.000Z",
+      "summary": "Google launches Gemini Transcribe 1 and Transcribe Live 1 &nbsp;&nbsp; TestingCatalog AI News",
       "analysis": "",
       "lang": "en"
     },
@@ -129,6 +199,16 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-10T21:02:24.000Z",
       "summary": "Gemini Transcribe Live 1 vs 3.5 Live: Apa yang Sebenarnya Berubah &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_3rkmeg",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-10T20:20:21.000Z",
+      "summary": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist &nbsp;&nbsp; The Decoder",
       "analysis": "",
       "lang": "en"
     },
@@ -249,6 +329,16 @@
       "source": "Anthropic & Claude Radar",
       "publishedAt": "2026-12-10T18:33:45.000Z",
       "summary": "AI rivals OpenAI, Anthropic pledge $200 million for affordable housing in San Francisco, including Treasure Island project &nbsp;&nbsp; ABC7 Bay Area",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_97qcli",
+      "title": "Google DeepMind Launches Two Gemini Speech-to-Text Models - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSU5VWFU2QjlPS0tuOFdWaGdfSTUybmNrS00wZVBpRzNCXzRTSWxPN0d4OFNKeEN0ekNSMkZacE1saFVrNTNOU3dSRmJkMXhYQTQ3RnFmMExSaGhqR0tNRlZmUlA5emtoNnlOUzVCeC16OWctZDNhZ3VNUHdqeXNZTE5MeDg5VVlCYnhjSEpKV0JZUGRIU2c?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-10T18:31:16.000Z",
+      "summary": "Google DeepMind Launches Two Gemini Speech-to-Text Models &nbsp;&nbsp; The Defiant",
       "analysis": "",
       "lang": "en"
     },
@@ -419,96 +509,6 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-10T17:03:45.000Z",
       "summary": "Google lets AI Ultra users run Gemini 4 in OpenClaw and 6 other agents &nbsp;&nbsp; MLQ.ai",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_cha7h0",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_pguv85",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_o6x3xe",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_pwksje",
-      "title": "Deals: Pixel Watch 5 $170 off, Galaxy Watch 9 up to $117 off, Echo Spot 60% off, Amazon Android Alexa Tablet, more",
-      "url": "https://9to5google.com/2026/12/10/deals-pixel-watch-5-galaxy-watch-9-echo-spot/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T16:52:33.000Z",
-      "summary": "Amazon’s 2026 Holiday Sale and it is now offering the lowest price we have tracked on this Pixel Watch 5 LTE configuration at $170 off . We also have a chance to land a Galaxy Watch 9 at up to $117 off (more details here ), a $100 price drop on the compelling new Echo Time , and now the Echo Spot smart speaker with the onboard animated display at 60% off. Just be sure to scope out the Android Alexa Tablets back down at $130 and these Samsung moni",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_78w54m",
-      "title": "YouTube starts rolling out Dynamic Thumbnails, here’s what that means",
-      "url": "https://9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T16:40:00.000Z",
-      "summary": "YouTube is rolling out Dynamic Thumbnails, a feature for creators that will result in viewers seeing different thumbnails compared to others. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_6b96kw",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T16:39:55.000Z",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_zrf6vp",
-      "title": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG5TNVZpYndYV0x5Y09MTGN6aUowU00yMFNBX3NUaFkxVjRlQ0hqYW1mdm9MOUtBMWpvS29tOTc0cmZvdzg5Z3BybnVaTENYWE5JLTFnWEtqNVlBVHJ1c1ViZUx4RUNIRE9ROGNmUkNrT2JsdGZsMnM3N1BPRmp1dllqUW0yN2tIU04yV3BieDFQaGl5aTBMdll3?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-10T16:10:44.000Z",
-      "summary": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_se7vx4",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_yrlkxy",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
       "analysis": "",
       "lang": "en"
     }
