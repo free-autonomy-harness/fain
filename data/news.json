@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:34:37.766Z",
+  "updated_at": "2026-12-11T23:17:16.051Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -93,6 +93,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_aoe6vl",
+      "title": "LattifAI reports late word timestamps in Gemini Transcribe 1 tests - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUFpazJ6ak1SVDNmYlBlUl9QdThGQ2IxcFRmM1ByNDJiSnA2SFA4d0NRSkJhckdGT1BrSGlwZ3Mzemw0eU9iaUh5ejJIWnJMVFY1SWN4VEJ6eUktSl9SVF9XVENXd2ZqZHNRdUdWbmxKVUhFeXJoMkcwS0Y2NUxYMmY3dzZZNk9CMDB0WHQzcVUyRWhwRmVn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T18:39:35.000Z",
+      "summary": "LattifAI reports late word timestamps in Gemini Transcribe 1 tests &nbsp;&nbsp; NeoTeo",
+      "analysis": "LattifAI has identified delays in word-level timestamps during testing of Gemini Transcribe 1, suggesting potential synchronization issues in the model's speech recognition output. These timing inaccuracies could affect downstream applications requiring precise alignment, such as subtitling or voice analytics. The finding highlights a key area for improvement as Google refines Gemini's transcription capabilities.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1lyi927",
       "title": "Google's Gemini Transcribe models target phone calls and 8-hour audio - BetaNews",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGNDRPSGY5aUpLREtYdExjU3h5Y0UtSFdSdGM5b2xmYUFucUlHcW9WaVA0UkJpTEZrdmh5MVFyWE1KUGYxbFNBWThUeEhDQkYxS1BpN2pFYzduaDBHR2FRci1jSkZubW40cFVueUstcw?oc=5",
@@ -173,6 +183,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_113fbhn",
+      "title": "Everything we know so far about Anthropic’s powerful, internal Model 7 - VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T17:52:57.000Z",
+      "summary": "Everything we know so far about Anthropic’s powerful, internal Model 7 &nbsp;&nbsp; VentureBeat",
+      "analysis": "Anthropic is reportedly developing a powerful internal model known as Model 7, though specific capabilities and release plans remain undisclosed. The news signals the company’s continued push into frontier AI development, likely advancing the performance and safety standards of its Claude lineup. Until officially announced, details remain speculative but point to intensifying competition in the large language model space.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1vdrtxe",
       "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
       "url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/",
@@ -190,6 +210,16 @@
       "publishedAt": "2026-12-11T17:30:00.000Z",
       "summary": "Scientists call out Anthropic, OpenAI, saying preventing AI from codebreaking is riskier in the long-term &nbsp;&nbsp; Scientific American",
       "analysis": "Scientists are criticizing Anthropic and OpenAI for limiting AI’s ability to perform codebreaking, arguing that such restrictions could be riskier over the long term. They contend that preventing legitimate AI-driven cryptanalysis leaves defenders less prepared to find and fix vulnerabilities than malicious actors who ignore such rules. Allowing controlled AI involvement in codebreaking may ultimately strengthen security and transparency.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1vp1dx",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T17:20:49.000Z",
+      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Reuters",
+      "analysis": "Anthropic has heightened its assessment of catastrophic AI risks, signaling growing internal concern about the existential dangers of advanced systems. CEO Dario Amodei’s criticism of fellow tech leaders highlights a deepening rift between AI safety advocates and industry figures pushing rapid commercialization. This stance may increase pressure for stricter governance and slower deployment across the sector.",
       "lang": "en"
     },
     {
@@ -473,43 +503,13 @@
       "lang": "en"
     },
     {
-      "id": "fain_1b0ales",
-      "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOall3b1M1M25yNlZQcENWTlZMMWwzTURmSFdOYVpIN0xvcTRzUXNVNDNjdmZQYi1kLWp5cFFRdi1RVno4ZVZLVTJaVW9jc0NuamljQjh2NGY4S1htd3NrMWx0aGlQTHlkdFZYRlZncVVpU1ROU1dKYjhVWTQyU0wtRFNLVk1BZ1VwajFyRmx6U2J1eS1CWG1LdVNhUQ?oc=5",
+      "id": "fain_1uok3bo",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
       "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T06:56:00.000Z",
-      "summary": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_15gyc5w",
-      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T06:33:35.000Z",
-      "summary": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment &nbsp;&nbsp; Al Jazeera",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_sv3x3r",
-      "title": "Google adds Gemini 4 to Gemini Notebook, cuts AI hallucinations 93 percent - 디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWhDRnlmOGVoTnhVMW9DdWstYWdVNTZjYjVwcTdSV21rZ2hVeVpYdEJsajZjWkJQNGdXTC1QSUZDdDllSS10dGpNMXFkMFprRllwd3loSXhDcm1uUFFUZlluTlpBUl80VG9kUWhOU0FTdkg5T1JrTWxNZWFLQjhpUC1ObGdCSXpFTE0ybTFFcF8xVHMwZV9kTHdneXREVVhtU28yeE52ZUU4SEJiaFJsa1JLQXZOWXRhRXNN?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T05:53:41.000Z",
-      "summary": "Google adds Gemini 4 to Gemini Notebook, cuts AI hallucinations 93 percent &nbsp;&nbsp; 디지털투데이",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_windkt",
-      "title": "Gemini 4 Hydrogen Review: 54 at $3.16, and 154K Tokens - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0VXZ0NEN5YTEyejlwS1JNNm0xMVp0MnR4eTRiem5STzJqemxrRFN6TUVvd1l0a00wcnFDeGw5M1ROZmoyU2JMYmQ3YnBuZzhmM3BJNXpDcW9qdjRxYWFMOGpKQzZXUQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T05:41:36.000Z",
-      "summary": "Gemini 4 Hydrogen Review: 54 at $3.16, and 154K Tokens &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
+      "publishedAt": "2026-12-11T07:22:11.000Z",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic",
+      "analysis": "Anthropic has updated its alignment and AI R&D risk assessments from the August Risk Report. The changes reflect an ongoing reassessment of safety risks as frontier AI capabilities evolve. This highlights the company's focus on proactive risk management and transparency in AI development.",
       "lang": "en"
     }
   ]
