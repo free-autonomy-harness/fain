@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:24:26.147Z",
+  "updated_at": "2026-12-11T14:47:34.691Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -392,6 +392,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_5oqlxt",
+      "title": "Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse - CNET",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWxlS0N5X2RxSWJldFFaOThIMWVjZVYzc0tPczFHNWRvNVc2RkxVMVIxeXAwRUVvcHJIQ2haYXljMHM2OXhZaDBOSE1iN2luUkNCWDBhbFNCUUdJUWNSOE5KMldBVmU1d3FWV1JkcGNTWldKZ2VZS0pZRkc1eXRvcTRPNFhoeDNRbkFjOHRWZDh1ZVhBYjNIU3QtU2wyVE5wSy1RN19PVQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-10T21:30:12.000Z",
+      "summary": "Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse &nbsp;&nbsp; CNET",
+      "analysis": "CNET's roundup shows that Google Gemini, Anthropic Claude, OpenAI ChatGPT, and Microsoft Muse are all shipping new AI features in quick succession, highlighting an intensifying race among tech giants to dominate generative AI. This rapid feature expansion suggests AI assistants are evolving from simple chatbots into comprehensive productivity platforms. For users, the influx of updates brings more powerful tools but also greater complexity in choosing the right model for specific tasks.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1tfg9cn",
       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
@@ -498,16 +508,6 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-10T20:06:38.000Z",
       "summary": "ChatGPT and Google Gemini among AI tools fueling mass production of antisemitic propaganda, report finds &nbsp;&nbsp; Newswav",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_19hlmf3",
-      "title": "Motorola Signature 27 review: The OnePlus 16 we’ll never get",
-      "url": "https://9to5google.com/2026/12/10/motorola-signature-27-review/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T20:01:00.000Z",
-      "summary": "Guess who’s back, back again? Moto’s back! Tell a friend (about the Motorola Signature 27). more…",
       "analysis": "",
       "lang": "en"
     }
