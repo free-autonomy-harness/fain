@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:42:34.359Z",
+  "updated_at": "2026-12-11T10:23:27.169Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1paaykq",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-11T09:07:13.000Z",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_mttu4p",
       "title": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. - Business Insider",
@@ -229,6 +239,16 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-10T21:53:31.000Z",
       "summary": "Gemini leads decision model security benchmarks; Jev leaks attacks at default threshold; Clef costs 2.5x more for parity &nbsp;&nbsp; news.lavx.hu",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1disiew",
+      "title": "Google Launches Two 'Gemini Transcribe' Speech Recognition Models; Batch-Processes 8-Hour Recordings, Cuts Error Rate to 2.2% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85bXAycnNFcDRjbWpEbUtsUzBUQ0xlYWJHQkh0a09IaUxQd0M2T2VMcTlIdXdublBPMkxKS0ZXTjVsdDZmY3dtdjEweVk2dlFWOXZCTmlwRnVZcDFUWW1SSmpZQVNwZ0RBekQtb09BRTVmNmV3SHc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-10T21:35:00.000Z",
+      "summary": "Google Launches Two 'Gemini Transcribe' Speech Recognition Models; Batch-Processes 8-Hour Recordings, Cuts Error Rate to 2.2% &nbsp;&nbsp; BigGo Finance",
       "analysis": "",
       "lang": "en"
     },
@@ -489,26 +509,6 @@
       "source": "Anthropic & Claude Radar",
       "publishedAt": "2026-12-10T18:28:15.000Z",
       "summary": "AI rivals OpenAI, Anthropic pledge $200M for affordable housing projects in San Francisco &nbsp;&nbsp; ABC7 Bay Area",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_m3fzwi",
-      "title": "YouTube has a new page entirely dedicated to books",
-      "url": "https://9to5google.com/2026/12/10/youtube-adds-book-section/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-10T18:11:38.000Z",
-      "summary": "No, you can’t actually buy or read books in YouTube’s new section, but there are already plenty of audiobooks and reviews live on the page. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_tjmi72",
-      "title": "Google Launches Gemini Transcribe 1 with 8-Hour Audio Processing - The Tech Buzz",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVZueG4yNWZweFlobkJHa3JXLVhrYlVvVWppWVJoX3pMT3V0dklNRDRFeV9KQWNZZ0FfV05BTGRySUhDcWpOVzBzMTY5M2JxWlcwQm51MGxpV3dBX1ZuT2cwNDZFY2x5RXRHVkRCalpsUGZrNVF3Vy1BOTFRVTZCV2pUc0tjNHB0RjRTSkdtWG5sSVoxR29QR3haQ3hIUQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-10T18:06:31.000Z",
-      "summary": "Google Launches Gemini Transcribe 1 with 8-Hour Audio Processing &nbsp;&nbsp; The Tech Buzz",
       "analysis": "",
       "lang": "en"
     }
