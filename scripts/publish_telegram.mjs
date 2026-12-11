@@ -6,11 +6,12 @@
 // Состояние отправок — data/tg_state.json (git-файл): без дублей при повторном
 // запуске. Первый запуск — bootstrap: все текущие item помечаются как
 // отправленными без реальной публикации (чтобы не заспамить канал всей лентой).
-// Чтобы всё же отправить накопившееся при первом запуске — TELEGRAM_BOOTSTRAP=send.
+// TELEGRAM_BOOTSTRAP=send отправляет только 5 последних item, даже после такого
+// тихого bootstrap; published_ids отдельно хранит фактически опубликованные id.
 //
 // Fail-soft: отсутствие секретов, ошибки API (429/сеть/ok:false) и недоступный
-// news.json не роняют процесс — warning в лог, exit 0. Состояние пишется только
-// за реально отправленные item (частичный успех не теряет очередь).
+// news.json не роняют процесс — warning в лог, exit 0. В обычном режиме состояние
+// пишется только за реально отправленные item (частичный успех не теряет очередь).
 
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -26,6 +27,7 @@ const SUMMARY_MAX_CHARS = 500;
 const TITLE_MAX_CHARS = 200;
 const MESSAGE_HARD_LIMIT = 4096;
 const DEFAULT_MAX_POSTS = 20;
+const BOOTSTRAP_MAX_POSTS = 5;
 const INTER_MESSAGE_DELAY_MS = 1100; // лимит Bot API ~1 сообщение/сек на чат
 const REQUEST_TIMEOUT_MS = 15000;
 const RETRY_AFTER_CAP_MS = 30000;
@@ -42,7 +44,7 @@ const EMPTY_STATE = {
 
 export function normalizeState(raw) {
   const state = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
-  return {
+  const normalized = {
     version: STATE_VERSION,
     initialized: state.initialized === true,
     last_sent_id: typeof state.last_sent_id === "string" && state.last_sent_id ? state.last_sent_id : null,
@@ -51,6 +53,14 @@ export function normalizeState(raw) {
       ? state.sent_ids.filter(id => typeof id === "string" && id.length > 0)
       : []
   };
+  // sent_ids может включать архив, помеченный без публикации. published_ids —
+  // только реальные успехи Bot API; у старого state этого поля ещё нет.
+  if (Array.isArray(state.published_ids)) {
+    normalized.published_ids = state.published_ids.filter(
+      id => typeof id === "string" && id.length > 0
+    );
+  }
+  return normalized;
 }
 
 export function loadState(raw) {
@@ -62,18 +72,25 @@ export function loadState(raw) {
 }
 
 // Обновление состояния за успешно отправленные id (в порядке отправки):
-// хвост sent_ids ограничен SENT_IDS_CAP, чтобы файл не рос бесконечно.
-export function applySent(state, sentIds, nowIso) {
+// хвосты id ограничены SENT_IDS_CAP, чтобы файл не рос бесконечно.
+// published:false используется для архива, который не отправлялся в Telegram.
+export function applySent(state, sentIds, nowIso, { published = true } = {}) {
   const next = normalizeState(state);
-  const ids = [...next.sent_ids, ...sentIds].slice(-SENT_IDS_CAP);
+  const ids = [...new Set([...next.sent_ids, ...sentIds])].slice(-SENT_IDS_CAP);
   const lastId = sentIds.length > 0 ? sentIds[sentIds.length - 1] : next.last_sent_id;
-  return {
+  const result = {
     version: STATE_VERSION,
     initialized: true,
     last_sent_id: lastId,
     last_sent_at: sentIds.length > 0 ? nowIso : next.last_sent_at,
     sent_ids: ids
   };
+  if (published || Array.isArray(next.published_ids)) {
+    result.published_ids = [
+      ...new Set([...(next.published_ids || []), ...(published ? sentIds : [])])
+    ].slice(-SENT_IDS_CAP);
+  }
+  return result;
 }
 
 // ---------- Выбор новых item ----------
@@ -102,6 +119,27 @@ export function selectNewItems(items, state) {
   return fresh.sort(
     (a, b) => new Date(a.publishedAt || 0).getTime() - new Date(b.publishedAt || 0).getTime()
   );
+}
+
+// Bootstrap — особый восстановительный режим: sent_ids игнорируется, потому что
+// тихий первый запуск уже мог пометить весь архив без реальной публикации.
+// Сначала фиксируем окно из 5 самых свежих item, затем убираем реально отправленные
+// ранее id и разворачиваем остаток: повторный bootstrap не создаёт дублей и не
+// подхватывает более старый архив вместо уже отправленных новостей.
+export function selectBootstrapItems(items, state) {
+  const published = new Set(normalizeState(state).published_ids || []);
+  const seen = new Set();
+  const candidates = [];
+  for (const item of Array.isArray(items) ? items : []) {
+    if (!isPostableItem(item) || seen.has(item.id)) continue;
+    seen.add(item.id);
+    candidates.push(item);
+  }
+  return candidates
+    .sort((a, b) => new Date(b.publishedAt || 0).getTime() - new Date(a.publishedAt || 0).getTime())
+    .slice(0, BOOTSTRAP_MAX_POSTS)
+    .filter(item => !published.has(item.id))
+    .reverse();
 }
 
 // ---------- Формат поста ----------
@@ -245,22 +283,32 @@ export async function runPublish(options = {}) {
   }
 
   const state = loadState(JSON.stringify(readJsonFile(statePath, EMPTY_STATE)));
+  const isBootstrapSend = bootstrap === "send";
 
   // 3. Первый запуск: помечаем всю текущую ленту отправленной, ничего не постим.
   const fresh = selectNewItems(items, state);
-  if (!state.initialized && bootstrap !== "send") {
+  if (!state.initialized && !isBootstrapSend) {
     const allIds = fresh.map(item => item.id);
-    const nextState = applySent(state, allIds, now().toISOString());
+    const nextState = applySent(state, allIds, now().toISOString(), { published: false });
     if (saveState) writeStateFile(statePath, nextState);
     log.info?.(
       `publish-telegram: первый запуск — ${allIds.length} существующих item помечены как отправленные (без публикации). ` +
-      "Чтобы отправить их в канал, запустите с TELEGRAM_BOOTSTRAP=send"
+      "Чтобы отправить последние 5 в канал, запустите с TELEGRAM_BOOTSTRAP=send"
     );
     return { status: "bootstrapped", posted: 0, failed: 0, failures: [], marked: allIds.length };
   }
 
-  // 4. Ограничение на размер одной отправки (чтобы не упереться в rate limit).
-  const batch = fresh.slice(0, Math.max(1, maxPosts));
+  // 4. Обычный режим ограничен maxPosts. Bootstrap имеет собственный жёсткий
+  // cap 5 и игнорирует старые sent_ids, но не фактически опубликованные id.
+  const batch = isBootstrapSend
+    ? selectBootstrapItems(items, state)
+    : fresh.slice(0, Math.max(1, maxPosts));
+  // После bootstrap=send оставшийся новый архив тоже помечаем, иначе следующий
+  // часовой запуск начнёт выливать его в канал. Ошибки из batch не помечаются.
+  const batchIds = new Set(batch.map(item => item.id));
+  const bootstrapArchiveIds = isBootstrapSend
+    ? fresh.filter(item => !batchIds.has(item.id)).map(item => item.id)
+    : [];
 
   // 5. Последовательная отправка; состояние — только за успешные item.
   const sentIds = [];
@@ -279,13 +327,21 @@ export async function runPublish(options = {}) {
     }
   }
 
-  if (sentIds.length > 0 && saveState) {
-    writeStateFile(statePath, applySent(state, sentIds, now().toISOString()));
+  if (saveState && (sentIds.length > 0 || isBootstrapSend)) {
+    const nowIso = now().toISOString();
+    let nextState = state;
+    if (isBootstrapSend) {
+      nextState = applySent(nextState, bootstrapArchiveIds, nowIso, { published: false });
+    }
+    nextState = applySent(nextState, sentIds, nowIso);
+    writeStateFile(statePath, nextState);
   }
 
   const status = failures.length === 0 ? "ok" : sentIds.length > 0 ? "partial" : "failed";
+  const remaining = isBootstrapSend ? failures.length : Math.max(0, fresh.length - batch.length);
+  const mode = isBootstrapSend ? "bootstrap=send: " : "";
   log.info?.(
-    `publish-telegram: отправлено ${sentIds.length}, ошибок ${failures.length}, новых осталось ${Math.max(0, fresh.length - batch.length)}`
+    `publish-telegram: ${mode}отправлено ${sentIds.length}, ошибок ${failures.length}, новых осталось ${remaining}`
   );
   return { status, posted: sentIds.length, failed: failures.length, failures };
 }

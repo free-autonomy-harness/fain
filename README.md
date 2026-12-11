@@ -65,18 +65,20 @@ node scripts/publish_telegram.mjs        # или npm run publish:telegram
 | --- | --- | --- |
 | `TELEGRAM_BOT_TOKEN` | да | токен бота из BotFather; только env/GitHub Secrets, не хардкодить |
 | `TELEGRAM_CHAT_ID` | да | `@channelname` или числовой id канала |
-| `TELEGRAM_BOOTSTRAP` | нет | `send` — при первом запуске реально отправить накопившуюся ленту |
-| `TELEGRAM_MAX_POSTS` | нет | максимум постов за один запуск (по умолчанию 20) |
+| `TELEGRAM_BOOTSTRAP` | нет | `send` — отправить не более 5 последних item, включая ленту после тихого bootstrap |
+| `TELEGRAM_MAX_POSTS` | нет | максимум постов в обычном режиме (по умолчанию 20); bootstrap всегда ограничен 5 |
 
 ### Состояние и дедуп: `data/tg_state.json`
 
-Git-файл с полями `version`, `initialized`, `last_sent_id`, `last_sent_at`, `sent_ids` (последние 1000 id). Состояние пишется **только за успешно отправленные** item — частичный успех не теряет очередь и не создаёт дублей при повторном запуске. Файл публикуется на GitHub Pages вместе с `data/`, но содержит только id и даты — никаких секретов там нет и быть не может.
+Git-файл с полями `version`, `initialized`, `last_sent_id`, `last_sent_at`, `sent_ids` (последние 1000 id) и опциональным `published_ids` (последние 1000 фактически опубликованных id). `sent_ids` также содержит архив, помеченный при bootstrap без публикации, чтобы часовой запуск не вылил его в канал. `published_ids` записывается только после успешного ответа Bot API и не даёт повторному `bootstrap=send` создать дубли. В обычном режиме частичный успех не теряет очередь: ошибочные item остаются новыми. Файл публикуется на GitHub Pages вместе с `data/`, но содержит только id и даты — никаких секретов там нет и быть не может.
 
-Первый запуск — **bootstrap**: скрипт помечает всю текущую ленту как отправленную и ничего не постит, чтобы не вылить весь архив в канал. Заполненную ленту реально отправить можно так:
+Первый запуск без специального режима — **bootstrap**: скрипт помечает всю текущую ленту как отправленную и ничего не постит. После такого запуска (в том числе после старого state с 50 помеченными id) можно один раз выложить последние новости:
 
 ```
 TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
 ```
+
+Этот режим выбирает не более 5 самых свежих item и отправляет их от старых к новым. Остальной архив остаётся только помеченным. Повторный запуск без `bootstrap` не отправляет старые item; повторный `bootstrap=send` также пропускает id из `published_ids`.
 
 ### Fail-soft
 
@@ -86,7 +88,7 @@ TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
 - между постами пауза ~1.1 с (rate limit Bot API); при 429 — один повтор с учётом `retry_after`;
 - токен никогда не выводится в лог (в том числе в текстах сетевых ошибок).
 
-Тесты: `test/publish_telegram.test.js` (форматирование, дедуп, частичный успех, 429/сеть, отсутствие секретов в логе).
+Тесты: `test/publish_telegram.test.js` (форматирование, дедуп, bootstrap-лимит и порядок, частичный успех, 429/сеть, отсутствие секретов в логе).
 
 ## npm-скрипты
 
@@ -109,7 +111,7 @@ TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
 
 ## Что делает оператор
 
-Часовой GitHub Actions workflow находится в `.github/workflows/news-update.yml` и запускается по cron `17 * * * *` или вручную. Он выполняет `node scripts/update_news.mjs` и коммитит только `data/news.json` с сообщением `news: hourly update`; при пустом diff завершается без коммита. Секрет `GEMINI_KEYS` опционален.
+Часовой GitHub Actions workflow находится в `.github/workflows/news-update.yml` и запускается по cron `17 * * * *` или вручную. Он выполняет `node scripts/update_news.mjs`, затем `node scripts/publish_telegram.mjs` и коммитит только `data/news.json` + `data/tg_state.json` с сообщением `news: hourly update`; при пустом diff завершается без коммита. Секрет `GEMINI_KEYS` опционален.
 
 ### Чек-лист владельца: включить публикацию в Telegram
 
@@ -124,10 +126,11 @@ TELEGRAM_BOOTSTRAP=send node scripts/publish_telegram.mjs
   env:
     TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
     TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    TELEGRAM_BOOTSTRAP: ${{ inputs.bootstrap }}
   run: node scripts/publish_telegram.mjs
 ```
 
-6. Первое включение: по умолчанию первый запуск только помечает ленту отправленной (bootstrap). Если архив нужно выложить в канал — один раз запустить с `TELEGRAM_BOOTSTRAP=send`, затем убрать эту переменную.
+6. Для первого управляемого запуска открыть Actions → Update news → Run workflow и выбрать `bootstrap=send`: в канал уйдут не более 5 последних новостей от старых к новым. По умолчанию input выключен (`off`); часовой cron и следующие ручные запуски без `send` не публикуют старый архив повторно.
 
 ## Локальная разработка
 
