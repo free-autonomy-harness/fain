@@ -193,9 +193,11 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
     markAsReadAndRemove(item.id, article);
   });
 
-  // 4. Ссылка «источник» справа снизу
+  // 4. Нижняя строка: кнопка копирования ссылки и ссылка «источник» справа
   const metaRow = document.createElement("div");
   metaRow.className = "news-meta";
+
+  const copyButton = createCopyLinkButton(item, dict);
 
   const sourceLink = document.createElement("a");
   sourceLink.className = "news-source";
@@ -204,6 +206,7 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   sourceLink.rel = "noopener noreferrer";
   sourceLink.textContent = dict.source;
 
+  metaRow.appendChild(copyButton);
   metaRow.appendChild(sourceLink);
 
   article.appendChild(titleLink);
@@ -212,6 +215,102 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   article.appendChild(metaRow);
 
   return article;
+}
+
+// ---------- Кнопка «Скопировать ссылку» ----------
+
+// Подтверждение «Скопировано» держится 1.5 секунды, ошибка — 2 секунды
+export const COPY_FEEDBACK_MS = 1500;
+export const COPY_ERROR_FEEDBACK_MS = 2000;
+
+export function createCopyLinkButton(item, dict) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "news-copy-link";
+  button.textContent = dict.copyLink;
+
+  button.addEventListener("click", () => {
+    handleCopyClick(button, item.url, dict);
+  });
+
+  return button;
+}
+
+async function handleCopyClick(button, url, dict) {
+  // Повторный клик, пока копирование в процессе, не наслаивает таймеры
+  if (button.dataset.copyPending === "true") return;
+
+  let copied = false;
+  button.dataset.copyPending = "true";
+  try {
+    copied = await copyTextToClipboard(url);
+  } catch {
+    copied = false;
+  }
+  button.dataset.copyPending = "false";
+
+  if (copied) {
+    setCopyButtonState(button, dict.copied, "copied");
+    scheduleCopyStateReset(button, dict, COPY_FEEDBACK_MS);
+  } else {
+    setCopyButtonState(button, dict.copyError, "error");
+    scheduleCopyStateReset(button, dict, COPY_ERROR_FEEDBACK_MS);
+  }
+}
+
+// navigator.clipboard, если доступен; иначе fallback на document.execCommand('copy')
+export async function copyTextToClipboard(text) {
+  const clipboard = globalThis.navigator?.clipboard;
+  if (clipboard && typeof clipboard.writeText === "function") {
+    try {
+      await clipboard.writeText(text);
+      return true;
+    } catch {
+      // API недоступен или запрос отклонён — пробуем fallback
+    }
+  }
+  return copyViaExecCommand(text);
+}
+
+function copyViaExecCommand(text) {
+  if (!document.body || typeof document.execCommand !== "function") return false;
+
+  const helper = document.createElement("textarea");
+  helper.className = "copy-helper";
+  helper.setAttribute("readonly", "");
+  helper.value = text;
+
+  document.body.appendChild(helper);
+
+  let copied = false;
+  try {
+    if (typeof helper.select === "function") helper.select();
+    copied = document.execCommand("copy") === true;
+  } catch {
+    copied = false;
+  } finally {
+    helper.remove();
+  }
+
+  return copied;
+}
+
+function setCopyButtonState(button, text, state) {
+  button.textContent = text;
+  button.classList.toggle("copied", state === "copied");
+  button.classList.toggle("error", state === "error");
+}
+
+function scheduleCopyStateReset(button, dict, delay) {
+  if (button._copyResetTimer) {
+    clearTimeout(button._copyResetTimer);
+  }
+
+  button._copyResetTimer = setTimeout(() => {
+    button._copyResetTimer = null;
+    button.textContent = dict.copyLink;
+    button.classList.remove("copied", "error");
+  }, delay);
 }
 
 function markAsReadAndRemove(id, articleEl) {
