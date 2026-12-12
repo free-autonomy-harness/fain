@@ -68,6 +68,15 @@ export function showEmptyFeedStatus() {
   }
 }
 
+// Сообщение поиска: активный запрос не дал совпадений
+export function showNoResultsStatus() {
+  const feedEl = document.getElementById("news-feed");
+  if (feedEl) {
+    const dict = t();
+    feedEl.innerHTML = `<div class="status-line">${dict.noResults}</div>`;
+  }
+}
+
 export function updateFooterTimestamp(isoDate) {
   const el = document.getElementById("updated-date");
   if (!el || !isoDate) return;

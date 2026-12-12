@@ -423,6 +423,34 @@ html, body {
   letter-spacing: 0.08em;
 }
 
+/* Поиск по ленте новостей */
+.news-search-input {
+  width: 100%;
+  margin-bottom: 24px;
+  background-color: var(--analysis-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+  outline: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.news-search-input::placeholder {
+  color: var(--text-dim);
+}
+
+.news-search-input:focus {
+  border-color: var(--text-dim);
+}
+
+.news-search-input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+
 /* Страница настроек */
 .settings-block {
   padding: 22px 0;
