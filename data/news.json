@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:46:57.594Z",
+  "updated_at": "2026-12-12T21:33:25.170Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,30 @@
   ],
   "items": [
     {
+      "id": "fain_1ttneij",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "analysis": "Google, судя по данным TechCrunch, возможно приостановил сотрудничество со стартапом по разметке данных Mercor. Издание отмечает, что решение, судя по всему, не связано с обвинениями в деятельности компании в Китае. Тем не менее пауза может сигнализировать о растущей осторожности технологических гигантов при выборе поставщиков данных для ИИ на фоне геополитических рисков.",
+      "lang": "en",
+      "title_ru": "Google, возможно, приостановила работу со стартапом по разметке данных Mercor",
+      "summary_ru": "Эта новость, по-видимому, не связана с обвинениями в отношении бизнеса Mercor в Китае."
+    },
+    {
+      "id": "fain_9sm5mo",
+      "title": "Gemini Predicts XRP, Cardano and Stellar Prices if Fed Liquidity Improves - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmZpcUdZTmhUUWNZNFBvOE8wY1F2cUozN1AzVnRiZGg3QjNoTDNnem9PV0JnWkJsT2xZS21Oc0h4VE5MQWlYV1A1YlNyaEJkX1JxWWxJd2szM2tQc2kyVGZrdHZ3U3ZZakprTHBDR3BnbWNxak9PbUNFdHIzWDJWYlRXTzVuRWdUc05VcThZUVVxT29wT202V2ZuNmRwcThhQ2RoSlE0XzNjRVJOekczQ2p5ckgxLXhHbmFFNmZRcFdiSnhPUXNJLXhjUQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T20:21:00.000Z",
+      "summary": "Gemini Predicts XRP, Cardano and Stellar Prices if Fed Liquidity Improves &nbsp;&nbsp; 24/7 Wall St.",
+      "analysis": "Прогноз Gemini связывает потенциальный рост цен XRP, Cardano и Stellar с улучшением ликвидности со стороны Федерального резерва США. Это подчеркивает зависимость крупных альткоинов от макроэкономической политики и условий денежно-кредитного регулирования. Инвесторам следует рассматривать такие сценарии как условные, так как они напрямую зависят от решений ФРС.",
+      "lang": "en",
+      "title_ru": "Gemini предсказывает цены XRP, Cardano и Stellar, если ликвидность Fed улучшится - 24/7 Wall St.",
+      "summary_ru": "Gemini предсказывает цены XRP, Cardano и Stellar, если ликвидность Fed улучшится 24/7 Wall St."
+    },
+    {
       "id": "fain_145ykk8",
       "title": "Gemini Live redesign now lets you talk and type in real time",
       "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
@@ -19,7 +43,9 @@
       "publishedAt": "2026-12-12T19:14:06.000Z",
       "summary": "Besides a new model and icon, Google is now rolling out a redesign of Gemini Live inside the Gemini app. more…",
       "analysis": "Google is rolling out a redesigned Gemini Live within the Gemini app, introducing real-time simultaneous voice and text input alongside a new model and icon. This update makes interactions more flexible by letting users switch between speaking and typing without interruption. It signals Google’s push to make its AI assistant more natural and multimodal for everyday use.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Редизайн Gemini Live теперь позволяет говорить и печатать в реальном времени",
+      "summary_ru": "Помимо новой модели и иконки, Google сейчас запускает редизайн Gemini Live внутри приложения Gemini."
     },
     {
       "id": "fain_1yj6m4n",
@@ -29,7 +55,9 @@
       "publishedAt": "2026-12-12T19:13:02.000Z",
       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
       "analysis": "Tracebit researchers found that simple video games can act as effective cognitive distractions, derailing AI agents assigned to conduct cyberattacks on AWS environments. By introducing Tetris- and Space Invaders-style roadblocks, they diverted agent attention away from security assessment tasks. The experiment suggests that interactive decoys may serve as a novel defense against autonomous AI-driven threats.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Исследователи сорвали ИИ-кибератаки с помощью видеоигр",
+      "summary_ru": "Компания Tracebit в сфере безопасности продемонстрировала, что в некоторых случаях видеоигры могли отвлечь ИИ-агентов, которым было поручено проводить кибератаки. В экспериментальной обстановке исследователи попросили несколько агентов провести оценку безопасности уязвимой среды AWS. Но исследователи оставили на их пути препятствия в виде игр, смоделированных по Tetris, Space Invaders, Breakout, […]"
     },
     {
       "id": "fain_wlvmh1",
@@ -39,7 +67,9 @@
       "publishedAt": "2026-12-12T18:00:00.000Z",
       "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       "analysis": "Former safety employees from OpenAI and Anthropic are urging lawmakers to impose legislation that would slow frontier AI development, arguing that internal competitive pressures have compromised safety efforts at their former labs. This marks an unusual shift from industry self-regulation to direct political intervention by insiders with firsthand knowledge of the risks. The move could accelerate government oversight of advanced AI and heighten tensions between commercial innovation and safety priorities.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Бывшие инсайдеры в области безопасности OpenAI и Anthropic обращаются к законодателям, чтобы ограничить своих бывших работодателей",
+      "summary_ru": "Бывшие сотрудники по безопасности OpenAI и Anthropic продвигают законодательство, направленное на замедление разработки передовых систем ИИ, ссылаясь на опасения, что конкурентное давление внутри лабораторий подорвало усилия по обеспечению безопасности ИИ."
     },
     {
       "id": "fain_1600d5w",
@@ -49,7 +79,9 @@
       "publishedAt": "2026-12-12T17:27:55.000Z",
       "summary": "OpenAI reportedly missed most of its revenue targets in November.",
       "analysis": "OpenAI’s reported failure to meet most of its November revenue targets signals a notable slowdown in its commercial growth. This could reflect increasing competition, market saturation, or slower enterprise adoption of its AI products. Investors and partners may now reassess the company’s near-term monetization outlook.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "OpenAI, по сообщениям, столкнулся с серьезным замедлением выручки",
+      "summary_ru": "По данным источников, OpenAI в ноябре не достиг большинства своих целевых показателей по выручке."
     },
     {
       "id": "fain_13m5bzz",
@@ -59,7 +91,21 @@
       "publishedAt": "2026-12-12T17:24:57.000Z",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
       "analysis": "OpenAI’s new environmental metrics frame AI energy use in relatable terms like seconds of TV, but they obscure the broader strain data centers place on local power grids and communities. By focusing on per-query watt-hours, the company downplays cumulative infrastructure impacts and water consumption at scale. The disclosure offers transparency on efficiency while sidestepping the systemic environmental costs of its expanding operations.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Новые данные OpenAI по расходу воды и электроэнергии не отражают общую картину",
+      "summary_ru": "OpenAI измеряет своё воздействие на окружающую среду в семенах кунжута и секундах просмотра телевизора, а не в ущербе, который центры обработки данных фактически наносят сообществам. В техническом отчёте и блоге, опубликованных на этой неделе, OpenAI раскрыла, что один запрос ChatGPT потребляет в среднем 0,33 ватт-часа энергии — примерно 15 секунд просмотра телевизора […]"
+    },
+    {
+      "id": "fain_113kejx",
+      "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHJVRzQzVFNONm1CTEt0bEhYb2ZyY2NPZm9uSXlIQ0hqcXRVSmhrZDJ2b1F6ajZFbUQtQTNqSTlBWjVjLWJtOHVrdVRhNHF3djYwWVdWcnZqYWc0N2h0NmFmdmY0ZXpjTUljdkgzSFYzM19hcXM0OTBLN25SNTJ5MFBKZ09KNnJ5?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T17:13:17.000Z",
+      "summary": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach &nbsp;&nbsp; TIKR.com",
+      "analysis": "Благодаря глубокой интеграции в экосистему Alphabet, Gemini охватила наибольшую розничную аудиторию среди всех ИИ-моделей, оставляя позади OpenAI по масштабу распространения. Этот охват дает Google преимущество в сборе обратной связи и масштабировании продуктов, хотя качество и удержание пользователей могут отличаться. Для рынка ключевым фактором становится не только технология модели, но и способность её дистрибуции.",
+      "lang": "en",
+      "title_ru": "Gemini «Достигла большего числа розничных потребителей, чем любая другая модель», по данным Себастьяна Маллаби. OpenAI не может сравниться с охватом Alphabet — TIKR.com",
+      "summary_ru": "Gemini «Достигла большего числа розничных потребителей, чем любая другая модель», по данным Себастьяна Маллаби. OpenAI не может сравниться с охватом Alphabet — TIKR.com"
     },
     {
       "id": "fain_o2hmwb",
@@ -69,7 +115,9 @@
       "publishedAt": "2026-12-12T17:06:21.000Z",
       "summary": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach &nbsp;&nbsp; Yahoo Finance",
       "analysis": "Gemini охватил больше розничных пользователей, чем любая другая ИИ-модель, что демонстрирует преимущество Alphabet в массовой дистрибуции через собственные сервисы. OpenAI сложно повторить такой охват без сопоставимой инфраструктуры прямого доступа к конечным потребителям. Это усиливает конкуренцию на рынке генеративного ИИ, где решающим фактором становится не только качество модели, но и её доступность.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini «достигла большего числа розничных потребителей», чем любая другая модель, по данным Себастьяна Маллаби. OpenAI не может сравниться с охватом Alphabet - Yahoo Finance",
+      "summary_ru": "Gemini «достигла большего числа розничных потребителей», чем любая другая модель, по данным Себастьяна Маллаби. OpenAI не может сравниться с охватом Alphabet Yahoo Finance"
     },
     {
       "id": "fain_48sik4",
@@ -79,7 +127,9 @@
       "publishedAt": "2026-12-12T16:05:00.000Z",
       "summary": "Samsung sounds like it is preparing battery upgrades for future Galaxy smartphones according to new leaks. more…",
       "analysis": "Samsung is reportedly preparing to introduce larger-capacity batteries in future Galaxy smartphones following a transition to silicon-carbon anode technology. The upgrade could deliver significantly longer battery life without requiring thicker device designs. If the leaks are accurate, this marks a meaningful step in addressing one of the most persistent pain points for flagship users.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Samsung готовится установить более ёмкие аккумуляторы в смартфоны Galaxy после перехода на кремний-углерод",
+      "summary_ru": "Похоже, Samsung готовит улучшения аккумуляторов для будущих смартфонов Galaxy, согласно новым утечкам. Подробнее…"
     },
     {
       "id": "fain_1tobv0e",
@@ -392,6 +442,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_1b6gblm",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODVqZzdZcjRLSWdJaFZHN0NaNjN4NVUtWm9YOWsxZFI1X01ZM2k3N1U1Q3JodHVWeVJVVHRKd3FnMUtXVVF4UTlsVVlKSjNmakYyTG9lTV9qZmZVbmtWSTdOLVJaX0ZMWkxwS1hpZ3JjNkRpYlZ4OWRSOG9wYk92ak9IQ1dtaHViSGUtdl9tQkhWNkFPUTZXMEFB?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T18:35:40.000Z",
+      "summary": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom &nbsp;&nbsp; Yahoo Finance",
+      "analysis": "Инициатива сооснователя Anthropic Тома Брауна направлена на приобщение детей к возможностям ИИ и снижение цифрового неравенства. Такой подход может способствовать раннему развитию навыков работы с искусственным интеллектом у нового поколения. Это также подчёркивает растущее общественное внимание к этичному и инклюзивному распространению передовых технологий.",
+      "lang": "en"
+    },
+    {
       "id": "fain_e98k78",
       "title": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 - Gizmodo",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzJ1SWM4TVhaakNGVFZKOUYzRFVrWHpLQk5ZT25IZ3NRbUctbThURTFETHFnSFYweGVCV3c0RUFoQ2NYMnJJREl0OFpOaHNnS0tLTlNJY3AxamRxSXRQN3VHMXkxSHVaSHhjbDdtbmFKbWxZbUEwTFNoV2tMTjFyWl9hRjV3cHduRUctTjl1MnNDcHdCaVo4LVBxWFluQVIt?oc=5",
@@ -469,46 +529,6 @@
       "publishedAt": "2026-12-11T17:31:00.000Z",
       "summary": "Following the last release at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update. more…",
       "analysis": "Google is rolling out Android 17 QPR3 Beta 5.1 as a patch update for Pixel devices, continuing the beta cycle that began in early December. The incremental release indicates ongoing refinements to stability and features ahead of the wider Android 17 rollout. Pixel owners remain the first to receive these experimental builds under Google’s hardware-software integration strategy.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1hs6c15",
-      "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from codebreaking is riskier in the long-term - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T17:30:00.000Z",
-      "summary": "Scientists call out Anthropic, OpenAI, saying preventing AI from codebreaking is riskier in the long-term &nbsp;&nbsp; Scientific American",
-      "analysis": "Scientists are criticizing Anthropic and OpenAI for limiting AI’s ability to perform codebreaking, arguing that such restrictions could be riskier over the long term. They contend that preventing legitimate AI-driven cryptanalysis leaves defenders less prepared to find and fix vulnerabilities than malicious actors who ignore such rules. Allowing controlled AI involvement in codebreaking may ultimately strengthen security and transparency.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_14gxr3g",
-      "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T17:24:29.000Z",
-      "summary": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app &nbsp;&nbsp; TechRadar",
-      "analysis": "Anthropic has removed the waitlist for its proactive Claude Duet AI agent, making it more widely accessible. However, the decision to release it as a separate standalone app has drawn criticism from users who expected integration into existing Claude interfaces. This move signals Anthropic’s push to position Duet as a distinct product, though it risks fragmenting its user base.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1vp1dx",
-      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T17:20:49.000Z",
-      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Reuters",
-      "analysis": "Anthropic has heightened its assessment of catastrophic AI risks, signaling growing internal concern about the existential dangers of advanced systems. CEO Dario Amodei’s criticism of fellow tech leaders highlights a deepening rift between AI safety advocates and industry figures pushing rapid commercialization. This stance may increase pressure for stricter governance and slower deployment across the sector.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_5hk1l",
-      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Euronext Markets: Real-time Stock Market Data | live",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEtjQnJFV3I5dXNEUVU1dlM5MGJTMFVVZlg0d1h6STdIaFVENTE0YTVMbXpoU3piTnpGSWpqYWNtaDltTF9IbHRrNmJvYUI3enlfdFZ5enQta3JpOFphcG9NVkRvM1lVdnRMam54UUh1Y0Jldzg2TlJjNTZxSmZILVM5c0ZzUWVneVIzRXFQTmRnX1pRSGRXWmlIdG43U0toSVV5NXVVbE8wTl9wekhDY3hDeHBTS0ZCUUVxZA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T17:20:11.000Z",
-      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
-      "analysis": "Anthropic значительно повысила оценку катастрофических рисков ИИ, что указывает на растущую озабоченность внутри компании по поводу безопасности передовых моделей. Критика генеральным директором других лидеров технологической отрасли усиливает раскол между сторонниками быстрого развития и приверцами строгого регулирования. Это может усилить давление на рынок в сторону ужесточения стандартов безопасности искусственного интеллекта.",
       "lang": "en"
     }
   ]
