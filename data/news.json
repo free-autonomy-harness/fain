@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:33:25.170Z",
+  "updated_at": "2026-12-12T23:06:37.847Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -139,7 +139,9 @@
       "publishedAt": "2026-12-12T14:02:38.000Z",
       "summary": "Gemini Embedding 2: 8,192-Token Input at $0.20 a Million &nbsp;&nbsp; OrcaRouter",
       "analysis": "Google представил Gemini Embedding 2 с поддержкой входа до 8192 токенов по цене 0,20 доллара за миллион токенов. Сочетание большого контекстного окна и крайне низкой стоимости делает модель привлекательной для задач поиска, RAG и обработки объёмных документов. Это может усилить позиции Google на рынке эмбеддингов и снизить порог входа для разработчиков.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Embedding 2: вход 8192 токенов по $0,20 за миллион — OrcaRouter",
+      "summary_ru": "Gemini Embedding 2: вход 8192 токенов по $0,20 за миллион — OrcaRouter"
     },
     {
       "id": "fain_1g62cg9",
@@ -149,7 +151,9 @@
       "publishedAt": "2026-12-12T13:30:00.000Z",
       "summary": "The open beta is available to all users who want to try Android Auto’s redesign, save for a couple of restrictions. more…",
       "analysis": "Google has opened the Android Auto beta to all users as the redesigned interface rolls out, removing previous enrollment barriers. The move allows Google to gather broader feedback on visual and functional changes before the stable release. Although a few restrictions still apply, it signals confidence in the new design’s readiness for wider testing.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google открывает бета-версию Android Auto для всех по мере развертывания редизайна",
+      "summary_ru": "Открытая бета-версия доступна всем пользователям, которые хотят попробовать редизайн Android Auto, за исключением пары ограничений. подробнее…"
     },
     {
       "id": "fain_13fe0bk",
@@ -159,7 +163,9 @@
       "publishedAt": "2026-12-12T12:49:00.000Z",
       "summary": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" &nbsp;&nbsp; CBS News",
       "analysis": "Anthropic CEO Dario Amodei stated that Claude should not be trained to strip users of their agency or dictate their actions, underscoring the company's commitment to human-centric AI design. This position highlights a growing industry focus on preserving user autonomy rather than creating overly directive or paternalistic AI systems. It reflects Anthropic's broader safety and alignment philosophy aimed at keeping humans in control of decision-making.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Dario Amodei из Anthropic: «Я не думаю, что мы должны обучать Claude отнимать у людей способность действовать самостоятельно или говорить им, что делать» — CBS News",
+      "summary_ru": "Dario Amodei из Anthropic: «Я не думаю, что мы должны обучать Claude отнимать у людей способность действовать самостоятельно или говорить им, что делать» CBS News"
     },
     {
       "id": "fain_1pzedz3",
@@ -169,7 +175,9 @@
       "publishedAt": "2026-12-12T12:00:00.000Z",
       "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
       "analysis": "AI fan films like “Odysseus: The Fall” are pale, sloppy imitations of studio blockbusters that lack the human charm of earlier low-budget productions. Although their creators try to mimic the look and feel of prestige features, the results feel derivative and soulless. This shows AI-generated video still struggles to capture the authentic creative intent and imperfections that give amateur films their appeal.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "AI-фэн-фильмы лишены человеческого очарования своих предшественников с низким бюджетом",
+      "summary_ru": "Большинство крупных AI-фильмов этого года, таких как Odysseus: The Fall, стали лишь бледными копиями студийных блокбастеров. Они были небрежными, но было видно, как их создатели пытались воспроизвести внешний вид и атмосферу профессионально снятых престижных кинолент. Но одна из последних серий AI-продакшенов, появившихся в интернете […]"
     },
     {
       "id": "fain_zwc0po",
@@ -179,7 +187,9 @@
       "publishedAt": "2026-12-12T11:00:00.000Z",
       "summary": "Learn to put Claude AI to work for just $14.97 &nbsp;&nbsp; Popular Science",
       "analysis": "Popular Science is promoting a $14.97 course that teaches practical ways to use Claude AI. The low-cost offer signals an effort to lower barriers to entry for adopting Anthropic's AI assistant. Such deals highlight the rising demand for accessible AI training among general audiences.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Научитесь использовать Claude AI в работе всего за $14.97 - Popular Science",
+      "summary_ru": "Научитесь использовать Claude AI в работе всего за $14.97 &nbsp;&nbsp; Popular Science"
     },
     {
       "id": "fain_1w8u1yi",
@@ -189,7 +199,9 @@
       "publishedAt": "2026-12-12T10:30:00.000Z",
       "summary": "Anthropic, IBM & AWS: This Week's Top Five Stories in AI &nbsp;&nbsp; AI Magazine",
       "analysis": "This weekly digest highlights key AI developments from Anthropic, IBM, and AWS, reflecting intense competition in generative AI and cloud-based AI services. The coverage likely spans new model releases, enterprise integrations, and infrastructure investments shaping the enterprise AI landscape. Together, these stories signal how major players are racing to operationalize AI for business customers.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Anthropic, IBM & AWS: Пять главных историй в сфере ИИ на этой неделе — AI Magazine",
+      "summary_ru": "Anthropic, IBM & AWS: Пять главных историй в сфере ИИ на этой неделе AI Magazine"
     },
     {
       "id": "fain_15jgv9k",
@@ -199,7 +211,9 @@
       "publishedAt": "2026-12-12T10:23:59.000Z",
       "summary": "Technical Analysis of Gemini 4 Argon: Architectural Evolution and Application Prospects &nbsp;&nbsp; Baidu AI Cloud",
       "analysis": "The technical analysis of Gemini 4 Argon highlights a significant architectural evolution aimed at improving efficiency, scalability, and multimodal capabilities within Baidu AI Cloud's ecosystem. These advancements suggest broader application prospects across enterprise AI, cloud services, and generative AI use cases. Overall, the update positions Gemini 4 Argon as a competitive step forward in frontier model development.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Технический анализ Gemini 4 Argon: эволюция архитектуры и перспективы применения - Baidu AI Cloud",
+      "summary_ru": "Технический анализ Gemini 4 Argon: эволюция архитектуры и перспективы применения Baidu AI Cloud"
     },
     {
       "id": "fain_1538ut1",
@@ -209,7 +223,9 @@
       "publishedAt": "2026-12-12T03:25:19.000Z",
       "summary": "Google to charge 1.25x for Gemini 4 cache writes from January 12 &nbsp;&nbsp; MLQ.ai",
       "analysis": "Starting January 12, Google will apply a 1.25x multiplier to cache write costs for Gemini 4, increasing expenses for workloads that rely heavily on cached context. This pricing adjustment signals a shift toward monetizing inference infrastructure more aggressively as usage scales. Developers should expect higher operational costs and may need to optimize caching strategies to mitigate the impact.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google будет взимать плату в 1,25 раза выше за записи в кэш Gemini 4 с 12 января - MLQ.ai",
+      "summary_ru": "Google будет взимать плату в 1,25 раза выше за записи в кэш Gemini 4 с 12 января MLQ.ai"
     },
     {
       "id": "fain_152b16n",
@@ -219,7 +235,9 @@
       "publishedAt": "2026-12-12T01:20:00.000Z",
       "summary": "Expert available to speak about the announcement by Anthropic and Open AI of new restrictions on the use of their models to investigate the security of widely used cryptography | Newswise &nbsp;&nbsp; Newswise",
       "analysis": "Anthropic and OpenAI have introduced new restrictions preventing the use of their AI models to investigate the security of widely used cryptography. The move reflects growing concerns that large language models could assist in cryptanalysis or undermine encryption standards. This policy shift may limit security researchers' ability to leverage advanced AI for vulnerability discovery in cryptographic systems.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Эксперт доступен для комментариев по поводу объявления Anthropic и Open AI о новых ограничениях на использование их моделей для изучения безопасности широко используемой криптографии | Newswise - Newswise",
+      "summary_ru": "Эксперт доступен для комментариев по поводу объявления Anthropic и Open AI о новых ограничениях на использование их моделей для изучения безопасности широко используемой криптографии | Newswise"
     },
     {
       "id": "fain_1jvvsgs",
@@ -229,7 +247,9 @@
       "publishedAt": "2026-12-12T01:00:11.000Z",
       "summary": "Google Cloud Brings Gemini Agent to Businesses Everywhere &nbsp;&nbsp; kaohoon international",
       "analysis": "Google Cloud’s rollout of Gemini Agent to businesses worldwide signals a push to make generative AI tools more accessible for enterprise automation and workflow integration. By expanding access beyond limited trials, Google aims to compete more aggressively with Microsoft and AWS in the cloud AI market. The move could accelerate AI adoption across industries but also raises questions about data security and implementation costs.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google Cloud доставляет Gemini Agent бизнесам по всему миру — kaohoon international",
+      "summary_ru": "Google Cloud доставляет Gemini Agent бизнесам по всему миру kaohoon international"
     },
     {
       "id": "fain_led5t3",
