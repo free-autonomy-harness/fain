@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:14:43.362Z",
+  "updated_at": "2026-12-12T07:47:33.469Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,26 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1538ut1",
+      "title": "Google to charge 1.25x for Gemini 4 cache writes from January 12 - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVdlREIwdnBtUmZpajYzUmtkSTROR2lHbjc4YktkNVpyclgxM0hEQk1pWXd1dmllZXlNVDZGWWVVdTl5aGdyOXhLVW8tekFhS3lodmVmdFdVbU5ac1BDd2J2RlR3TUozajRkSWZjSW5fYmY4RGdtaE5NOG5yQk91ZzFNdXZyaE53TTJ6MQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T03:25:19.000Z",
+      "summary": "Google to charge 1.25x for Gemini 4 cache writes from January 12 &nbsp;&nbsp; MLQ.ai",
+      "analysis": "Starting January 12, Google will apply a 1.25x multiplier to cache write costs for Gemini 4, increasing expenses for workloads that rely heavily on cached context. This pricing adjustment signals a shift toward monetizing inference infrastructure more aggressively as usage scales. Developers should expect higher operational costs and may need to optimize caching strategies to mitigate the impact.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_152b16n",
+      "title": "Expert available to speak about the announcement by Anthropic and Open AI of new restrictions on the use of their models to investigate the security of widely used cryptography | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcVk4YllnTXJ4UFQxaFdaZy1HSUR2ZE1lV1hQSlpiNDBRSEZ0ck5xUkdQM1BZb3Fsdlk2NUhQek1pVkxERTd6M0VCVktoaHNBRk9TVE84aUNOUm96N1ZLc3B5ZVlUMGFWZEljR0MtcmZZY0RraEVlXzBoc3ZZZ1p6Xy0xMXgyM3ZUVk8yQnFrSkxCRk9oblpnVjJkdGx1Tk1tazZHV2pUU3ZsWUVsQXlXU3NhV3h6WXR4YmM5SmdJbmtMWTZrclRjX1h5TGUzOWNsaW9KR1JubmVPRHE4NTQxenpJUERTTFRUTm5JTkYzY3FHVGxJdE9ZdXNHRUdYcklDOGpmVlNadkNlajNoZHhFNTVQRGsxS2taLTJkVDZMaTNrMDlicEI0ZDZUUXptM0JNZjNHS9IBtAJBVV95cUxNcVk4YllnTXJ4UFQxaFdaZy1HSUR2ZE1lV1hQSlpiNDBRSEZ0ck5xUkdQM1BZb3Fsdlk2NUhQek1pVkxERTd6M0VCVktoaHNBRk9TVE84aUNOUm96N1ZLc3B5ZVlUMGFWZEljR0MtcmZZY0RraEVlXzBoc3ZZZ1p6Xy0xMXgyM3ZUVk8yQnFrSkxCRk9oblpnVjJkdGx1Tk1tazZHV2pUU3ZsWUVsQXlXU3NhV3h6WXR4YmM5SmdJbmtMWTZrclRjX1h5TGUzOWNsaW9KR1JubmVPRHE4NTQxenpJUERTTFRUTm5JTkYzY3FHVGxJdE9ZdXNHRUdYcklDOGpmVlNadkNlajNoZHhFNTVQRGsxS2taLTJkVDZMaTNrMDlicEI0ZDZUUXptM0JNZjNHSw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-12T01:20:00.000Z",
+      "summary": "Expert available to speak about the announcement by Anthropic and Open AI of new restrictions on the use of their models to investigate the security of widely used cryptography | Newswise &nbsp;&nbsp; Newswise",
+      "analysis": "Anthropic and OpenAI have introduced new restrictions preventing the use of their AI models to investigate the security of widely used cryptography. The move reflects growing concerns that large language models could assist in cryptanalysis or undermine encryption standards. This policy shift may limit security researchers' ability to leverage advanced AI for vulnerability discovery in cryptographic systems.",
+      "lang": "en"
+    },
     {
       "id": "fain_1jvvsgs",
       "title": "Google Cloud Brings Gemini Agent to Businesses Everywhere - kaohoon international",
@@ -120,6 +140,16 @@
       "publishedAt": "2026-12-11T20:29:26.000Z",
       "summary": "A pair of AI glasses with dual-color displays and a smart ring that enables gesture input. Seems like an ideal combo. more…",
       "analysis": "Rokid Color glasses appear to merge the strongest design cues from Meta Ray-Ban and Even Realities G2, offering dual-color displays paired with a smart ring for gesture-based input. This combination could make AI wearables more intuitive and socially discreet than current head-mounted displays. If executed well, the device may set a new benchmark for stylish, gesture-controlled smart glasses.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1clj99i",
+      "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians - WBEZ Chicago",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTm4xS3U4Q2RSek4yQVZiV0JOd2JabmM2MlpiMmxXTkFBY0txVzhaTHFtQTJFcHBESDlIX0EwTVl0RmJlak9FbE4wX2lpRy1tWDd6aUtmaE1oU3B1dk0zZEgxWFliR082ODBETVBId0d6eWlKbWo5QnRadkpNU2V1bXk0NmlYcnRBaW1FVGphRzdCdDFxWkVTSXVwQlJxLWpOMVF5N2FmaTBEYjBiVlZLZ0hrSTdqVzVDWklXakt0M3J2aUhTTzdXNk5JbHQ3XzUwSmJhUmVPNnpGNlZVSm1yOTNSYzdvRWxDbHh3QzlCUlB1akNQLWgtV2RuVEdFTGx5?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T19:58:00.000Z",
+      "summary": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians &nbsp;&nbsp; WBEZ Chicago",
+      "analysis": "Anthropic’s $600,000 in campaign donations to state and local politicians signals a major push by the AI industry to influence policymaking at the grassroots level. Targeting local officials allows the company to shape AI regulation and secure favorable policies before comprehensive federal rules are enacted. The contribution reflects a growing trend of tech firms leveraging financial resources to steer the political conversation around artificial intelligence.",
       "lang": "en"
     },
     {
@@ -479,36 +509,6 @@
       "source": "Anthropic & Claude Radar",
       "publishedAt": "2026-12-11T14:12:50.000Z",
       "summary": "Anthropic opens Claude Duet to more than 150 countries &nbsp;&nbsp; The Rundown AI",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1fcl1eh",
-      "title": "Some official Fitbit Air bands are now heavily discounted on Amazon",
-      "url": "https://9to5google.com/2026/12/11/some-official-fitbit-air-bands-are-now-heavily-discounted-on-amazon/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-11T14:12:35.000Z",
-      "summary": "If you really want an official strap for your Fitbit Air, these sale prices are hard to argue with. On Amazon right now, the sweat- and water-resistant silicone Fitbit Air Active Bands, normally $34.99, are down to $16.75 in Berry and $19.88 in Fog for the “Small” size. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1t6oftm",
-      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
-      "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-11T14:03:39.000Z",
-      "summary": "Unexpectedly early, Google has started rolling out its major Android Auto redesign to drivers – just not to everyone. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_33q4sn",
-      "title": "OpenClaw’s Gemini Integration Tests the Multi-Model Thesis - The Futurum Group",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnY2b09wNVVldTU2Z1hNUzF5VHdkVXpvWWhvOXZYaFhwTUxjc0xmLWU1NXRuNjk0QWQtbERjUkdRa3JZMVNoOWx2andDQnBkU2V4NGZ6SGtUZExuS1k2T3Q2RzlQeE9QVW5aRWVUZ0gxRjdYUnpVb3lSZFAxLWJMY3UxUFBZRkE0OHF6STduNFN3VnVqcldJ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T13:03:13.000Z",
-      "summary": "OpenClaw’s Gemini Integration Tests the Multi-Model Thesis &nbsp;&nbsp; The Futurum Group",
       "analysis": "",
       "lang": "en"
     }
