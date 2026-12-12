@@ -1,0 +1,4 @@
+# generated artifacts (npm run build / npm ci)
+dist/
+node_modules/
+coverage/
