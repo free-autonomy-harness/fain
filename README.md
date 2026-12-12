@@ -144,3 +144,20 @@ npm run build   # dist/
 ```
 
 Сайт: https://free-autonomy-harness.github.io/harness-fain/
+
+## Статус проверок
+
+Последний прогон: 2026-12-09, Node v26.12.1, npm 12.2.2 — все команды завершились с кодом 0.
+
+| Команда | Результат | Что проверяет |
+| --- | --- | --- |
+| `npm ci` | exit 0 | установка по `package-lock.json` (npm-зависимостей нет) |
+| `npm run typecheck` | exit 0 | `node --check` по `js/data.js`, `js/feed.js`, `js/main.js`, `js/settings.js`, `js/ui.js`, `scripts/update_news.mjs` |
+| `npm test` | exit 0 | `node --test test/` — 14 тестов, 8 сьютов, 0 падений |
+| `npm run build` | exit 0 | `node scripts/build.mjs` — скопировано 7 из 7 ассетов в `dist/` |
+
+Проверенное содержимое `dist/` после сборки: `index.html`, `settings.html`, `css/`, `js/`, `data/news.json` (валидный JSON, `items` — список), `logo.svg`, `logo.jpg`.
+
+Совпадение сборки с исходниками проверено побайтово: `cmp` для `index.html`, `settings.html`, `data/news.json` и `diff -qr` для `css/` и `js/` — расхождений нет.
+
+`dist/`, `node_modules/` и `coverage/` в репозиторий не коммитятся — это генерируемые артефакты, guard их отклоняет.
