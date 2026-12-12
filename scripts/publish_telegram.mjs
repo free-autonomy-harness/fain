@@ -160,8 +160,13 @@ export function formatPost(item, options = {}) {
   const analysisMax = options.analysisMaxChars ?? hardLimit;
   const url = typeof item.url === "string" ? item.url.trim() : "";
 
-  let titleFit = truncate(String(item.title || "").trim(), titleMax);
-  let summaryFit = truncate(String(item.summary || "").replace(/\s+/g, " ").trim(), summaryMax);
+  // Русская версия по умолчанию: title_ru/summary_ru с fallback на оригинал.
+  // Ссылка и «Источник:» остаются исходными — дедуп tg_state не затрагивается.
+  let titleFit = truncate(String(item.title_ru || item.title || "").trim(), titleMax);
+  let summaryFit = truncate(
+    String(item.summary_ru || item.summary || "").replace(/\s+/g, " ").trim(),
+    summaryMax
+  );
   let analysisFit = truncate(String(item.analysis || "").replace(/\s+/g, " ").trim(), analysisMax);
   let sourceFit = String(item.source || "").replace(/\s+/g, " ").trim();
 

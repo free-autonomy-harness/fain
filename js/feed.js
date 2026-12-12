@@ -153,11 +153,12 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
     article.appendChild(tagEl);
   }
 
-  // 2. Заголовок-гиперссылка, раскрывающая ИИ-анализ
+  // 2. Заголовок-гиперссылка, раскрывающая ИИ-анализ.
+  // Русская версия по умолчанию: title_ru/summary_ru с fallback на оригинал.
   const titleLink = document.createElement("a");
   titleLink.href = "#ai-analysis";
   titleLink.className = "news-title" + (isAnalysisOpen ? " active" : "");
-  titleLink.textContent = item.title;
+  titleLink.textContent = item.title_ru || item.title;
 
   const analysisWrap = document.createElement("div");
   analysisWrap.className = "news-analysis-wrap" + (isAnalysisOpen ? " open" : "");
@@ -186,7 +187,7 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   const descEl = document.createElement("div");
   descEl.className = "news-description";
   descEl.title = dict.clickToMarkRead;
-  descEl.textContent = item.summary;
+  descEl.textContent = item.summary_ru || item.summary;
 
   descEl.addEventListener("click", () => {
     markAsReadAndRemove(item.id, article);

@@ -252,7 +252,9 @@ export async function fetchNvidia(apiKey, prompt, options = {}) {
 }
 
 // Без NVIDIA_API_KEY summary остаётся текстом RSS, а analysis — пустым.
-// Анализируются не более 10 самых свежих новых item за один прогон.
+// Анализ пишется сразу на русском языке; не более 10 самых свежих новых
+// item за прогон. Перевод title/summary — отдельный проход со своим
+// бюджетом вызовов (см. translateNewsItems).
 export async function enhanceWithNvidia(items, options = {}) {
   const apiKey = String(options.apiKey ?? process.env.NVIDIA_API_KEY ?? "").trim();
   if (!apiKey) return items;
@@ -273,7 +275,7 @@ export async function enhanceWithNvidia(items, options = {}) {
 
   for (const { item } of candidates) {
     const prompt =
-      `Напиши краткий ИИ-анализ новости (2-3 предложения) на языке новости.\n\n` +
+      `Напиши краткий ИИ-анализ новости (2-3 предложения) на русском языке.\n\n` +
       `Заголовок: ${item.title}\nИсточник: ${item.source}\nТекст: ${item.summary}\n` +
       `Верни только текст анализа.`;
     const text = await fetchNvidia(apiKey, prompt, {
@@ -283,6 +285,118 @@ export async function enhanceWithNvidia(items, options = {}) {
       logger: options.logger
     });
     if (text) item.analysis = text;
+  }
+  return items;
+}
+
+// ---------- Перевод на русский через NVIDIA ----------
+
+// Заголовок и описание переводятся в поля title_ru/summary_ru; оригинал
+// (title/summary) остаётся в данных как fallback и «источник». Русский
+// источник (lang: "ru") и уже переведённые item повторно не переводятся.
+const TRANSLATION_SOURCE_MAX_CHARS = 1200; // кап длины текста в запросе
+const TRANSLATION_OUTPUT_MAX_CHARS = 1200; // кап длины сохраняемого перевода
+const MAX_TRANSLATION_CALLS = 10; // бюджет вызовов перевода на прогон
+const CYRILLIC_RE = /[а-яёА-ЯЁ]/;
+
+export function capTranslationSource(title, summary, cap = TRANSLATION_SOURCE_MAX_CHARS) {
+  const limit = Math.max(0, cap);
+  let cappedTitle = String(title || "").trim();
+  let cappedSummary = String(summary || "").trim();
+  if (cappedTitle.length > limit) cappedTitle = cappedTitle.slice(0, limit);
+  const summaryBudget = limit - cappedTitle.length;
+  if (cappedSummary.length > summaryBudget) {
+    cappedSummary = summaryBudget > 0 ? cappedSummary.slice(0, summaryBudget) : "";
+  }
+  return { title: cappedTitle, summary: cappedSummary };
+}
+
+export function buildTranslationPrompt(title, summary) {
+  const source = capTranslationSource(title, summary);
+  return [
+    "Переведи заголовок и краткое описание новости на русский язык.",
+    "Названия продуктов, компаний и моделей оставляй в оригинале.",
+    "Верни строго JSON без пояснений, в формате:",
+    '{"title": "<перевод заголовка>", "summary": "<перевод описания>"}',
+    "Если описания нет — верни для summary пустую строку.",
+    "",
+    `ЗАГОЛОВОК: ${source.title}`,
+    source.summary ? `ОПИСАНИЕ: ${source.summary}` : "ОПИСАНИЕ: (отсутствует)"
+  ].join("\n");
+}
+
+// Принимаем только ответ-JSON со строковыми полями; иначе null — item
+// останется с оригинальным текстом (fail-soft).
+export function parseTranslationResponse(raw) {
+  if (typeof raw !== "string") return null;
+  const start = raw.indexOf("{");
+  const end = raw.lastIndexOf("}");
+  if (start === -1 || end <= start) return null;
+  try {
+    const parsed = JSON.parse(raw.slice(start, end + 1));
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return null;
+    const title = typeof parsed.title === "string" ? parsed.title.trim() : "";
+    const summary = typeof parsed.summary === "string" ? parsed.summary.trim() : "";
+    if (!title && !summary) return null;
+    return { title, summary };
+  } catch {
+    return null;
+  }
+}
+
+// Перевод принимается, только если модель ответила кириллицей: латиница или
+// мусор в ответе оставляют поля с оригиналом.
+export function applyTranslation(item, parsed, outputCap = TRANSLATION_OUTPUT_MAX_CHARS) {
+  if (!item || !parsed) return item;
+  const limit = Math.max(0, outputCap);
+  const title = String(parsed.title || "").trim();
+  const summary = String(parsed.summary || "").trim();
+  const originalSummary = String(item.summary || "").trim();
+  if (title && CYRILLIC_RE.test(title)) {
+    item.title_ru = title.slice(0, limit);
+  }
+  if (originalSummary && summary && CYRILLIC_RE.test(summary)) {
+    item.summary_ru = summary.slice(0, limit);
+  }
+  return item;
+}
+
+// Русскоязычный источник или item с готовым title_ru переводить не нужно.
+export function needsTranslation(item) {
+  if (!item || typeof item.title !== "string" || !item.title.trim()) return false;
+  if (typeof item.title_ru === "string" && item.title_ru.trim()) return false;
+  const lang =
+    typeof item.lang === "string" && item.lang
+      ? item.lang
+      : guessLang(`${item.title} ${item.summary || ""}`);
+  return lang !== "ru";
+}
+
+// Не более MAX_TRANSLATION_CALLS вызовов за прогон, самыми свежими
+// непереведёнными item. Ошибка/таймаут NVIDIA — item остаётся с оригиналом.
+export async function translateNewsItems(items, options = {}) {
+  const apiKey = String(options.apiKey ?? process.env.NVIDIA_API_KEY ?? "").trim();
+  if (!apiKey) return Array.isArray(items) ? items : [];
+
+  const maxCalls = Math.max(0, options.maxCalls ?? MAX_TRANSLATION_CALLS);
+  const candidates = (Array.isArray(items) ? items : [])
+    .map((item, index) => ({ item, index }))
+    .filter(({ item }) => needsTranslation(item))
+    .sort((a, b) => {
+      const byDate = Date.parse(b.item.publishedAt) - Date.parse(a.item.publishedAt);
+      return Number.isNaN(byDate) || byDate === 0 ? a.index - b.index : byDate;
+    })
+    .slice(0, maxCalls);
+
+  for (const { item } of candidates) {
+    const raw = await fetchNvidia(apiKey, buildTranslationPrompt(item.title, item.summary), {
+      model: options.model,
+      fetchImpl: options.fetchImpl,
+      timeoutMs: options.timeoutMs,
+      logger: options.logger
+    });
+    if (!raw) continue;
+    applyTranslation(item, parseTranslationResponse(raw));
   }
   return items;
 }
@@ -370,7 +484,11 @@ async function main() {
   const built = incoming.map(item => buildItem(item, item.source)).filter(Boolean);
   await enhanceWithNvidia(built);
 
+  // Перевод после слияния: первыми — самые свежие item, включая уже лежащие
+  // в news.json без title_ru (старый backlog догоняется по бюджету вызовов).
   const merged = mergeNewsItems(news.items, built, now);
+  await translateNewsItems(merged);
+
   const sources = [...new Set(merged.map(item => item.source).filter(Boolean))].sort();
 
   const output = {
@@ -382,8 +500,9 @@ async function main() {
   writeFileSync(NEWS_FILE.pathname, JSON.stringify(output, null, 2) + "\n", "utf8");
 
   const failed = results.filter(result => result.status === "rejected").length;
+  const translated = merged.filter(item => item.title_ru || item.summary_ru).length;
   console.log(`Обновлено: ${new Date(now).toISOString()}`);
-  console.log(`Источников в ленте: ${sources.length}, новых: ${built.length}, всего item: ${merged.length}, ошибок источников: ${failed}`);
+  console.log(`Источников в ленте: ${sources.length}, новых: ${built.length}, переведено: ${translated}, всего item: ${merged.length}, ошибок источников: ${failed}`);
 }
 
 if (import.meta.main) {
@@ -398,5 +517,7 @@ export {
   RSS_SOURCES,
   NVIDIA_DEFAULT_MODEL,
   NVIDIA_TIMEOUT_MS,
-  MAX_NVIDIA_CALLS
+  MAX_NVIDIA_CALLS,
+  MAX_TRANSLATION_CALLS,
+  TRANSLATION_SOURCE_MAX_CHARS
 };
