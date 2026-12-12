@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:01.353Z",
+  "updated_at": "2026-12-12T14:23:46.332Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,26 @@
   ],
   "items": [
     {
+      "id": "fain_1tobv0e",
+      "title": "Gemini Embedding 2: 8,192-Token Input at $0.20 a Million - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tSjR0WHFfZGEwWG5oclN5aWdva3o4cG9SdEZKWUVkSm1yamFyNnpRU1ZDLU1VZ09EV0lNcW9ZOGF0ZXROODVRSERkME80clRrekp2TkJoeG91YXNCRjl1UHNEWGRibkM5d1hGck91UnJPbXVmS1NMT0Vn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T14:02:38.000Z",
+      "summary": "Gemini Embedding 2: 8,192-Token Input at $0.20 a Million &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Google представил Gemini Embedding 2 с поддержкой входа до 8192 токенов по цене 0,20 доллара за миллион токенов. Сочетание большого контекстного окна и крайне низкой стоимости делает модель привлекательной для задач поиска, RAG и обработки объёмных документов. Это может усилить позиции Google на рынке эмбеддингов и снизить порог входа для разработчиков.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1g62cg9",
+      "title": "Google opens Android Auto beta to everyone as redesign rolls out",
+      "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-12T13:30:00.000Z",
+      "summary": "The open beta is available to all users who want to try Android Auto’s redesign, save for a couple of restrictions. more…",
+      "analysis": "Google has opened the Android Auto beta to all users as the redesigned interface rolls out, removing previous enrollment barriers. The move allows Google to gather broader feedback on visual and functional changes before the stable release. Although a few restrictions still apply, it signals confidence in the new design’s readiness for wider testing.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1pzedz3",
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
@@ -19,6 +39,16 @@
       "publishedAt": "2026-12-12T12:00:00.000Z",
       "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
       "analysis": "AI fan films like “Odysseus: The Fall” are pale, sloppy imitations of studio blockbusters that lack the human charm of earlier low-budget productions. Although their creators try to mimic the look and feel of prestige features, the results feel derivative and soulless. This shows AI-generated video still struggles to capture the authentic creative intent and imperfections that give amateur films their appeal.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_15jgv9k",
+      "title": "Technical Analysis of Gemini 4 Argon: Architectural Evolution and Application Prospects - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpU3lkYmFKNkw0UE1lV01NX0FXY2V5cjRhLXV5aEhKZWszbFVsUTFtdVQyY3AxTXpfMVNNdnpKT3hPcE52MTV3X3FHdE5iUjVLd1ZGQ2lZbw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T10:23:59.000Z",
+      "summary": "Technical Analysis of Gemini 4 Argon: Architectural Evolution and Application Prospects &nbsp;&nbsp; Baidu AI Cloud",
+      "analysis": "The technical analysis of Gemini 4 Argon highlights a significant architectural evolution aimed at improving efficiency, scalability, and multimodal capabilities within Baidu AI Cloud's ecosystem. These advancements suggest broader application prospects across enterprise AI, cloud services, and generative AI use cases. Overall, the update positions Gemini 4 Argon as a competitive step forward in frontier model development.",
       "lang": "en"
     },
     {
@@ -189,6 +219,16 @@
       "publishedAt": "2026-12-11T19:31:00.000Z",
       "summary": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said &nbsp;&nbsp; Newsweek",
       "analysis": "Julian Assange’s “killer AI” warning amplifies concerns about autonomous weapons and the risks of uncontrolled artificial intelligence. The responses from OpenAI and Anthropic show that major AI developers are being pressed to clarify their safety and ethical positions. The episode underscores the intensifying debate over AI regulation and corporate accountability.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_kunzs8",
+      "title": "GPT-6.3 Astra Benchmarks, Cost and Capabilities - Vals AI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wUlNUTWJWMUZiZ2x6LTN0THlsM1Qxd1BlSGFvejhjZG53TVh1aVFPVTNIbnJSQlh5UkhfVVo2SXpaNXcweko0TkJJWmNIeGxXRDkwQmFGLXRQNXM?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T19:23:15.000Z",
+      "summary": "GPT-6.3 Astra Benchmarks, Cost and Capabilities &nbsp;&nbsp; Vals AI",
+      "analysis": "Vals AI's report on GPT-6.3 Astra highlights a notable leap in benchmark performance alongside increased operational costs, suggesting a trade-off between cutting-edge capabilities and deployment affordability. The analysis positions the model as a frontier-tier system likely targeting enterprise and research use cases rather than mass-market applications. However, without independent verification, the claimed advancements should be treated as preliminary until third-party testing confirms real-world efficiency and safety.",
       "lang": "en"
     },
     {
@@ -469,46 +509,6 @@
       "publishedAt": "2026-12-11T15:59:27.000Z",
       "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "analysis": "NVIDIA CEO Jensen Huang faced another difficult congressional hearing, with lawmakers expressing serious concerns about the company’s practices. Representative Pat Fallon suggested possible criminal activity or negligence, signaling growing regulatory scrutiny. The developments highlight increasing pressure on NVIDIA over its business conduct and AI market dominance.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_6syz4i",
-      "title": "Build a Gemini 4 Neon Tool-Calling Loop in Node.js - SitePoint",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzBvYjNPLTdCeFp3dlNPQ3BXQVJoNENtV01zUWprQm1XQnpaRTc2MVQ1NHZWSzV4OWRwVnBvRzV3ZUlFa1ZUM2VTOUNVYXdjUGJqaUtOV0RHSjFtWGF3LU1MUUM3SV9MX0c4cEExWkMxakVSei1xQVQxaGdIMmVMSQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T15:45:50.000Z",
-      "summary": "Build a Gemini 4 Neon Tool-Calling Loop in Node.js &nbsp;&nbsp; SitePoint",
-      "analysis": "This SitePoint tutorial demonstrates how to integrate Google's Gemini model with Neon serverless Postgres using a tool-calling loop in Node.js. The approach enables AI agents to autonomously query and update databases through function calls, bridging LLMs with persistent data storage. It reflects the growing trend of combining generative AI with operational tooling for autonomous backend workflows.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_wsew3w",
-      "title": "Google Messages says ‘group chats require RCS,’ but MMS isn’t going away",
-      "url": "https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-11T15:30:00.000Z",
-      "summary": "An errant banner in the Google Messages app says that group chats now require RCS, but Google says MMS groups aren’t going away. more…",
-      "analysis": "An erroneous banner in Google Messages incorrectly stated that group chats now require RCS, causing confusion among users. Google has clarified that MMS group chats are not being discontinued and the message was a mistake. This incident highlights the ongoing fragmentation and transition challenges as carriers and apps shift toward RCS as the modern messaging standard.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1lzxpj5",
-      "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians - Chicago Sun-Times",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNHRPWS1ZTWdEbHdBX0xUcTZneHg4ckppYk11WmotRlNpdWRXY3hUVTJSbkpuSWJSZXV1amY3Q0tNYlJ5Tld5cURxSmI5Y2JxQ0pkY1dOQlR6aGFrYmtBeVhvbjVNOVVRN2FHWnVoTkE0aHc2UFYtZW40RGhjd1YwQjVmWm4xOFM2OUZ4OEZTa2Z3RjJXbFhaY3pDcUxvandxSVY2QlBpeUkwMmY2Rm9ZTGEyYTJjN0pPMW53M2F3VlJITVhocmFJTmJaTnFsbWxXY3pmTlNocmpfbjQtRVpPUFd5Ymg2VlNKVHZmYURyem4yMTIwSzVXN3R2UXo0UjJxYXRvSUJvOWV5X1FaUXZYeUpB?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T15:25:00.000Z",
-      "summary": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians &nbsp;&nbsp; Chicago Sun-Times",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_tbra7s",
-      "title": "The minimalist phones are starting to figure it out",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-11T15:00:00.000Z",
-      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-      "analysis": "",
       "lang": "en"
     }
   ]
