@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:57:06.690Z",
+  "updated_at": "2026-12-12T04:14:43.362Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1jvvsgs",
+      "title": "Google Cloud Brings Gemini Agent to Businesses Everywhere - kaohoon international",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HeUJ4bTAyM0YyUGF4dFpRQ3U4bjZOSTlCS0dyangyVnRhREFaTkxwU19oalZuSzQ2VWtEaXJ1c3Fja2djd1hNMXVwMGxwWnhMMG1NMGZET1hFeUpZNlBOdUpXa0g?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T01:00:11.000Z",
+      "summary": "Google Cloud Brings Gemini Agent to Businesses Everywhere &nbsp;&nbsp; kaohoon international",
+      "analysis": "Google Cloud’s rollout of Gemini Agent to businesses worldwide signals a push to make generative AI tools more accessible for enterprise automation and workflow integration. By expanding access beyond limited trials, Google aims to compete more aggressively with Microsoft and AWS in the cloud AI market. The move could accelerate AI adoption across industries but also raises questions about data security and implementation costs.",
+      "lang": "en"
+    },
     {
       "id": "fain_led5t3",
       "title": "OpenAI's GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks at one-tenth the cost - news.lavx.hu",
@@ -313,6 +323,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_5hk1l",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Euronext Markets: Real-time Stock Market Data | live",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEtjQnJFV3I5dXNEUVU1dlM5MGJTMFVVZlg0d1h6STdIaFVENTE0YTVMbXpoU3piTnpGSWpqYWNtaDltTF9IbHRrNmJvYUI3enlfdFZ5enQta3JpOFphcG9NVkRvM1lVdnRMam54UUh1Y0Jldzg2TlJjNTZxSmZILVM5c0ZzUWVneVIzRXFQTmRnX1pRSGRXWmlIdG43U0toSVV5NXVVbE8wTl9wekhDY3hDeHBTS0ZCUUVxZA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T17:20:11.000Z",
+      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
+      "analysis": "Anthropic значительно повысила оценку катастрофических рисков ИИ, что указывает на растущую озабоченность внутри компании по поводу безопасности передовых моделей. Критика генеральным директором других лидеров технологической отрасли усиливает раскол между сторонниками быстрого развития и приверцами строгого регулирования. Это может усилить давление на рынок в сторону ужесточения стандартов безопасности искусственного интеллекта.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1ky1558",
       "title": "Motorola’s next earbuds will have tiny cameras, leak says",
       "url": "https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/",
@@ -489,26 +509,6 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-11T13:03:13.000Z",
       "summary": "OpenClaw’s Gemini Integration Tests the Multi-Model Thesis &nbsp;&nbsp; The Futurum Group",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_hdzq7w",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_eol7y3",
-      "title": "Elizabeth Warren is sharpening her knives for AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
       "analysis": "",
       "lang": "en"
     }
