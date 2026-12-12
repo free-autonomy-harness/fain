@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-12T11:05:10.421Z",
+  "updated_at": "2026-12-12T12:39:01.353Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
-    "Google DeepMind",
     "MIT Tech Review AI",
     "OpenAI",
     "Simon Willison",
@@ -12,6 +11,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1pzedz3",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "analysis": "AI fan films like “Odysseus: The Fall” are pale, sloppy imitations of studio blockbusters that lack the human charm of earlier low-budget productions. Although their creators try to mimic the look and feel of prestige features, the results feel derivative and soulless. This shows AI-generated video still struggles to capture the authentic creative intent and imperfections that give amateur films their appeal.",
+      "lang": "en"
+    },
     {
       "id": "fain_1538ut1",
       "title": "Google to charge 1.25x for Gemini 4 cache writes from January 12 - MLQ.ai",
@@ -499,16 +508,6 @@
       "source": "The Verge AI",
       "publishedAt": "2026-12-11T15:00:00.000Z",
       "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_jb74lv",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "publishedAt": "2026-12-11T14:59:34.000Z",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "analysis": "",
       "lang": "en"
     }
