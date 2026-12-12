@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:32:49.993Z",
+  "updated_at": "2026-12-12T11:05:10.421Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -443,6 +443,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_1l8v6u2",
+      "title": "AI could surpass humans by late 2028: Anthropic - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTzc1dGdtZk5JX1RCenIzdUJ4cnNaVGV4MHhlV1hna3RzZFhYNUhydWdKUFoxc3UyMGRvV0UxclBka1VoR0lMeWxHSVhEQXE5N0dMQUduT1BITFdlc2twa1BTdVJjeFFCN1hHZGYwRFM3bnpYNDFDdQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "summary": "AI could surpass humans by late 2028: Anthropic &nbsp;&nbsp; Taipei Times",
+      "analysis": "Anthropic projects that AI could surpass human capabilities by late 2028, signaling an aggressive timeline for artificial general intelligence. If realized, this would intensify global pressure on AI safety frameworks, regulation, and labor-market adaptation. However, the forecast remains speculative and depends on technical breakthroughs that have not yet been demonstrated.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1ruq0f",
       "title": "Jensen Huang had another bad day in Congress",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
@@ -499,16 +509,6 @@
       "source": "Google DeepMind",
       "publishedAt": "2026-12-11T14:59:34.000Z",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_ww43uw",
-      "title": "Anthropic opens Claude Duet to more than 150 countries - The Rundown AI",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SVJHUGJFZm1vLTF2MFhGbGZQVzZ1amJ0ZmRJTHZIbnlVWHBFdVBxVld3UlZVZ3hzdEZsS1lfM2lvVTZHM2tNNXJqczQtZE9pN2Z2TU8wdGx6WWoyaFB1cHMwdFlyVlMz?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T14:12:50.000Z",
-      "summary": "Anthropic opens Claude Duet to more than 150 countries &nbsp;&nbsp; The Rundown AI",
       "analysis": "",
       "lang": "en"
     }
