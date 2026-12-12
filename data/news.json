@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:23:46.332Z",
+  "updated_at": "2026-12-12T16:01:00.608Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -39,6 +39,26 @@
       "publishedAt": "2026-12-12T12:00:00.000Z",
       "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
       "analysis": "AI fan films like “Odysseus: The Fall” are pale, sloppy imitations of studio blockbusters that lack the human charm of earlier low-budget productions. Although their creators try to mimic the look and feel of prestige features, the results feel derivative and soulless. This shows AI-generated video still struggles to capture the authentic creative intent and imperfections that give amateur films their appeal.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_zwc0po",
+      "title": "Learn to put Claude AI to work for just $14.97 - Popular Science",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTGpoWjlPZkIzWDlDQjctaGIxSk5SVzg1OFdFQnlMRmxSWmw2MG9jbTVxd0ZNek43bkd5ZXNvTzFNNzZWS3p6U01CRnJpTUQySXVYWFZHeXZiTFR1cUMzRHFSMEROM3I3SEtaMDFpX080ckdoWVZ0UEZwLXhHdmRXeS00TlRDMEpxMGVPTnBjOXRLcEQ0SWtvYmZ5WEs?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-12T11:00:00.000Z",
+      "summary": "Learn to put Claude AI to work for just $14.97 &nbsp;&nbsp; Popular Science",
+      "analysis": "Popular Science is promoting a $14.97 course that teaches practical ways to use Claude AI. The low-cost offer signals an effort to lower barriers to entry for adopting Anthropic's AI assistant. Such deals highlight the rising demand for accessible AI training among general audiences.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1w8u1yi",
+      "title": "Anthropic, IBM & AWS: This Week's Top Five Stories in AI - AI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWV8wMFQ4TWZxUTlKOXV3eEpfQ3JLTW9zMVB1WFFTMmM2aWVkZWxoRFR4UjdDZ1BWamk1ZDdoemxDSkVfWm9UUE9Qbk42dnM1SnlBaTZNN0dLR3M2OVc1a19UYjYyZnotLVRpSzBPTGFONThheHg2Yl9kLTNMajlmUXBoMkxVbzdWUTNtaURzVElmNVN0NlE1b0xSZVJGTVY1cGg2bWFRRy1JRHZRQllkZ0VtSUtXWUVjQ01GUHVaWmRTaGVf?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-12T10:30:00.000Z",
+      "summary": "Anthropic, IBM & AWS: This Week's Top Five Stories in AI &nbsp;&nbsp; AI Magazine",
+      "analysis": "This weekly digest highlights key AI developments from Anthropic, IBM, and AWS, reflecting intense competition in generative AI and cloud-based AI services. The coverage likely spans new model releases, enterprise integrations, and infrastructure investments shaping the enterprise AI landscape. Together, these stories signal how major players are racing to operationalize AI for business customers.",
       "lang": "en"
     },
     {
@@ -489,26 +509,6 @@
       "publishedAt": "2026-12-11T16:05:06.000Z",
       "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
       "analysis": "The U.S. move toward “soft nationalization” of AI risks creating a talent bottleneck, since stringent security clearance rules could sideline many top frontier AI researchers over foreign citizenship, drug use, or unconventional lifestyles. This clash between national-security vetting and Silicon Valley’s global, non-traditional workforce may slow critical AI development amid fierce geopolitical competition. Policymakers will likely face a difficult trade-off between strict oversight and retaining access to world-class AI expertise.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1l8v6u2",
-      "title": "AI could surpass humans by late 2028: Anthropic - Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTzc1dGdtZk5JX1RCenIzdUJ4cnNaVGV4MHhlV1hna3RzZFhYNUhydWdKUFoxc3UyMGRvV0UxclBka1VoR0lMeWxHSVhEQXE5N0dMQUduT1BITFdlc2twa1BTdVJjeFFCN1hHZGYwRFM3bnpYNDFDdQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T16:00:00.000Z",
-      "summary": "AI could surpass humans by late 2028: Anthropic &nbsp;&nbsp; Taipei Times",
-      "analysis": "Anthropic projects that AI could surpass human capabilities by late 2028, signaling an aggressive timeline for artificial general intelligence. If realized, this would intensify global pressure on AI safety frameworks, regulation, and labor-market adaptation. However, the forecast remains speculative and depends on technical breakthroughs that have not yet been demonstrated.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ruq0f",
-      "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11T15:59:27.000Z",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "analysis": "NVIDIA CEO Jensen Huang faced another difficult congressional hearing, with lawmakers expressing serious concerns about the company’s practices. Representative Pat Fallon suggested possible criminal activity or negligence, signaling growing regulatory scrutiny. The developments highlight increasing pressure on NVIDIA over its business conduct and AI market dominance.",
       "lang": "en"
     }
   ]
