@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:25:56.426Z",
+  "updated_at": "2026-12-12T19:46:57.594Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -59,6 +59,16 @@
       "publishedAt": "2026-12-12T17:24:57.000Z",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
       "analysis": "OpenAI’s new environmental metrics frame AI energy use in relatable terms like seconds of TV, but they obscure the broader strain data centers place on local power grids and communities. By focusing on per-query watt-hours, the company downplays cumulative infrastructure impacts and water consumption at scale. The disclosure offers transparency on efficiency while sidestepping the systemic environmental costs of its expanding operations.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_o2hmwb",
+      "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlR5enJWdHhsUldSYXNSVFc3TmFsTjVMN0dUdm45Z1RBaFZob3lDVkcyR2IxZDFVbURRYjkxNE9Ebl9tTjdJXzZvbFVsZG5XY1lrdlh4Z2xpQXNBUmFhd1RHYW12VTZSYnFndzJjV3M0cjY3Z210QlFZNkd1eWJEY2lXTjA2VnM3cWVMWFFEckRSRjdRZVhHYU1DU3M3WXVXdnc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T17:06:21.000Z",
+      "summary": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach &nbsp;&nbsp; Yahoo Finance",
+      "analysis": "Gemini охватил больше розничных пользователей, чем любая другая ИИ-модель, что демонстрирует преимущество Alphabet в массовой дистрибуции через собственные сервисы. OpenAI сложно повторить такой охват без сопоставимой инфраструктуры прямого доступа к конечным потребителям. Это усиливает конкуренцию на рынке генеративного ИИ, где решающим фактором становится не только качество модели, но и её доступность.",
       "lang": "en"
     },
     {
@@ -499,16 +509,6 @@
       "publishedAt": "2026-12-11T17:20:11.000Z",
       "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
       "analysis": "Anthropic значительно повысила оценку катастрофических рисков ИИ, что указывает на растущую озабоченность внутри компании по поводу безопасности передовых моделей. Критика генеральным директором других лидеров технологической отрасли усиливает раскол между сторонниками быстрого развития и приверцами строгого регулирования. Это может усилить давление на рынок в сторону ужесточения стандартов безопасности искусственного интеллекта.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ky1558",
-      "title": "Motorola’s next earbuds will have tiny cameras, leak says",
-      "url": "https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-11T16:59:34.000Z",
-      "summary": "Another version of the Moto Buds Loop earbuds is coming next year from Motorola, equipped with a camera in each bud. You’re right – it’s probably for AI. more…",
-      "analysis": "Motorola is reportedly planning to add tiny cameras to each earbud in its next Moto Buds Loop model, signaling a push toward wearable AI and contextual awareness. The cameras could enable real-time visual processing, object recognition, or hands-free interaction without relying on a smartphone. This reflects a broader trend of embedding sensors directly into hearables to make AI assistants more proactive and environment-aware.",
       "lang": "en"
     }
   ]
