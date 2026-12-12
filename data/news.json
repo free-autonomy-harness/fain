@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:17:16.051Z",
+  "updated_at": "2026-12-12T02:57:06.690Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,76 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_led5t3",
+      "title": "OpenAI's GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks at one-tenth the cost - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFp2SHVfNkh5MmNSZlVQNEdqM01Ub19sb3FjS1NQblRaWnpQcjlRVThUaHczOXE2dnIzRzhjeGdlXzk0Rm5ydFNiTExDN3loRTZFdl9RM3ZoZl9scm5fTEpxWjNvMmZ2Zkl1S3dEdWVDVjU5Ykg3ZVNYb0VCUmxOU0NyS1VSOWUxbkdvbHk1dXVDU0Rla0E5Mk9JeHcybHpvNnFtNGpHNFJ5TkFtcXJCVXl4a21KMXdrNjcwSktzYldtX00zazZHZlFDbWtiZFQy?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-12T00:48:06.000Z",
+      "summary": "OpenAI's GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks at one-tenth the cost &nbsp;&nbsp; news.lavx.hu",
+      "analysis": "OpenAI's GPT-6.3 Astra has outperformed both Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks while operating at one-tenth of the cost. This result suggests a significant shift in the cost-efficiency frontier of frontier AI models, potentially intensifying competition in the generative AI market. If verified, it could pressure rivals to accelerate their own optimization and pricing strategies.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_19snv2x",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "analysis": "Hyprlabs, founded by former Zoox co-founder Tim Kentley-Klay, is introducing a shape-shifting delivery robot designed to adapt to different environments and package types. By coupling flexible robotic hardware with a zero-delivery-fee business model, the startup aims to disrupt last-mile logistics and undercut traditional courier economics. The project signals a shift toward autonomous, cost-free delivery infrastructure that could reshape e-commerce fulfillment.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_xmdh94",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment w",
+      "analysis": "The datasette-graphql plugin now brings GraphQL endpoints to Datasette, enabling GraphQL queries directly against SQLite databases. With the new Datasette Agent integration, users can leverage AI assistance to construct complex GraphQL queries more easily. This combination lowers the barrier to adopting GraphQL for SQLite-powered projects while demonstrating practical AI-augmented database tooling.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_flibp5",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "analysis": "Google’s SynthID Detector now checks for C2PA content credentials, expanding its ability to flag AI-generated or AI-edited media and surface details about how it was made. By combining Google’s proprietary watermarking with the broader C2PA standard, the tool aims to improve transparency despite SynthID’s currently limited industry adoption. The move signals a push toward interoperable provenance signals in the fight against synthetic media.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_gx7ygk",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra cos",
+      "analysis": "GPT-6.3 Astra от OpenAI, возможно последняя флагманская модель 2026 года, демонстрирует сильные результаты в тестах, превосходя Gemini 4 Neon и Claude Fable 5.2 при стоимости задачи в десять раз ниже, чем у конкурента. Хотя независимая оценка Artificial Analysis всё ещё отдаёт преимущество Claude Fable 5.2 Max, новая модель значительно опережает GPT-6.2 Astra и сочетает высокую производительность с доступностью.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_11u1dld",
+      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T22:03:29.000Z",
+      "summary": "Anthropic pauses some AI work and warns its technology has gotten riskier &nbsp;&nbsp; The Washington Post",
+      "analysis": "Anthropic has suspended portions of its AI development after concluding that its systems have become more dangerous, signaling growing concern over frontier model safety. The move highlights an emerging tension between commercial AI advancement and the need for stricter risk controls. It may pressure other leading labs to reassess their own deployment timelines and safety protocols.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_5cni6u",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-11T21:16:05.000Z",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
+      "lang": "en"
+    },
     {
       "id": "fain_1a6xgux",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -60,6 +130,16 @@
       "publishedAt": "2026-12-11T19:36:47.000Z",
       "summary": "GPT-6 Cyber vs Gemini 3.8 Flash Cyber: Access, Cost &nbsp;&nbsp; OrcaRouter",
       "analysis": "Сравнение GPT-6 Cyber и Gemini 3.8 Flash Cyber от OrcaRouter фокусируется на доступности и стоимости моделей, что отражает растущий интерес к различиям между передовыми ИИ-системами. Анализ, опубликованный в Gemini & Frontier Radar, может помочь разработчикам оценить целесообразность внедрения этих технологий. Однако без подробных данных о характеристиках модели выводы остаются предварительными.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_8uhvur",
+      "title": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRE1FZDJVQW5STno3RklkMl9PaVpGUDU1Ul9YYWRXUkpkd2VlTXFIOVE5ZDU2WkVubXpZRzE4VlhfOUgtN1dTR0RQNVFPa3VhRHFsZVRZeFdjcTlRZE5GN2E4bzZTdk1Qc1ZlV0pkR3dyaTB5aGxHSjB0dVI0c3FibzloVUhnQjczZWpxX2ZYa19KNnpySE1qRW5tM29LQXpXWWxDZVhnZWs?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T19:31:00.000Z",
+      "summary": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said &nbsp;&nbsp; Newsweek",
+      "analysis": "Julian Assange’s “killer AI” warning amplifies concerns about autonomous weapons and the risks of uncontrolled artificial intelligence. The responses from OpenAI and Anthropic show that major AI developers are being pressed to clarify their safety and ethical positions. The episode underscores the intensifying debate over AI regulation and corporate accountability.",
       "lang": "en"
     },
     {
@@ -213,6 +293,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_14gxr3g",
+      "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-11T17:24:29.000Z",
+      "summary": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app &nbsp;&nbsp; TechRadar",
+      "analysis": "Anthropic has removed the waitlist for its proactive Claude Duet AI agent, making it more widely accessible. However, the decision to release it as a separate standalone app has drawn criticism from users who expected integration into existing Claude interfaces. This move signals Anthropic’s push to position Duet as a distinct product, though it risks fragmenting its user base.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1vp1dx",
       "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
@@ -230,6 +320,16 @@
       "publishedAt": "2026-12-11T16:59:34.000Z",
       "summary": "Another version of the Moto Buds Loop earbuds is coming next year from Motorola, equipped with a camera in each bud. You’re right – it’s probably for AI. more…",
       "analysis": "Motorola is reportedly planning to add tiny cameras to each earbud in its next Moto Buds Loop model, signaling a push toward wearable AI and contextual awareness. The cameras could enable real-time visual processing, object recognition, or hands-free interaction without relying on a smartphone. This reflects a broader trend of embedding sensors directly into hearables to make AI assistants more proactive and environment-aware.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1oqbgti",
+      "title": "Google Launches Gemini Transcribe 1 and Transcribe Live 1 to Upgrade Voice Agents and Captions - eWeek",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RTzF3amgwb2Z5WlY4aGZFQXY4c2FPYTFvZFB6MXN0cnlkV05VR0xaejE1Wi1GZDNyS2tyYUxyWkhNOHZOelByQUFCWlF5c3loby05aGkzZVdOVV9KN0ZrZUlSZHU3eGJ6X2x3MThn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T16:49:41.000Z",
+      "summary": "Google Launches Gemini Transcribe 1 and Transcribe Live 1 to Upgrade Voice Agents and Captions &nbsp;&nbsp; eWeek",
+      "analysis": "Google has introduced Gemini Transcribe 1 and Transcribe Live 1, two new speech-to-text models designed to enhance voice agents and real-time captions. The launch signals deeper integration of Gemini’s multimodal capabilities into enterprise and consumer communication tools. This move intensifies competition in the AI transcription market by offering lower latency and higher accuracy for live and recorded audio.",
       "lang": "en"
     },
     {
@@ -410,106 +510,6 @@
       "publishedAt": "2026-12-11T13:00:00.000Z",
       "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
       "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_13q1x6a",
-      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXc5RnJScndjOVprN0tuRVFjZWtSQ0dIQVhXZjNHRnFIZU44R3hSaXU2c1k3dnVhamFlZUU2R1M3MVU3aTl4anV5aVNha2QtdTZnUTZYVVN4RTJ3N0RGbFAwbHZFRm0yM3ZOTTBxOEtXcVhxZ052U1JfaWt0enB5QVA2aVBSOHdGdER0N2pFaWVSNFQzWndGRjZVMk5yMnFKNE9hM0RCb0RKZENGLTFUeW1tT2VkejcxUUx5WXdNQ0hIOGRPV0tOX21R?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T12:29:30.000Z",
-      "summary": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold &nbsp;&nbsp; The Decoder",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1dladjf",
-      "title": "Anthropic raises AI research risk to 'uncertain,' delays next model training - Quartz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EYWJUR1B3ZlA0S0N6dEh1Vlo3UXpabUcxdWJOVDNDXzRtVWh3SEtNYl9rM2ZSazFqbHhtRnZ2YWdzYW5qQzcxVGRFZS02SDdhS0FDT3FocnhuZmlSN0hwQktHZVhvUUs2YkQ1LWhOaWt3U2RPOU5LR2xHdFRDcEE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T12:21:19.000Z",
-      "summary": "Anthropic raises AI research risk to 'uncertain,' delays next model training &nbsp;&nbsp; Quartz",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_5pt8zs",
-      "title": "Better AI Stock for 2027: SpaceX vs. Anthropic - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXSk5uMkZWRUZBZ3ZjREhTVVpEdFIteW9hS0NyX2l1ZzhKZHFDclV2U2JPOWFwS1FUVTIxSFlweGlrYTFkeHJhcXNsSjNRaUk4SGd2Uzd1a2xvNXhkcFFXSFJRTEtUeTJYNktsWF9hNWtUVHcxdTJUU3dPQkY?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T12:05:00.000Z",
-      "summary": "Better AI Stock for 2027: SpaceX vs. Anthropic &nbsp;&nbsp; Nasdaq",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_snxfln",
-      "title": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFpaNDA5ZzRscDhDMXYzZ1l1SXFyTVFlVnpHVFlRNHZTejREenZTMElhck5Ra3hBMkZuV1UwV3RsbmhsVW9PTkRET25aM0Y3azJ5Z1I2blgwNUFuOUcyOFNSYjVOejNrQmhrX3ZiTVo0WGFmeHJqWUVCWFd3Q0JUVlNieEVkTzl4by03aXgtbWtDVkdXaEZ3U3FTT04xOW5kdGc?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T11:04:02.000Z",
-      "summary": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_5hk1l",
-      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Euronext Markets: Real-time Stock Market Data | live",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEtjQnJFV3I5dXNEUVU1dlM5MGJTMFVVZlg0d1h6STdIaFVENTE0YTVMbXpoU3piTnpGSWpqYWNtaDltTF9IbHRrNmJvYUI3enlfdFZ5enQta3JpOFphcG9NVkRvM1lVdnRMam54UUh1Y0Jldzg2TlJjNTZxSmZILVM5c0ZzUWVneVIzRXFQTmRnX1pRSGRXWmlIdG43U0toSVV5NXVVbE8wTl9wekhDY3hDeHBTS0ZCUUVxZA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T10:25:40.000Z",
-      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1paaykq",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-11T09:07:13.000Z",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_mttu4p",
-      "title": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkg1VWhfX29JLVdSaGNQMGhhZkRnSmtacW1ZTi05MjRfdDJrN0FFOUo0WWpORVZmaGRoWE5yb3hPRkF1Ui02WF9ic01IYWRHZ1BBcGxIdVFLVWMwOVdTRHdDakpUUzVqQlJRMU1nV1Rrd3MyV1l2NW40b0YxSVgxS3d3WlptdG5yMVM2eFRwTjA1OEZSVmNKZmJoQUtKVDZoSTRFQTdB?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T08:37:00.000Z",
-      "summary": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. &nbsp;&nbsp; Business Insider",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_5lrmrg",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-11T08:30:19.000Z",
-      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_skj4zc",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11T07:41:20.000Z",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1uok3bo",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T07:22:11.000Z",
-      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic",
-      "analysis": "Anthropic has updated its alignment and AI R&D risk assessments from the August Risk Report. The changes reflect an ongoing reassessment of safety risks as frontier AI capabilities evolve. This highlights the company's focus on proactive risk management and transparency in AI development.",
       "lang": "en"
     }
   ]
