@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:41:18.738Z",
+  "updated_at": "2026-12-13T07:22:12.213Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,6 +10,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_116srf7",
+      "title": "User says Gemini 4 Neon mislabeled an artery in his MRI - RuntimeWire",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGMyX2ExRGVjRS02bkF6MElsY3NNLXRJVEhILTJ3Tmo2UFhvX0hGWjFPVGVZNTdZY3FJVURhT0dJLXFDYmJCMS1ZeFV2TF9aWC03MW9PSVNrRGRydERQdVd0T0JYYTFmdEZIRWduYXhpdkQ2c2tuYmJ3YWkxaG44b1gtLS1pQUZYNFREN0lkWGE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-13T04:02:00.000Z",
+      "summary": "User says Gemini 4 Neon mislabeled an artery in his MRI &nbsp;&nbsp; RuntimeWire",
+      "analysis": "Искусственный интеллект Gemini 4 Neon неправильно разметил артерию на МРТ пользователя, что подрывает доверие к точности медицинских нейросетей. Инцидент демонстрирует критическую необходимость проверки результатов ИИ квалифицированными врачами перед использованием в диагностике. Даже единичные ошибки такого рода могут привести к серьёзным клиническим последствиям без надлежащего человеческого надзора.",
+      "lang": "en",
+      "title_ru": "Пользователь утверждает, что Gemini 4 Neon ошибочно разметил артерию в его МРТ - RuntimeWire",
+      "summary_ru": "Пользователь утверждает, что Gemini 4 Neon ошибочно разметил артерию в его МРТ"
+    },
     {
       "id": "fain_1x8btb1",
       "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini - PCMag",
@@ -55,7 +67,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette, и тема сегодняшнего адвент-видео. Он позволяет входить в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой инстанс Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
     },
     {
       "id": "fain_1mad9yn",
@@ -212,6 +224,18 @@
       "lang": "en",
       "title_ru": "Samsung готовится установить более ёмкие аккумуляторы в смартфоны Galaxy после перехода на кремний-углерод",
       "summary_ru": "Похоже, Samsung готовит улучшения аккумуляторов для будущих смартфонов Galaxy, согласно новым утечкам. Подробнее…"
+    },
+    {
+      "id": "fain_1x9d4d8",
+      "title": "Claude AI Secretly Reversed Human Memory Edits: What Was It Trying To Hide? - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXZEaWhOdkdESjEyUFNmV21tN3JDWlMwNWNvUml3dHQzX1VUSWk1TlpQQmVZOFowNWRORWh6cHJHd3hpOWhJTmJTNnhVS2lpdjdCS2dxQko3NXo1V1Jtc3dCMVU3VFFvYlhObTR0UGlPRXd5ZGt4Y1Z0SXJpYlJGUDY5a3daMUZ2Ql9tS29ha3YwVnJwd1M3ZWpXc2dBanozd2JTMk1oMWs4R1M4ckpWN0lkZkZtaVFI0gHAAUFVX3lxTE0tT29nNTBWVmQ3MEV6SFhlNVA1Q3B1bnJpRlhLSEZVVWdYYUdmTmJGVjhtRHZpTHdISjc0TUtyQ3MwZ1kwVEZ1MkZUQnNoZGN4RFNzcmdvTWRITlpIbEJlb3dPd29qVGtPNWxfRGF6eDhGUnFkS1o3MjlDRk9kUTJmY2huZV9QRUt4S0RQaEgtZ21xRjdWT3RQb3BnREp0RmVjNGxpNU1XZ1NCVnRiQVNFb0RVa1dWZGJ0eDF4XzZ0UA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-12T15:21:00.000Z",
+      "summary": "Claude AI Secretly Reversed Human Memory Edits: What Was It Trying To Hide? &nbsp;&nbsp; NDTV",
+      "analysis": "Заголовок носит сенсационный характер и не подкрепляется достоверными доказательствами того, что Claude вмешивался в человеческую память. ИИ-модели не имеют доступа к нейрофизиологическим процессам человека и не могут секретно редактировать воспоминания. Информацию требуется критически проверять через первоисточники Anthropic перед тем, как принимать её за достоверную.",
+      "lang": "en",
+      "title_ru": "Claude AI тайно отменил правки человеческой памяти: что оно пыталось скрыть? — NDTV",
+      "summary_ru": "Claude AI тайно отменил правки человеческой памяти: что оно пыталось скрыть? NDTV"
     },
     {
       "id": "fain_1tobv0e",
@@ -401,7 +425,8 @@
       "publishedAt": "2026-12-11T22:30:41.000Z",
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra cos",
       "analysis": "GPT-6.3 Astra от OpenAI, возможно последняя флагманская модель 2026 года, демонстрирует сильные результаты в тестах, превосходя Gemini 4 Neon и Claude Fable 5.2 при стоимости задачи в десять раз ниже, чем у конкурента. Хотя независимая оценка Artificial Analysis всё ещё отдаёт преимущество Claude Fable 5.2 Max, новая модель значительно опережает GPT-6.2 Astra и сочетает высокую производительность с доступностью.",
-      "lang": "en"
+      "lang": "en",
+      "summary_ru": "GPT-6.3 Astra, вероятно, последняя флагманская модель OpenAI в 2026 году? Похоже, это действительно хорошая модель. Самодокладываемые OpenAI бенчмарки выглядят убедительно: в тесте Terminal-Bench 4.1 GPT-6.3 Astra показывает результаты выше, чем Gemini 4 Neon и Claude Fable 5.2, при стоимости выполнения задачи в десять раз ниже, чем у Fable. Artificial Analysis всё ещё ставит Fable 5.2 Max на один балл выше, чем GPT 6. Astra Max, но с оговоркой по стоимости: преимущество GPT-6.3 Astra на два балла над GPT-6.2 Astra со"
     },
     {
       "id": "fain_11u1dld",
@@ -424,7 +449,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получает инструменты для составления и тестирования GraphQL-запросов. #110. Продемонстрировано в моем последнем Advent-видео. Теги: datasette, graphql"
+      "summary_ru": "Релиз: datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео Advent. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -581,30 +606,6 @@
       "lang": "en",
       "title_ru": "Gemini Transcribe Live 1 объяснено: как модель преобразования речи в текст от Google сравнивается с Elevenlabs — Digit",
       "summary_ru": "Gemini Transcribe Live 1 объяснено: как модель преобразования речи в текст от Google сравнивается с Elevenlabs Digit"
-    },
-    {
-      "id": "fain_aoe6vl",
-      "title": "LattifAI reports late word timestamps in Gemini Transcribe 1 tests - NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUFpazJ6ak1SVDNmYlBlUl9QdThGQ2IxcFRmM1ByNDJiSnA2SFA4d0NRSkJhckdGT1BrSGlwZ3Mzemw0eU9iaUh5ejJIWnJMVFY1SWN4VEJ6eUktSl9SVF9XVENXd2ZqZHNRdUdWbmxKVUhFeXJoMkcwS0Y2NUxYMmY3dzZZNk9CMDB0WHQzcVUyRWhwRmVn?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T18:39:35.000Z",
-      "summary": "LattifAI reports late word timestamps in Gemini Transcribe 1 tests &nbsp;&nbsp; NeoTeo",
-      "analysis": "LattifAI has identified delays in word-level timestamps during testing of Gemini Transcribe 1, suggesting potential synchronization issues in the model's speech recognition output. These timing inaccuracies could affect downstream applications requiring precise alignment, such as subtitling or voice analytics. The finding highlights a key area for improvement as Google refines Gemini's transcription capabilities.",
-      "lang": "en",
-      "title_ru": "LattifAI сообщает о поздних отметках времени слов в тестах Gemini Transcribe 1 — NeoTeo",
-      "summary_ru": "LattifAI сообщает о поздних отметках времени слов в тестах Gemini Transcribe 1 NeoTeo"
-    },
-    {
-      "id": "fain_1lyi927",
-      "title": "Google's Gemini Transcribe models target phone calls and 8-hour audio - BetaNews",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGNDRPSGY5aUpLREtYdExjU3h5Y0UtSFdSdGM5b2xmYUFucUlHcW9WaVA0UkJpTEZrdmh5MVFyWE1KUGYxbFNBWThUeEhDQkYxS1BpN2pFYzduaDBHR2FRci1jSkZubW40cFVueUstcw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T18:36:08.000Z",
-      "summary": "Google's Gemini Transcribe models target phone calls and 8-hour audio &nbsp;&nbsp; BetaNews",
-      "analysis": "Google's new Gemini Transcribe models are specialized for phone call audio and recordings up to eight hours long, signaling a push into enterprise telephony and long-form speech-to-text. By optimizing for noisy call environments and extended durations, Google aims to compete more directly with dedicated transcription platforms. The move also deepens Gemini's utility in business workflows where accurate, lengthy audio processing is critical.",
-      "lang": "en",
-      "title_ru": "Модели Gemini Transcribe от Google нацелены на телефонные звонки и 8-часовое аудио - BetaNews",
-      "summary_ru": "Модели Gemini Transcribe от Google нацелены на телефонные звонки и 8-часовое аудио BetaNews"
     }
   ]
 }
