@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:38:40.832Z",
+  "updated_at": "2026-12-13T20:00:37.574Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,30 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_vd6yle",
+      "title": "Claude users’ biggest request is AI safety - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "summary": "Claude users’ biggest request is AI safety &nbsp;&nbsp; TechCrunch",
+      "analysis": "Пользователи Claude чаще всего просят уделить повышенное внимание безопасности ИИ, что свидетельствует о растущем интересе к ответственному развитию технологий. Для Anthropic это подтверждает стратегический акцент на выравнивании моделей и может стать важным конкурентным преимуществом. Вероятно, такой спрос повлияет на будущую дорожную карту Claude и подходы к обучению нейросетей.",
+      "lang": "en",
+      "title_ru": "Самый большой запрос пользователей Claude — безопасность ИИ — TechCrunch",
+      "summary_ru": "Самый большой запрос пользователей Claude — безопасность ИИ TechCrunch"
+    },
+    {
+      "id": "fain_5zd8ii",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "analysis": "Почти полмиллиона пользователей Claude назвали безопасность ИИ своим главным требованием к Anthropic. Это свидетельствует о смене приоритетов: аудитория ценит надёжность и этичность выше новых функций. Компании необходимо усилить фокус на выравнивании моделей и защите данных, чтобы оправдать ожидания пользователей.",
+      "lang": "en",
+      "title_ru": "Самый большой запрос пользователей Claude — безопасность ИИ",
+      "summary_ru": "Anthropic опросил 490 074 пользователя Claude и Claude Code о том, как ИИ повлиял на их жизнь и чего они хотят от компании."
+    },
     {
       "id": "fain_1yju0ex",
       "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -29,7 +53,9 @@
       "publishedAt": "2026-12-13T15:48:01.000Z",
       "summary": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon &nbsp;&nbsp; Yahoo Finance",
       "analysis": "Инвесторы начинают оценивать успех ИИ-компаний по реальной выручке, а не только по привлечённому финансированию, и выручка Anthropic стала ключевым показателем отрасли. Для Amazon это позитивный сигнал, так как компания является крупным инвестором и облачным партнёром Anthropic. Рост доходов стартапа может принести Amazon дополнительную прибыль через AWS и оправдать её стратегические ставки.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "«“Самое важное число” в ИИ теперь — выручка Anthropic, по мнению ведущего венчурного инвестора. Это хорошие новости для Amazon — Yahoo Finance»",
+      "summary_ru": "«“Самое важное число” в ИИ теперь — выручка Anthropic, по мнению ведущего венчурного инвестора. Это хорошие новости для Amazon Yahoo Finance»"
     },
     {
       "id": "fain_1xs2isf",
@@ -182,7 +208,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette, и тема сегодняшнего Advent-видео. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1. Новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования идентификатора в стиле URL (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
     },
     {
       "id": "fain_1mad9yn",
@@ -578,29 +604,6 @@
       "lang": "en",
       "title_ru": "Anthropic приостановила некоторые работы в области ИИ и предупредила, что ее технология стала более рискованной — The Washington Post",
       "summary_ru": "Anthropic приостановила некоторые работы в области ИИ и предупредила, что ее технология стала более рискованной &nbsp;&nbsp; The Washington Post"
-    },
-    {
-      "id": "fain_5cni6u",
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-11T21:16:05.000Z",
-      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-      "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
-      "lang": "en",
-      "summary_ru": "Релиз: datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео адвента. Теги: datasette, graphql"
-    },
-    {
-      "id": "fain_1a6xgux",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11T20:57:05.000Z",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "analysis": "SpaceX is constructing a 64-foot wall around its Colossus data centers in response to lawsuits alleging noise pollution. While the barrier may reduce acoustic impact on nearby residents, it remains uncertain whether it will fully resolve legal complaints or address broader concerns about data center expansion. The move highlights rising tensions between large-scale AI infrastructure projects and local communities.",
-      "lang": "en",
-      "title_ru": "SpaceX строит 64-футовую стену вокруг своего дата-центра. Остановит ли это жалобы?",
-      "summary_ru": "Центры обработки данных Colossus компании SpaceX стали объектом исков, в которых утверждается, что они создают шумовый дискомфорт. Может, стена исправит положение?"
     }
   ]
 }
