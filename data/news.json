@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:04:08.909Z",
+  "updated_at": "2026-12-13T05:41:18.738Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -424,7 +424,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. При установке datasette-graphql вместе с Datasette Agent агент получает инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео серии Advent. Теги: datasette, graphql"
+      "summary_ru": "Релиз: datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получает инструменты для составления и тестирования GraphQL-запросов. #110. Продемонстрировано в моем последнем Advent-видео. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -566,7 +566,9 @@
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "analysis": "OpenAI has unveiled GPT‑6.3 Astra, positioning it as its new flagship model designed for the most demanding tasks. The release signals continued advancement in large-scale AI capabilities aimed at complex, high‑stakes workloads. It likely targets enterprise and professional users requiring top‑tier performance.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Представляем GPT‑6.3 Astra",
+      "summary_ru": "Мы представляем GPT‑6.3 Astra, нашу новую флагманскую модель для вашей самой сложной работы."
     },
     {
       "id": "fain_1c9l3tx",
@@ -576,7 +578,9 @@
       "publishedAt": "2026-12-11T18:56:00.000Z",
       "summary": "Gemini Transcribe Live 1 explained: How Google’s speech to text model compares to Elevenlabs &nbsp;&nbsp; Digit",
       "analysis": "Google запускает модель Gemini Transcribe Live 1 для потоковой расшифровки речи и сравнивает её с ElevenLabs, подчёркивая растущую конкуренцию в сфере голосового ИИ. Новое решение ориентировано на высокую точность и скорость обработки в реальном времени, что может привлечь разработчиков и корпоративных клиентов. Фактические преимущества перед ElevenLabs будут зависеть от независимых тестов и условий интеграции.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Transcribe Live 1 объяснено: как модель преобразования речи в текст от Google сравнивается с Elevenlabs — Digit",
+      "summary_ru": "Gemini Transcribe Live 1 объяснено: как модель преобразования речи в текст от Google сравнивается с Elevenlabs Digit"
     },
     {
       "id": "fain_aoe6vl",
@@ -586,7 +590,9 @@
       "publishedAt": "2026-12-11T18:39:35.000Z",
       "summary": "LattifAI reports late word timestamps in Gemini Transcribe 1 tests &nbsp;&nbsp; NeoTeo",
       "analysis": "LattifAI has identified delays in word-level timestamps during testing of Gemini Transcribe 1, suggesting potential synchronization issues in the model's speech recognition output. These timing inaccuracies could affect downstream applications requiring precise alignment, such as subtitling or voice analytics. The finding highlights a key area for improvement as Google refines Gemini's transcription capabilities.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "LattifAI сообщает о поздних отметках времени слов в тестах Gemini Transcribe 1 — NeoTeo",
+      "summary_ru": "LattifAI сообщает о поздних отметках времени слов в тестах Gemini Transcribe 1 NeoTeo"
     },
     {
       "id": "fain_1lyi927",
@@ -596,7 +602,9 @@
       "publishedAt": "2026-12-11T18:36:08.000Z",
       "summary": "Google's Gemini Transcribe models target phone calls and 8-hour audio &nbsp;&nbsp; BetaNews",
       "analysis": "Google's new Gemini Transcribe models are specialized for phone call audio and recordings up to eight hours long, signaling a push into enterprise telephony and long-form speech-to-text. By optimizing for noisy call environments and extended durations, Google aims to compete more directly with dedicated transcription platforms. The move also deepens Gemini's utility in business workflows where accurate, lengthy audio processing is critical.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Модели Gemini Transcribe от Google нацелены на телефонные звонки и 8-часовое аудио - BetaNews",
+      "summary_ru": "Модели Gemini Transcribe от Google нацелены на телефонные звонки и 8-часовое аудио BetaNews"
     }
   ]
 }
