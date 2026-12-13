@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:52:27.395Z",
+  "updated_at": "2026-12-13T23:35:42.183Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_zdezft",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that",
+      "analysis": "Новая модель GPT-6.3 Astra быстро привлекла внимание благодаря мощным возможностям в области генерации видео и 3D-моделирования. Ранние эксперименты пользователей подтверждают высокую степень проработки анимации и визуального контента. Параллельно обсуждение понятия «AI-slop» указывает на растущие опасения по поводу перенасыщения информационного пространства низкокачественным синтетическим контентом.",
+      "lang": "en",
+      "title_ru": "GPT-6.3 Astra — зверь в создании видео и 3D-моделировании",
+      "summary_ru": "До всеобщего доступа прошло всего около 48 часов, но уже становится ясно, что одна из самых впечатляющих возможностей нового GPT-6.3 Astra от OpenAI — это талант к 2D- и 3D-анимации и моделированию. Я поделюсь несколькими своими экспериментами и разберу, как были достигнуты эти результаты. 2D-анимация AI-шлака: Мэтью Берман поделился своим результатом для промпта \"Сделай самое видео из AI-шлака, которое только можно\". Я не смог устоять и попробовал это тоже."
+    },
     {
       "id": "fain_df1d1j",
       "title": "Next year, Apple could launch smart glasses and so many iPhones",
@@ -152,6 +164,18 @@
       "summary_ru": "SpaceX, Anthropic или Nvidia: какая акция в сфере искусственного интеллекта (ИИ) лучше всего подходит для покупки на 2027 год? — Yahoo Finance"
     },
     {
+      "id": "fain_1b3p1x7",
+      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDJVVWJOemtRc1BCRTlIRXhDQXNtSTkzdDUzdVV1TVhyazNYanhEa3dsNUJkSEo5eVMxUWZoeDdLdjZ5aUJ4T0lLUFZfWjlsMUdPVTdncUhQbmtkYkE5U3N3b1N3bEJCdjVaR2hiM2xtVElpMFFuUFZHRE9BeWR3enlnQ0lIcU44cGJGRllNQWladTBsVlZfMm1uQ2h4NVNlbkRDYVpDWGZrT0otQXcyeQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-13T07:47:00.000Z",
+      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; Nasdaq",
+      "analysis": "Только Nvidia из перечисленных компаний является публично торгуемой акцией, что делает её основным кандидатом для инвестиций на 2027 год. SpaceX и Anthropic остаются частными структурами, и их возможные IPO не гарантированы. Для вложений в ИИ-сектор предпочтительнее ориентироваться на Nvidia, несмотря на уже высокие ожидания от её роста.",
+      "lang": "en",
+      "title_ru": "SpaceX, Anthropic или Nvidia: какая акция в области искусственного интеллекта (AI) лучше всего купить на 2027 год? - Nasdaq",
+      "summary_ru": "SpaceX, Anthropic или Nvidia: какая акция в области искусственного интеллекта (AI) лучше всего купить на 2027 год? Nasdaq"
+    },
+    {
       "id": "fain_qj4eyw",
       "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
@@ -162,6 +186,18 @@
       "lang": "en",
       "title_ru": "SpaceX, Anthropic или Nvidia: Какая акция искусственного интеллекта (AI) лучше всего купить в 2027 году? - The Motley Fool",
       "summary_ru": "SpaceX, Anthropic или Nvidia: Какая акция искусственного интеллекта (AI) лучше всего купить в 2027 году? &nbsp;&nbsp; The Motley Fool"
+    },
+    {
+      "id": "fain_180r6ub",
+      "title": "Google Gemini API Staffer Says Neon Usage Is Rising Rapidly - www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1TUhZc28yX0NpaVBxWUtfcHdoMFpMY19XWjVvUWhYb0N2RDhzMlFoUThrdDBmLXFSNWNNYVdqMDdkZTliV09Xc1hFLTNBUXpVUU1pLTNkSFNDbXM?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-13T04:59:00.000Z",
+      "summary": "Google Gemini API Staffer Says Neon Usage Is Rising Rapidly &nbsp;&nbsp; www.tokenpost.com",
+      "analysis": "Сотрудник отдела Google Gemini API сообщил о быстрорастущем использовании Neon среди разработчиков. Это свидетельствует о растущем интересе к серверным базам данных при создании ИИ-приложений на базе Gemini. Тренд подтверждает спрос на масштабируемые облачные инфраструктуры для обработки нагрузок нейросетевых API.",
+      "lang": "en",
+      "title_ru": "Сотрудник Google Gemini API заявляет, что использование Neon быстро растет - www.tokenpost.com",
+      "summary_ru": "Сотрудник Google Gemini API заявляет, что использование Neon быстро растет www.tokenpost.com"
     },
     {
       "id": "fain_116srf7",
@@ -220,7 +256,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 — новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мое имя пользователя в Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Мое любимое в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 — новый плагин аутентификации для Datasette, ставший темой сегодняшнего видео адвент-календаря. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень напоминают OpenAI, вплоть до использования идентификатора в стиле URL (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое —"
     },
     {
       "id": "fain_1mad9yn",
@@ -511,6 +547,18 @@
       "summary_ru": "OpenAI запускает GPT-6.3 Astra с постоянным режимом и более низкими затратами, чтобы составить конкуренцию Claude и Gemini ETV Bharat"
     },
     {
+      "id": "fain_11u1dld",
+      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-12T06:01:06.000Z",
+      "summary": "Anthropic pauses some AI work and warns its technology has gotten riskier &nbsp;&nbsp; The Washington Post",
+      "analysis": "Компания Anthropic приостановила часть работ над своими ИИ-моделями, предупредив о возросших рисках их применения. Это свидетельствует о том, что даже лидеры рынка начинают ставить безопасность выше темпа коммерциализации технологий. Решение может стать важным сигналом для всей индустрии о необходимости более ответственного развития передовых нейросетей.",
+      "lang": "en",
+      "title_ru": "Anthropic приостановил некоторые работы в области ИИ и предупредил, что его технологии стали более рискованными — The Washington Post",
+      "summary_ru": "Anthropic приостановил некоторые работы в области ИИ и предупредил, что его технологии стали более рискованными — The Washington Post"
+    },
+    {
       "id": "fain_126ncjj",
       "title": "AI company reports San Antonio synagogue shooting threat made via chatbot, leading to arrest - Texas Public Radio | TPR",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORzliY2FxSHQ2WEcyUkxYMjMwcWd6UTlyWU11VDc0azgyb0ZFT0I5c2VYU1RERTRKZ2hZb0piSGVZYjlmaF9nTE5wRGJPUTFWbjg3WFczM3NfT28ySXFoV1pNcC1ld1ZTWmpZck8yRnFIRVlvSW05VG1vQVFCUnk0ZG02dnFCbDdZcEVXNU44NG14OGdMTVJVM2M0QWhFbXYzZXRjWnpJWlVsTkdYWnNfNGYtT2RSZUx6MV9CUVUzTmtvSDhvdUVDMUc3RUhUdkoyRXFtMHB3?oc=5",
@@ -557,54 +605,6 @@
       "lang": "en",
       "title_ru": "Google Cloud доставляет Gemini Agent бизнесам по всему миру — kaohoon international",
       "summary_ru": "Google Cloud доставляет Gemini Agent бизнесам по всему миру kaohoon international"
-    },
-    {
-      "id": "fain_led5t3",
-      "title": "OpenAI's GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks at one-tenth the cost - news.lavx.hu",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFp2SHVfNkh5MmNSZlVQNEdqM01Ub19sb3FjS1NQblRaWnpQcjlRVThUaHczOXE2dnIzRzhjeGdlXzk0Rm5ydFNiTExDN3loRTZFdl9RM3ZoZl9scm5fTEpxWjNvMmZ2Zkl1S3dEdWVDVjU5Ykg3ZVNYb0VCUmxOU0NyS1VSOWUxbkdvbHk1dXVDU0Rla0E5Mk9JeHcybHpvNnFtNGpHNFJ5TkFtcXJCVXl4a21KMXdrNjcwSktzYldtX00zazZHZlFDbWtiZFQy?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-12T00:48:06.000Z",
-      "summary": "OpenAI's GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks at one-tenth the cost &nbsp;&nbsp; news.lavx.hu",
-      "analysis": "OpenAI's GPT-6.3 Astra has outperformed both Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks while operating at one-tenth of the cost. This result suggests a significant shift in the cost-efficiency frontier of frontier AI models, potentially intensifying competition in the generative AI market. If verified, it could pressure rivals to accelerate their own optimization and pricing strategies.",
-      "lang": "en",
-      "title_ru": "OpenAI's GPT-6.3 Astra обходит Gemini 4 Neon и Claude Fable 5.2 на тестах кодирования при цене в десять раз ниже",
-      "summary_ru": "OpenAI's GPT-6.3 Astra обходит Gemini 4 Neon и Claude Fable 5.2 на тестах кодирования при цене в десять раз ниже"
-    },
-    {
-      "id": "fain_19snv2x",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-12T00:11:21.000Z",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "analysis": "Hyprlabs, founded by former Zoox co-founder Tim Kentley-Klay, is introducing a shape-shifting delivery robot designed to adapt to different environments and package types. By coupling flexible robotic hardware with a zero-delivery-fee business model, the startup aims to disrupt last-mile logistics and undercut traditional courier economics. The project signals a shift toward autonomous, cost-free delivery infrastructure that could reshape e-commerce fulfillment.",
-      "lang": "en",
-      "title_ru": "Новый проект сооснователя Zoox — робот-доставщик, меняющий форму",
-      "summary_ru": "Hyprlabs, компания, сооснователем которой является Tim Kentley-Klay, заявляет о приверженности бизнес-модели, исключающей сборы за доставку для клиентов."
-    },
-    {
-      "id": "fain_xmdh94",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-11T23:52:35.000Z",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment w",
-      "analysis": "The datasette-graphql plugin now brings GraphQL endpoints to Datasette, enabling GraphQL queries directly against SQLite databases. With the new Datasette Agent integration, users can leverage AI assistance to construct complex GraphQL queries more easily. This combination lowers the barrier to adopting GraphQL for SQLite-powered projects while demonstrating practical AI-augmented database tooling.",
-      "lang": "en",
-      "title_ru": "Добавление поддержки GraphQL в Datasette и сборка запросов с помощью Datasette Agent (Advent Day 11)",
-      "summary_ru": "Плагин datasette-graphql добавляет GraphQL эндпоинт в Datasette, чтобы вы могли выполнять GraphQL-запросы к своим данным в SQLite. Последний релиз этого плагина добавляет поддержку Datasette Agent, так что вы можете получить помощь ИИ при составлении GraphQL-запросов. Это видео демонстрирует datasette-graphql и Datasette Agent в действии, включая момент w"
-    },
-    {
-      "id": "fain_flibp5",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-11T23:13:05.000Z",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-      "analysis": "Google’s SynthID Detector now checks for C2PA content credentials, expanding its ability to flag AI-generated or AI-edited media and surface details about how it was made. By combining Google’s proprietary watermarking with the broader C2PA standard, the tool aims to improve transparency despite SynthID’s currently limited industry adoption. The move signals a push toward interoperable provenance signals in the fight against synthetic media.",
-      "lang": "en",
-      "title_ru": "Google's SynthID Detector теперь проверяет наличие метаданных C2PA",
-      "summary_ru": "Теперь Google's SynthID Detector также может обнаруживать контентные учетные данные C2PA, чтобы помечать больше примеров медиаконтента, созданного или отредактированного с помощью ИИ, и предоставлять информацию о том, как он был создан. SynthID — это подход к водяным знакам, разработанный Google, который может указывать, была ли загрузка создана или отредактирована с помощью ИИ, но в настоящее время он поддерживается лишь несколькими компаниями, включая […]"
     }
   ]
 }
