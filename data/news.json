@@ -1,15 +1,26 @@
 {
-  "updated_at": "2026-12-13T08:37:35.637Z",
+  "updated_at": "2026-12-13T10:18:57.478Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
-    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1ks9nyo",
+      "title": "Gemini 4 Cuts Notebook Hallucinations 93%, Google Says - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHR6bmNfZF94cl9QQ0czUmRrOTNXT254VVA1NlVGUDAyWWV1Z2duMXdyVHF0dVhBaEhwN2Y0SUtFV2N4VW1CUGZKQVhtSG9EczNyZlBVal9yZmY4SUN0WjNMZnpsZlluNktHby11R25tUlBUNi00a1N5MVhsOHRGak90UGxYaHJkZkNJODZ5b0tsY3JCeFUtZ2twQlBGZllK?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-13T09:21:08.000Z",
+      "summary": "Gemini 4 Cuts Notebook Hallucinations 93%, Google Says &nbsp;&nbsp; shattered.io",
+      "analysis": "Google заявил, что Gemini 4 снижает галлюцинации в notebook-средах на 93%, что кардинально повышает достоверность ответов модели при работе с кодом и данными. Такой прогресс делает ИИ более надежным инструментом для разработчиков и аналитиков, снижая потребность в ручной проверке фактов. Если показатели подтвердятся независимыми тестами, это существенно усилит конкурентные позиции Google на рынке LLM.",
+      "lang": "en",
+      "title_ru": "Gemini 4 снижает галлюцинации Notebook на 93%, заявляет Google - shattered.io",
+      "summary_ru": "Gemini 4 снижает галлюцинации Notebook на 93%, заявляет Google"
+    },
     {
       "id": "fain_18oellw",
       "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
@@ -438,7 +449,7 @@
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra cos",
       "analysis": "GPT-6.3 Astra от OpenAI, возможно последняя флагманская модель 2026 года, демонстрирует сильные результаты в тестах, превосходя Gemini 4 Neon и Claude Fable 5.2 при стоимости задачи в десять раз ниже, чем у конкурента. Хотя независимая оценка Artificial Analysis всё ещё отдаёт преимущество Claude Fable 5.2 Max, новая модель значительно опережает GPT-6.2 Astra и сочетает высокую производительность с доступностью.",
       "lang": "en",
-      "summary_ru": "GPT-6.3 Astra, вероятно, последняя флагманская модель OpenAI в 2026 году? Похоже, это действительно хорошая модель. Самодокладываемые OpenAI бенчмарки выглядят убедительно: в тесте Terminal-Bench 4.1 GPT-6.3 Astra показывает результаты выше, чем Gemini 4 Neon и Claude Fable 5.2, при стоимости выполнения задачи в десять раз ниже, чем у Fable. Artificial Analysis всё ещё ставит Fable 5.2 Max на один балл выше, чем GPT 6. Astra Max, но с оговоркой по стоимости: преимущество GPT-6.3 Astra на два балла над GPT-6.2 Astra со"
+      "summary_ru": "GPT-6.3 Astra, вероятно, последняя флагманская модель OpenAI в 2026 году? Похоже, это действительно отличная модель. Собственные бенчмарки OpenAI выглядят убедительно: на Terminal-Bench 4.1 GPT-6.3 Astra набирает больше баллов, чем Gemini 4 Neon и Claude Fable 5.2, при этом стоимость одной задачи составляет одну десятую от стоимости Fable. Artificial Analysis всё ещё оценивает Fable 5.2 Max на один балл выше, чем GPT 6. Astra Max, но с оговоркой по цене: прирост GPT-6.3 Astra на 2 балла по сравнению с GPT-6.2 Astra cos"
     },
     {
       "id": "fain_11u1dld",
@@ -461,7 +472,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-graphql 3.2a0 Опциональная интеграция с Datasette Agent . Если установить datasette-graphql вместе с Datasette Agent, агент получает инструменты для помощи в составлении и тестировании GraphQL-запросов. #110 Продемонстрировано в моем последнем рождественском видео . Теги: datasette , graphql"
+      "summary_ru": "Релиз: datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110. Продемонстрировано в моем последнем адвент-ролике. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -594,18 +605,6 @@
       "lang": "en",
       "title_ru": "OpenAI заявляет, что GPT-6.3 Astra теперь нативно понимает видео и аудио",
       "summary_ru": "OpenAI внедряет GPT-6.3 Astra, свою новую, более эффективную флагманскую ИИ-модель, которая, как заявляет компания, впервые может нативно воспринимать аудио и видео. Теперь, вместо использования инструментов, которые сначала разбивали движение и звук на статические изображения и текстовые транскрибации, GPT-6.3 Astra может обрабатывать эту информацию напрямую. Результат — значительный […]"
-    },
-    {
-      "id": "fain_1joo81p",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "analysis": "OpenAI has unveiled GPT‑6.3 Astra, positioning it as its new flagship model designed for the most demanding tasks. The release signals continued advancement in large-scale AI capabilities aimed at complex, high‑stakes workloads. It likely targets enterprise and professional users requiring top‑tier performance.",
-      "lang": "en",
-      "title_ru": "Представляем GPT‑6.3 Astra",
-      "summary_ru": "Мы представляем GPT‑6.3 Astra, нашу новую флагманскую модель для вашей самой сложной работы."
     }
   ]
 }
