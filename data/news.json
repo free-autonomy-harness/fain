@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:09:37.718Z",
+  "updated_at": "2026-12-13T15:57:12.834Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,50 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1xs2isf",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-13T15:46:31.000Z",
+      "summary": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned &nbsp;&nbsp; CNBC",
+      "analysis": "Глава Anthropic Дарио Амодеи предупредил, что технологии ИИ остаются непредсказуемыми, и призвал лидеров отрасли серьезно отнестись к связанным с ними рискам. Заявление представителя ведущей компании по разработке ИИ подчеркивает растущую обеспокоенность безопасностью и контролируемостью развития технологий. Это может усилить давление на индустрию со стороны регуляторов и общества с целью ввода более жестких стандартов и контроля над ИИ.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1xcs5ca",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "analysis": "Исследователи нашли необычный инструмент против ИИ-кибератак — видеоигры вроде Тетриса могут помешать автоматизированным угрозам. Такой подход использует интерактивные задачи, которые сложны для алгоритмов, но доступны человеку. Это показывает, как игровые механики могут стать частью защиты от растущей угрозы кибератак на основе ИИ.",
+      "lang": "en",
+      "title_ru": "Исследователи обнаружили, что видеоигры вроде Tetris могут препятствовать кибератакам на базе AI",
+      "summary_ru": "Исследователи определили необычный инструмент, который может помочь бороться с растущей угрозой кибератак на базе AI."
+    },
+    {
+      "id": "fain_phrk5n",
+      "title": "The AI race's ultimate endgame: One company - Axios",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-13T14:28:28.000Z",
+      "summary": "The AI race's ultimate endgame: One company &nbsp;&nbsp; Axios",
+      "analysis": "Новость указывает на возможный сценарий «победитель забирает всё» в индустрии ИИ, когда доминирование одной компании может привести к монополизации ключевых технологий и инфраструктуры. Это усилит регуляторное давление и риски неравномерного доступа к передовым моделям. С другой стороны, концентрация ресурсов в руках одного игрока может ускорить создание breakthrough-решений.",
+      "lang": "en",
+      "title_ru": "Итоговая развязка гонки за ИИ: одна компания — Axios",
+      "summary_ru": "Итоговая развязка гонки за ИИ: одна компания Axios"
+    },
+    {
+      "id": "fain_7xyexr",
+      "title": "How I’m setting up my Google Pixel to unplug for a week",
+      "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-13T14:00:00.000Z",
+      "summary": "By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. Sign up here to get Weekender delivered to your inbox every Sunday along with ‘Inbox’ on Tuesday and Thursday. You can find past is",
+      "analysis": "Материал описывает настройку Google Pixel 10 для недельного отказа от интернета, иллюстрируя растущий интерес к цифровому детоксу. Автор показывает, как функции смартфона могут помочь самоограничению и борьбе с онлайн-зависимостью. Тема актуальна для пользователей, стремящихся сократить время у экрана, не отказываясь от устройств полностью.",
+      "lang": "en"
+    },
     {
       "id": "fain_x5hzta",
       "title": "Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only - Mashable",
@@ -114,7 +158,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Выпуск datasette-auth-atproto 0.1. Новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette, а также тема сегодняшнего Advent-видео. Он позволяет входить в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (моё имя пользователя Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое в"
     },
     {
       "id": "fain_1mad9yn",
@@ -508,7 +552,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем адвент-видео. Теги: datasette, graphql"
+      "summary_ru": "Релиз: datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео адвента. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -557,54 +601,6 @@
       "lang": "en",
       "title_ru": "Гигант ИИ Anthropic передал $600 000 на предвыборные кампании в этом году политикам уровня штатов и муниципалитетов - WBEZ Chicago",
       "summary_ru": "Гигант ИИ Anthropic передал $600 000 на предвыборные кампании в этом году политикам уровня штатов и муниципалитетов WBEZ Chicago"
-    },
-    {
-      "id": "fain_c4tr3z",
-      "title": "OpenAI’s GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2 - www.trendingtopics.eu",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LSW5kM0Z3eEloYXBYMHFYVE9yWHpwd3VhVk5IMm5ERTdsQnJNYkd4SXVmQmgxQW00YkJUQ054ekFTY0lVbk1LZUdTR2M5ejRnRWhzUVR5MXlvSmF2TUtpSWhrcHplMS10?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T19:46:56.000Z",
-      "summary": "OpenAI’s GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2 &nbsp;&nbsp; www.trendingtopics.eu",
-      "analysis": "Модель GPT-6.3 Astra от OpenAI приблизилась к Claude Fable 5.2 на расстояние одного балла, что свидетельствует о практически нивелированном разрыве между лидерами рынка. Усиление конкуренции между ведущими разработчиками может ускорить выпуск ещё более мощных ИИ-систем в ближайшее время.",
-      "lang": "en",
-      "title_ru": "OpenAI's GPT-6.3 Astra отстает от Claude Fable 5.2 всего на один балл - www.trendingtopics.eu",
-      "summary_ru": "OpenAI's GPT-6.3 Astra отстает от Claude Fable 5.2 всего на один балл www.trendingtopics.eu"
-    },
-    {
-      "id": "fain_1w15dr9",
-      "title": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that",
-      "url": "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-11T19:38:54.000Z",
-      "summary": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility. more…",
-      "analysis": "Quad Lock’s new 5,000mAh power bank addresses the common MagSafe issue of accessories detaching too easily by using its proprietary MAG mounting system. With 18W wired charging and magnetic compatibility, it promises a more secure hold for iPhone users on the move. The solution could make portable wireless charging more reliable during active use.",
-      "lang": "en",
-      "title_ru": "Аксессуары MagSafe слишком легко отсоединяются, но этот внешний аккумулятор Quad Lock, похоже, решает эту проблему",
-      "summary_ru": "Это внешний аккумулятор емкостью 5000 мАч от Quad Lock, с проводной зарядкой мощностью 18 Вт и совместимостью с Quad Lock MAG."
-    },
-    {
-      "id": "fain_v7mlxm",
-      "title": "GPT-6 Cyber vs Gemini 3.8 Flash Cyber: Access, Cost - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wSmplMmV2TFpqdEpyUXAzYUFhU3BaU0cxMFNkcjVDd2tScWlobUxwNDRaOTU2SHlfbWtFREdXQ21tLWc4ckRnb0U3VE96ekFMU0VBTTNBTlo3Y0R4LVFoR2hYM2V5Rkd1WTRuUk5HOEVTU2l1TWJN?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T19:36:47.000Z",
-      "summary": "GPT-6 Cyber vs Gemini 3.8 Flash Cyber: Access, Cost &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Сравнение GPT-6 Cyber и Gemini 3.8 Flash Cyber от OrcaRouter фокусируется на доступности и стоимости моделей, что отражает растущий интерес к различиям между передовыми ИИ-системами. Анализ, опубликованный в Gemini & Frontier Radar, может помочь разработчикам оценить целесообразность внедрения этих технологий. Однако без подробных данных о характеристиках модели выводы остаются предварительными.",
-      "lang": "en",
-      "title_ru": "GPT-6 Cyber против Gemini 3.8 Flash Cyber: Доступ, Стоимость - OrcaRouter",
-      "summary_ru": "GPT-6 Cyber против Gemini 3.8 Flash Cyber: Доступ, Стоимость OrcaRouter"
-    },
-    {
-      "id": "fain_8uhvur",
-      "title": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRE1FZDJVQW5STno3RklkMl9PaVpGUDU1Ul9YYWRXUkpkd2VlTXFIOVE5ZDU2WkVubXpZRzE4VlhfOUgtN1dTR0RQNVFPa3VhRHFsZVRZeFdjcTlRZE5GN2E4bzZTdk1Qc1ZlV0pkR3dyaTB5aGxHSjB0dVI0c3FibzloVUhnQjczZWpxX2ZYa19KNnpySE1qRW5tM29LQXpXWWxDZVhnZWs?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T19:31:00.000Z",
-      "summary": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said &nbsp;&nbsp; Newsweek",
-      "analysis": "Julian Assange’s “killer AI” warning amplifies concerns about autonomous weapons and the risks of uncontrolled artificial intelligence. The responses from OpenAI and Anthropic show that major AI developers are being pressed to clarify their safety and ethical positions. The episode underscores the intensifying debate over AI regulation and corporate accountability.",
-      "lang": "en",
-      "title_ru": "Джулиан Ассанж предупреждает об «убийственном ИИ»: что сказали OpenAI, Anthropic - Newsweek",
-      "summary_ru": "Джулиан Ассанж предупреждает об «убийственном ИИ»: что сказали OpenAI, Anthropic Newsweek"
     }
   ]
 }
