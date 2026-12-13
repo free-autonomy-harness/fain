@@ -1,16 +1,39 @@
 {
-  "updated_at": "2026-12-13T00:39:15.248Z",
+  "updated_at": "2026-12-13T02:29:51.235Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
-    "MIT Tech Review AI",
     "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1x8btb1",
+      "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeThZUUg5Vi1nQlFjU0x5YUZjejd5TTgzUjR1SUFrMWd0WEMwX21OVjFrVm00b3BPYXpzUVVWMlhTQ2tpdENfUldqYmpXQWFMMWhzWE4xUG5LalcySlFPcGhjZ01TX0d3SXJKSTZWWGF6aHFndllnb2hKQzhUQWQ1OTNVZ2RfeG84X2tPNjNvUUtPcVpDUllEM0RKTmVjaFFMWHc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-13T02:14:57.000Z",
+      "summary": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini &nbsp;&nbsp; PCMag",
+      "analysis": "Новая функция Nano Banana 3 в Gemini демонстрирует выдающиеся возможности по редактированию фотографий, значительно упрощая создание сложных визуальных изменений. Это расширяет инструментарий ИИ для работы с изображениями, но усиливает риски распространения недостоверного контента. Технология делает профессиональную обработку фото доступной широкому кругу пользователей.",
+      "lang": "en",
+      "title_ru": "Nano Banana 3 странно хорошо редактирует фотографии: 10 приемов, которые стоит попробовать в Gemini — PCMag",
+      "summary_ru": "Nano Banana 3 странно хорошо редактирует фотографии: 10 приемов, которые стоит попробовать в Gemini — PCMag"
+    },
+    {
+      "id": "fain_1s4ktup",
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-13T00:20:00.000Z",
+      "summary": "Math war erupts as OpenAI undercuts Anthropic proof claims &nbsp;&nbsp; Scientific American",
+      "analysis": "Публичная crítica OpenAI в адрес математических утверждений Anthropic выявила серьезные разногласия между ведущими ИИ-лабораториями относительно точности нейросетевых рассуждений. Конфликт подчеркивает острая необходимость независимой верификации и единых стандартов оценки математических способностей моделей. Эта «война» может стимулировать разработку более надежных методов проверки, но в краткосрочной перспективе подрывает доверие к заявленным прорывам в области логики ИИ.",
+      "lang": "en",
+      "title_ru": "Математическая война разгорается, поскольку OpenAI подрывает утверждения Anthropic о доказательствах — Scientific American",
+      "summary_ru": "Математическая война разгорается, поскольку OpenAI подрывает утверждения Anthropic о доказательствах Scientific American"
+    },
     {
       "id": "fain_1r9qq5a",
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -22,6 +45,17 @@
       "lang": "en",
       "title_ru": "Вход через Bluesky для Datasette, плюс введение в права доступа Datasette (День Адвента 12)",
       "summary_ru": "Вход через Bluesky для Datasette, плюс введение в права доступа Datasette (День Адвента 12) Это видео представляет совершенно новый плагин datasette-auth-atproto для Datasette, который добавляет возможность входа через Bluesky, а также через любой другой идентификатор AT Protocol, в ваш экземпляр Datasette. В отличие от datasette-auth-github, этот плагин не требует предварительной настройки поставщика OAuth со сторонним сервисом. Установите плагин и он"
+    },
+    {
+      "id": "fain_1uouo24",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-12T23:35:39.000Z",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
+      "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
+      "lang": "en",
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette, и тема сегодняшнего адвент-видео. Он позволяет входить в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
     },
     {
       "id": "fain_1mad9yn",
@@ -377,7 +411,9 @@
       "publishedAt": "2026-12-11T22:03:29.000Z",
       "summary": "Anthropic pauses some AI work and warns its technology has gotten riskier &nbsp;&nbsp; The Washington Post",
       "analysis": "Anthropic has suspended portions of its AI development after concluding that its systems have become more dangerous, signaling growing concern over frontier model safety. The move highlights an emerging tension between commercial AI advancement and the need for stricter risk controls. It may pressure other leading labs to reassess their own deployment timelines and safety protocols.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Anthropic приостановила некоторые работы в области ИИ и предупредила, что ее технология стала более рискованной — The Washington Post",
+      "summary_ru": "Anthropic приостановила некоторые работы в области ИИ и предупредила, что ее технология стала более рискованной &nbsp;&nbsp; The Washington Post"
     },
     {
       "id": "fain_5cni6u",
@@ -387,7 +423,8 @@
       "publishedAt": "2026-12-11T21:16:05.000Z",
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
-      "lang": "en"
+      "lang": "en",
+      "summary_ru": "Релиз: datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если вы установите datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео Advent. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -397,7 +434,9 @@
       "publishedAt": "2026-12-11T20:57:05.000Z",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "analysis": "SpaceX is constructing a 64-foot wall around its Colossus data centers in response to lawsuits alleging noise pollution. While the barrier may reduce acoustic impact on nearby residents, it remains uncertain whether it will fully resolve legal complaints or address broader concerns about data center expansion. The move highlights rising tensions between large-scale AI infrastructure projects and local communities.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "SpaceX строит 64-футовую стену вокруг своего дата-центра. Остановит ли это жалобы?",
+      "summary_ru": "Центры обработки данных Colossus компании SpaceX стали объектом исков, в которых утверждается, что они создают шумовый дискомфорт. Может, стена исправит положение?"
     },
     {
       "id": "fain_3lc3qk",
@@ -407,7 +446,9 @@
       "publishedAt": "2026-12-11T20:48:58.000Z",
       "summary": "GPT-6.3 Astra vs Gemini 4 Carbon: Pin Effort First &nbsp;&nbsp; OrcaRouter",
       "analysis": "Сравнение GPT-6.3 Astra и Gemini 4 Carbon в контексте OrcaRouter акцентирует внимание на приоритете «Pin Effort First», что указывает на новый подход к маршрутизации и распределению вычислительной нагрузки между моделями. Анализ подчёркивает тенденцию смещения фокуса с сырой производительности языковых моделей на эффективность их оркестрации. В то же время отсутствие детальных бенчмарков делает выводы преимущественно концептуальными.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "GPT-6.3 Astra против Gemini 4 Carbon: Pin Effort First — OrcaRouter",
+      "summary_ru": "GPT-6.3 Astra против Gemini 4 Carbon: Pin Effort First OrcaRouter"
     },
     {
       "id": "fain_xmhodx",
@@ -417,7 +458,9 @@
       "publishedAt": "2026-12-11T20:29:26.000Z",
       "summary": "A pair of AI glasses with dual-color displays and a smart ring that enables gesture input. Seems like an ideal combo. more…",
       "analysis": "Rokid Color glasses appear to merge the strongest design cues from Meta Ray-Ban and Even Realities G2, offering dual-color displays paired with a smart ring for gesture-based input. This combination could make AI wearables more intuitive and socially discreet than current head-mounted displays. If executed well, the device may set a new benchmark for stylish, gesture-controlled smart glasses.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Rokid Color glasses воплощают лучшие идеи Meta Ray-Ban Display и Even Realities G2",
+      "summary_ru": "Очки с ИИ с двухцветными дисплеями и умное кольцо, поддерживающее ввод жестами. Кажется, идеальное сочетание."
     },
     {
       "id": "fain_1clj99i",
@@ -427,7 +470,9 @@
       "publishedAt": "2026-12-11T19:58:00.000Z",
       "summary": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians &nbsp;&nbsp; WBEZ Chicago",
       "analysis": "Anthropic’s $600,000 in campaign donations to state and local politicians signals a major push by the AI industry to influence policymaking at the grassroots level. Targeting local officials allows the company to shape AI regulation and secure favorable policies before comprehensive federal rules are enacted. The contribution reflects a growing trend of tech firms leveraging financial resources to steer the political conversation around artificial intelligence.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Гигант ИИ Anthropic передал $600 000 на предвыборные кампании в этом году политикам уровня штатов и муниципалитетов - WBEZ Chicago",
+      "summary_ru": "Гигант ИИ Anthropic передал $600 000 на предвыборные кампании в этом году политикам уровня штатов и муниципалитетов WBEZ Chicago"
     },
     {
       "id": "fain_1w15dr9",
@@ -537,36 +582,6 @@
       "publishedAt": "2026-12-11T18:35:40.000Z",
       "summary": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom &nbsp;&nbsp; TechCrunch",
       "analysis": "Tom Brown’s initiative to give children a stake in the AI boom highlights growing efforts to democratize access to artificial intelligence and address wealth inequality in tech. By involving the next generation early, the move could foster broader AI literacy and ensure that the economic gains of advanced models like Claude are more widely shared. It also positions Anthropic’s leadership as socially conscious amid intensifying competition in the AI sector.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1b6gblm",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODVqZzdZcjRLSWdJaFZHN0NaNjN4NVUtWm9YOWsxZFI1X01ZM2k3N1U1Q3JodHVWeVJVVHRKd3FnMUtXVVF4UTlsVVlKSjNmakYyTG9lTV9qZmZVbmtWSTdOLVJaX0ZMWkxwS1hpZ3JjNkRpYlZ4OWRSOG9wYk92ak9IQ1dtaHViSGUtdl9tQkhWNkFPUTZXMEFB?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T18:35:40.000Z",
-      "summary": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "Инициатива сооснователя Anthropic Тома Брауна направлена на приобщение детей к возможностям ИИ и снижение цифрового неравенства. Такой подход может способствовать раннему развитию навыков работы с искусственным интеллектом у нового поколения. Это также подчёркивает растущее общественное внимание к этичному и инклюзивному распространению передовых технологий.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_e98k78",
-      "title": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzJ1SWM4TVhaakNGVFZKOUYzRFVrWHpLQk5ZT25IZ3NRbUctbThURTFETHFnSFYweGVCV3c0RUFoQ2NYMnJJREl0OFpOaHNnS0tLTlNJY3AxamRxSXRQN3VHMXkxSHVaSHhjbDdtbmFKbWxZbUEwTFNoV2tMTjFyWl9hRjV3cHduRUctTjl1MnNDcHdCaVo4LVBxWFluQVIt?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T18:30:19.000Z",
-      "summary": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 &nbsp;&nbsp; Gizmodo",
-      "analysis": "Anthropic has expressed serious concerns that its upcoming Model 7 could pose catastrophic risks to society, signaling growing internal caution about advanced AI development. This warning suggests the company is prioritizing safety evaluations amid increasing scrutiny of powerful foundation models. The move highlights the ongoing tension between rapid AI progress and the need for robust risk mitigation.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1yu4pbr",
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-11T18:23:07.000Z",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-      "analysis": "The article draws a parallel between 1980s automotive manufacturing and modern software development, arguing that the industry must abandon a volume-first, fix-at-the-end mindset in favor of built-in quality and precision. Just as Lexus revolutionized car production through rigorous engineering standards, software teams should prioritize upstream quality control over post-production debugging. This shift suggests that AI-augmented, minimally supervised “dim” software factories could become the new standard for reliable code delivery.",
       "lang": "en"
     }
   ]
