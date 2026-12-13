@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:29:51.235Z",
+  "updated_at": "2026-12-13T04:04:08.909Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -424,7 +424,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если вы установите datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео Advent. Теги: datasette, graphql"
+      "summary_ru": "Релиз: datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. При установке datasette-graphql вместе с Datasette Agent агент получает инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео серии Advent. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -475,6 +475,18 @@
       "summary_ru": "Гигант ИИ Anthropic передал $600 000 на предвыборные кампании в этом году политикам уровня штатов и муниципалитетов WBEZ Chicago"
     },
     {
+      "id": "fain_c4tr3z",
+      "title": "OpenAI’s GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2 - www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LSW5kM0Z3eEloYXBYMHFYVE9yWHpwd3VhVk5IMm5ERTdsQnJNYkd4SXVmQmgxQW00YkJUQ054ekFTY0lVbk1LZUdTR2M5ejRnRWhzUVR5MXlvSmF2TUtpSWhrcHplMS10?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-11T19:46:56.000Z",
+      "summary": "OpenAI’s GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2 &nbsp;&nbsp; www.trendingtopics.eu",
+      "analysis": "Модель GPT-6.3 Astra от OpenAI приблизилась к Claude Fable 5.2 на расстояние одного балла, что свидетельствует о практически нивелированном разрыве между лидерами рынка. Усиление конкуренции между ведущими разработчиками может ускорить выпуск ещё более мощных ИИ-систем в ближайшее время.",
+      "lang": "en",
+      "title_ru": "OpenAI's GPT-6.3 Astra отстает от Claude Fable 5.2 всего на один балл - www.trendingtopics.eu",
+      "summary_ru": "OpenAI's GPT-6.3 Astra отстает от Claude Fable 5.2 всего на один балл www.trendingtopics.eu"
+    },
+    {
       "id": "fain_1w15dr9",
       "title": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that",
       "url": "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/",
@@ -482,7 +494,9 @@
       "publishedAt": "2026-12-11T19:38:54.000Z",
       "summary": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility. more…",
       "analysis": "Quad Lock’s new 5,000mAh power bank addresses the common MagSafe issue of accessories detaching too easily by using its proprietary MAG mounting system. With 18W wired charging and magnetic compatibility, it promises a more secure hold for iPhone users on the move. The solution could make portable wireless charging more reliable during active use.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Аксессуары MagSafe слишком легко отсоединяются, но этот внешний аккумулятор Quad Lock, похоже, решает эту проблему",
+      "summary_ru": "Это внешний аккумулятор емкостью 5000 мАч от Quad Lock, с проводной зарядкой мощностью 18 Вт и совместимостью с Quad Lock MAG."
     },
     {
       "id": "fain_v7mlxm",
@@ -492,7 +506,9 @@
       "publishedAt": "2026-12-11T19:36:47.000Z",
       "summary": "GPT-6 Cyber vs Gemini 3.8 Flash Cyber: Access, Cost &nbsp;&nbsp; OrcaRouter",
       "analysis": "Сравнение GPT-6 Cyber и Gemini 3.8 Flash Cyber от OrcaRouter фокусируется на доступности и стоимости моделей, что отражает растущий интерес к различиям между передовыми ИИ-системами. Анализ, опубликованный в Gemini & Frontier Radar, может помочь разработчикам оценить целесообразность внедрения этих технологий. Однако без подробных данных о характеристиках модели выводы остаются предварительными.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "GPT-6 Cyber против Gemini 3.8 Flash Cyber: Доступ, Стоимость - OrcaRouter",
+      "summary_ru": "GPT-6 Cyber против Gemini 3.8 Flash Cyber: Доступ, Стоимость OrcaRouter"
     },
     {
       "id": "fain_8uhvur",
@@ -502,7 +518,9 @@
       "publishedAt": "2026-12-11T19:31:00.000Z",
       "summary": "Julian Assange Issues ‘Killer AI’ Warning: What OpenAI, Anthropic Have Said &nbsp;&nbsp; Newsweek",
       "analysis": "Julian Assange’s “killer AI” warning amplifies concerns about autonomous weapons and the risks of uncontrolled artificial intelligence. The responses from OpenAI and Anthropic show that major AI developers are being pressed to clarify their safety and ethical positions. The episode underscores the intensifying debate over AI regulation and corporate accountability.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Джулиан Ассанж предупреждает об «убийственном ИИ»: что сказали OpenAI, Anthropic - Newsweek",
+      "summary_ru": "Джулиан Ассанж предупреждает об «убийственном ИИ»: что сказали OpenAI, Anthropic Newsweek"
     },
     {
       "id": "fain_kunzs8",
@@ -512,7 +530,9 @@
       "publishedAt": "2026-12-11T19:23:15.000Z",
       "summary": "GPT-6.3 Astra Benchmarks, Cost and Capabilities &nbsp;&nbsp; Vals AI",
       "analysis": "Vals AI's report on GPT-6.3 Astra highlights a notable leap in benchmark performance alongside increased operational costs, suggesting a trade-off between cutting-edge capabilities and deployment affordability. The analysis positions the model as a frontier-tier system likely targeting enterprise and research use cases rather than mass-market applications. However, without independent verification, the claimed advancements should be treated as preliminary until third-party testing confirms real-world efficiency and safety.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Бенчмарки, стоимость и возможности GPT-6.3 Astra — Vals AI",
+      "summary_ru": "Бенчмарки, стоимость и возможности GPT-6.3 Astra Vals AI"
     },
     {
       "id": "fain_38rqkq",
@@ -522,7 +542,9 @@
       "publishedAt": "2026-12-11T19:00:51.000Z",
       "summary": "Gemini Transcribe 1 and Live 1 &nbsp;&nbsp; App Developer Magazine",
       "analysis": "Google is expanding its Gemini ecosystem with specialized transcription and live processing capabilities under the \"Transcribe 1\" and \"Live 1\" labels. These tools appear aimed at developers building real-time voice and audio applications, positioning Gemini more directly against competitors in speech-to-text and live AI interaction. The release signals a broader push to embed Gemini into developer workflows beyond standard chatbot use cases.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Transcribe 1 и Live 1 - App Developer Magazine",
+      "summary_ru": "Gemini Transcribe 1 и Live 1 App Developer Magazine"
     },
     {
       "id": "fain_1sf5zzk",
@@ -532,7 +554,9 @@
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
       "analysis": "OpenAI’s GPT-6.3 Astra marks a significant shift toward true multimodal AI by processing audio and video natively rather than converting them into images and text transcripts. This direct perception could dramatically improve real-time responsiveness and contextual accuracy in video and voice applications. By positioning Astra as a more efficient flagship, OpenAI is raising the bar for integrated multimodal models in the generative AI race.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "OpenAI заявляет, что GPT-6.3 Astra теперь нативно понимает видео и аудио",
+      "summary_ru": "OpenAI внедряет GPT-6.3 Astra, свою новую, более эффективную флагманскую ИИ-модель, которая, как заявляет компания, впервые может нативно воспринимать аудио и видео. Теперь, вместо использования инструментов, которые сначала разбивали движение и звук на статические изображения и текстовые транскрибации, GPT-6.3 Astra может обрабатывать эту информацию напрямую. Результат — значительный […]"
     },
     {
       "id": "fain_1joo81p",
@@ -572,16 +596,6 @@
       "publishedAt": "2026-12-11T18:36:08.000Z",
       "summary": "Google's Gemini Transcribe models target phone calls and 8-hour audio &nbsp;&nbsp; BetaNews",
       "analysis": "Google's new Gemini Transcribe models are specialized for phone call audio and recordings up to eight hours long, signaling a push into enterprise telephony and long-form speech-to-text. By optimizing for noisy call environments and extended durations, Google aims to compete more directly with dedicated transcription platforms. The move also deepens Gemini's utility in business workflows where accurate, lengthy audio processing is critical.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1bx6jsc",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T18:35:40.000Z",
-      "summary": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom &nbsp;&nbsp; TechCrunch",
-      "analysis": "Tom Brown’s initiative to give children a stake in the AI boom highlights growing efforts to democratize access to artificial intelligence and address wealth inequality in tech. By involving the next generation early, the move could foster broader AI literacy and ensure that the economic gains of advanced models like Claude are more widely shared. It also positions Anthropic’s leadership as socially conscious amid intensifying competition in the AI sector.",
       "lang": "en"
     }
   ]
