@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:36:40.584Z",
+  "updated_at": "2026-12-13T14:09:37.718Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_x5hzta",
+      "title": "Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGdkSlBLRm96NUZyREF4UkdhRHB6ZkZlV3pCNTItQjNFT2lQM1JXaDhVMzhGWldlcUVfN0F6RjBLNmNoc2ZfelZuYVhXWTd4amVkWEFXQnJpYkFMTEdjdTYzS3JKLTloV1Q4eFRKbXMxUEprRGpRSXR5VU54d3BGMlU1bDZlZUotcVgySHpwOFN1UQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-13T12:15:55.000Z",
+      "summary": "Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only &nbsp;&nbsp; Mashable",
+      "analysis": "Предложение на пожизненный доступ к ChatGPT, Claude и Gemini за разовый платеж в $60 делает передовые нейросети значительно доступнее для широкой аудитории. Однако ограниченный срок акции и обещание «пожизненного» доступа в быстро меняющейся отрасли могут скрывать риски изменения условий или прекращения поддержки. Это сигнализирует о растущей конкуренции среди агрегаторов ИИ-моделей и стремлении привлечь пользователей выгодной единовременной скидкой.",
+      "lang": "en",
+      "title_ru": "Получите ChatGPT, Claude и Gemini на всю жизнь в одном месте всего за $60 — только сегодня — Mashable",
+      "summary_ru": "Получите ChatGPT, Claude и Gemini на всю жизнь в одном месте всего за $60 — только сегодня Mashable"
+    },
     {
       "id": "fain_1ks9nyo",
       "title": "Gemini 4 Cuts Notebook Hallucinations 93%, Google Says - shattered.io",
@@ -102,7 +114,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 — новый плагин аутентификации для Datasette, и тема сегодняшнего адвент-видео. Он позволяет войти в любой инстанс Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Опыт очень напоминает OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое в"
+      "summary_ru": "Выпуск datasette-auth-atproto 0.1. Новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
     },
     {
       "id": "fain_1mad9yn",
@@ -496,7 +508,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если вы установите datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110. Продемонстрировано в моем последнем адвент-видео. Теги: datasette, graphql"
+      "summary_ru": "Релиз datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем адвент-видео. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -593,18 +605,6 @@
       "lang": "en",
       "title_ru": "Джулиан Ассанж предупреждает об «убийственном ИИ»: что сказали OpenAI, Anthropic - Newsweek",
       "summary_ru": "Джулиан Ассанж предупреждает об «убийственном ИИ»: что сказали OpenAI, Anthropic Newsweek"
-    },
-    {
-      "id": "fain_kunzs8",
-      "title": "GPT-6.3 Astra Benchmarks, Cost and Capabilities - Vals AI",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wUlNUTWJWMUZiZ2x6LTN0THlsM1Qxd1BlSGFvejhjZG53TVh1aVFPVTNIbnJSQlh5UkhfVVo2SXpaNXcweko0TkJJWmNIeGxXRDkwQmFGLXRQNXM?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T19:23:15.000Z",
-      "summary": "GPT-6.3 Astra Benchmarks, Cost and Capabilities &nbsp;&nbsp; Vals AI",
-      "analysis": "Vals AI's report on GPT-6.3 Astra highlights a notable leap in benchmark performance alongside increased operational costs, suggesting a trade-off between cutting-edge capabilities and deployment affordability. The analysis positions the model as a frontier-tier system likely targeting enterprise and research use cases rather than mass-market applications. However, without independent verification, the claimed advancements should be treated as preliminary until third-party testing confirms real-world efficiency and safety.",
-      "lang": "en",
-      "title_ru": "Бенчмарки, стоимость и возможности GPT-6.3 Astra — Vals AI",
-      "summary_ru": "Бенчмарки, стоимость и возможности GPT-6.3 Astra Vals AI"
     }
   ]
 }
