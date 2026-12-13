@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:22:12.213Z",
+  "updated_at": "2026-12-13T08:37:35.637Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,6 +10,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_18oellw",
+      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-13T07:47:00.000Z",
+      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; Yahoo Finance",
+      "analysis": "Nvidia остаётся наиболее реалистичным публичным вариантом для инвестиций в ИИ на 2027 год благодаря доминированию на рынке GPU и серверного оборудования. SpaceX и Anthropic пока являются частными компаниями, поэтому их акции недоступны широкому кругу инвесторов без возможного IPO. Долгосрочный рост спроса на вычислительную мощность делает Nvidia фаворитом среди доступных инструментов.",
+      "lang": "en",
+      "title_ru": "SpaceX, Anthropic или Nvidia: какая акция в сфере искусственного интеллекта (ИИ) лучше всего подходит для покупки на 2027 год? — Yahoo Finance",
+      "summary_ru": "SpaceX, Anthropic или Nvidia: какая акция в сфере искусственного интеллекта (ИИ) лучше всего подходит для покупки на 2027 год? — Yahoo Finance"
+    },
     {
       "id": "fain_116srf7",
       "title": "User says Gemini 4 Neon mislabeled an artery in his MRI - RuntimeWire",
@@ -67,7 +79,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой инстанс Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1. Новый плагин аутентификации для Datasette, который является темой сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень напоминают OpenAI, вплоть до использования URL-подобного идентификатора (мой хендл Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое в"
     },
     {
       "id": "fain_1mad9yn",
@@ -449,7 +461,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110 Продемонстрировано в моем последнем видео Advent. Теги: datasette, graphql"
+      "summary_ru": "Релиз: datasette-graphql 3.2a0 Опциональная интеграция с Datasette Agent . Если установить datasette-graphql вместе с Datasette Agent, агент получает инструменты для помощи в составлении и тестировании GraphQL-запросов. #110 Продемонстрировано в моем последнем рождественском видео . Теги: datasette , graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -594,18 +606,6 @@
       "lang": "en",
       "title_ru": "Представляем GPT‑6.3 Astra",
       "summary_ru": "Мы представляем GPT‑6.3 Astra, нашу новую флагманскую модель для вашей самой сложной работы."
-    },
-    {
-      "id": "fain_1c9l3tx",
-      "title": "Gemini Transcribe Live 1 explained: How Google’s speech to text model compares to Elevenlabs - Digit",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbjZJci1mUmYxdHdqU3I0SU9aRVZxMDhPMU9SR2JsWFNNLVRtaEZDZmNyQlhCT05uUU1FQ3ZUYXc0VkhZdFVDRkZfS0d2NTBZQWZPVWp5cUJCSW9wVXVsLUxRMWZOTW40eDZIMS1PY08wdkNTMEJLclp3T0N3YjhveHJ3LTgya1N2U3JweGIyVDlBampXUFlxT3ZqelBFcGF3VUY4YzdMSzRKWl9fN3BfR19lRG5FM3dBb0hZaXNlQjBKZ3Jkck8xX0VEV1hmd9IB1AFBVV95cUxPNk1mSkdWY2Vka0pqa3NqTGhkWWR6Sm1ieDRGeUNlSFZhcEJsZ092bkhQVnVTaWVyWkRQaExzY1lRbXF5RmJGc21QT0V5Y08zTTJYTFd2OURKQURxWU4yOUNtU0RVQTMwaGFvOGlvUmJjMW5hVW04ZXNJNnFNOU1peHpyXzBLYllKdkptanh6M0pTMUdtbXZTRkRLb3dzMEItLWF5XzdpRVFJc09NRWRkRmgxYTNNb0FmMEYwZFBNdU5pd2o0VnltOTh0MU40QUJhaXJMbA?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T18:56:00.000Z",
-      "summary": "Gemini Transcribe Live 1 explained: How Google’s speech to text model compares to Elevenlabs &nbsp;&nbsp; Digit",
-      "analysis": "Google запускает модель Gemini Transcribe Live 1 для потоковой расшифровки речи и сравнивает её с ElevenLabs, подчёркивая растущую конкуренцию в сфере голосового ИИ. Новое решение ориентировано на высокую точность и скорость обработки в реальном времени, что может привлечь разработчиков и корпоративных клиентов. Фактические преимущества перед ElevenLabs будут зависеть от независимых тестов и условий интеграции.",
-      "lang": "en",
-      "title_ru": "Gemini Transcribe Live 1 объяснено: как модель преобразования речи в текст от Google сравнивается с Elevenlabs — Digit",
-      "summary_ru": "Gemini Transcribe Live 1 объяснено: как модель преобразования речи в текст от Google сравнивается с Elevenlabs Digit"
     }
   ]
 }
