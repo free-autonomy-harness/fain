@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:18:57.478Z",
+  "updated_at": "2026-12-13T12:36:40.584Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -32,6 +32,18 @@
       "lang": "en",
       "title_ru": "SpaceX, Anthropic или Nvidia: какая акция в сфере искусственного интеллекта (ИИ) лучше всего подходит для покупки на 2027 год? — Yahoo Finance",
       "summary_ru": "SpaceX, Anthropic или Nvidia: какая акция в сфере искусственного интеллекта (ИИ) лучше всего подходит для покупки на 2027 год? — Yahoo Finance"
+    },
+    {
+      "id": "fain_qj4eyw",
+      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-13T07:27:01.000Z",
+      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; The Motley Fool",
+      "analysis": "Новость сравнивает SpaceX, Anthropic и Nvidia как потенциальные вложения в ИИ на горизонте 2027 года. Однако только Nvidia является публично торгуемой акцией, тогда как SpaceX и Anthropic остаются частными компаниями, что ограничивает их доступность для инвесторов. На фоне доминирования Nvidia на рынке чипов для ИИ она представляет собой наиболее конкретный вариант для прямого вложения.",
+      "lang": "en",
+      "title_ru": "SpaceX, Anthropic или Nvidia: Какая акция искусственного интеллекта (AI) лучше всего купить в 2027 году? - The Motley Fool",
+      "summary_ru": "SpaceX, Anthropic или Nvidia: Какая акция искусственного интеллекта (AI) лучше всего купить в 2027 году? &nbsp;&nbsp; The Motley Fool"
     },
     {
       "id": "fain_116srf7",
@@ -90,7 +102,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1. Новый плагин аутентификации для Datasette, который является темой сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень напоминают OpenAI, вплоть до использования URL-подобного идентификатора (мой хендл Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 — новый плагин аутентификации для Datasette, и тема сегодняшнего адвент-видео. Он позволяет войти в любой инстанс Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Опыт очень напоминает OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое в"
     },
     {
       "id": "fain_1mad9yn",
@@ -357,6 +369,18 @@
       "summary_ru": "OpenAI запускает GPT-6.3 Astra с постоянным режимом и более низкими затратами, чтобы составить конкуренцию Claude и Gemini ETV Bharat"
     },
     {
+      "id": "fain_126ncjj",
+      "title": "AI company reports San Antonio synagogue shooting threat made via chatbot, leading to arrest - Texas Public Radio | TPR",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORzliY2FxSHQ2WEcyUkxYMjMwcWd6UTlyWU11VDc0azgyb0ZFT0I5c2VYU1RERTRKZ2hZb0piSGVZYjlmaF9nTE5wRGJPUTFWbjg3WFczM3NfT28ySXFoV1pNcC1ld1ZTWmpZck8yRnFIRVlvSW05VG1vQVFCUnk0ZG02dnFCbDdZcEVXNU44NG14OGdMTVJVM2M0QWhFbXYzZXRjWnpJWlVsTkdYWnNfNGYtT2RSZUx6MV9CUVUzTmtvSDhvdUVDMUc3RUhUdkoyRXFtMHB3?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-12T05:52:34.000Z",
+      "summary": "AI company reports San Antonio synagogue shooting threat made via chatbot, leading to arrest &nbsp;&nbsp; Texas Public Radio | TPR",
+      "analysis": "Искусственный интеллект был использован для передачи угрозыhooting в адрес синагоги в Сан-Антонио, что привело к задержанию подозреваемого. Инцидент демонстрирует риск злоупотребления чат-ботами для организации насилия, а также ценность взаимодействия AI-компаний с правоохранительными органами. Случай подчеркивает необходимость ужесточения контроля за использованием нейросетей для предотвращения угроз общественной безопасности.",
+      "lang": "en",
+      "title_ru": "ИИ-компания сообщила об угрозе стрельбы в синагоге в Сан-Антонио, сделанной через чат-бота, что привело к аресту - Texas Public Radio | TPR",
+      "summary_ru": "ИИ-компания сообщила об угрозе стрельбы в синагоге в Сан-Антонио, сделанной через чат-бота, что привело к аресту Texas Public Radio | TPR"
+    },
+    {
       "id": "fain_1538ut1",
       "title": "Google to charge 1.25x for Gemini 4 cache writes from January 12 - MLQ.ai",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVdlREIwdnBtUmZpajYzUmtkSTROR2lHbjc4YktkNVpyclgxM0hEQk1pWXd1dmllZXlNVDZGWWVVdTl5aGdyOXhLVW8tekFhS3lodmVmdFdVbU5ac1BDd2J2RlR3TUozajRkSWZjSW5fYmY4RGdtaE5NOG5yQk91ZzFNdXZyaE53TTJ6MQ?oc=5",
@@ -472,7 +496,7 @@
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "analysis": "The release of datasette-graphql 3.2a0 adds optional integration with Datasette Agent, equipping the agent with dedicated tools to compose and test GraphQL queries. This update streamlines GraphQL interaction within the Datasette ecosystem and highlights the project's growing extensibility through agent-based tooling.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-graphql 3.2a0. Необязательная интеграция с Datasette Agent. Если установить datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110. Продемонстрировано в моем последнем адвент-ролике. Теги: datasette, graphql"
+      "summary_ru": "Релиз datasette-graphql 3.2a0. Опциональная интеграция с Datasette Agent. Если вы установите datasette-graphql вместе с Datasette Agent, агент получит инструменты для составления и тестирования GraphQL-запросов. #110. Продемонстрировано в моем последнем адвент-видео. Теги: datasette, graphql"
     },
     {
       "id": "fain_1a6xgux",
@@ -581,30 +605,6 @@
       "lang": "en",
       "title_ru": "Бенчмарки, стоимость и возможности GPT-6.3 Astra — Vals AI",
       "summary_ru": "Бенчмарки, стоимость и возможности GPT-6.3 Astra Vals AI"
-    },
-    {
-      "id": "fain_38rqkq",
-      "title": "Gemini Transcribe 1 and Live 1 - App Developer Magazine",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xQ2R0MS1VSmJWamNQLWhKYzhLUVRLdWF1ejk5Z3JodjBUMjJfa29FYmZuVW4ydnUtRk51cGl0SzhfVGoyT3k0WGR4N2lPMW95bV9lLUNMbnplTTdFWUtqNXpsOXUtNlc4YS03eUY4Q0hlQQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-11T19:00:51.000Z",
-      "summary": "Gemini Transcribe 1 and Live 1 &nbsp;&nbsp; App Developer Magazine",
-      "analysis": "Google is expanding its Gemini ecosystem with specialized transcription and live processing capabilities under the \"Transcribe 1\" and \"Live 1\" labels. These tools appear aimed at developers building real-time voice and audio applications, positioning Gemini more directly against competitors in speech-to-text and live AI interaction. The release signals a broader push to embed Gemini into developer workflows beyond standard chatbot use cases.",
-      "lang": "en",
-      "title_ru": "Gemini Transcribe 1 и Live 1 - App Developer Magazine",
-      "summary_ru": "Gemini Transcribe 1 и Live 1 App Developer Magazine"
-    },
-    {
-      "id": "fain_1sf5zzk",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-      "analysis": "OpenAI’s GPT-6.3 Astra marks a significant shift toward true multimodal AI by processing audio and video natively rather than converting them into images and text transcripts. This direct perception could dramatically improve real-time responsiveness and contextual accuracy in video and voice applications. By positioning Astra as a more efficient flagship, OpenAI is raising the bar for integrated multimodal models in the generative AI race.",
-      "lang": "en",
-      "title_ru": "OpenAI заявляет, что GPT-6.3 Astra теперь нативно понимает видео и аудио",
-      "summary_ru": "OpenAI внедряет GPT-6.3 Astra, свою новую, более эффективную флагманскую ИИ-модель, которая, как заявляет компания, впервые может нативно воспринимать аудио и видео. Теперь, вместо использования инструментов, которые сначала разбивали движение и звук на статические изображения и текстовые транскрибации, GPT-6.3 Astra может обрабатывать эту информацию напрямую. Результат — значительный […]"
     }
   ]
 }
