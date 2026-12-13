@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:00:37.574Z",
+  "updated_at": "2026-12-13T21:52:27.395Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_df1d1j",
+      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "analysis": "Apple планирует отметить 20-летие iPhone запуском серии новых продуктов, включая умные очки и несколько моделей смартфонов. Стратегия направлена на уширение экосистемы носящихся устройств и поддержание высоких продаж в юбилейный год, хотя успех будет зависеть от реальной инновационности новинок.",
+      "lang": "en",
+      "title_ru": "В следующем году Apple может выпустить умные очки и очень много iPhone",
+      "summary_ru": "Apple отметит 20-ю годовщину iPhone множеством новых продуктов."
+    },
     {
       "id": "fain_vd6yle",
       "title": "Claude users’ biggest request is AI safety - TechCrunch",
@@ -208,7 +220,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1. Новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования идентификатора в стиле URL (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 — новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мое имя пользователя в Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Мое любимое в"
     },
     {
       "id": "fain_1mad9yn",
@@ -305,6 +317,18 @@
       "lang": "en",
       "title_ru": "Бывшие инсайдеры в области безопасности OpenAI и Anthropic обращаются к законодателям, чтобы ограничить своих бывших работодателей",
       "summary_ru": "Бывшие сотрудники по безопасности OpenAI и Anthropic продвигают законодательство, направленное на замедление разработки передовых систем ИИ, ссылаясь на опасения, что конкурентное давление внутри лабораторий подорвало усилия по обеспечению безопасности ИИ."
+    },
+    {
+      "id": "fain_1i6hame",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "summary": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers &nbsp;&nbsp; TechCrunch",
+      "analysis": "Бывшие сотрудники по безопасности из OpenAI и Anthropic обращаются к законодателям с призывом ограничить деятельность своих бывших работодателей. Это свидетельствует о растущем недоверии к внутренним механизмам самоконтроля ведущих ИИ-компаний и необходимости внешнего регулирования. Ситуация подчёркивает обострение конфликта между коммерческими амбициями и вопросами безопасности искусственного интеллекта.",
+      "lang": "en",
+      "title_ru": "Бывшие инсайдеры по безопасности из OpenAI и Anthropic обращаются к законодателям, чтобы сдержать бывших работодателей - TechCrunch",
+      "summary_ru": "Бывшие инсайдеры по безопасности из OpenAI и Anthropic обращаются к законодателям, чтобы сдержать бывших работодателей TechCrunch"
     },
     {
       "id": "fain_1600d5w",
@@ -581,29 +605,6 @@
       "lang": "en",
       "title_ru": "Google's SynthID Detector теперь проверяет наличие метаданных C2PA",
       "summary_ru": "Теперь Google's SynthID Detector также может обнаруживать контентные учетные данные C2PA, чтобы помечать больше примеров медиаконтента, созданного или отредактированного с помощью ИИ, и предоставлять информацию о том, как он был создан. SynthID — это подход к водяным знакам, разработанный Google, который может указывать, была ли загрузка создана или отредактирована с помощью ИИ, но в настоящее время он поддерживается лишь несколькими компаниями, включая […]"
-    },
-    {
-      "id": "fain_gx7ygk",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-11T22:30:41.000Z",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra cos",
-      "analysis": "GPT-6.3 Astra от OpenAI, возможно последняя флагманская модель 2026 года, демонстрирует сильные результаты в тестах, превосходя Gemini 4 Neon и Claude Fable 5.2 при стоимости задачи в десять раз ниже, чем у конкурента. Хотя независимая оценка Artificial Analysis всё ещё отдаёт преимущество Claude Fable 5.2 Max, новая модель значительно опережает GPT-6.2 Astra и сочетает высокую производительность с доступностью.",
-      "lang": "en",
-      "summary_ru": "GPT-6.3 Astra, вероятно, последняя флагманская модель OpenAI в 2026 году? Похоже, это действительно отличная модель. Собственные бенчмарки OpenAI выглядят убедительно: на Terminal-Bench 4.1 GPT-6.3 Astra набирает больше баллов, чем Gemini 4 Neon и Claude Fable 5.2, при этом стоимость одной задачи составляет одну десятую от стоимости Fable. Artificial Analysis всё ещё оценивает Fable 5.2 Max на один балл выше, чем GPT 6. Astra Max, но с оговоркой по цене: прирост GPT-6.3 Astra на 2 балла по сравнению с GPT-6.2 Astra cos"
-    },
-    {
-      "id": "fain_11u1dld",
-      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-11T22:03:29.000Z",
-      "summary": "Anthropic pauses some AI work and warns its technology has gotten riskier &nbsp;&nbsp; The Washington Post",
-      "analysis": "Anthropic has suspended portions of its AI development after concluding that its systems have become more dangerous, signaling growing concern over frontier model safety. The move highlights an emerging tension between commercial AI advancement and the need for stricter risk controls. It may pressure other leading labs to reassess their own deployment timelines and safety protocols.",
-      "lang": "en",
-      "title_ru": "Anthropic приостановила некоторые работы в области ИИ и предупредила, что ее технология стала более рискованной — The Washington Post",
-      "summary_ru": "Anthropic приостановила некоторые работы в области ИИ и предупредила, что ее технология стала более рискованной &nbsp;&nbsp; The Washington Post"
     }
   ]
 }
