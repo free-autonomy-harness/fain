@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:58:31.853Z",
+  "updated_at": "2026-12-14T15:42:24.749Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -7,9 +7,46 @@
     "Gemini & Frontier Radar",
     "MIT Tech Review AI",
     "Simon Willison",
-    "TechCrunch AI"
+    "TechCrunch AI",
+    "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1klnw3v",
+      "title": "The excellent Nothing Headphone (a) are down to just $109 right now",
+      "url": "https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T15:29:27.000Z",
+      "summary": "If you’re looking for a great-sounding and striking pair of cans for day-to-day wear, the Nothing Headphone (a) are just $109 right now on Amazon, knocking almost 50% off the MSRP. more…",
+      "analysis": "Nothing Headphone (a) доступны на Amazon за 109 долларов, что составляет почти 50-процентную скидку от рекомендованной цены. Сочетание хорошего звучания и эффектного дизайна делает эти наушники привлекательным вариантом для ежедневного использования. Такое существенное снижение цены может временно усилить интерес потребителей к продукции Nothing.",
+      "lang": "en",
+      "title_ru": "Отличные Nothing Headphone (a) сейчас стоят всего $109",
+      "summary_ru": "Если вы ищете отличные по звучанию и эффектные наушники для повседневного использования, Nothing Headphone (a) сейчас стоят всего $109 на Amazon, что составляет почти 50% скидки от рекомендованной розничной цены."
+    },
+    {
+      "id": "fain_i5bjxa",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-14T15:27:04.000Z",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+      "analysis": "Мета планировала сканировать миллионы физических книг в рамках «Проекта Веллум» для обучения своих ИИ-моделей, покупая экземпляры и потенциально уничтожая их при оцифровке. Внутренние документы, ставшие частью судебных исков о нарушении авторских прав, показывают попытку компании обойти проблемы пиратства при получении обучающих данных. Случай подчеркивает растущие юридические и этические риски использования защищенного контента для развития искусственного интеллекта.",
+      "lang": "en",
+      "title_ru": "Издатели заявляют, что Meta планировала операцию по сканированию книг для обучения ИИ на миллионах названий",
+      "summary_ru": "Meta стремилась избежать опасений по поводу пиратства книг при обучении своих моделей ИИ, закупая миллионы физических копий и пропуская их через промышленные сканеры — потенциально уничтожая их в этом процессе, по данным отчета Politico. Внутренние документы, раскрытые в рамках исков о нарушении авторского права против Meta, описывают «Project Vellum», операцию, которая на […]"
+    },
+    {
+      "id": "fain_1559ask",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
+      "analysis": "Генеральный директор Stack Overflow отрицает угасание платформы, несмотря на растущее влияние ИИ-агентов, которые теперь пишут значительную часть кода. Развитие искусственного интеллекта кардинально меняет традиционную модель вопросов и ответов для разработчиков, заставляя платформу переосмыслить свою аудиторию и цель. Сохранение значимости Stack Overflow теперь напрямую зависит от способности адаптироваться к экосистеме автоматизированной разработки.",
+      "lang": "en",
+      "title_ru": "Руководитель Stack Overflow настаивает, что сервис не умирает",
+      "summary_ru": "Сегодня я разговариваю с генеральным директором Stack Overflow Prashanth Chandrasekar. Это уже третий раз, когда Prasanth участвует в шоу, и можно справедливо сказать, что наши беседы о том, что представляет собой Stack Overflow и для кого он предназначен, кардинально отличались каждый раз. Причина, конечно, в ИИ: агенты теперь пишут огромное количество кода, и Stack […]"
+    },
     {
       "id": "fain_1lifdi4",
       "title": "The first Xreal Aura update improves hand tracking, thermals, wired mirror quality, and more",
@@ -573,41 +610,6 @@
       "lang": "en",
       "title_ru": "Вход через Bluesky для Datasette, плюс введение в права доступа Datasette (День Адвента 12)",
       "summary_ru": "Вход через Bluesky для Datasette, плюс введение в права доступа Datasette (День Адвента 12) Это видео представляет совершенно новый плагин datasette-auth-atproto для Datasette, который добавляет возможность входа через Bluesky, а также через любой другой идентификатор AT Protocol, в ваш экземпляр Datasette. В отличие от datasette-auth-github, этот плагин не требует предварительной настройки поставщика OAuth со сторонним сервисом. Установите плагин и он"
-    },
-    {
-      "id": "fain_1uouo24",
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-12T23:35:39.000Z",
-      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
-      "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
-      "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 — новый плагин аутентификации для Datasette, и тема сегодняшнего адвент-видео. Позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой идентификатор Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
-    },
-    {
-      "id": "fain_1mad9yn",
-      "title": "Google's Gemini Chosen as Team Lead to Direct OpenAI's GPT - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzJXVTJXWDNTMEFITFplNktQMWlsU0ZyU1V5dUV3RHZsNWRvazhaSmNacjVsb1N1Y0lrUkVqLXpaTXU0eHZCSW5lUmNqcjlEMEpPV2x2ZmE2bXA4cnpmVFVLUEUtU2N4c2xBbUVzZW5lQkhEOGMteGgwWjRMMXBJYUpkQ2FLbkpQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-12T23:20:26.000Z",
-      "summary": "Google's Gemini Chosen as Team Lead to Direct OpenAI's GPT &nbsp;&nbsp; 조선일보",
-      "analysis": "Заголовок выглядит как гипотетический или сатирический сценарий, поскольку Gemini (Google) и GPT (OpenAI) являются прямыми конкурентами, а не единой командой. Новость, скорее всего, отражает растущий медийный интерес к соперничеству между двумя гигантами ИИ, а не реальное кадровое изменение. К информации стоит относиться осторожно до официального подтверждения.",
-      "lang": "en",
-      "title_ru": "Google's Gemini выбран руководителем команды для управления OpenAI's GPT - 조선일보",
-      "summary_ru": "Google's Gemini выбран руководителем команды для управления OpenAI's GPT - 조선일보"
-    },
-    {
-      "id": "fain_1ttneij",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-12T20:50:56.000Z",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "analysis": "Google, судя по данным TechCrunch, возможно приостановил сотрудничество со стартапом по разметке данных Mercor. Издание отмечает, что решение, судя по всему, не связано с обвинениями в деятельности компании в Китае. Тем не менее пауза может сигнализировать о растущей осторожности технологических гигантов при выборе поставщиков данных для ИИ на фоне геополитических рисков.",
-      "lang": "en",
-      "title_ru": "Google, возможно, приостановила работу со стартапом по разметке данных Mercor",
-      "summary_ru": "Эта новость, по-видимому, не связана с обвинениями в отношении бизнеса Mercor в Китае."
     }
   ]
 }
