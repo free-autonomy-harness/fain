@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:58:41.788Z",
+  "updated_at": "2026-12-14T04:55:19.704Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1j2g2l2",
+      "title": "Google Expands Gemini Agent Globally With Enterprise AI Automation And New Model Integrations - Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3dOMGhLekJTUmQ0N2sycVhXb1F2VFQ2YUlaSFFueW9LQUJkR0Y0LUd0SFZvSTliWS1ZRnRCaEltdjdwcWlJWTVNU3N2d1JvcU90d3FMMjFZalBnOUNYMEl3NE1EVWYyTFI5QVRLd2pPS3prOVRDcEQ2U3VScGE4Mnp6SW5TazlaMnUteFdzWXZFVTNnQmliMkN6MnBFNGxWbThvdUtkSDAyZHloYVh1WDRRQQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-14T02:37:47.000Z",
+      "summary": "Google Expands Gemini Agent Globally With Enterprise AI Automation And New Model Integrations &nbsp;&nbsp; Pulse 2.0",
+      "analysis": "Google расширяет развертывание ИИ-агента Gemini по всему миру, ориентируясь на автоматизацию корпоративных процессов и интеграцию новых моделей. Этот шаг направлен на укрепление позиций компании в сегменте enterprise-решений и расширение функциональных возможностей платформы. Усиление автоматизации бизнес-задач позволит Google составить более серьезную конкуренцию другим игрокам на рынке корпоративного ИИ.",
+      "lang": "en",
+      "title_ru": "Google расширяет Gemini Agent по всему миру с автоматизацией корпоративного ИИ и новыми интеграциями моделей - Pulse 2.0",
+      "summary_ru": "Google расширяет Gemini Agent по всему миру с автоматизацией корпоративного ИИ и новыми интеграциями моделей Pulse 2.0"
+    },
     {
       "id": "fain_2ajvkw",
       "title": "GPT-6.3 Astra vs Gemini 4 Pro: The Model That Isn't - OrcaRouter",
@@ -340,7 +352,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette и предмет сегодняшнего адвент-ролика. Он позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой идентификатор Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette, и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol хендл — simonwillison.net) в качестве идентификатора для запуска процесса входа. Мое любимое в"
     },
     {
       "id": "fain_1mad9yn",
@@ -593,18 +605,6 @@
       "lang": "en",
       "title_ru": "Anthropic, IBM & AWS: Пять главных историй в сфере ИИ на этой неделе — AI Magazine",
       "summary_ru": "Anthropic, IBM & AWS: Пять главных историй в сфере ИИ на этой неделе AI Magazine"
-    },
-    {
-      "id": "fain_15jgv9k",
-      "title": "Technical Analysis of Gemini 4 Argon: Architectural Evolution and Application Prospects - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpU3lkYmFKNkw0UE1lV01NX0FXY2V5cjRhLXV5aEhKZWszbFVsUTFtdVQyY3AxTXpfMVNNdnpKT3hPcE52MTV3X3FHdE5iUjVLd1ZGQ2lZbw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-12T10:23:59.000Z",
-      "summary": "Technical Analysis of Gemini 4 Argon: Architectural Evolution and Application Prospects &nbsp;&nbsp; Baidu AI Cloud",
-      "analysis": "The technical analysis of Gemini 4 Argon highlights a significant architectural evolution aimed at improving efficiency, scalability, and multimodal capabilities within Baidu AI Cloud's ecosystem. These advancements suggest broader application prospects across enterprise AI, cloud services, and generative AI use cases. Overall, the update positions Gemini 4 Argon as a competitive step forward in frontier model development.",
-      "lang": "en",
-      "title_ru": "Технический анализ Gemini 4 Argon: эволюция архитектуры и перспективы применения - Baidu AI Cloud",
-      "summary_ru": "Технический анализ Gemini 4 Argon: эволюция архитектуры и перспективы применения Baidu AI Cloud"
     }
   ]
 }
