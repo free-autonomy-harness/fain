@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:35:42.183Z",
+  "updated_at": "2026-12-14T00:58:41.788Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,90 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_2ajvkw",
+      "title": "GPT-6.3 Astra vs Gemini 4 Pro: The Model That Isn't - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZ0M5cGp1U0lvcGRNVWFZV0Q4ejliQnhzcl8zRWYxeE9OV2dZSVFrY2U0djRwWWVCUXEzMWhJRG9JcUdEVHFXcHd0S0l5WEZlbDdLVFZYTUJrY1pOUm0xQTN4TnJmYkVhMUdHRg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-14T00:46:15.000Z",
+      "summary": "GPT-6.3 Astra vs Gemini 4 Pro: The Model That Isn't &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Заголовок противопоставляет модели GPT-6.3 Astra и Gemini 4 Pro, но формулировка «The Model That Isn't» указывает на то, что одна из них может быть нереальной или ещё не анонсированной. Упоминание OrcaRouter намекает на инструмент маршрутизации между такими ИИ-системами на этапе слухов. Новость подчёркивает неопределённость вокруг будущих поколений крупных языковых моделей.",
+      "lang": "en",
+      "title_ru": "GPT-6.3 Astra против Gemini 4 Pro: Модель, которой нет - OrcaRouter",
+      "summary_ru": "GPT-6.3 Astra против Gemini 4 Pro: Модель, которой нет  OrcaRouter"
+    },
+    {
+      "id": "fain_1952p84",
+      "title": "GPT-6.3 Astra vs Gemini 4 Argon: The 15 Dec Deadline - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1aGV2N1RFU0d6SkVkUXFpX0VGcFJDNWYxZ0NfVmtqN0pBckczcWNHdndqNU9uUlM0SVE1RmEyU0FfLUk4Z2VRWmJ5QzJLOXE3emx5M1gyUTZRT1ozc1F1LXJqMS0wZ0o5WVdQQjFBSQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-14T00:45:00.000Z",
+      "summary": "GPT-6.3 Astra vs Gemini 4 Argon: The 15 Dec Deadline &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Новость о сравнении GPT-6.3 Astra и Gemini 4 Argon с дедлайном 15 декабря свидетельствует о готовящемся ключевом этапе в развитии передовых нейросетей. К этой дате ожидается проведение тестов или публикация результатов, что позволит оценить относительные сильные стороны обеих моделей. Это событие может повлиять на стратегию компаний и разработчиков, выбирающих платформу для интеграции генеративного ИИ.",
+      "lang": "en",
+      "title_ru": "GPT-6.3 Astra против Gemini 4 Argon: Дедлайн 15 декабря — OrcaRouter",
+      "summary_ru": "GPT-6.3 Astra против Gemini 4 Argon: Дедлайн 15 декабря — OrcaRouter"
+    },
+    {
+      "id": "fain_1i7cjw9",
+      "title": "Anthropic's Amodei on how AI can help study and potentially cure disease - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF9ZMExjZGpCUlFMNDN1cEdRUE5fNE8xNG9MNHg0SjliTWNBMkNXeDFaZm5wcHd1THVXakJkaWt0YWRXYk15dDZoOGJvRmYtRTlweF9kb3ZWRWVmdkJlVkpfblM3VjI5ZnJHeURTX0RjUXRxMVlQRF84RDlhdVJrZnJGYzJKZ3pfLUliQzVVOU9PSlVqQTZiUnZnckpuWmxRejFkbnhaaG9lby0xWWJOdmR3?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T00:27:21.000Z",
+      "summary": "Anthropic's Amodei on how AI can help study and potentially cure disease &nbsp;&nbsp; CBS News",
+      "analysis": "Глава Anthropic Дарио Амойди подчеркнул потенциал искусственного интеллекта в ускорении исследований заболеваний и разработке новых методов лечения. По его мнению, ИИ может существенно сократить время на анализ биомедицинских данных и поиск терапевтических целей. Это подтверждает растущий интерес технологических компаний к применению ИИ в фармацевтике и здравоохранении.",
+      "lang": "en",
+      "title_ru": "Anthropic's Amodei о том, как ИИ может помочь изучать и потенциально излечивать болезни - CBS News",
+      "summary_ru": "Anthropic's Amodei о том, как ИИ может помочь изучать и потенциально излечивать болезни CBS News"
+    },
+    {
+      "id": "fain_h8g1et",
+      "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T00:27:16.000Z",
+      "summary": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong &nbsp;&nbsp; CBS News",
+      "analysis": "На интервью CBS 60 Minutes глава Anthropic Дарио Амойди заявил, что ИИ открывает огромные возможности, но несет серьезные риски, если не уделять должного внимания безопасности и выравниванию систем с человеческими ценностями. Он раскритиковал ряд технологических компаний за приоритет скорости коммерциализации над ответственным развитием ИИ. Это подчеркивает растущий раскол в отрасли между погоней за прибылью и необходимостью гарантировать безопасность технологий.",
+      "lang": "en",
+      "title_ru": "9 ключевых выводов из интервью генерального директора Anthropic Дарио Амодеи программе 60 Minutes: потенциал и риски ИИ, а также ошибки некоторых технологических компаний — CBS News",
+      "summary_ru": "9 ключевых выводов из интервью генерального директора Anthropic Дарио Амодеи программе 60 Minutes: потенциал и риски ИИ, а также ошибки некоторых технологических компаний — CBS News"
+    },
+    {
+      "id": "fain_1kpnr4h",
+      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T00:00:13.000Z",
+      "summary": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI &nbsp;&nbsp; CBS News",
+      "analysis": "Интервью Дарио Амодеи в программе 60 Minutes подчеркивает растущее внимание mainstream-общественности к балансу между преимуществами ИИ и его потенциальными рисками. Как глава Anthropic, он, вероятно, акцентировал важность ответственного развития передовых моделей и необходимость мер безопасности, что отражает общую тенденцию индустрии к саморегулированию. Трансляция на крупном телеканале свидетельствует о том, что дискуссия об ИИ становится частью широкого общественного и политического дискурса.",
+      "lang": "en",
+      "title_ru": "Транскрипт 60 Minutes: Генеральный директор Anthropic Дарио Амодеи о преимуществах и опасностях ИИ - CBS News",
+      "summary_ru": "Транскрипт 60 Minutes: Генеральный директор Anthropic Дарио Амодеи о преимуществах и опасностях ИИ CBS News"
+    },
+    {
+      "id": "fain_1s12yne",
+      "title": "Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10% - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjlJRDRUUjJQUUpMX3NKeUJoeEV5bHFDU20zMkZra3JfNS1wb3NYdXE5a0E5V1FFTW9UZDdwdWp3S2FDMnF2cWlIc0NqQm1VTGptS2MzQ2FadGh1VFkxWl85TWwwemRlUmg0dHdOcnNvQng4ek1XMjRDN0Q2Y0RJTE4ycW81bzdsSWhnd0lQcFNlVHF1VnQ1a3h4QkV1SmxmbkNuQkpDalB4R2xUNEN4MEJ5ZVAyMTZ4TUNFVU5R?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10% &nbsp;&nbsp; CBS News",
+      "analysis": "Генеральный директор Anthropic Дарио Амодеи считает риск вымирания человечества из-за ИИ значительно ниже 10%, выражая оптимизм относительно безопасности технологии. Такая оценка от лица одного из главных разработчиков может ослабить страхи общества и повлиять на дискуссии о регулировании отрасли. Одновременно заявление подчеркивает курс Anthropic на ответственное развитие своих ИИ-моделей.",
+      "lang": "en",
+      "title_ru": "Генеральный директор Anthropic Дарио Амойди заявляет, что риск вымирания из-за ИИ «гораздо ниже» 10% — CBS News",
+      "summary_ru": "Генеральный директор Anthropic Дарио Амойди заявляет, что риск вымирания из-за ИИ «гораздо ниже» 10% CBS News"
+    },
+    {
+      "id": "fain_1f6pwnc",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the",
+      "analysis": "Simon Willison расширил свой CLI-инструмент shot-scraper новой командой video, которая позволяет записывать видеоролики взаимодействия с веб-страницами. Формат описания действий на YAML специально адаптирован для ИИ-агентов, упрощая создание роликов их работы. Это облегчает документирование и наглядную демонстрацию задач, выполняемых автономными агентами в браузере.",
+      "lang": "en",
+      "title_ru": "shot-scraper video, чтобы агенты могли снимать видео о своей работе (Datasette Advent Day 13)",
+      "summary_ru": "shot-scraper video, чтобы агенты могли снимать видео о своей работе (Datasette Advent Day 13) Ранее в этом году я добавил команду shot-scraper video в свой CLI-инструмент shot-scraper для создания скриншотов и взаимодействия с веб-страницами из терминала. shot-scraper video использует формат YAML для описания последовательности действий над веб-сайтом во время записи видео. Формат разработан так, чтобы агенты могли легко его писать, после первого прочтения"
+    },
     {
       "id": "fain_zdezft",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -256,7 +340,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 — новый плагин аутентификации для Datasette, ставший темой сегодняшнего видео адвент-календаря. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень напоминают OpenAI, вплоть до использования идентификатора в стиле URL (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое —"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette и предмет сегодняшнего адвент-ролика. Он позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой идентификатор Bluesky/AT Protocol — simonwillison.net) в качестве личности для запуска процесса входа. Моя любимая вещь в"
     },
     {
       "id": "fain_1mad9yn",
@@ -521,90 +605,6 @@
       "lang": "en",
       "title_ru": "Технический анализ Gemini 4 Argon: эволюция архитектуры и перспективы применения - Baidu AI Cloud",
       "summary_ru": "Технический анализ Gemini 4 Argon: эволюция архитектуры и перспективы применения Baidu AI Cloud"
-    },
-    {
-      "id": "fain_b8k91e",
-      "title": "Anthropic’s Dario Amodei Has ‘Achieved Regulatory Capture’ Of Washington, Warns Trump’s Former AI Czar David Sacks - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ3BOaFRvNXdPVjJfUVZ2MlNUR05UOWUtdHVMNzZ2RTd6bkdkUUd2YU01WEp0S2JMOU9LdkN2cnhLR2Vic3daS1d2d0NydzA2cVhjYkxHdUIxQzJId0FGTnFGVlEyeGtBNEpqVUV1SkRIUTY5eXAxQ2hZMHIyZGpxLTd3TW11a3ZiZENqYzk0OVZfRWJfUm1uNzF3ZWl3bnpwb2JvU0RCUzBJZw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T09:32:53.000Z",
-      "summary": "Anthropic’s Dario Amodei Has ‘Achieved Regulatory Capture’ Of Washington, Warns Trump’s Former AI Czar David Sacks &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "Бывший ответственный за ИИ в администрации Трампа Давид Сакс предупредил, что глава Anthropic Дарио Амойди достиг «регуляторного захвата» Вашингтона, что означает доминирующее влияние компании на формирование правил для отрасли. Заявление подчёркивает растущую политическую борьбу за контроль над регулированием искусственного интеллекта в США. Конфликт может усилить давление на Anthropic со стороны законодателей и конкурентов.",
-      "lang": "en",
-      "title_ru": "Dario Amodei из Anthropic «достиг регуляторного захвата» Вашингтона, предупреждает бывший «царь ИИ» при Трампе Дэвид Сакс — Yahoo Finance",
-      "summary_ru": "Dario Amodei из Anthropic «достиг регуляторного захвата» Вашингтона, предупреждает бывший «царь ИИ» при Трампе Дэвид Сакс Yahoo Finance"
-    },
-    {
-      "id": "fain_194cnvu",
-      "title": "OpenAI Launches GPT-6.3 Astra With Persistent Mode, Lower Costs To Challenge Claude And Gemini - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnctNm50a213aWY3YzBadXRVdEg4RkVnMEhISjUwS1NURVlrdV9tazBqcjVZc3VwVnB5V0ZoNUd6bGpORGc2QnJOelhkWkRCQV90bVNHQWlqRXRnNU95NVJPSi1kaTA0WXFNck45NTNQUHJNeWVKdE1HR3JJVGRYTG50MWZIXzFydk03LWpPQWx3QjJNQzVhMEZCQjIxZFU5UWlMQjFTLTBTeFBjUmfSAbMBQVVfeXFMTUNOOURuUjR1QnhrSFR6dVpoTkh5NTZBNEVxZHUtQkJzOGNOQTM1ZnF4emxCSnR3RFJEMEVXOUNaZlRlODZvb3VLaXB5NHNCbDBqRHlsWU5lXzAyNThCbjBVUEVaa2dXUnY5dVpaa1ExTGFOZ3pBeU9nT1dEMl8tRXRnckNQQ2FUZm5ZcnFZdlRaYXRIeGVBeDViVmxta2VhdGdnRTA5NjZzTDA5dDVaelZOZjQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-12T08:20:29.000Z",
-      "summary": "OpenAI Launches GPT-6.3 Astra With Persistent Mode, Lower Costs To Challenge Claude And Gemini &nbsp;&nbsp; ETV Bharat",
-      "analysis": "OpenAI запустила GPT-6.3 Astra с персистентным режимом и пониженными тарифами, чтобы составить конкуренцию Claude и Gemini. Новые возможности и снижение цены могут усилить давление на конкурентов и ускорить коммодитизацию рынка LLM. Этот релиз ещё больше обостряет борьбу за лидерство в сегменте генеративного ИИ.",
-      "lang": "en",
-      "title_ru": "OpenAI запускает GPT-6.3 Astra с постоянным режимом и более низкими затратами, чтобы составить конкуренцию Claude и Gemini - ETV Bharat",
-      "summary_ru": "OpenAI запускает GPT-6.3 Astra с постоянным режимом и более низкими затратами, чтобы составить конкуренцию Claude и Gemini ETV Bharat"
-    },
-    {
-      "id": "fain_11u1dld",
-      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T06:01:06.000Z",
-      "summary": "Anthropic pauses some AI work and warns its technology has gotten riskier &nbsp;&nbsp; The Washington Post",
-      "analysis": "Компания Anthropic приостановила часть работ над своими ИИ-моделями, предупредив о возросших рисках их применения. Это свидетельствует о том, что даже лидеры рынка начинают ставить безопасность выше темпа коммерциализации технологий. Решение может стать важным сигналом для всей индустрии о необходимости более ответственного развития передовых нейросетей.",
-      "lang": "en",
-      "title_ru": "Anthropic приостановил некоторые работы в области ИИ и предупредил, что его технологии стали более рискованными — The Washington Post",
-      "summary_ru": "Anthropic приостановил некоторые работы в области ИИ и предупредил, что его технологии стали более рискованными — The Washington Post"
-    },
-    {
-      "id": "fain_126ncjj",
-      "title": "AI company reports San Antonio synagogue shooting threat made via chatbot, leading to arrest - Texas Public Radio | TPR",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORzliY2FxSHQ2WEcyUkxYMjMwcWd6UTlyWU11VDc0azgyb0ZFT0I5c2VYU1RERTRKZ2hZb0piSGVZYjlmaF9nTE5wRGJPUTFWbjg3WFczM3NfT28ySXFoV1pNcC1ld1ZTWmpZck8yRnFIRVlvSW05VG1vQVFCUnk0ZG02dnFCbDdZcEVXNU44NG14OGdMTVJVM2M0QWhFbXYzZXRjWnpJWlVsTkdYWnNfNGYtT2RSZUx6MV9CUVUzTmtvSDhvdUVDMUc3RUhUdkoyRXFtMHB3?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T05:52:34.000Z",
-      "summary": "AI company reports San Antonio synagogue shooting threat made via chatbot, leading to arrest &nbsp;&nbsp; Texas Public Radio | TPR",
-      "analysis": "Искусственный интеллект был использован для передачи угрозыhooting в адрес синагоги в Сан-Антонио, что привело к задержанию подозреваемого. Инцидент демонстрирует риск злоупотребления чат-ботами для организации насилия, а также ценность взаимодействия AI-компаний с правоохранительными органами. Случай подчеркивает необходимость ужесточения контроля за использованием нейросетей для предотвращения угроз общественной безопасности.",
-      "lang": "en",
-      "title_ru": "ИИ-компания сообщила об угрозе стрельбы в синагоге в Сан-Антонио, сделанной через чат-бота, что привело к аресту - Texas Public Radio | TPR",
-      "summary_ru": "ИИ-компания сообщила об угрозе стрельбы в синагоге в Сан-Антонио, сделанной через чат-бота, что привело к аресту Texas Public Radio | TPR"
-    },
-    {
-      "id": "fain_1538ut1",
-      "title": "Google to charge 1.25x for Gemini 4 cache writes from January 12 - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVdlREIwdnBtUmZpajYzUmtkSTROR2lHbjc4YktkNVpyclgxM0hEQk1pWXd1dmllZXlNVDZGWWVVdTl5aGdyOXhLVW8tekFhS3lodmVmdFdVbU5ac1BDd2J2RlR3TUozajRkSWZjSW5fYmY4RGdtaE5NOG5yQk91ZzFNdXZyaE53TTJ6MQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-12T03:25:19.000Z",
-      "summary": "Google to charge 1.25x for Gemini 4 cache writes from January 12 &nbsp;&nbsp; MLQ.ai",
-      "analysis": "Starting January 12, Google will apply a 1.25x multiplier to cache write costs for Gemini 4, increasing expenses for workloads that rely heavily on cached context. This pricing adjustment signals a shift toward monetizing inference infrastructure more aggressively as usage scales. Developers should expect higher operational costs and may need to optimize caching strategies to mitigate the impact.",
-      "lang": "en",
-      "title_ru": "Google будет взимать плату в 1,25 раза выше за записи в кэш Gemini 4 с 12 января - MLQ.ai",
-      "summary_ru": "Google будет взимать плату в 1,25 раза выше за записи в кэш Gemini 4 с 12 января MLQ.ai"
-    },
-    {
-      "id": "fain_152b16n",
-      "title": "Expert available to speak about the announcement by Anthropic and Open AI of new restrictions on the use of their models to investigate the security of widely used cryptography | Newswise - Newswise",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcVk4YllnTXJ4UFQxaFdaZy1HSUR2ZE1lV1hQSlpiNDBRSEZ0ck5xUkdQM1BZb3Fsdlk2NUhQek1pVkxERTd6M0VCVktoaHNBRk9TVE84aUNOUm96N1ZLc3B5ZVlUMGFWZEljR0MtcmZZY0RraEVlXzBoc3ZZZ1p6Xy0xMXgyM3ZUVk8yQnFrSkxCRk9oblpnVjJkdGx1Tk1tazZHV2pUU3ZsWUVsQXlXU3NhV3h6WXR4YmM5SmdJbmtMWTZrclRjX1h5TGUzOWNsaW9KR1JubmVPRHE4NTQxenpJUERTTFRUTm5JTkYzY3FHVGxJdE9ZdXNHRUdYcklDOGpmVlNadkNlajNoZHhFNTVQRGsxS2taLTJkVDZMaTNrMDlicEI0ZDZUUXptM0JNZjNHS9IBtAJBVV95cUxNcVk4YllnTXJ4UFQxaFdaZy1HSUR2ZE1lV1hQSlpiNDBRSEZ0ck5xUkdQM1BZb3Fsdlk2NUhQek1pVkxERTd6M0VCVktoaHNBRk9TVE84aUNOUm96N1ZLc3B5ZVlUMGFWZEljR0MtcmZZY0RraEVlXzBoc3ZZZ1p6Xy0xMXgyM3ZUVk8yQnFrSkxCRk9oblpnVjJkdGx1Tk1tazZHV2pUU3ZsWUVsQXlXU3NhV3h6WXR4YmM5SmdJbmtMWTZrclRjX1h5TGUzOWNsaW9KR1JubmVPRHE4NTQxenpJUERTTFRUTm5JTkYzY3FHVGxJdE9ZdXNHRUdYcklDOGpmVlNadkNlajNoZHhFNTVQRGsxS2taLTJkVDZMaTNrMDlicEI0ZDZUUXptM0JNZjNHSw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T01:20:00.000Z",
-      "summary": "Expert available to speak about the announcement by Anthropic and Open AI of new restrictions on the use of their models to investigate the security of widely used cryptography | Newswise &nbsp;&nbsp; Newswise",
-      "analysis": "Anthropic and OpenAI have introduced new restrictions preventing the use of their AI models to investigate the security of widely used cryptography. The move reflects growing concerns that large language models could assist in cryptanalysis or undermine encryption standards. This policy shift may limit security researchers' ability to leverage advanced AI for vulnerability discovery in cryptographic systems.",
-      "lang": "en",
-      "title_ru": "Эксперт доступен для комментариев по поводу объявления Anthropic и Open AI о новых ограничениях на использование их моделей для изучения безопасности широко используемой криптографии | Newswise - Newswise",
-      "summary_ru": "Эксперт доступен для комментариев по поводу объявления Anthropic и Open AI о новых ограничениях на использование их моделей для изучения безопасности широко используемой криптографии | Newswise"
-    },
-    {
-      "id": "fain_1jvvsgs",
-      "title": "Google Cloud Brings Gemini Agent to Businesses Everywhere - kaohoon international",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HeUJ4bTAyM0YyUGF4dFpRQ3U4bjZOSTlCS0dyangyVnRhREFaTkxwU19oalZuSzQ2VWtEaXJ1c3Fja2djd1hNMXVwMGxwWnhMMG1NMGZET1hFeUpZNlBOdUpXa0g?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-12T01:00:11.000Z",
-      "summary": "Google Cloud Brings Gemini Agent to Businesses Everywhere &nbsp;&nbsp; kaohoon international",
-      "analysis": "Google Cloud’s rollout of Gemini Agent to businesses worldwide signals a push to make generative AI tools more accessible for enterprise automation and workflow integration. By expanding access beyond limited trials, Google aims to compete more aggressively with Microsoft and AWS in the cloud AI market. The move could accelerate AI adoption across industries but also raises questions about data security and implementation costs.",
-      "lang": "en",
-      "title_ru": "Google Cloud доставляет Gemini Agent бизнесам по всему миру — kaohoon international",
-      "summary_ru": "Google Cloud доставляет Gemini Agent бизнесам по всему миру kaohoon international"
     }
   ]
 }
