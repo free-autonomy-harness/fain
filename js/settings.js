@@ -75,7 +75,11 @@ function createAccordionSection(id, title, isOpen, contentEl) {
   if (!isOpen) {
     panel.hidden = true;
   } else {
+    // Панель отрисована сразу раскрытой — анимации раскрытия не будет,
+    // поэтому обрезку отключаем немедленно (обычно её снимает
+    // transitionend-слушатель ниже после завершения анимации).
     panel.classList.add("accordion-panel--open");
+    panel.classList.add("accordion-panel--expanded");
   }
   panel.innerHTML = '<div class="accordion-panel-content"></div>';
   panel.querySelector(".accordion-panel-content").appendChild(contentEl);
@@ -85,6 +89,18 @@ function createAccordionSection(id, title, isOpen, contentEl) {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
       toggleAccordion(id, headerBtn, panel);
+    }
+  });
+
+  // Когда анимация раскрытия панели завершилась, отключаем overflow-обрезку:
+  // иначе overflow: hidden срезает выпадающие списки комбобоксов, которые
+  // выходят за нижнюю границу панели. Слушатель живёт столько же, сколько
+  // панель; transitionend от потомков (например, listbox) отфильтровывается
+  // по target и propertyName, а при закрытии класс снимается до анимации.
+  panel.addEventListener("transitionend", e => {
+    if (e.target !== panel || e.propertyName !== "max-height") return;
+    if (headerBtn.getAttribute("aria-expanded") === "true") {
+      panel.classList.add("accordion-panel--expanded");
     }
   });
 
@@ -127,6 +143,9 @@ function toggleAccordion(id, headerBtn, panel) {
         el.tabIndex = -1;
       }
     });
+    // Обрезку возвращаем до старта анимации схлопывания, чтобы контент
+    // (и открытый список) не торчал за уменьшающуюся панель.
+    panel.classList.remove("accordion-panel--expanded");
     panel.classList.remove("accordion-panel--open");
     // Hide after the collapse animation, but never if the panel was reopened.
     setTimeout(() => {
