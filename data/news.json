@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:44:36.160Z",
+  "updated_at": "2026-12-14T20:28:08.263Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -8,11 +8,140 @@
     "MIT Tech Review AI",
     "Microsoft AI Research",
     "OpenAI",
-    "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1b6alrz",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "analysis": "Новый проект OpenAI Skydive позволяет управлять компьютером голосом через прямую интеграцию с языковыми моделями, исключая необходимость в клавиатуре и мыши. Такой подход обещает существенно ускорить взаимодействие с ПК и сделать его более интуитивным, но одновременно вызывает опасения по поводу конфиденциальности и безопасности постоянного аудиопотока.",
+      "lang": "en",
+      "title_ru": "OpenAI’s Skydive предлагает высокоскоростное голосовое управление компьютером",
+      "summary_ru": "Skydive позволяет управлять компьютером, разговаривая с моделями OpenAI напрямую."
+    },
+    {
+      "id": "fain_1s1bzte",
+      "title": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more",
+      "url": "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T19:33:30.000Z",
+      "summary": "Today’s best Google Play app and game deals are ready, including SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths & Danger, Branch Line, Duriano, and more. Just be sure to dive into the Amazon all-time low on Galaxy Watch 9 and Galaxy Watch Ultra 2 at up to $192 off . more…",
+      "analysis": "Сегодня на Google Play появились скидки на несколько популярных игр и приложений, включая Balatro, SENTINEL 519: SAGA – GENESIS, Asdivine Dios и другие проекты. Параллельно Amazon предлагает исторически низкие цены на Galaxy Watch 9 и Galaxy Watch Ultra 2 со скидкой до 192 долларов. Это хорошая возможность для пользователей Android обновить игровую библиотеку или приобрести умные часы по выгодной цене.",
+      "lang": "en",
+      "title_ru": "Понедельничные скидки и бесплатные приложения для Android: Balatro, SENTINEL 519, Branch Line и другие",
+      "summary_ru": "Сегодняшние лучшие предложения на приложения и игры в Google Play готовы, включая SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths & Danger, Branch Line, Duriano и другие. Не упустите исторический минимум на Amazon для Galaxy Watch 9 и Galaxy Watch Ultra 2 со скидкой до $192. Ещё…"
+    },
+    {
+      "id": "fain_1yal88d",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-14T19:32:28.000Z",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "analysis": "Apple не включит функции Siri Recap и Live Rewind в ближайшее обновление ПО, продолжая дорабатывать свои инструменты Audio Intelligence. Параллельно компания постепенно внедряет новые ИИ-возможности Siri в приложения и устройства. Это свидетельствует об осторожной стратегии Apple в отношении сложных функций искусственного интеллекта.",
+      "lang": "en",
+      "title_ru": "Apple сообщает, что Siri Recap и Live Rewind не будут включены в последнее обновление ПО",
+      "summary_ru": "Apple сообщает, что продолжает дорабатывать свои функции Audio Intelligence, одновременно внедряя новые инструменты Siri AI в своих приложениях и устройствах."
+    },
+    {
+      "id": "fain_1t1t414",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "analysis": "OpenAI анонсировала функцию Skydive для десктопного приложения ChatGPT на macOS, позволяющую ИИ самостоятельно управлять компьютером и выполнять задачи быстрее человека. Использование новой модели GPT-6.1 Terra сигнализирует о переходе к полноценным цифровым агентам, но одновременно вызывает серьёзные опасения по поводу безопасности и конфиденциальности данных. Если технология оправдает ожидания, это может существенно трансформировать привычки взаимодействия с ПК.",
+      "lang": "en",
+      "title_ru": "OpenAI заявляет, что ChatGPT будет использовать ваш компьютер быстрее, чем вы, с помощью Skydive",
+      "summary_ru": "OpenAI внедряет крупное обновление для десктопного приложения ChatGPT для macOS, заявляя, что оно теперь может управлять вашим компьютером, чтобы делать вещи за долю времени, которое потребовалось бы человеку. Компания называет этот более быстрый интерфейс Skydive, и он работает на новой модели OpenAI GPT-6.1 Terra, позволяя кликать через приложения, […]"
+    },
+    {
+      "id": "fain_c251s8",
+      "title": "GPT-6.3 Astra, Gemini Agent, Claude Duet: work partner - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3dyaHJlUFZBbU1SLUNnX2NaY0s2Sm5pbmhRNEpWc2FBMFBlcmVEMHFQQU1kMlRqTFlmRkw3ZWd6UkNKVkR0SGNIdG55MkFhWWdhNGJTUFF6Q1ZGVzNrODRxVkcxM1M2UjBIa2daV3czYkRaQWlQRjl1bFpBOUpMUkNGa3VuVU5WZlRZbVRON0MwcXBF?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-14T18:53:08.000Z",
+      "summary": "GPT-6.3 Astra, Gemini Agent, Claude Duet: work partner &nbsp;&nbsp; TechTarget",
+      "analysis": "Новые модели GPT-6.3 Astra, Gemini Agent и Claude Duet позиционируются как полноценные рабочие партнеры, а не просто инструменты. Это сигнализирует о переходе к более глубокой интеграции ИИ в бизнес-процессы и повседневную совместную работу с людьми. Такой подход может ускорить автоматизацию рутины и существенно трансформировать привычные рабочие процессы.",
+      "lang": "en",
+      "title_ru": "GPT-6.3 Astra, Gemini Agent, Claude Duet: партнёр по работе - TechTarget",
+      "summary_ru": "GPT-6.3 Astra, Gemini Agent, Claude Duet: партнёр по работе TechTarget"
+    },
+    {
+      "id": "fain_k1xwqw",
+      "title": "More computing power will help Anthropic build better AI models: Morgan Stanley's Brian Nowak - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUXJTeUdDVGRlRHdQV0hrRjBMS1VuNlNvUGVCRDQ1dFlNZGpQejQ3U0oxajV1SklLZDMwQkZLUlhFZUxfWDFBVFN0QldYM09Db1RnNVhyNXpMc2J0QWFYQjQ4MGpScDZHZlpRa09WZDVCcEwyV09wbVhhdWM5QzRLWUJkRi14UmZhLVV4RHdRcnNGT0dzVWtXYkxsdWlBbzV1R3FteGl1N3A5T3gwQlNhZlZSdUtHcVo3RlRUNmJBWVJtaFpWQndCYmI3VUo4dzg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T18:46:47.000Z",
+      "summary": "More computing power will help Anthropic build better AI models: Morgan Stanley's Brian Nowak &nbsp;&nbsp; CNBC",
+      "analysis": "Увеличение вычислительных мощностей позволит Anthropic разрабатывать более передовые ИИ-модели, отмечает аналитик Morgan Stanley Брайан Новак. Это подчёркивает критическую роль масштабирования инфраструктуры для прогресса в области искусственного интеллекта. Однако такой путь требует значительных капитальных вложений и может усилить разрыв между крупными игроками и меньшими участниками рынка.",
+      "lang": "en",
+      "title_ru": "Больше вычислительной мощности поможет Anthropic создавать более совершенные модели ИИ: Morgan Stanley's Brian Nowak - CNBC",
+      "summary_ru": "Больше вычислительной мощности поможет Anthropic создавать более совершенные модели ИИ: Morgan Stanley's Brian Nowak CNBC"
+    },
+    {
+      "id": "fain_vw93mq",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-14T18:32:19.000Z",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
+      "analysis": "Apple выпустила iOS 27.3, значительно расширив возможности Siri AI и обновив приложения Safari, Health и Apple TV. Это продолжение масштабного пересмотра голосового ассистента, начатого с iOS 27, а в будущем компания планирует ещё более крупные обновления, ориентированные на многозадачность. Обновление подтверждает стратегию Apple по глубокой интеграции ИИ в экосистему iPhone.",
+      "lang": "en",
+      "title_ru": "Обновление Apple iOS 27.3 расширяет возможности Siri AI",
+      "summary_ru": "Apple только что выпустила iOS 27.3, представив расширенные возможности Siri AI наряду с дополнительными обновлениями приложений Safari, Health и Apple TV на iPhones. Это еще одно крупное обновление программного обеспечения с тех пор, как Apple запустила долгожданную модернизацию Siri AI с выходом iOS 27 в сентябре, при этом Bloomberg сообщает, что для iOS ожидаются еще более крупные обновления, ориентированные на многозадачность […]"
+    },
+    {
+      "id": "fain_1md8bzl",
+      "title": "Libernovo’s Omni Pro office chair adjusted to me way before I could do the same",
+      "url": "https://9to5google.com/2026/12/14/libernovo-omni-pro-review/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T18:30:00.000Z",
+      "summary": "“Don’t forget to charge your chair batteries” wasn’t on my 2026 bingo card, but the Libernovo Omni Pro changed that. more…",
+      "analysis": "Кресло Libernovo Omni Pro иллюстрирует переход офисной мебели к полной автоматизации: оно регулируется под пользователя ещё до того, как тот успевает настроить его вручную. При этом необходимость заряжать аккумуляторы кресла делает его зависимым от источника питания и добавляет новый шаг в повседневное обслуживание. Такой подход показывает, как «умные» технологии проникают даже в привычные предметы интерьера, меняя привычки работы.",
+      "lang": "en",
+      "title_ru": "Офисное кресло Libernovo Omni Pro настроилось под меня гораздо раньше, чем я сам мог бы это сделать",
+      "summary_ru": "«Не забудьте зарядить батареи вашего кресла» не входило в мои планы на 2026 год, но Libernovo Omni Pro изменило это"
+    },
+    {
+      "id": "fain_15bxtl2",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-14T18:16:12.000Z",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
+      "analysis": "Apple откладывает запуск функций Siri Recap и Live Rewind для новых моделей Apple Watch, которые должны были превратить часы в устройства с постоянным прослушиванием. Компания объясняет перенос необходимостью доработать технологии и учесть обратную связь пользователей и широкого сообщества. Это подчёркивает растущее внимание к конфиденциальности и потенциальным рискам всёдлушания в носимой электронике.",
+      "lang": "en",
+      "title_ru": "Apple откладывает Siri Recap и Live Rewind",
+      "summary_ru": "Apple откладывает Siri Recap и Live Rewind, две функции, которые позволили бы пользователям превратить Apple Watch Series 12 и Ultra 4 в устройства с постоянным прослушиванием. «Мы откладываем публичный выпуск Siri Recap и Live Rewind, пока продолжаем их дорабатывать и учитывать обратную связь от клиентов и широкого сообщества», — сказал представитель Apple […]"
+    },
+    {
+      "id": "fain_1b5za3x",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "analysis": "Появляется растущий рынок ИИ-клонов и цифровых двойников, позволяющих монетизировать голос, образ и профессиональный опыт конкретных людей. Это создаёт новые источники дохода и меняет привычные модели труда, но порождает острые этические и правовые вопросы о согласии, авторских правах и владении собственной личностью. Отраслям, включая медицину, придётся адаптироваться к этому феномену, пока правовая база ещё не успела его формализовать.",
+      "lang": "en",
+      "title_ru": "Экономика клонов ИИ",
+      "summary_ru": "Эта история впервые появилась в The Algorithm, нашем еженедельном информационном бюллетене об ИИ. Чтобы получать такие истории в свой почтовый ящик первыми, подпишитесь здесь. В октябре я провёл приятный, но тревожный телефонный разговор с Брайаном Мишелем, нефрологом, частично вышедшим на пенсию (то есть врачом, который работает с почками), из его дома в Нью-Джерси. Я был…"
+    },
+    {
+      "id": "fain_8c11ad",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_7cntym",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -24,6 +153,16 @@
       "lang": "en",
       "title_ru": "OpenAI и NORAD добавляют новогодней магии в «NORAD Tracks Santa»",
       "summary_ru": "Исследуй три новогодних активности от OpenAI и NORAD в ChatGPT. Разработай наряд эльфа, преврати идею игрушки в раскраску или создай новогоднюю историю."
+    },
+    {
+      "id": "fain_uhbcke",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-14T17:37:01.000Z",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1w4v9y8",
@@ -103,6 +242,16 @@
       "publishedAt": "2026-12-14T16:48:41.000Z",
       "summary": "Today’s 9to5Toys Lunch Break is headlined by the latest Galaxy Watch releases – Galaxy Watch 9 and Galaxy Watch Ultra 2 have hit Amazon all-time lows, but you can score them for even less down below with the Ultra 2 at up to $192 off and Watch 9 up to $125 off . Those offers join the all-new Amazon Fire TV Stick 4K down at just $25 and all-time lows on the new aluminum Kindle . Just be sure to scope out the massive collection of Nothing holiday d",
       "analysis": "Сегодня на Amazon стартовали масштабные скидки на потребительскую электронику: Samsung Galaxy Watch 9 и Ultra 2 обновили исторические минимумы с экономией до 192 и 125 долларов соответственно. Вместе с ними дешевеют Fire TV Stick 4K, новый алюминиевый Kindle и акустика Nothing, что указывает на начало праздничного сезона распродаж. Это удачный момент для обновления гаджетов по сниженным ценам.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_x7n0d",
+      "title": "Anthropic's Enterprise AI Push Wins Over Wall Street. But Here Are The Risks. - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkdTNTJlQlNXbVl1djV0dHFVZmNQbC1tM2VZREN2UU5CNWZJdkJlMTJXTHd3TTkxY0dLaHdhMjVweU5RakRhY29sRGgtbHZSdjBMbFFVaG1LNUxFYllYWFEzbWVHVDU4cXhIemRLYWRIQ2tNV3FPajE3QUxJLVN5Q0lzVVdYcXZKRFhYNFlSZE9DMHhZbzYxdi1yU1JOX0lrTVhOZXdQbw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T16:36:00.000Z",
+      "summary": "Anthropic's Enterprise AI Push Wins Over Wall Street. But Here Are The Risks. &nbsp;&nbsp; Investor's Business Daily",
+      "analysis": "",
       "lang": "en"
     },
     {
@@ -316,6 +465,16 @@
       "summary_ru": "Если вы фанат эмуляции и портативных игровых устройств на Android, будет хорошей новостью узнать, что LineageOS официально добавила поддержку как Odin3 Portal ( odin3portal ), так и Retroid Pocket Duo ( RPDuo ). Подробнее…"
     },
     {
+      "id": "fain_1yy5x30",
+      "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks - Axios",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T10:04:34.000Z",
+      "summary": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks &nbsp;&nbsp; Axios",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_24m5zu",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
@@ -420,182 +579,14 @@
       "summary_ru": "Руководитель Anthropic говорит «Мы не знаем, как» работают модели ИИ"
     },
     {
-      "id": "fain_dsgiw2",
-      "title": "Google Cloud brings Gemini Agent to businesses everywhere - CoinGeek",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0FlSTIxdUgxNkRudXl6cEt5NEFIa2Y0ZE93VGEya2d1c0YzQXpGYnZhd25sd25lT3hWNHhMVlA3X3hrUzhrdUtaTjhRWkU0T0VpTzI3OFkyUU44NkRuTkRBNDBRaEtlOG9FeDVjdS1HQnF0VHVIbEpvdXJDNmNOSElzVXg2QQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T04:00:00.000Z",
-      "summary": "Google Cloud brings Gemini Agent to businesses everywhere &nbsp;&nbsp; CoinGeek",
+      "id": "fain_19pzf29",
+      "title": "Anthropic CEO Dario Amodei rejects AI researcher’s extinction prediction - Washington Examiner",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTFYak1EcWg5WkdWcHBRUFp5OEplb2ZVYXNqamtXOXJ5bVBNRGJud0tCUWUwaVctcVdweG9odm1BcUNsZjJySklzOFZ0QlU0OXVOaHFSVVVTNW1iQzJ3Q2h6Q2hrMWJXcFNXb3hkWm03QUZYTjRIUEVWUWxRSWRzdmtRRHJFX29wWUhUeUJ5WjQ1aFZDRm42Ymh4YVNMaTFBRTlaM0toVlVENUlONGl4U1dUQXVOZlJUUmFSVFRn?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T04:09:13.000Z",
+      "summary": "Anthropic CEO Dario Amodei rejects AI researcher’s extinction prediction &nbsp;&nbsp; Washington Examiner",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_1j2g2l2",
-      "title": "Google Expands Gemini Agent Globally With Enterprise AI Automation And New Model Integrations - Pulse 2.0",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3dOMGhLekJTUmQ0N2sycVhXb1F2VFQ2YUlaSFFueW9LQUJkR0Y0LUd0SFZvSTliWS1ZRnRCaEltdjdwcWlJWTVNU3N2d1JvcU90d3FMMjFZalBnOUNYMEl3NE1EVWYyTFI5QVRLd2pPS3prOVRDcEQ2U3VScGE4Mnp6SW5TazlaMnUteFdzWXZFVTNnQmliMkN6MnBFNGxWbThvdUtkSDAyZHloYVh1WDRRQQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T02:37:47.000Z",
-      "summary": "Google Expands Gemini Agent Globally With Enterprise AI Automation And New Model Integrations &nbsp;&nbsp; Pulse 2.0",
-      "analysis": "Google расширяет развертывание ИИ-агента Gemini по всему миру, ориентируясь на автоматизацию корпоративных процессов и интеграцию новых моделей. Этот шаг направлен на укрепление позиций компании в сегменте enterprise-решений и расширение функциональных возможностей платформы. Усиление автоматизации бизнес-задач позволит Google составить более серьезную конкуренцию другим игрокам на рынке корпоративного ИИ.",
-      "lang": "en",
-      "title_ru": "Google расширяет Gemini Agent по всему миру с автоматизацией корпоративного ИИ и новыми интеграциями моделей - Pulse 2.0",
-      "summary_ru": "Google расширяет Gemini Agent по всему миру с автоматизацией корпоративного ИИ и новыми интеграциями моделей Pulse 2.0"
-    },
-    {
-      "id": "fain_fdpaw2",
-      "title": "Anthropic CEO Warns 'We Don't Know How' AI Models Work - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1RmTWdyV21qQlJab3NwODlHS2VaZGdlREh0Wjc1NDJRb3NqcTdPSWlWU1AxVDdzcFd5MkVyaG9OMXg5YVAtNzhobnNTb1Bzekhtc0wtY3NpOHN0eFplelVPeWEzcU16SXdsN2ViT3ZMOG50eHlnaFFFc0lmTkdOQ2RwVmhhM1U1OEotWGpobklxbm94?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T02:11:00.000Z",
-      "summary": "Anthropic CEO Warns 'We Don't Know How' AI Models Work &nbsp;&nbsp; Barron's",
-      "analysis": "Глава Anthropic признал, что разработчики до конца не понимают, как именно работают передовые ИИ-модели, что делает их поведение частично непредсказуемым. Это усиливает опасения по поводу безопасности и выравнивания систем с человеческими ценностями, поскольку контроль над технологией осложняется отсутствием интерпретируемости. Ситуация может ускорить ужесточение регулирования и требований к прозрачности в разработке ИИ.",
-      "lang": "en",
-      "title_ru": "Генеральный директор Anthropic предупреждает: «Мы не знаем, как работают модели ИИ» - Barron's",
-      "summary_ru": "Генеральный директор Anthropic предупреждает: «Мы не знаем, как работают модели ИИ». Barron's"
-    },
-    {
-      "id": "fain_2ajvkw",
-      "title": "GPT-6.3 Astra vs Gemini 4 Pro: The Model That Isn't - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZ0M5cGp1U0lvcGRNVWFZV0Q4ejliQnhzcl8zRWYxeE9OV2dZSVFrY2U0djRwWWVCUXEzMWhJRG9JcUdEVHFXcHd0S0l5WEZlbDdLVFZYTUJrY1pOUm0xQTN4TnJmYkVhMUdHRg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T00:46:15.000Z",
-      "summary": "GPT-6.3 Astra vs Gemini 4 Pro: The Model That Isn't &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Заголовок противопоставляет модели GPT-6.3 Astra и Gemini 4 Pro, но формулировка «The Model That Isn't» указывает на то, что одна из них может быть нереальной или ещё не анонсированной. Упоминание OrcaRouter намекает на инструмент маршрутизации между такими ИИ-системами на этапе слухов. Новость подчёркивает неопределённость вокруг будущих поколений крупных языковых моделей.",
-      "lang": "en",
-      "title_ru": "GPT-6.3 Astra против Gemini 4 Pro: Модель, которой нет - OrcaRouter",
-      "summary_ru": "GPT-6.3 Astra против Gemini 4 Pro: Модель, которой нет  OrcaRouter"
-    },
-    {
-      "id": "fain_1952p84",
-      "title": "GPT-6.3 Astra vs Gemini 4 Argon: The 15 Dec Deadline - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1aGV2N1RFU0d6SkVkUXFpX0VGcFJDNWYxZ0NfVmtqN0pBckczcWNHdndqNU9uUlM0SVE1RmEyU0FfLUk4Z2VRWmJ5QzJLOXE3emx5M1gyUTZRT1ozc1F1LXJqMS0wZ0o5WVdQQjFBSQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T00:45:00.000Z",
-      "summary": "GPT-6.3 Astra vs Gemini 4 Argon: The 15 Dec Deadline &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Новость о сравнении GPT-6.3 Astra и Gemini 4 Argon с дедлайном 15 декабря свидетельствует о готовящемся ключевом этапе в развитии передовых нейросетей. К этой дате ожидается проведение тестов или публикация результатов, что позволит оценить относительные сильные стороны обеих моделей. Это событие может повлиять на стратегию компаний и разработчиков, выбирающих платформу для интеграции генеративного ИИ.",
-      "lang": "en",
-      "title_ru": "GPT-6.3 Astra против Gemini 4 Argon: Дедлайн 15 декабря — OrcaRouter",
-      "summary_ru": "GPT-6.3 Astra против Gemini 4 Argon: Дедлайн 15 декабря — OrcaRouter"
-    },
-    {
-      "id": "fain_1i7cjw9",
-      "title": "Anthropic's Amodei on how AI can help study and potentially cure disease - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF9ZMExjZGpCUlFMNDN1cEdRUE5fNE8xNG9MNHg0SjliTWNBMkNXeDFaZm5wcHd1THVXakJkaWt0YWRXYk15dDZoOGJvRmYtRTlweF9kb3ZWRWVmdkJlVkpfblM3VjI5ZnJHeURTX0RjUXRxMVlQRF84RDlhdVJrZnJGYzJKZ3pfLUliQzVVOU9PSlVqQTZiUnZnckpuWmxRejFkbnhaaG9lby0xWWJOdmR3?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T00:27:21.000Z",
-      "summary": "Anthropic's Amodei on how AI can help study and potentially cure disease &nbsp;&nbsp; CBS News",
-      "analysis": "Глава Anthropic Дарио Амойди подчеркнул потенциал искусственного интеллекта в ускорении исследований заболеваний и разработке новых методов лечения. По его мнению, ИИ может существенно сократить время на анализ биомедицинских данных и поиск терапевтических целей. Это подтверждает растущий интерес технологических компаний к применению ИИ в фармацевтике и здравоохранении.",
-      "lang": "en",
-      "title_ru": "Anthropic's Amodei о том, как ИИ может помочь изучать и потенциально излечивать болезни - CBS News",
-      "summary_ru": "Anthropic's Amodei о том, как ИИ может помочь изучать и потенциально излечивать болезни CBS News"
-    },
-    {
-      "id": "fain_h8g1et",
-      "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T00:27:16.000Z",
-      "summary": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong &nbsp;&nbsp; CBS News",
-      "analysis": "На интервью CBS 60 Minutes глава Anthropic Дарио Амойди заявил, что ИИ открывает огромные возможности, но несет серьезные риски, если не уделять должного внимания безопасности и выравниванию систем с человеческими ценностями. Он раскритиковал ряд технологических компаний за приоритет скорости коммерциализации над ответственным развитием ИИ. Это подчеркивает растущий раскол в отрасли между погоней за прибылью и необходимостью гарантировать безопасность технологий.",
-      "lang": "en",
-      "title_ru": "9 ключевых выводов из интервью генерального директора Anthropic Дарио Амодеи программе 60 Minutes: потенциал и риски ИИ, а также ошибки некоторых технологических компаний — CBS News",
-      "summary_ru": "9 ключевых выводов из интервью генерального директора Anthropic Дарио Амодеи программе 60 Minutes: потенциал и риски ИИ, а также ошибки некоторых технологических компаний — CBS News"
-    },
-    {
-      "id": "fain_1kpnr4h",
-      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T00:00:13.000Z",
-      "summary": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI &nbsp;&nbsp; CBS News",
-      "analysis": "Интервью Дарио Амодеи в программе 60 Minutes подчеркивает растущее внимание mainstream-общественности к балансу между преимуществами ИИ и его потенциальными рисками. Как глава Anthropic, он, вероятно, акцентировал важность ответственного развития передовых моделей и необходимость мер безопасности, что отражает общую тенденцию индустрии к саморегулированию. Трансляция на крупном телеканале свидетельствует о том, что дискуссия об ИИ становится частью широкого общественного и политического дискурса.",
-      "lang": "en",
-      "title_ru": "Транскрипт 60 Minutes: Генеральный директор Anthropic Дарио Амодеи о преимуществах и опасностях ИИ - CBS News",
-      "summary_ru": "Транскрипт 60 Minutes: Генеральный директор Anthropic Дарио Амодеи о преимуществах и опасностях ИИ CBS News"
-    },
-    {
-      "id": "fain_1s12yne",
-      "title": "Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10% - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjlJRDRUUjJQUUpMX3NKeUJoeEV5bHFDU20zMkZra3JfNS1wb3NYdXE5a0E5V1FFTW9UZDdwdWp3S2FDMnF2cWlIc0NqQm1VTGptS2MzQ2FadGh1VFkxWl85TWwwemRlUmg0dHdOcnNvQng4ek1XMjRDN0Q2Y0RJTE4ycW81bzdsSWhnd0lQcFNlVHF1VnQ1a3h4QkV1SmxmbkNuQkpDalB4R2xUNEN4MEJ5ZVAyMTZ4TUNFVU5R?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10% &nbsp;&nbsp; CBS News",
-      "analysis": "Генеральный директор Anthropic Дарио Амодеи считает риск вымирания человечества из-за ИИ значительно ниже 10%, выражая оптимизм относительно безопасности технологии. Такая оценка от лица одного из главных разработчиков может ослабить страхи общества и повлиять на дискуссии о регулировании отрасли. Одновременно заявление подчеркивает курс Anthropic на ответственное развитие своих ИИ-моделей.",
-      "lang": "en",
-      "title_ru": "Генеральный директор Anthropic Дарио Амойди заявляет, что риск вымирания из-за ИИ «гораздо ниже» 10% — CBS News",
-      "summary_ru": "Генеральный директор Anthropic Дарио Амойди заявляет, что риск вымирания из-за ИИ «гораздо ниже» 10% CBS News"
-    },
-    {
-      "id": "fain_nq8e7k",
-      "title": "Watch Anthropic’s Amodei Says US Must Overtake China on AI - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGZNa2dvUkNDNzAyNmNtdE11S05tak9pbkYyUDZVcVlJOEJUUnZ3UWRsakM1MHQzcVhyY2R4WjBzOHd5TTVOMWZOaW9xSGRmRnBScWZ0WnA0cElXTmV5ekJlV3lOb0s1OVluTWJCWG01VFNGdmRwYWstb0QxOHVIc0VKeDZGMHNMNjh6UEQxRWdKTlRQT3pobnNrb0kxU0JhV2s1OExoMHlIZE0?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Watch Anthropic’s Amodei Says US Must Overtake China on AI &nbsp;&nbsp; Bloomberg.com",
-      "analysis": "Дарио Амойди из Anthropic призвал США опередить Китай в развитии ИИ, подчёркивая рост технологического соперничества между двумя державами. Заявление лидера ведущей лаборатории искусственного интеллекта свидетельствует о необходимости увеличения инвестиций и государственной поддержки отрасли. Это может усилить давление на американские власти в плане ужесточения экспортных контролей и стимулирования внутренних разработок.",
-      "lang": "en",
-      "title_ru": "Смотрите: Амодеи из Anthropic говорит, что США должны обогнать Китай в сфере ИИ - Bloomberg.com",
-      "summary_ru": "Смотрите: Амодеи из Anthropic говорит, что США должны обогнать Китай в сфере ИИ Bloomberg.com"
-    },
-    {
-      "id": "fain_1f6pwnc",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-13T23:45:15.000Z",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the",
-      "analysis": "Simon Willison расширил свой CLI-инструмент shot-scraper новой командой video, которая позволяет записывать видеоролики взаимодействия с веб-страницами. Формат описания действий на YAML специально адаптирован для ИИ-агентов, упрощая создание роликов их работы. Это облегчает документирование и наглядную демонстрацию задач, выполняемых автономными агентами в браузере.",
-      "lang": "en",
-      "title_ru": "shot-scraper video, чтобы агенты могли снимать видео о своей работе (Datasette Advent Day 13)",
-      "summary_ru": "shot-scraper video, чтобы агенты могли снимать видео о своей работе (Datasette Advent Day 13) Ранее в этом году я добавил команду shot-scraper video в свой CLI-инструмент shot-scraper для создания скриншотов и взаимодействия с веб-страницами из терминала. shot-scraper video использует формат YAML для описания последовательности действий над веб-сайтом во время записи видео. Формат разработан так, чтобы агенты могли легко его писать, после первого прочтения"
-    },
-    {
-      "id": "fain_zdezft",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-13T22:16:51.000Z",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that",
-      "analysis": "Новая модель GPT-6.3 Astra быстро привлекла внимание благодаря мощным возможностям в области генерации видео и 3D-моделирования. Ранние эксперименты пользователей подтверждают высокую степень проработки анимации и визуального контента. Параллельно обсуждение понятия «AI-slop» указывает на растущие опасения по поводу перенасыщения информационного пространства низкокачественным синтетическим контентом.",
-      "lang": "en",
-      "title_ru": "GPT-6.3 Astra — зверь в создании видео и 3D-моделировании",
-      "summary_ru": "До всеобщего доступа прошло всего около 48 часов, но уже становится ясно, что одна из самых впечатляющих возможностей нового GPT-6.3 Astra от OpenAI — это талант к 2D- и 3D-анимации и моделированию. Я поделюсь несколькими своими экспериментами и разберу, как были достигнуты эти результаты. 2D-анимация AI-шлака: Мэтью Берман поделился своим результатом для промпта \"Сделай самое видео из AI-шлака, которое только можно\". Я не смог устоять и попробовал это тоже."
-    },
-    {
-      "id": "fain_df1d1j",
-      "title": "Next year, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-13T21:51:05.000Z",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "analysis": "Apple планирует отметить 20-летие iPhone запуском серии новых продуктов, включая умные очки и несколько моделей смартфонов. Стратегия направлена на уширение экосистемы носящихся устройств и поддержание высоких продаж в юбилейный год, хотя успех будет зависеть от реальной инновационности новинок.",
-      "lang": "en",
-      "title_ru": "В следующем году Apple может выпустить умные очки и очень много iPhone",
-      "summary_ru": "Apple отметит 20-ю годовщину iPhone множеством новых продуктов."
-    },
-    {
-      "id": "fain_vd6yle",
-      "title": "Claude users’ biggest request is AI safety - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T19:33:17.000Z",
-      "summary": "Claude users’ biggest request is AI safety &nbsp;&nbsp; TechCrunch",
-      "analysis": "Пользователи Claude чаще всего просят уделить повышенное внимание безопасности ИИ, что свидетельствует о растущем интересе к ответственному развитию технологий. Для Anthropic это подтверждает стратегический акцент на выравнивании моделей и может стать важным конкурентным преимуществом. Вероятно, такой спрос повлияет на будущую дорожную карту Claude и подходы к обучению нейросетей.",
-      "lang": "en",
-      "title_ru": "Самый большой запрос пользователей Claude — безопасность ИИ — TechCrunch",
-      "summary_ru": "Самый большой запрос пользователей Claude — безопасность ИИ TechCrunch"
-    },
-    {
-      "id": "fain_5zd8ii",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-13T19:33:17.000Z",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "analysis": "Почти полмиллиона пользователей Claude назвали безопасность ИИ своим главным требованием к Anthropic. Это свидетельствует о смене приоритетов: аудитория ценит надёжность и этичность выше новых функций. Компании необходимо усилить фокус на выравнивании моделей и защите данных, чтобы оправдать ожидания пользователей.",
-      "lang": "en",
-      "title_ru": "Самый большой запрос пользователей Claude — безопасность ИИ",
-      "summary_ru": "Anthropic опросил 490 074 пользователя Claude и Claude Code о том, как ИИ повлиял на их жизнь и чего они хотят от компании."
     }
   ]
 }
