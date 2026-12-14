@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:08:22.767Z",
+  "updated_at": "2026-12-14T23:51:17.434Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,10 +9,21 @@
     "MIT Tech Review AI",
     "Microsoft AI Research",
     "OpenAI",
+    "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1jalqr",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-14T23:01:10.000Z",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple y",
+      "analysis": "ИИ сглаживает порог входа в WebAssembly, устраняя трение с инструментами и привязками (FFI) и одновременно порождая огромную потребность в быстрых переносимых песочницах. Теперь для плагинов, edge-вычислений, общей логики между клиентами или изоляции кода, сгенерированного агентами, не нужен отдел платформы уровня Google. Если вы ранее отклоняли WASM, стоит взглянуть на него заново.",
+      "lang": "en"
+    },
     {
       "id": "fain_1f54y9g",
       "title": "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
@@ -234,7 +245,9 @@
       "publishedAt": "2026-12-14T17:37:01.000Z",
       "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Генеральный директор Apple Джон Тернус говорит, что использует ИИ «много раз в день», и не только Siri",
+      "summary_ru": "Если спросить Джона Тернуса, Apple не является «пассивной» в отношении ИИ — она просто не хочет «выпускать технологию ради самой технологии». Медленное внедрение функций на базе ИИ стало одной из самых больших проблем, стоящих перед новым генеральным директором Apple, когда он сменил Тима Кука в начале этого года, поскольку компания по-прежнему отстает […]"
     },
     {
       "id": "fain_1w4v9y8",
@@ -309,6 +322,18 @@
       "summary_ru": "После объявления для корпоративных клиентов на прошлой неделе Google сегодня представил своего агента для личного использования. Приложение Gemini добавляет нового «Gemini agent», который служит непрерывным, проактивным чатом."
     },
     {
+      "id": "fain_18sgoid",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "analysis": "Стартап Kara привлек $8,2 млн на разработку системы охлаждения чипов ИИ с использованием лабораторных алмазов. Решение направлено на устранение одного из самых дорогих и сложных узких мест отрасли — отвода тепла от высокопроизводительных процессоров. Если технология оправдает ожидания, она может существенно снизить затраты на инфраструктуру ИИ и повысить её энергоэффективность.",
+      "lang": "en",
+      "title_ru": "Kara привлекла $8.2 млн на охлаждение чипов для ИИ с помощью алмазов, выращенных в лаборатории",
+      "summary_ru": "Охлаждение чипов для ИИ стало одним из самых стойких и дорогостоящих «узких мест» в отрасли."
+    },
+    {
       "id": "fain_1a2aool",
       "title": "Deals: Galaxy Watch 9/Ultra 2 up to $192 off, aluminum Kindle, AirFly Drive Android Auto $32, Nothing Headphone (a), more",
       "url": "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/",
@@ -326,7 +351,9 @@
       "publishedAt": "2026-12-14T16:36:00.000Z",
       "summary": "Anthropic's Enterprise AI Push Wins Over Wall Street. But Here Are The Risks. &nbsp;&nbsp; Investor's Business Daily",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Выход Anthropic на корпоративный рынок ИИ завоевывает Уолл-Стрит. Но есть и риски. - Investor's Business Daily",
+      "summary_ru": "Выход Anthropic на корпоративный рынок ИИ завоевывает Уолл-Стрит. Но есть и риски. Investor's Business Daily"
     },
     {
       "id": "fain_z6gqhd",
@@ -360,7 +387,9 @@
       "publishedAt": "2026-12-14T15:31:00.000Z",
       "summary": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release &nbsp;&nbsp; Fox Business",
       "analysis": "Anthropic раскрыла подробности о рисках безопасности невыпущенной модели Model 7, несмотря на заявление генерального директора о том, что текущие модели не представляют чрезмерной угрозы. Это подчеркивает растущее напряжение между коммерческими интересами и необходимостью осторожного подхода к безопасности будущих систем ИИ. Ситуация иллюстрирует сложность установления единых порогов допустимого риска в быстро развивающейся отрасли.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Anthropic раскрывает риски безопасности невыпущенной Model 7 после того, как генеральный директор заявил, что ни одна из текущих моделей не представляет слишком высокого риска для выпуска - Fox Business",
+      "summary_ru": "Anthropic раскрывает риски безопасности невыпущенной Model 7 после того, как генеральный директор заявил, что ни одна из текущих моделей не представляет слишком высокого риска для выпуска Fox Business"
     },
     {
       "id": "fain_1klnw3v",
@@ -454,7 +483,9 @@
       "publishedAt": "2026-12-14T14:00:00.000Z",
       "summary": "What is Anthropic’s Model 7? Alignment Risks and AI Safety &nbsp;&nbsp; AI Magazine",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Что такое Anthropic’s Model 7? Риски выравнивания и безопасность ИИ - AI Magazine",
+      "summary_ru": "Что такое Anthropic’s Model 7? Риски выравнивания и безопасность ИИ AI Magazine"
     },
     {
       "id": "fain_me4ymz",
@@ -464,7 +495,9 @@
       "publishedAt": "2026-12-14T13:31:04.000Z",
       "summary": "Claude Duet vs ChatGPT Dots: Which AI Agent Can Tackle Your Monday Inbox? &nbsp;&nbsp; TechRepublic",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Claude Duet vs ChatGPT Dots: какой ИИ-агент справится с вашим почтовым ящиком в понедельник? - TechRepublic",
+      "summary_ru": "Claude Duet vs ChatGPT Dots: какой ИИ-агент справится с вашим почтовым ящиком в понедельник? TechRepublic"
     },
     {
       "id": "fain_3u3jop",
@@ -501,6 +534,18 @@
       "lang": "en",
       "title_ru": "AI стервятники пожирают остатки банкротных компаний и наслаждаются данными сотрудников",
       "summary_ru": "FTC призывают прекратить подозрительные продажи в связи с банкротством, поскольку Google готовится купить данные Spirit."
+    },
+    {
+      "id": "fain_15mt06s",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "analysis": "OpenAI заявляет о намерении оставить исследования ИИ под контролем человека и отказаться от полной рекурсивной самодоработки. Компания подчеркивает важность сохранения человеческого понимания при создании суперинтеллекта. Такой подход направлен на снижение рисков потери контроля над развитием технологий.",
+      "lang": "en",
+      "title_ru": "Сохранение человеческого понимания в эпоху суперинтеллекта",
+      "summary_ru": "OpenAI излагает, как планирует поддерживать исследования в области ИИ под человеческим руководством и почему не будет стремиться к полной рекурсивной самоулучшаемости."
     },
     {
       "id": "fain_16ntgz8",
@@ -557,40 +602,6 @@
       "summary": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks &nbsp;&nbsp; Axios",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_24m5zu",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
-      "analysis": "Стартапы предлагают фармакомпаниям более дешевую и быструю альтернативу традиционным маркетинговым исследованиям, опрашивая ИИ-клоны врачей вместо реальных специалистов. За создание таких цифровых двойников врачам платят до 500 долларов в час, что позволяет фармакомпаниям собирать данные о практике назначения лекарств без прямых выплат тысячам врачей. Этот тренд может трансформировать рынок фармацевтических исследований, но несет риски неточности и этических дилемм при замене человеческого мнения алгоритмами.",
-      "lang": "en",
-      "title_ru": "Врачам платят 500 долларов в час за создание AI-клонов самих себя",
-      "summary_ru": "Фармацевтические компании платят врачам миллиарды долларов каждый год за маркетинговые исследования, пытаясь понять, почему они выписывают лекарства именно так, но целая волна стартапов делает ставку на то, что те попробуют более дешевый и быстрый подход: платят за опрос AI-клонов этих врачей вместо настоящих врачей. Стартапы опрашивают врачей…"
-    },
-    {
-      "id": "fain_1am4czr",
-      "title": "The Rise of Autonomous AI Agents: Google’s Gemini Expansion Meets Anthropic’s Model 7 Safety Concerns - Tekedia",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZFNIMTh6c191cTRKSUFGaE5yWmJScUxRZDgzTHU1ZDJIWElheDR5WEtGbXE0VDZaeS1sZldzNkw3bkJpNlRPTE5CTDhVSktqczdRV0hWNHkwak43SVVtVEhCcmxiY0F5SkEwSW5MSTN6VU45WUFKUGhkZThRLXdvNU0xSE5rSTRqV1dacl9icU5wcGRhZ3F1dVRSYTdNS3p0ZlZRbEQ0aUdMRkVTd1JfazFscEMwdWJMYmVzajVkYjk?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T09:37:55.000Z",
-      "summary": "The Rise of Autonomous AI Agents: Google’s Gemini Expansion Meets Anthropic’s Model 7 Safety Concerns &nbsp;&nbsp; Tekedia",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_xkz82x",
-      "title": "A renewed 512GB Galaxy S26 Ultra is a steal at just $879",
-      "url": "https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T09:18:17.000Z",
-      "summary": "As we coast towards 2027, one of the best devices of this year – the Galaxy S26 Ultra – is now down to a steal price of just $879 for a renewed model. more…",
-      "analysis": "Снижение цены на обновлённый Galaxy S26 Ultra с 512 ГБ до 879 долларов делает флагман значительно более доступным, не теряя при этом своих лидерских позиций. Такоe предложение подчёркивает растущую популярность рефёрбиш-рынка и готовность потребителей экономить на предыдущих поколениях смартфонов. По мере приближения к 2027 году такие скидки могут усилить давление на новинки и сместить акцент с первичных продаж на обновлённые устройства.",
-      "lang": "en",
-      "title_ru": "Восстановленный 512GB Galaxy S26 Ultra стоит сущие деньги всего за $879",
-      "summary_ru": "По мере приближения к 2027 году одно из лучших устройств этого года — Galaxy S26 Ultra — теперь доступен по смешной цене всего за $879 для восстановленной модели. подробнее…"
     }
   ]
 }
