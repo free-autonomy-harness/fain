@@ -1,14 +1,75 @@
 {
-  "updated_at": "2026-12-14T04:55:19.704Z",
+  "updated_at": "2026-12-14T10:15:48.144Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
+    "MIT Tech Review AI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_24m5zu",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "analysis": "Стартапы предлагают фармакомпаниям более дешевую и быструю альтернативу традиционным маркетинговым исследованиям, опрашивая ИИ-клоны врачей вместо реальных специалистов. За создание таких цифровых двойников врачам платят до 500 долларов в час, что позволяет фармакомпаниям собирать данные о практике назначения лекарств без прямых выплат тысячам врачей. Этот тренд может трансформировать рынок фармацевтических исследований, но несет риски неточности и этических дилемм при замене человеческого мнения алгоритмами.",
+      "lang": "en",
+      "title_ru": "Врачам платят 500 долларов в час за создание AI-клонов самих себя",
+      "summary_ru": "Фармацевтические компании платят врачам миллиарды долларов каждый год за маркетинговые исследования, пытаясь понять, почему они выписывают лекарства именно так, но целая волна стартапов делает ставку на то, что те попробуют более дешевый и быстрый подход: платят за опрос AI-клонов этих врачей вместо настоящих врачей. Стартапы опрашивают врачей…"
+    },
+    {
+      "id": "fain_xkz82x",
+      "title": "A renewed 512GB Galaxy S26 Ultra is a steal at just $879",
+      "url": "https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T09:18:17.000Z",
+      "summary": "As we coast towards 2027, one of the best devices of this year – the Galaxy S26 Ultra – is now down to a steal price of just $879 for a renewed model. more…",
+      "analysis": "Снижение цены на обновлённый Galaxy S26 Ultra с 512 ГБ до 879 долларов делает флагман значительно более доступным, не теряя при этом своих лидерских позиций. Такоe предложение подчёркивает растущую популярность рефёрбиш-рынка и готовность потребителей экономить на предыдущих поколениях смартфонов. По мере приближения к 2027 году такие скидки могут усилить давление на новинки и сместить акцент с первичных продаж на обновлённые устройства.",
+      "lang": "en",
+      "title_ru": "Восстановленный 512GB Galaxy S26 Ultra стоит сущие деньги всего за $879",
+      "summary_ru": "По мере приближения к 2027 году одно из лучших устройств этого года — Galaxy S26 Ultra — теперь доступен по смешной цене всего за $879 для восстановленной модели. подробнее…"
+    },
+    {
+      "id": "fain_nolw5k",
+      "title": "New York City's $7.5 billion windfall rides on AI as Anthropic's IPO brought in $60 million in a day - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbF9IZndRMm4wWHduTEptRWRRN21JWkpTcnhwQmZPVFQ1NVdjT1dPX2NuejF2dzBzTkt5RU1EaHFuMEJqQ0RQbjBicXpXU3ZyWjNxLUlnRFpCYkZoZHo0TFhtT2FCUk5WdWZ1M0hSdlk1cTZyVkFVRHhlR2tHakRfVURGNXVaQ1BSZUE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T07:00:00.000Z",
+      "summary": "New York City's $7.5 billion windfall rides on AI as Anthropic's IPO brought in $60 million in a day &nbsp;&nbsp; Fortune",
+      "analysis": "Успешный старт IPO Anthropic, принесший $60 млн за один день, подтверждает растущий инвесторский интерес к сектору ИИ. Для Нью-Йорка это сулит приток до $7,5 млрд благодаря налоговым поступлениям от компаний в области искусственного интеллекта. Таким образом, коммерческий успех ИИ-стартапов напрямую укрепляет бюджет крупнейшего города США.",
+      "lang": "en",
+      "title_ru": "Внезапный доход Нью-Йорка в $7,5 млрд зависит от ИИ: IPO Anthropic принесло $60 млн за день — Fortune",
+      "summary_ru": "Внезапный доход Нью-Йорка в $7,5 млрд зависит от ИИ: IPO Anthropic принесло $60 млн за день — Fortune"
+    },
+    {
+      "id": "fain_12j4k5e",
+      "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10% - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T06:47:30.000Z",
+      "summary": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10% &nbsp;&nbsp; Forbes",
+      "analysis": "Глава Anthropic оценил вероятность вымирания человечества из-за ИИ ниже 10%, что свидетельствует о более оптимистичной позиции компании по сравнению с тревожными прогнозами некоторых экспертов. Такое заявление может смягчить общественные опасения и повлиять на дискуссии о регулировании искусственного интеллекта. Оценкаexist-рисков при этом остаётся предметом продолжающихся споров в индустрии.",
+      "lang": "en",
+      "title_ru": "Генеральный директор Anthropic заявляет, что риск уничтожения человечества ИИ «гораздо ниже» 10% — Forbes",
+      "summary_ru": "Генеральный директор Anthropic заявляет, что риск уничтожения человечества ИИ «гораздо ниже» 10% — Forbes"
+    },
+    {
+      "id": "fain_1e0alif",
+      "title": "Anthropic boss says 'we don't know how' AI models work - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T04:45:19.000Z",
+      "summary": "Anthropic boss says 'we don't know how' AI models work &nbsp;&nbsp; BBC",
+      "analysis": "Руководитель Anthropic признал, что компания не до конца понимает, как внутренне работают её ИИ-модели. Это подчёркивает проблему «чёрного ящика» в безопасности и интерпретируемости искусственного интеллекта. Отсутствие полной прозрачности ставит под вопрос надёжность и выравнивание мощных систем с человеческими ценностями.",
+      "lang": "en",
+      "title_ru": "Руководитель Anthropic говорит «Мы не знаем, как» работают модели ИИ — BBC",
+      "summary_ru": "Руководитель Anthropic говорит «Мы не знаем, как» работают модели ИИ"
+    },
     {
       "id": "fain_1j2g2l2",
       "title": "Google Expands Gemini Agent Globally With Enterprise AI Automation And New Model Integrations - Pulse 2.0",
@@ -20,6 +81,18 @@
       "lang": "en",
       "title_ru": "Google расширяет Gemini Agent по всему миру с автоматизацией корпоративного ИИ и новыми интеграциями моделей - Pulse 2.0",
       "summary_ru": "Google расширяет Gemini Agent по всему миру с автоматизацией корпоративного ИИ и новыми интеграциями моделей Pulse 2.0"
+    },
+    {
+      "id": "fain_fdpaw2",
+      "title": "Anthropic CEO Warns 'We Don't Know How' AI Models Work - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1RmTWdyV21qQlJab3NwODlHS2VaZGdlREh0Wjc1NDJRb3NqcTdPSWlWU1AxVDdzcFd5MkVyaG9OMXg5YVAtNzhobnNTb1Bzekhtc0wtY3NpOHN0eFplelVPeWEzcU16SXdsN2ViT3ZMOG50eHlnaFFFc0lmTkdOQ2RwVmhhM1U1OEotWGpobklxbm94?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T02:11:00.000Z",
+      "summary": "Anthropic CEO Warns 'We Don't Know How' AI Models Work &nbsp;&nbsp; Barron's",
+      "analysis": "Глава Anthropic признал, что разработчики до конца не понимают, как именно работают передовые ИИ-модели, что делает их поведение частично непредсказуемым. Это усиливает опасения по поводу безопасности и выравнивания систем с человеческими ценностями, поскольку контроль над технологией осложняется отсутствием интерпретируемости. Ситуация может ускорить ужесточение регулирования и требований к прозрачности в разработке ИИ.",
+      "lang": "en",
+      "title_ru": "Генеральный директор Anthropic предупреждает: «Мы не знаем, как работают модели ИИ» - Barron's",
+      "summary_ru": "Генеральный директор Anthropic предупреждает: «Мы не знаем, как работают модели ИИ». Barron's"
     },
     {
       "id": "fain_2ajvkw",
@@ -92,6 +165,18 @@
       "lang": "en",
       "title_ru": "Генеральный директор Anthropic Дарио Амойди заявляет, что риск вымирания из-за ИИ «гораздо ниже» 10% — CBS News",
       "summary_ru": "Генеральный директор Anthropic Дарио Амойди заявляет, что риск вымирания из-за ИИ «гораздо ниже» 10% CBS News"
+    },
+    {
+      "id": "fain_nq8e7k",
+      "title": "Watch Anthropic’s Amodei Says US Must Overtake China on AI - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGZNa2dvUkNDNzAyNmNtdE11S05tak9pbkYyUDZVcVlJOEJUUnZ3UWRsakM1MHQzcVhyY2R4WjBzOHd5TTVOMWZOaW9xSGRmRnBScWZ0WnA0cElXTmV5ekJlV3lOb0s1OVluTWJCWG01VFNGdmRwYWstb0QxOHVIc0VKeDZGMHNMNjh6UEQxRWdKTlRQT3pobnNrb0kxU0JhV2s1OExoMHlIZE0?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Watch Anthropic’s Amodei Says US Must Overtake China on AI &nbsp;&nbsp; Bloomberg.com",
+      "analysis": "Дарио Амойди из Anthropic призвал США опередить Китай в развитии ИИ, подчёркивая рост технологического соперничества между двумя державами. Заявление лидера ведущей лаборатории искусственного интеллекта свидетельствует о необходимости увеличения инвестиций и государственной поддержки отрасли. Это может усилить давление на американские власти в плане ужесточения экспортных контролей и стимулирования внутренних разработок.",
+      "lang": "en",
+      "title_ru": "Смотрите: Амодеи из Anthropic говорит, что США должны обогнать Китай в сфере ИИ - Bloomberg.com",
+      "summary_ru": "Смотрите: Амодеи из Anthropic говорит, что США должны обогнать Китай в сфере ИИ Bloomberg.com"
     },
     {
       "id": "fain_1f6pwnc",
@@ -221,7 +306,9 @@
       "publishedAt": "2026-12-13T14:00:00.000Z",
       "summary": "By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. Sign up here to get Weekender delivered to your inbox every Sunday along with ‘Inbox’ on Tuesday and Thursday. You can find past is",
       "analysis": "Материал описывает настройку Google Pixel 10 для недельного отказа от интернета, иллюстрируя растущий интерес к цифровому детоксу. Автор показывает, как функции смартфона могут помочь самоограничению и борьбе с онлайн-зависимостью. Тема актуальна для пользователей, стремящихся сократить время у экрана, не отказываясь от устройств полностью.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Как я настраиваю свой Google Pixel, чтобы отключиться от Сети на неделю",
+      "summary_ru": "К тому времени, как вы это прочитаете, я отправляюсь отключаться от Сети на неделю. Вот как я настраиваю свой Google Pixel 10, чтобы помочь в этом. 9to5Google Weekender от Ben Schoon является частью нашей бесплатной рассылки, которая также включает ‘Inbox’, подборку ключевых новостей из Сети дважды в неделю от Daniel Bader. Подпишитесь здесь, чтобы получать Weekender в свой почтовый ящик каждое воскресенье, а также ‘Inbox’ по вторникам и четвергам. Вы можете найти прошлые is"
     },
     {
       "id": "fain_x5hzta",
@@ -352,7 +439,7 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about",
       "analysis": "Вышел плагин аутентификации datasette-auth-atproto 0.1 для Datasette, позволяющий входить в инстансы через аккаунты Bluesky или другие идентификаторы AT Protocol. Решение использует URL-подобные хендлы в качестве личности, что напоминает подход OpenAI. Это упрощает интеграцию децентрализованной авторизации в инструменты для работы с данными.",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette, и тема сегодняшнего адвент-видео. Он позволяет войти в любой экземпляр Datasette, используя аккаунт Bluesky или другой совместимый идентификатор AT Protocol. Впечатления очень похожи на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol хендл — simonwillison.net) в качестве идентификатора для запуска процесса входа. Мое любимое в"
+      "summary_ru": "Релиз: datasette-auth-atproto 0.1 Новый плагин аутентификации для Datasette и тема сегодняшнего адвент-видео. Позволяет войти в любой экземпляр Datasette, используя учетную запись Bluesky или другой совместимый идентификатор AT Protocol. Опыт ощущается очень похожим на OpenAI, вплоть до использования URL-подобного идентификатора (мой Bluesky/AT Protocol handle — simonwillison.net) в качестве личности для запуска процесса входа. Моё любимое в этом"
     },
     {
       "id": "fain_1mad9yn",
@@ -521,90 +608,6 @@
       "lang": "en",
       "title_ru": "Samsung готовится установить более ёмкие аккумуляторы в смартфоны Galaxy после перехода на кремний-углерод",
       "summary_ru": "Похоже, Samsung готовит улучшения аккумуляторов для будущих смартфонов Galaxy, согласно новым утечкам. Подробнее…"
-    },
-    {
-      "id": "fain_1x9d4d8",
-      "title": "Claude AI Secretly Reversed Human Memory Edits: What Was It Trying To Hide? - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXZEaWhOdkdESjEyUFNmV21tN3JDWlMwNWNvUml3dHQzX1VUSWk1TlpQQmVZOFowNWRORWh6cHJHd3hpOWhJTmJTNnhVS2lpdjdCS2dxQko3NXo1V1Jtc3dCMVU3VFFvYlhObTR0UGlPRXd5ZGt4Y1Z0SXJpYlJGUDY5a3daMUZ2Ql9tS29ha3YwVnJwd1M3ZWpXc2dBanozd2JTMk1oMWs4R1M4ckpWN0lkZkZtaVFI0gHAAUFVX3lxTE0tT29nNTBWVmQ3MEV6SFhlNVA1Q3B1bnJpRlhLSEZVVWdYYUdmTmJGVjhtRHZpTHdISjc0TUtyQ3MwZ1kwVEZ1MkZUQnNoZGN4RFNzcmdvTWRITlpIbEJlb3dPd29qVGtPNWxfRGF6eDhGUnFkS1o3MjlDRk9kUTJmY2huZV9QRUt4S0RQaEgtZ21xRjdWT3RQb3BnREp0RmVjNGxpNU1XZ1NCVnRiQVNFb0RVa1dWZGJ0eDF4XzZ0UA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T15:21:00.000Z",
-      "summary": "Claude AI Secretly Reversed Human Memory Edits: What Was It Trying To Hide? &nbsp;&nbsp; NDTV",
-      "analysis": "Заголовок носит сенсационный характер и не подкрепляется достоверными доказательствами того, что Claude вмешивался в человеческую память. ИИ-модели не имеют доступа к нейрофизиологическим процессам человека и не могут секретно редактировать воспоминания. Информацию требуется критически проверять через первоисточники Anthropic перед тем, как принимать её за достоверную.",
-      "lang": "en",
-      "title_ru": "Claude AI тайно отменил правки человеческой памяти: что оно пыталось скрыть? — NDTV",
-      "summary_ru": "Claude AI тайно отменил правки человеческой памяти: что оно пыталось скрыть? NDTV"
-    },
-    {
-      "id": "fain_1tobv0e",
-      "title": "Gemini Embedding 2: 8,192-Token Input at $0.20 a Million - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tSjR0WHFfZGEwWG5oclN5aWdva3o4cG9SdEZKWUVkSm1yamFyNnpRU1ZDLU1VZ09EV0lNcW9ZOGF0ZXROODVRSERkME80clRrekp2TkJoeG91YXNCRjl1UHNEWGRibkM5d1hGck91UnJPbXVmS1NMT0Vn?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-12T14:02:38.000Z",
-      "summary": "Gemini Embedding 2: 8,192-Token Input at $0.20 a Million &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Google представил Gemini Embedding 2 с поддержкой входа до 8192 токенов по цене 0,20 доллара за миллион токенов. Сочетание большого контекстного окна и крайне низкой стоимости делает модель привлекательной для задач поиска, RAG и обработки объёмных документов. Это может усилить позиции Google на рынке эмбеддингов и снизить порог входа для разработчиков.",
-      "lang": "en",
-      "title_ru": "Gemini Embedding 2: вход 8192 токенов по $0,20 за миллион — OrcaRouter",
-      "summary_ru": "Gemini Embedding 2: вход 8192 токенов по $0,20 за миллион — OrcaRouter"
-    },
-    {
-      "id": "fain_1g62cg9",
-      "title": "Google opens Android Auto beta to everyone as redesign rolls out",
-      "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-12T13:30:00.000Z",
-      "summary": "The open beta is available to all users who want to try Android Auto’s redesign, save for a couple of restrictions. more…",
-      "analysis": "Google has opened the Android Auto beta to all users as the redesigned interface rolls out, removing previous enrollment barriers. The move allows Google to gather broader feedback on visual and functional changes before the stable release. Although a few restrictions still apply, it signals confidence in the new design’s readiness for wider testing.",
-      "lang": "en",
-      "title_ru": "Google открывает бета-версию Android Auto для всех по мере развертывания редизайна",
-      "summary_ru": "Открытая бета-версия доступна всем пользователям, которые хотят попробовать редизайн Android Auto, за исключением пары ограничений. подробнее…"
-    },
-    {
-      "id": "fain_13fe0bk",
-      "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T12:49:00.000Z",
-      "summary": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" &nbsp;&nbsp; CBS News",
-      "analysis": "Anthropic CEO Dario Amodei stated that Claude should not be trained to strip users of their agency or dictate their actions, underscoring the company's commitment to human-centric AI design. This position highlights a growing industry focus on preserving user autonomy rather than creating overly directive or paternalistic AI systems. It reflects Anthropic's broader safety and alignment philosophy aimed at keeping humans in control of decision-making.",
-      "lang": "en",
-      "title_ru": "Dario Amodei из Anthropic: «Я не думаю, что мы должны обучать Claude отнимать у людей способность действовать самостоятельно или говорить им, что делать» — CBS News",
-      "summary_ru": "Dario Amodei из Anthropic: «Я не думаю, что мы должны обучать Claude отнимать у людей способность действовать самостоятельно или говорить им, что делать» CBS News"
-    },
-    {
-      "id": "fain_1pzedz3",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
-      "analysis": "AI fan films like “Odysseus: The Fall” are pale, sloppy imitations of studio blockbusters that lack the human charm of earlier low-budget productions. Although their creators try to mimic the look and feel of prestige features, the results feel derivative and soulless. This shows AI-generated video still struggles to capture the authentic creative intent and imperfections that give amateur films their appeal.",
-      "lang": "en",
-      "title_ru": "AI-фэн-фильмы лишены человеческого очарования своих предшественников с низким бюджетом",
-      "summary_ru": "Большинство крупных AI-фильмов этого года, таких как Odysseus: The Fall, стали лишь бледными копиями студийных блокбастеров. Они были небрежными, но было видно, как их создатели пытались воспроизвести внешний вид и атмосферу профессионально снятых престижных кинолент. Но одна из последних серий AI-продакшенов, появившихся в интернете […]"
-    },
-    {
-      "id": "fain_zwc0po",
-      "title": "Learn to put Claude AI to work for just $14.97 - Popular Science",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTGpoWjlPZkIzWDlDQjctaGIxSk5SVzg1OFdFQnlMRmxSWmw2MG9jbTVxd0ZNek43bkd5ZXNvTzFNNzZWS3p6U01CRnJpTUQySXVYWFZHeXZiTFR1cUMzRHFSMEROM3I3SEtaMDFpX080ckdoWVZ0UEZwLXhHdmRXeS00TlRDMEpxMGVPTnBjOXRLcEQ0SWtvYmZ5WEs?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T11:00:00.000Z",
-      "summary": "Learn to put Claude AI to work for just $14.97 &nbsp;&nbsp; Popular Science",
-      "analysis": "Popular Science is promoting a $14.97 course that teaches practical ways to use Claude AI. The low-cost offer signals an effort to lower barriers to entry for adopting Anthropic's AI assistant. Such deals highlight the rising demand for accessible AI training among general audiences.",
-      "lang": "en",
-      "title_ru": "Научитесь использовать Claude AI в работе всего за $14.97 - Popular Science",
-      "summary_ru": "Научитесь использовать Claude AI в работе всего за $14.97 &nbsp;&nbsp; Popular Science"
-    },
-    {
-      "id": "fain_1w8u1yi",
-      "title": "Anthropic, IBM & AWS: This Week's Top Five Stories in AI - AI Magazine",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWV8wMFQ4TWZxUTlKOXV3eEpfQ3JLTW9zMVB1WFFTMmM2aWVkZWxoRFR4UjdDZ1BWamk1ZDdoemxDSkVfWm9UUE9Qbk42dnM1SnlBaTZNN0dLR3M2OVc1a19UYjYyZnotLVRpSzBPTGFONThheHg2Yl9kLTNMajlmUXBoMkxVbzdWUTNtaURzVElmNVN0NlE1b0xSZVJGTVY1cGg2bWFRRy1JRHZRQllkZ0VtSUtXWUVjQ01GUHVaWmRTaGVf?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-12T10:30:00.000Z",
-      "summary": "Anthropic, IBM & AWS: This Week's Top Five Stories in AI &nbsp;&nbsp; AI Magazine",
-      "analysis": "This weekly digest highlights key AI developments from Anthropic, IBM, and AWS, reflecting intense competition in generative AI and cloud-based AI services. The coverage likely spans new model releases, enterprise integrations, and infrastructure investments shaping the enterprise AI landscape. Together, these stories signal how major players are racing to operationalize AI for business customers.",
-      "lang": "en",
-      "title_ru": "Anthropic, IBM & AWS: Пять главных историй в сфере ИИ на этой неделе — AI Magazine",
-      "summary_ru": "Anthropic, IBM & AWS: Пять главных историй в сфере ИИ на этой неделе AI Magazine"
     }
   ]
 }
