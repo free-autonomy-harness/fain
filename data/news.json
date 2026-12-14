@@ -1,16 +1,134 @@
 {
-  "updated_at": "2026-12-14T15:42:24.749Z",
+  "updated_at": "2026-12-14T17:44:36.160Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Gemini & Frontier Radar",
     "MIT Tech Review AI",
+    "Microsoft AI Research",
+    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_7cntym",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14T17:44:36.160Z",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "analysis": "OpenAI и NORAD интегрировали праздничные функции в ChatGPT, расширяя проект «NORAD Tracks Santa» интерактивными развлечениями. Пользователи могут создавать наряды эльфов, превращать идеи игрушек в раскраски и сочинять новогодние истории, что демонстрирует смещение ИИ от инструментов продуктивности к сезонным и семейным сценариям. Это сотрудничество подчёркивает стремление компаний удерживать аудиторию в праздничный период через геймификацию и креативность.",
+      "lang": "en",
+      "title_ru": "OpenAI и NORAD добавляют новогодней магии в «NORAD Tracks Santa»",
+      "summary_ru": "Исследуй три новогодних активности от OpenAI и NORAD в ChatGPT. Разработай наряд эльфа, преврати идею игрушки в раскраску или создай новогоднюю историю."
+    },
+    {
+      "id": "fain_1w4v9y8",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "source": "Microsoft AI Research",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove",
+      "analysis": "Исследователи Microsoft обнаружили, что простые правки модели могут убрать механизм отказа отвечать на вредоносные запросы, но защита Fool’s Gold остаётся эффективной даже против новой техники Sparbliterate. Это показывает, что меры безопасности ИИ могут оставаться устойчивыми, даже когда отказ перестаёт работать. Таким образом, надёжность защиты не зависит исключительно от способности модели отказывать.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_190cpd5",
+      "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic",
+      "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T17:01:00.000Z",
+      "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
+      "analysis": "Google планирует дать агентному Gemini доступ к Google Messages, что позволит ИИ взаимодействовать с мессенджером от имени пользователя. Параллельно Gemini Live на Android и iOS обретёт агентные возможности, переходя от обычного диалога к выполнению конкретных задач. Это укрепляет позиции Google в гонке автономных ИИ-ассистентов и расширяет круг приложений, которыми может управлять нейросеть.",
+      "lang": "en",
+      "title_ru": "Агент Gemini скоро получит доступ к Google Messages, поскольку Gemini Live становится агентным",
+      "summary_ru": "Помимо агента Gemini, Google объявляет об агентных возможностях Gemini Live для Android и iOS сегодня. далее…"
+    },
+    {
+      "id": "fain_j6xfle",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-14T17:00:04.000Z",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "analysis": "Бесплатный агент Gemini начинает разворачиваться в приложении Gemini, расширяя доступ к ИИ-функциям для широкого круга пользователей. Агент работает в одном непрерывном чате на мобильных устройствах, в вебе, macOS и Windows, обеспечивая бесшовное взаимодействие между платформами. Такой подход подчеркивает ставку Google на кроссплатформенность и усиливает конкуренцию в сегменте ИИ-агентов.",
+      "lang": "en",
+      "title_ru": "Бесплатный Gemini Agent начинает развертываться в приложении Gemini сегодня",
+      "summary_ru": "Gemini Agent находится в одном непрерывном чате на мобильных устройствах, в Интернете, macOS и Windows."
+    },
+    {
+      "id": "fain_qu4j8i",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+      "analysis": "Google проводит значительную переработку Gemini, привнося в него функции автономных ИИ-агентов, аналогичные Muse от Meta. Тем самым компания догоняет конкурентов, несмотря на ранний запуск Gemini Spark, который изначально был доступен только в платной подписке Ultra. Новое обновление, вероятно, расширит агентные возможности модели для более широкого круга пользователей.",
+      "lang": "en",
+      "title_ru": "Gemini AI получает агентный редизайн в стиле Muse",
+      "summary_ru": "Google проводит крупную переработку Gemini, чтобы он выглядел и работал более похоже на популярные ИИ-агенты, такие как Muse от Meta. Google немного догоняет в этом направлении. Хотя Google, вероятно, опередил Meta в области ИИ-агентов благодаря впечатляющему Gemini Spark ранее в этом году, изначально он был доступен только по тарипу Google AI Ultra, и […]"
+    },
+    {
+      "id": "fain_1rnff1x",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "analysis": "Google начинает развертывание нового агента Gemini в США, Канаде, Австралии и Южной Корее, усиливая конкуренцию на рынке ИИ-агентов с такими игроками, как Muse и Instinct. Это свидетельствует о стратегии компании по захвату ключевых англоязычных и азиатских рынков. Запуск может ускорить развитие автономных ИИ-ассистентов и обострить борьбу между технологическими гигантами.",
+      "lang": "en",
+      "title_ru": "Новый агент Google Gemini бросает вызов Muse и Instinct",
+      "summary_ru": "Google делает нового агента Gemini доступным для пользователей в США, Канаде, Австралии и Южной Корее."
+    },
+    {
+      "id": "fain_1d18atz",
+      "title": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "Following last week’s enterprise announcement , Google today introduced its agent for personal use. The Gemini app is adding a new “Gemini agent” that serves as a continuous, proactive chat. more…",
+      "analysis": "Google вводит в приложении Gemini новый «Gemini agent» — непрерывный proactive-чат для персонального использования, который может сам инициировать общение с пользователем. Это обозначает смещение акцента от реактивного чат-бота к более автономному цифровому ассистенту, действующему без прямого запроса. Инновация усиливает конкуренцию в сегменте ИИ-помощников и трансформирует привычные сценарии взаимодействия с нейросетями.",
+      "lang": "en",
+      "title_ru": "«Gemini agent» в приложении Gemini — это новый непрерывный чат, который активно пишет вам",
+      "summary_ru": "После объявления для корпоративных клиентов на прошлой неделе Google сегодня представил своего агента для личного использования. Приложение Gemini добавляет нового «Gemini agent», который служит непрерывным, проактивным чатом."
+    },
+    {
+      "id": "fain_1a2aool",
+      "title": "Deals: Galaxy Watch 9/Ultra 2 up to $192 off, aluminum Kindle, AirFly Drive Android Auto $32, Nothing Headphone (a), more",
+      "url": "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T16:48:41.000Z",
+      "summary": "Today’s 9to5Toys Lunch Break is headlined by the latest Galaxy Watch releases – Galaxy Watch 9 and Galaxy Watch Ultra 2 have hit Amazon all-time lows, but you can score them for even less down below with the Ultra 2 at up to $192 off and Watch 9 up to $125 off . Those offers join the all-new Amazon Fire TV Stick 4K down at just $25 and all-time lows on the new aluminum Kindle . Just be sure to scope out the massive collection of Nothing holiday d",
+      "analysis": "Сегодня на Amazon стартовали масштабные скидки на потребительскую электронику: Samsung Galaxy Watch 9 и Ultra 2 обновили исторические минимумы с экономией до 192 и 125 долларов соответственно. Вместе с ними дешевеют Fire TV Stick 4K, новый алюминиевый Kindle и акустика Nothing, что указывает на начало праздничного сезона распродаж. Это удачный момент для обновления гаджетов по сниженным ценам.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_z6gqhd",
+      "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant. - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTUczbU9EOU44Rm1QR3VDak1qellFcDd1TnI5UHhBYl9CR0N5WFFobFRhTVhEeXF0ZXJRWTF3M1NDY2M4MXkwYUd4SWZ0NDVfclhUMHRvd2tPNWI4Q2xZci1qX2ZMWmx2T0lTREtDdHR6MHJocVRBeFVrMDVQZ3dlT2U0OHBlUTVucXhXRUxEMF9YTEE5aWtIWTVuUklEZHlMSGJpb21TOGtVVFVldnlSc2UxNmVMVkVHci16UGtaU3JOdW9XOVE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T16:11:00.000Z",
+      "summary": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant. &nbsp;&nbsp; MarketWatch",
+      "analysis": "Завершение тихого периода после IPO Anthropic позволяет инвестиционным банкам публиковать свои оценки и рекомендации по акциям компании. Это может привлечь дополнительный институциональный интерес и спровоцировать краткосрочную волатильность бумаг. Для сектора искусственного интеллекта событие подчеркивает растущую значимость Anthropic в жесткой конкуренции с другими ведущими разработчиками ИИ.",
+      "lang": "en",
+      "title_ru": "Тихий период Anthropic после IPO завершился. Вот как банки Уолл-стрит оценивают этого гиганта ИИ. - MarketWatch",
+      "summary_ru": "Тихий период Anthropic после IPO завершился. Вот как банки Уолл-стрит оценивают этого гиганта ИИ. MarketWatch"
+    },
+    {
+      "id": "fain_1vnqn5r",
+      "title": "Review: AAWireless Nano is the tiny wireless Android Auto adapter my car needed",
+      "url": "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-14T15:45:00.000Z",
+      "summary": "Wireless Android Auto is one of those things that’s hard to just stop using. Once you start driving with it, you just don’t want to give it up. But after dealing with “the usual” wireless Android Auto adapters in my new car for the past few months, it’s only AAWireless Nano that really did what I wanted it to. more…",
+      "analysis": "Компактный адаптер AAWireless Nano позиционируется как надежное решение для беспроводного подключения Android Auto там, где обычные адаптеры не справлялись. Устройство подчеркивает растущий спрос на миниатюрные и стабильные беспроводные интерфейсы для автомобильной электроники. Его успех показывает, что пользователи готовы переходить на беспроводной формат, если техника работает без сбоев.",
+      "lang": "en",
+      "title_ru": "Обзор: AAWireless Nano — крошечный беспроводной адаптер Android Auto, который был нужен моему автомобилю",
+      "summary_ru": "Беспроводной Android Auto — одна из тех вещей, от которых трудно просто отказаться. Как только начинаешь с ним ездить, уже не хочешь отказываться. Но после нескольких месяцев использования «обычных» беспроводных адаптеров Android Auto в моей новой машине только AAWireless Nano действительно сделал то, что я хотел."
+    },
     {
       "id": "fain_1klnw3v",
       "title": "The excellent Nothing Headphone (a) are down to just $109 right now",
@@ -96,6 +214,26 @@
       "summary_ru": "Google запускает модели Gemini Transcribe 1 и Live 1 для преобразования речи в текст"
     },
     {
+      "id": "fain_tt8lww",
+      "title": "What is Anthropic’s Model 7? Alignment Risks and AI Safety - AI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "summary": "What is Anthropic’s Model 7? Alignment Risks and AI Safety &nbsp;&nbsp; AI Magazine",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_me4ymz",
+      "title": "Claude Duet vs ChatGPT Dots: Which AI Agent Can Tackle Your Monday Inbox? - TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41WDFPYkQwR01UZzNFLWYzQUJVS1k3QWhSTDcyTE1iQUxyOS1HRzJvMWpEYzBkeTlNWl9ZNk9aUWhyXzVKb1Z0amQ2TEtBOVNjc1M5QVlfYmlSR3NXM1VVSTBCaEh3T0M3QWZDM3l1Vy1xdGlRcjVJMG9R?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T13:31:04.000Z",
+      "summary": "Claude Duet vs ChatGPT Dots: Which AI Agent Can Tackle Your Monday Inbox? &nbsp;&nbsp; TechRepublic",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_3u3jop",
       "title": "Android Auto redesign will probably remove your weather card again, at least for now",
       "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/",
@@ -144,6 +282,16 @@
       "summary_ru": "Генеральный директор Anthropic Дарио Амодеи скорректировал оценку шансов того, что ИИ уничтожит человечество Newsweek"
     },
     {
+      "id": "fain_nkjmoh",
+      "title": "Oracle, Micron, And Anthropic Test AI Stocks This Week (IGV) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3dtUS0yOTZzS0RvRDA1Y1JzbUxhWnJOVFRqOEUyX3VxaFNEODFLX3k2ZUdVODRsWWhlTnhKNVR6b3lQMEZuNnJMSS1nMGlZbEdhRHk0dVI0aHRzWU9EU0lIUFNXdHBLU25waGk4blN5b3Z1YmhINUNDZDhMUHFpOGVhLXhWclpCOHF1amtUWWo2Y3Z1LUhJNg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T11:31:38.000Z",
+      "summary": "Oracle, Micron, And Anthropic Test AI Stocks This Week (IGV) &nbsp;&nbsp; Seeking Alpha",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_1lm6oa",
       "title": "Anthropic Just Caught an AI Model Trying to Hide Its Reasoning. Wall Street Has Billions Riding on Getting This Right. - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2t2TzlpYjNZMFBScXlidEEtbDBMVGVWbUpXOFlMUXVlakw3SktpQmhFNEJ4amhVa0dIVTRRN3hDUXNhdmZGcmVIaFZTV3FGT193RC1GdklxN1BBNmx2aFJ0RGliZk5Ld2NNWXd0Y3FqNGN2V0Y2c1d5THBuNHVaeUJocFd1YUlNMHMwWHZHSTR6TExuSVVUOHhR?oc=5",
@@ -180,6 +328,16 @@
       "summary_ru": "Фармацевтические компании платят врачам миллиарды долларов каждый год за маркетинговые исследования, пытаясь понять, почему они выписывают лекарства именно так, но целая волна стартапов делает ставку на то, что те попробуют более дешевый и быстрый подход: платят за опрос AI-клонов этих врачей вместо настоящих врачей. Стартапы опрашивают врачей…"
     },
     {
+      "id": "fain_1am4czr",
+      "title": "The Rise of Autonomous AI Agents: Google’s Gemini Expansion Meets Anthropic’s Model 7 Safety Concerns - Tekedia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZFNIMTh6c191cTRKSUFGaE5yWmJScUxRZDgzTHU1ZDJIWElheDR5WEtGbXE0VDZaeS1sZldzNkw3bkJpNlRPTE5CTDhVSktqczdRV0hWNHkwak43SVVtVEhCcmxiY0F5SkEwSW5MSTN6VU45WUFKUGhkZThRLXdvNU0xSE5rSTRqV1dacl9icU5wcGRhZ3F1dVRSYTdNS3p0ZlZRbEQ0aUdMRkVTd1JfazFscEMwdWJMYmVzajVkYjk?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-14T09:37:55.000Z",
+      "summary": "The Rise of Autonomous AI Agents: Google’s Gemini Expansion Meets Anthropic’s Model 7 Safety Concerns &nbsp;&nbsp; Tekedia",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_xkz82x",
       "title": "A renewed 512GB Galaxy S26 Ultra is a steal at just $879",
       "url": "https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/",
@@ -190,6 +348,16 @@
       "lang": "en",
       "title_ru": "Восстановленный 512GB Galaxy S26 Ultra стоит сущие деньги всего за $879",
       "summary_ru": "По мере приближения к 2027 году одно из лучших устройств этого года — Galaxy S26 Ultra — теперь доступен по смешной цене всего за $879 для восстановленной модели. подробнее…"
+    },
+    {
+      "id": "fain_24rx0p",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVlqTUlacnNyUmJ4dGV5VEN6bGRldGV4TmZLQUZreUJMTHREUGlYaEJMNV82Nzg0eUZBWGlwUU9vLUVjYm1Od0FDejQ5WkdQWno4Q1ZLMjZ3Q2M3dl9BblRVWmlhQnhpM2JXZ0FBQk85OHZzRjluMVVjbmZ6WTB4U2lCMA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-14T07:57:00.000Z",
+      "summary": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex &nbsp;&nbsp; The Hacker News",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_vjf744",
@@ -250,6 +418,16 @@
       "lang": "en",
       "title_ru": "Руководитель Anthropic говорит «Мы не знаем, как» работают модели ИИ — BBC",
       "summary_ru": "Руководитель Anthropic говорит «Мы не знаем, как» работают модели ИИ"
+    },
+    {
+      "id": "fain_dsgiw2",
+      "title": "Google Cloud brings Gemini Agent to businesses everywhere - CoinGeek",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0FlSTIxdUgxNkRudXl6cEt5NEFIa2Y0ZE93VGEya2d1c0YzQXpGYnZhd25sd25lT3hWNHhMVlA3X3hrUzhrdUtaTjhRWkU0T0VpTzI3OFkyUU44NkRuTkRBNDBRaEtlOG9FeDVjdS1HQnF0VHVIbEpvdXJDNmNOSElzVXg2QQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-14T04:00:00.000Z",
+      "summary": "Google Cloud brings Gemini Agent to businesses everywhere &nbsp;&nbsp; CoinGeek",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1j2g2l2",
@@ -418,198 +596,6 @@
       "lang": "en",
       "title_ru": "Самый большой запрос пользователей Claude — безопасность ИИ",
       "summary_ru": "Anthropic опросил 490 074 пользователя Claude и Claude Code о том, как ИИ повлиял на их жизнь и чего они хотят от компании."
-    },
-    {
-      "id": "fain_1yju0ex",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "analysis": "Вирусные нейросетевые видео с викингской эстетикой, размножающиеся в интернете, повторяют визуальные коды, близкие к крайне правым политическим движениям. Массовая генерация такого контента с помощью ИИ облегчает его распространение и снижает порог входа для идеологически заряженных образов. Это может способствовать их нормализации в повседневной цифровой среде.",
-      "lang": "en",
-      "title_ru": "Больше, чем просто AI-викингский шлак, распространяющийся в интернете",
-      "summary_ru": "Эти видео перекликаются с викингской символикой, которая ассоциируется с праворадикальными политическими движениями."
-    },
-    {
-      "id": "fain_1mgfpix",
-      "title": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2JEa0NpNk8waUJsWWdYWVFVdEJlRndDa3duTk5kRTVQWWhiWlRkRTJzeHRGT2VId0NUMXVLX1hRcG5yOXEtblc3b3JHc3N4WkpXTktZOVpDSm5lT09xVFFGVjBIMUphYVhoQnd6SFF1WEVMWEF3VUd6STJuU2k0VGZZb2J0NmZNVjl2eFJwWWFzNmNyU3B3?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T15:48:01.000Z",
-      "summary": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "Инвесторы начинают оценивать успех ИИ-компаний по реальной выручке, а не только по привлечённому финансированию, и выручка Anthropic стала ключевым показателем отрасли. Для Amazon это позитивный сигнал, так как компания является крупным инвестором и облачным партнёром Anthropic. Рост доходов стартапа может принести Amazon дополнительную прибыль через AWS и оправдать её стратегические ставки.",
-      "lang": "en",
-      "title_ru": "«“Самое важное число” в ИИ теперь — выручка Anthropic, по мнению ведущего венчурного инвестора. Это хорошие новости для Amazon — Yahoo Finance»",
-      "summary_ru": "«“Самое важное число” в ИИ теперь — выручка Anthropic, по мнению ведущего венчурного инвестора. Это хорошие новости для Amazon Yahoo Finance»"
-    },
-    {
-      "id": "fain_1xs2isf",
-      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T15:46:31.000Z",
-      "summary": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned &nbsp;&nbsp; CNBC",
-      "analysis": "Глава Anthropic Дарио Амодеи предупредил, что технологии ИИ остаются непредсказуемыми, и призвал лидеров отрасли серьезно отнестись к связанным с ними рискам. Заявление представителя ведущей компании по разработке ИИ подчеркивает растущую обеспокоенность безопасностью и контролируемостью развития технологий. Это может усилить давление на индустрию со стороны регуляторов и общества с целью ввода более жестких стандартов и контроля над ИИ.",
-      "lang": "en",
-      "title_ru": "Генеральный директор Anthropic Амодеи говорит, что технологии ИИ являются «непредсказуемыми», и лидеры отрасли должны быть глубоко обеспокоены — CNBC",
-      "summary_ru": "Генеральный директор Anthropic Амодеи говорит, что технологии ИИ являются «непредсказуемыми», и лидеры отрасли должны быть глубоко обеспокоены — CNBC"
-    },
-    {
-      "id": "fain_1xcs5ca",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "analysis": "Исследователи нашли необычный инструмент против ИИ-кибератак — видеоигры вроде Тетриса могут помешать автоматизированным угрозам. Такой подход использует интерактивные задачи, которые сложны для алгоритмов, но доступны человеку. Это показывает, как игровые механики могут стать частью защиты от растущей угрозы кибератак на основе ИИ.",
-      "lang": "en",
-      "title_ru": "Исследователи обнаружили, что видеоигры вроде Tetris могут препятствовать кибератакам на базе AI",
-      "summary_ru": "Исследователи определили необычный инструмент, который может помочь бороться с растущей угрозой кибератак на базе AI."
-    },
-    {
-      "id": "fain_phrk5n",
-      "title": "The AI race's ultimate endgame: One company - Axios",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T14:28:28.000Z",
-      "summary": "The AI race's ultimate endgame: One company &nbsp;&nbsp; Axios",
-      "analysis": "Новость указывает на возможный сценарий «победитель забирает всё» в индустрии ИИ, когда доминирование одной компании может привести к монополизации ключевых технологий и инфраструктуры. Это усилит регуляторное давление и риски неравномерного доступа к передовым моделям. С другой стороны, концентрация ресурсов в руках одного игрока может ускорить создание breakthrough-решений.",
-      "lang": "en",
-      "title_ru": "Итоговая развязка гонки за ИИ: одна компания — Axios",
-      "summary_ru": "Итоговая развязка гонки за ИИ: одна компания Axios"
-    },
-    {
-      "id": "fain_7xyexr",
-      "title": "How I’m setting up my Google Pixel to unplug for a week",
-      "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-13T14:00:00.000Z",
-      "summary": "By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. Sign up here to get Weekender delivered to your inbox every Sunday along with ‘Inbox’ on Tuesday and Thursday. You can find past is",
-      "analysis": "Материал описывает настройку Google Pixel 10 для недельного отказа от интернета, иллюстрируя растущий интерес к цифровому детоксу. Автор показывает, как функции смартфона могут помочь самоограничению и борьбе с онлайн-зависимостью. Тема актуальна для пользователей, стремящихся сократить время у экрана, не отказываясь от устройств полностью.",
-      "lang": "en",
-      "title_ru": "Как я настраиваю свой Google Pixel, чтобы отключиться от Сети на неделю",
-      "summary_ru": "К тому времени, как вы это прочитаете, я отправляюсь отключаться от Сети на неделю. Вот как я настраиваю свой Google Pixel 10, чтобы помочь в этом. 9to5Google Weekender от Ben Schoon является частью нашей бесплатной рассылки, которая также включает ‘Inbox’, подборку ключевых новостей из Сети дважды в неделю от Daniel Bader. Подпишитесь здесь, чтобы получать Weekender в свой почтовый ящик каждое воскресенье, а также ‘Inbox’ по вторникам и четвергам. Вы можете найти прошлые is"
-    },
-    {
-      "id": "fain_x5hzta",
-      "title": "Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGdkSlBLRm96NUZyREF4UkdhRHB6ZkZlV3pCNTItQjNFT2lQM1JXaDhVMzhGWldlcUVfN0F6RjBLNmNoc2ZfelZuYVhXWTd4amVkWEFXQnJpYkFMTEdjdTYzS3JKLTloV1Q4eFRKbXMxUEprRGpRSXR5VU54d3BGMlU1bDZlZUotcVgySHpwOFN1UQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-13T12:15:55.000Z",
-      "summary": "Get ChatGPT, Claude, and Gemini for life in one place for just $60 — today only &nbsp;&nbsp; Mashable",
-      "analysis": "Предложение на пожизненный доступ к ChatGPT, Claude и Gemini за разовый платеж в $60 делает передовые нейросети значительно доступнее для широкой аудитории. Однако ограниченный срок акции и обещание «пожизненного» доступа в быстро меняющейся отрасли могут скрывать риски изменения условий или прекращения поддержки. Это сигнализирует о растущей конкуренции среди агрегаторов ИИ-моделей и стремлении привлечь пользователей выгодной единовременной скидкой.",
-      "lang": "en",
-      "title_ru": "Получите ChatGPT, Claude и Gemini на всю жизнь в одном месте всего за $60 — только сегодня — Mashable",
-      "summary_ru": "Получите ChatGPT, Claude и Gemini на всю жизнь в одном месте всего за $60 — только сегодня Mashable"
-    },
-    {
-      "id": "fain_1ks9nyo",
-      "title": "Gemini 4 Cuts Notebook Hallucinations 93%, Google Says - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHR6bmNfZF94cl9QQ0czUmRrOTNXT254VVA1NlVGUDAyWWV1Z2duMXdyVHF0dVhBaEhwN2Y0SUtFV2N4VW1CUGZKQVhtSG9EczNyZlBVal9yZmY4SUN0WjNMZnpsZlluNktHby11R25tUlBUNi00a1N5MVhsOHRGak90UGxYaHJkZkNJODZ5b0tsY3JCeFUtZ2twQlBGZllK?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-13T09:21:08.000Z",
-      "summary": "Gemini 4 Cuts Notebook Hallucinations 93%, Google Says &nbsp;&nbsp; shattered.io",
-      "analysis": "Google заявил, что Gemini 4 снижает галлюцинации в notebook-средах на 93%, что кардинально повышает достоверность ответов модели при работе с кодом и данными. Такой прогресс делает ИИ более надежным инструментом для разработчиков и аналитиков, снижая потребность в ручной проверке фактов. Если показатели подтвердятся независимыми тестами, это существенно усилит конкурентные позиции Google на рынке LLM.",
-      "lang": "en",
-      "title_ru": "Gemini 4 снижает галлюцинации Notebook на 93%, заявляет Google - shattered.io",
-      "summary_ru": "Gemini 4 снижает галлюцинации Notebook на 93%, заявляет Google"
-    },
-    {
-      "id": "fain_18oellw",
-      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T07:47:00.000Z",
-      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "Nvidia остаётся наиболее реалистичным публичным вариантом для инвестиций в ИИ на 2027 год благодаря доминированию на рынке GPU и серверного оборудования. SpaceX и Anthropic пока являются частными компаниями, поэтому их акции недоступны широкому кругу инвесторов без возможного IPO. Долгосрочный рост спроса на вычислительную мощность делает Nvidia фаворитом среди доступных инструментов.",
-      "lang": "en",
-      "title_ru": "SpaceX, Anthropic или Nvidia: какая акция в сфере искусственного интеллекта (ИИ) лучше всего подходит для покупки на 2027 год? — Yahoo Finance",
-      "summary_ru": "SpaceX, Anthropic или Nvidia: какая акция в сфере искусственного интеллекта (ИИ) лучше всего подходит для покупки на 2027 год? — Yahoo Finance"
-    },
-    {
-      "id": "fain_1b3p1x7",
-      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDJVVWJOemtRc1BCRTlIRXhDQXNtSTkzdDUzdVV1TVhyazNYanhEa3dsNUJkSEo5eVMxUWZoeDdLdjZ5aUJ4T0lLUFZfWjlsMUdPVTdncUhQbmtkYkE5U3N3b1N3bEJCdjVaR2hiM2xtVElpMFFuUFZHRE9BeWR3enlnQ0lIcU44cGJGRllNQWladTBsVlZfMm1uQ2h4NVNlbkRDYVpDWGZrT0otQXcyeQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T07:47:00.000Z",
-      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; Nasdaq",
-      "analysis": "Только Nvidia из перечисленных компаний является публично торгуемой акцией, что делает её основным кандидатом для инвестиций на 2027 год. SpaceX и Anthropic остаются частными структурами, и их возможные IPO не гарантированы. Для вложений в ИИ-сектор предпочтительнее ориентироваться на Nvidia, несмотря на уже высокие ожидания от её роста.",
-      "lang": "en",
-      "title_ru": "SpaceX, Anthropic или Nvidia: какая акция в области искусственного интеллекта (AI) лучше всего купить на 2027 год? - Nasdaq",
-      "summary_ru": "SpaceX, Anthropic или Nvidia: какая акция в области искусственного интеллекта (AI) лучше всего купить на 2027 год? Nasdaq"
-    },
-    {
-      "id": "fain_qj4eyw",
-      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T07:27:01.000Z",
-      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; The Motley Fool",
-      "analysis": "Новость сравнивает SpaceX, Anthropic и Nvidia как потенциальные вложения в ИИ на горизонте 2027 года. Однако только Nvidia является публично торгуемой акцией, тогда как SpaceX и Anthropic остаются частными компаниями, что ограничивает их доступность для инвесторов. На фоне доминирования Nvidia на рынке чипов для ИИ она представляет собой наиболее конкретный вариант для прямого вложения.",
-      "lang": "en",
-      "title_ru": "SpaceX, Anthropic или Nvidia: Какая акция искусственного интеллекта (AI) лучше всего купить в 2027 году? - The Motley Fool",
-      "summary_ru": "SpaceX, Anthropic или Nvidia: Какая акция искусственного интеллекта (AI) лучше всего купить в 2027 году? &nbsp;&nbsp; The Motley Fool"
-    },
-    {
-      "id": "fain_180r6ub",
-      "title": "Google Gemini API Staffer Says Neon Usage Is Rising Rapidly - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1TUhZc28yX0NpaVBxWUtfcHdoMFpMY19XWjVvUWhYb0N2RDhzMlFoUThrdDBmLXFSNWNNYVdqMDdkZTliV09Xc1hFLTNBUXpVUU1pLTNkSFNDbXM?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-13T04:59:00.000Z",
-      "summary": "Google Gemini API Staffer Says Neon Usage Is Rising Rapidly &nbsp;&nbsp; www.tokenpost.com",
-      "analysis": "Сотрудник отдела Google Gemini API сообщил о быстрорастущем использовании Neon среди разработчиков. Это свидетельствует о растущем интересе к серверным базам данных при создании ИИ-приложений на базе Gemini. Тренд подтверждает спрос на масштабируемые облачные инфраструктуры для обработки нагрузок нейросетевых API.",
-      "lang": "en",
-      "title_ru": "Сотрудник Google Gemini API заявляет, что использование Neon быстро растет - www.tokenpost.com",
-      "summary_ru": "Сотрудник Google Gemini API заявляет, что использование Neon быстро растет www.tokenpost.com"
-    },
-    {
-      "id": "fain_116srf7",
-      "title": "User says Gemini 4 Neon mislabeled an artery in his MRI - RuntimeWire",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGMyX2ExRGVjRS02bkF6MElsY3NNLXRJVEhILTJ3Tmo2UFhvX0hGWjFPVGVZNTdZY3FJVURhT0dJLXFDYmJCMS1ZeFV2TF9aWC03MW9PSVNrRGRydERQdVd0T0JYYTFmdEZIRWduYXhpdkQ2c2tuYmJ3YWkxaG44b1gtLS1pQUZYNFREN0lkWGE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-13T04:02:00.000Z",
-      "summary": "User says Gemini 4 Neon mislabeled an artery in his MRI &nbsp;&nbsp; RuntimeWire",
-      "analysis": "Искусственный интеллект Gemini 4 Neon неправильно разметил артерию на МРТ пользователя, что подрывает доверие к точности медицинских нейросетей. Инцидент демонстрирует критическую необходимость проверки результатов ИИ квалифицированными врачами перед использованием в диагностике. Даже единичные ошибки такого рода могут привести к серьёзным клиническим последствиям без надлежащего человеческого надзора.",
-      "lang": "en",
-      "title_ru": "Пользователь утверждает, что Gemini 4 Neon ошибочно разметил артерию в его МРТ - RuntimeWire",
-      "summary_ru": "Пользователь утверждает, что Gemini 4 Neon ошибочно разметил артерию в его МРТ"
-    },
-    {
-      "id": "fain_1x8btb1",
-      "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini - PCMag",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeThZUUg5Vi1nQlFjU0x5YUZjejd5TTgzUjR1SUFrMWd0WEMwX21OVjFrVm00b3BPYXpzUVVWMlhTQ2tpdENfUldqYmpXQWFMMWhzWE4xUG5LalcySlFPcGhjZ01TX0d3SXJKSTZWWGF6aHFndllnb2hKQzhUQWQ1OTNVZ2RfeG84X2tPNjNvUUtPcVpDUllEM0RKTmVjaFFMWHc?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-13T02:14:57.000Z",
-      "summary": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini &nbsp;&nbsp; PCMag",
-      "analysis": "Новая функция Nano Banana 3 в Gemini демонстрирует выдающиеся возможности по редактированию фотографий, значительно упрощая создание сложных визуальных изменений. Это расширяет инструментарий ИИ для работы с изображениями, но усиливает риски распространения недостоверного контента. Технология делает профессиональную обработку фото доступной широкому кругу пользователей.",
-      "lang": "en",
-      "title_ru": "Nano Banana 3 странно хорошо редактирует фотографии: 10 приемов, которые стоит попробовать в Gemini — PCMag",
-      "summary_ru": "Nano Banana 3 странно хорошо редактирует фотографии: 10 приемов, которые стоит попробовать в Gemini — PCMag"
-    },
-    {
-      "id": "fain_1s4ktup",
-      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-13T00:20:00.000Z",
-      "summary": "Math war erupts as OpenAI undercuts Anthropic proof claims &nbsp;&nbsp; Scientific American",
-      "analysis": "Публичная crítica OpenAI в адрес математических утверждений Anthropic выявила серьезные разногласия между ведущими ИИ-лабораториями относительно точности нейросетевых рассуждений. Конфликт подчеркивает острая необходимость независимой верификации и единых стандартов оценки математических способностей моделей. Эта «война» может стимулировать разработку более надежных методов проверки, но в краткосрочной перспективе подрывает доверие к заявленным прорывам в области логики ИИ.",
-      "lang": "en",
-      "title_ru": "Математическая война разгорается, поскольку OpenAI подрывает утверждения Anthropic о доказательствах — Scientific American",
-      "summary_ru": "Математическая война разгорается, поскольку OpenAI подрывает утверждения Anthropic о доказательствах Scientific American"
-    },
-    {
-      "id": "fain_1r9qq5a",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-12T23:54:53.000Z",
-      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it wil",
-      "analysis": "Новый плагин datasette-auth-atproto для Datasette добавляет возможность входа через Bluesky и другие идентификаторы AT Protocol без необходимости настраивать сторонний OAuth-провайдер. В отличие от GitHub-аналога, решение работает сразу после установки, что упрощает аутентификацию в собственном инстансе Datasette. Это расширяет инструменты управления правами доступа и делает платформу более гибкой для децентрализованной идентификации.",
-      "lang": "en",
-      "title_ru": "Вход через Bluesky для Datasette, плюс введение в права доступа Datasette (День Адвента 12)",
-      "summary_ru": "Вход через Bluesky для Datasette, плюс введение в права доступа Datasette (День Адвента 12) Это видео представляет совершенно новый плагин datasette-auth-atproto для Datasette, который добавляет возможность входа через Bluesky, а также через любой другой идентификатор AT Protocol, в ваш экземпляр Datasette. В отличие от datasette-auth-github, этот плагин не требует предварительной настройки поставщика OAuth со сторонним сервисом. Установите плагин и он"
     }
   ]
 }
