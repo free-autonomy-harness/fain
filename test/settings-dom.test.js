@@ -438,6 +438,19 @@ describe("settings.html — подключение стилей и ассето�
     assert.deepStrictEqual(missing, [], "классы без стилей: " + missing.join(", "));
   });
 
+  it("раскрытая панель аккордеона перестаёт обрезать содержимое (регрессия #191)", () => {
+    assert.match(
+      css,
+      /\.accordion-panel\s*\{[^}]*overflow:\s*hidden/,
+      "базовая панель должна обрезать контент для анимаций раскрытия/схлопывания"
+    );
+    assert.match(
+      css,
+      /\.accordion-panel--expanded\s*\{[^}]*overflow:\s*visible/,
+      "полностью раскрытая панель должна разрешать overflow, иначе выпадающие списки комбобоксов обрезаются следующей секцией"
+    );
+  });
+
   it("css содержит блоки всех тем, предлагаемых настройками", () => {
     for (const theme of ["dark", "light", "amber", "phosphor"]) {
       assert.ok(settingsJs.includes(`value: "${theme}"`), `настройки должны предлагать тему ${theme}`);
@@ -623,6 +636,56 @@ describe("аккордеон секций", () => {
     assert.strictEqual(btn.getAttribute("aria-expanded"), "true");
     fire(btn, "keydown", { key: "Enter" });
     assert.strictEqual(btn.getAttribute("aria-expanded"), "false");
+  });
+
+  it("после анимации раскрытия панель разрешает overflow, при закрытии возвращает обрезку", async () => {
+    const { doc } = await bootPage();
+    // Изначально открытая секция не должна обрезать выпадающие списки сразу
+    const interfacePanel = doc.getElementById("accordion-panel-interface");
+    assert.ok(
+      interfacePanel.classList.contains("accordion-panel--expanded"),
+      "изначально открытая панель рендерится без анимации и сразу не обрезает списки"
+    );
+
+    const btn = doc.getElementById("accordion-btn-language");
+    const panel = doc.getElementById("accordion-panel-language");
+
+    fire(btn, "click");
+    assert.ok(panel.classList.contains("accordion-panel--open"));
+    assert.ok(
+      !panel.classList.contains("accordion-panel--expanded"),
+      "пока идёт анимация раскрытия, панель обрезает контент"
+    );
+
+    fire(panel, "transitionend", { propertyName: "max-height" });
+    assert.ok(
+      panel.classList.contains("accordion-panel--expanded"),
+      "после анимации раскрытия выпадающий список не должен обрезаться панелью"
+    );
+
+    fire(btn, "click");
+    assert.ok(
+      !panel.classList.contains("accordion-panel--expanded"),
+      "при закрытии обрезка возвращается до анимации схлопывания"
+    );
+    assert.ok(!panel.classList.contains("accordion-panel--open"));
+  });
+
+  it("transitionend от дочерних элементов не отключает обрезку панели", async () => {
+    const { doc } = await bootPage();
+    const btn = doc.getElementById("accordion-btn-language");
+    const panel = doc.getElementById("accordion-panel-language");
+    const listbox = doc.getElementById("combobox-listbox-lang");
+
+    fire(btn, "click");
+    // Всплывшее от listbox событие (opacity/transform) не должно раскрывать панель
+    fire(listbox, "transitionend", { propertyName: "opacity" });
+    assert.ok(!panel.classList.contains("accordion-panel--expanded"));
+
+    // Открывшийся список комбобокса виден (listbox не hidden), а панель expansion
+    // получит только после собственного transitionend по max-height
+    fire(panel, "transitionend", { propertyName: "max-height" });
+    assert.ok(panel.classList.contains("accordion-panel--expanded"));
   });
 });
 
