@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:41:13.746Z",
+  "updated_at": "2026-12-15T10:42:55.533Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -15,6 +15,102 @@
   ],
   "items": [
     {
+      "id": "fain_va6ghr",
+      "title": "Sage-Decision-1.5-27B vs Gemini Decision 1: leverancierstest - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDMVhYV3RqU3JlbmlsNExObEtrQ2dXVnMwcjF2UFBuTFNzNXlyVWRQN0JtWEhPOGJ0ckp3RWlURkEyZWJjd0w1VGVPcWNOVUl2bFB2REhMbjhLVTFSSEJ5NS12bmVtdHJ0MDJadXR0OVVTWlB1R21JWnlhRjc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T10:29:08.000Z",
+      "summary": "Sage-Decision-1.5-27B vs Gemini Decision 1: leverancierstest &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Новость описывает сравнительное тестирование моделей Sage-Decision-1.5-27B и Gemini Decision 1 с использованием системы OrcaRouter в рамках проверки поставщиков. Основное внимание уделяется оценке качества принятия решений и возможности маршрутизации запросов между разными языковыми моделями. Результаты такого тестирования могут помочь компаниям выбрать наиболее подходящую модель для автоматизации бизнес-процессов.",
+      "lang": "en",
+      "title_ru": "Sage-Decision-1.5-27B vs Gemini Decision 1: тест поставщика — OrcaRouter",
+      "summary_ru": "Sage-Decision-1.5-27B vs Gemini Decision 1: тест поставщика OrcaRouter"
+    },
+    {
+      "id": "fain_q0dq9n",
+      "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T10:12:09.000Z",
+      "summary": "Anthropic Economic Index report: Undercurrents &nbsp;&nbsp; Anthropic",
+      "analysis": "Отчёт Anthropic Economic Index «Undercurrents» выявляет скрытые тенденции влияния искусственного интеллекта на экономику и рынок труда. Анализ подчёркивает растущую интеграцию Claude в корпоративные процессы и её потенциал для повышения производительности. Представленные данные помогут бизнесу и регуляторам оценить риски и возможности широкого внедрения генеративного ИИ.",
+      "lang": "en",
+      "title_ru": "Отчет Anthropic Economic Index: Undercurrents - Anthropic",
+      "summary_ru": "Отчет Anthropic Economic Index: Undercurrents Anthropic"
+    },
+    {
+      "id": "fain_1k3zie7",
+      "title": "Anthropic Economic Index data release: December 2026 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T10:12:09.000Z",
+      "summary": "Anthropic Economic Index data release: December 2026 &nbsp;&nbsp; Anthropic",
+      "analysis": "Релиз данных Anthropic Economic Index за декабрь 2026 представляет обновлённые показатели влияния искусственного интеллекта на экономику, рынок труда и производительность компаний. Индекс позволяет оценить темпы внедрения ИИ-инструментов и их реальный вклад в бизнес-процессы. Эти сведения могут стать основой для стратегических решений компаний и регулятивных инициатив в сфере ИИ.",
+      "lang": "en",
+      "title_ru": "Выпуск данных Anthropic Economic Index: декабрь 2026 — Anthropic",
+      "summary_ru": "Выпуск данных Anthropic Economic Index: декабрь 2026 — Anthropic"
+    },
+    {
+      "id": "fain_nnhx8z",
+      "title": "Lyria 4 and Gemini Decision 2: Google's Unlisted Models - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TMW04X0ZwdjZiclR5bUpxT2dJWlRqdjVTRmU2UjRBNDQ2aVBMUE1kVzNjMUpGendMQl85YnZkZm1hVGpZZEl6Sk0zZ21qcm01YUoyM1R4LWJhN18wTVREWWpLSzFfdEw4OFBHNnhhNENYZzZTeW5naFMtMVY2T1U?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T09:06:53.000Z",
+      "summary": "Lyria 4 and Gemini Decision 2: Google's Unlisted Models &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Google тайно тестирует неанонсированные модели Lyria 4 и Gemini Decision 2, что указывает на скрытое расширение портфеля нейросетей компании. Обнаружение через систему OrcaRouter свидетельствует о подготовке специализированных решений, которые могут усилить позиции Google на рынке ИИ. Возможно, релиз произойдёт без широкой предварительной анонсирующей кампании.",
+      "lang": "en",
+      "title_ru": "Lyria 4 и Gemini Decision 2: Неопубликованные модели Google — OrcaRouter",
+      "summary_ru": "Lyria 4 и Gemini Decision 2: Неопубликованные модели Google — OrcaRouter"
+    },
+    {
+      "id": "fain_d6vm2o",
+      "title": "Paid Gemini Scored Highest on Periodontology Questions in One Study - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHRGekJKdDFEMnlHTk02RUYzUGFVWVdKNlppdEFDVk9Idk5pR05rV1FkWkd5YmdFSzNUWW5TRlhNWkRyVzk2LXhRM1JRdFFQQzdpeGR1dnpOSWhRSXZxeVdFajZKMEhGU0ppNDJXOGtqTm03RS1GbVp1dDFLSE1HeFE4RGRhemxDZFdmWXlfQm12VElmaENJ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T08:57:35.000Z",
+      "summary": "Paid Gemini Scored Highest on Periodontology Questions in One Study &nbsp;&nbsp; Bioengineer.org",
+      "analysis": "Платная версия Gemini показала наилучшие результаты на тестах по пародонтологии, опередив другие модели ИИ в рамках исследования. Это подтверждает высокую точность нейросетей в узкоспециализированных медицинских вопросах. Тем не менее, для внедрения в стоматологическую практику таким системам необходима дополнительная клиническая валидация.",
+      "lang": "en",
+      "title_ru": "Платный Gemini набрал наибольшее количество баллов по вопросам пародонтологии в одном исследовании - Bioengineer.org",
+      "summary_ru": "Платный Gemini набрал наибольшее количество баллов по вопросам пародонтологии в одном исследовании Bioengineer.org"
+    },
+    {
+      "id": "fain_7sgst",
+      "title": "Google prepares Lyria 4 music model and Gemini Decision 2 - TestingCatalog AI News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGpFQWVHa0RSX0lBR2x4cWhCelZnV3dxZk40UVA0VGhoQXFqbkhnajhSSDBvYTRBWk41dTRxekkzQUI2OTlGM1B2MXdndzA3WGxkTGpHVGFvZjlDMnkzVlhIODM1aUZVUHFDSzlpVEZiSUFIVk1yQ3ZlR0lsa0RzczJWQTdhc09uNWdoZmZ6WE13cVE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T08:41:11.000Z",
+      "summary": "Google prepares Lyria 4 music model and Gemini Decision 2 &nbsp;&nbsp; TestingCatalog AI News",
+      "analysis": "Google готовит выпуск музыкальной модели Lyria 4 и обновления Gemini Decision 2, что свидетельствует о расширении экосистемы генеративного ИИ в сторону аудио и сложного принятия решений. Новые разработки могут усилить позиции компании в креативных отраслях и автоматизации бизнес-процессов. Ожидается, что релизы усилят конкуренцию на рынке мультимодального и музыкального искусственного интеллекта.",
+      "lang": "en",
+      "title_ru": "Google готовит музыкальную модель Lyria 4 и Gemini Decision 2 - TestingCatalog AI News",
+      "summary_ru": "Google готовит музыкальную модель Lyria 4 и Gemini Decision 2 TestingCatalog AI News"
+    },
+    {
+      "id": "fain_10hc7yw",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "analysis": "ИИ научил роботов планировать, но они по-прежнему не могут эффективно выполнять эти планы из-за отсутствия надёжных моторных навыков. Семантическое понимание и видео с действиями людей не решают проблему — нужен опыт физической практики на собственном теле робота. Вывод: главное ограничение современной робототехники сейчас сместилось от мышления к движению.",
+      "lang": "en",
+      "title_ru": "ИИ научил роботов думать. Теперь им нужно научиться двигаться.",
+      "summary_ru": "Сегодняшние роботы отлично планируют, но не могут надежно или достаточно быстро выполнять эти планы. Никакое количество семантического понимания, интернет-данных или видео людей, выполняющих задачи, не решит эту проблему, равно как и наблюдение за человеком. Каждую задачу нужно отрабатывать на собственном теле робота. Чтобы понять, почему, взгляните на…"
+    },
+    {
+      "id": "fain_1u3a2ao",
+      "title": "Evidence from scaling agents at Anthropic - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T07:59:43.000Z",
+      "summary": "Evidence from scaling agents at Anthropic &nbsp;&nbsp; Anthropic",
+      "analysis": "Компания Anthropic представила данные о масштабировании агентов искусственного интеллекта, которые указывают на улучшение их работы над сложными задачами по мере роста размера системы. Исследование демонстрирует потенциал более автономных агентов, но поднимает вопросы безопасности и согласования целей. Акцент, вероятно, сделан на ответственном масштабировании по мере роста возможностей агентов.",
+      "lang": "en",
+      "title_ru": "Доказательства о масштабировании агентов в Anthropic - Anthropic",
+      "summary_ru": "Доказательства о масштабировании агентов в Anthropic Anthropic"
+    },
+    {
       "id": "fain_wb087f",
       "title": "AI apocalypse test goes viral, Gemini Neon searches for survivors while Chinese models spot the fake - India Today",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONDRkWUp4d2l5QXZBNnkwWHNYaG56dVU2QmxTWEktVFg5cWczSGRkUUh4ak5zSnlYRmFyM09pd2FlbmxwNVlNSWp3eWplSldKT2FoXzVVQjc2QXRXTUo3TWUySVRlUGVBcENvaEVmTUpReHBOT05LYnB3RkRkS21IQW9Fc25JOXhSZTZDWTJWTnZ0WU5iYzd4UXZnSjJGUDI0MnR3Ymczeko1RHU5NnRScVVJUGplb3owQ19VLUJtRVBkQjNaaWZ5QlRYSTZ1anZaN090UGU5cDMtUExlUGo2d3g0aFhKVVgwUF9qZWxHMS1kNnZyTldiRmdR0gH_AUFVX3lxTFBPVHpPZ1NkV0RUUEducTVUUl96TTNsZ19RS1A0c1dObDNwM2hDbWFuUDhUSWhna205MFNteElIakVaSGJUWTVZUFpweEo1ZnZBN2tVQWFRUWc5UHFFbzlkeGN3X3lYWS1lU2Jzdkx1MmFBQnhWYXp1TzJZQklvcEpiTWZsczUzMFQ3SC1qaERrYldZaU1kM2RiSkJ5cF9MT1hiVGd4aG1kVlpMWlI2MjJVVV8wckhKRU9sal9lbkxBcFc1d3NQSmxRWVh2LWFPWV8wRHY4dkd6MUZGRVBOTzR1aFBZUzFRYzBhWGszQXdSYmNJSzRjcmVDLVE4X2dKaw?oc=5",
@@ -25,6 +121,18 @@
       "lang": "en",
       "title_ru": "Тест на ИИ-апокалипсис стал вирусным, Gemini Neon ищет выживших, а китайские модели раскрывают фейк — India Today",
       "summary_ru": "Тест на ИИ-апокалипсис стал вирусным, Gemini Neon ищет выживших, а китайские модели раскрывают фейк India Today"
+    },
+    {
+      "id": "fain_1k8s9ay",
+      "title": "Google launches free AI agent Gemini and updates Gemini Live voice mode based on Gemini 4 Live model - dev.ua",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVllhVXh1NV9WQUlXX0FDOUkzWGR0R0RKcy1GWno5U3IwQWxKckZ0OU0wNmRwU1B0dURGbjBEUEc2Z3ZNbUYzWTNoVkVtQUpxRWpfdUxFaG9JMEhPOVNVc1lPREtCUXFHd0tHMXd3QmFaSVU2d2Y4dW1KbHlNLW9YaVlmYV84b0Qtdm01UnNTQ1lnaHdVU2h2NkRLSGhjeEFidDk4QkNlZEZORThBNGtPZkJhTmwwVEZ2Q1l2aVg3SVU?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T06:31:00.000Z",
+      "summary": "Google launches free AI agent Gemini and updates Gemini Live voice mode based on Gemini 4 Live model &nbsp;&nbsp; dev.ua",
+      "analysis": "Google запустил бесплатного ИИ-агента Gemini и обновил голосовой режим Gemini Live на базе модели Gemini 4 Live, значительно расширяя доступ к продвинутым автономным помощникам. Этот шаг усиливает конкуренцию на рынке мультимодальных голосовых интерфейсов и ускоряет интеграцию ИИ в повседневные сценарии взаимодействия с техникой.",
+      "lang": "en",
+      "title_ru": "Google запускает бесплатного AI-агента Gemini и обновляет голосовой режим Gemini Live на основе модели Gemini 4 Live - dev.ua",
+      "summary_ru": "Google запускает бесплатного AI-агента Gemini и обновляет голосовой режим Gemini Live на основе модели Gemini 4 Live"
     },
     {
       "id": "fain_1kz77ay",
@@ -119,7 +227,7 @@
       "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
       "analysis": "Релиз sqlite-utils 4.4 добавляет в методы table.transform() и table.extract() параметр before_swap=, позволяющий проверить или изменить заменяющую таблицу после копирования строк, но перед подстановкой её вместо исходной. Это упрощает обработку крайних случаев при извлечении колонок для Datasette. Замечательно, что идея функции была предложена языковой моделью GPT-6.3 Astra, что демонстрирует растущую роль ИИ в разработке инструментов.",
       "lang": "en",
-      "summary_ru": "Релиз: sqlite-utils 4.4. table.transform() и table.extract() теперь принимают callback before_swap=. Вы можете использовать его для проверки или модификации замещающей таблицы после копирования строк, но до того, как она заменит исходную. (#1064) Эта функция была предложена GPT-6.3 Astra для помощи в разрешении пограничного случая при реализации извлечения столбцов для Datasette. Теги: sqlite-utils, annotated-release-notes"
+      "summary_ru": "Релиз: sqlite-utils 4.4. Методы table.transform() и table.extract() теперь принимают обратный вызов before_swap=. С его помощью можно осмотреть или изменить замещающую таблицу после копирования строк, но до того, как она займёт место исходной. (#1064) Эта функция была предложена GPT-6.3 Astra для помощи в решении граничного случая при реализации извлечения столбцов для Datasette. Теги: sqlite-utils, annotated-release-notes"
     },
     {
       "id": "fain_1f54y9g",
@@ -501,114 +609,6 @@
       "lang": "en",
       "title_ru": "Тихий период Anthropic после IPO завершился. Вот как банки Уолл-стрит оценивают этого гиганта ИИ. - MarketWatch",
       "summary_ru": "Тихий период Anthropic после IPO завершился. Вот как банки Уолл-стрит оценивают этого гиганта ИИ. MarketWatch"
-    },
-    {
-      "id": "fain_1vnqn5r",
-      "title": "Review: AAWireless Nano is the tiny wireless Android Auto adapter my car needed",
-      "url": "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T15:45:00.000Z",
-      "summary": "Wireless Android Auto is one of those things that’s hard to just stop using. Once you start driving with it, you just don’t want to give it up. But after dealing with “the usual” wireless Android Auto adapters in my new car for the past few months, it’s only AAWireless Nano that really did what I wanted it to. more…",
-      "analysis": "Компактный адаптер AAWireless Nano позиционируется как надежное решение для беспроводного подключения Android Auto там, где обычные адаптеры не справлялись. Устройство подчеркивает растущий спрос на миниатюрные и стабильные беспроводные интерфейсы для автомобильной электроники. Его успех показывает, что пользователи готовы переходить на беспроводной формат, если техника работает без сбоев.",
-      "lang": "en",
-      "title_ru": "Обзор: AAWireless Nano — крошечный беспроводной адаптер Android Auto, который был нужен моему автомобилю",
-      "summary_ru": "Беспроводной Android Auto — одна из тех вещей, от которых трудно просто отказаться. Как только начинаешь с ним ездить, уже не хочешь отказываться. Но после нескольких месяцев использования «обычных» беспроводных адаптеров Android Auto в моей новой машине только AAWireless Nano действительно сделал то, что я хотел."
-    },
-    {
-      "id": "fain_a9oq17",
-      "title": "Google Rolls Out Gemini Agent Globally, Empowering Nigerian Businesses - Independent Newspaper Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMExWOHozc0g2MlpodEdvUmdpUXhrdkZRLU9lemRMRjR4WUJaUnMyanN6aEE0YVlTS0NDNFc0THp2RGU3LTIyRGVqREI1Zk9BSG1hMldqYVpnenNFYXBIb245b0xocUNabUx1YXpYTDFqUVdfREVpQ3pzT2FaR1VySjl0Nkw2MWc0UHhJa2xldXhXUlJub184LQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T15:34:07.000Z",
-      "summary": "Google Rolls Out Gemini Agent Globally, Empowering Nigerian Businesses &nbsp;&nbsp; Independent Newspaper Nigeria",
-      "analysis": "Google начал глобальный выкат ИИ-агента Gemini, уделяя особое внимание поддержке нигерийских предприятий. Инструмент призван автоматизировать рутинные задачи и повысить конкурентоспособность бизнеса на развивающихся рынках. Этот шаг подтверждает стратегию Google по масштабированию ИИ-агентов в регионах с быстрорастущей цифровой экономикой.",
-      "lang": "en",
-      "title_ru": "Google глобально внедряет агент Gemini, расширяя возможности нигерийских компаний - Independent Newspaper Nigeria",
-      "summary_ru": "Google глобально внедряет агент Gemini, расширяя возможности нигерийских компаний Independent Newspaper Nigeria"
-    },
-    {
-      "id": "fain_1wagfv5",
-      "title": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHdJeE5IbWVRZGpqNTk2cE9sRmRFZTN0V2p5VGM1UzE4a1hlZXFKNk9hNUFnS0RLRzRTMjBNUEgwc0xMQU9ZSDVKNlJBT1hJNTB5M3BBcGRDelp5R0IwSDVoMnNTSnJfX0lfUENrc2pHdVBxb3pGaUlNQW5TMENDLVEtSEtTUFVwQUFtRTJKNU9uM0VjN1hzSVpscm1Gb2YzRjE3TlNDdXpHVVIwOHYwNGwwQjlPV0VoWVN0TF8xRWdtaEdZelZVdTJWYWd2WS1WM2fSAdcBQVVfeXFMT2NTSC1OVVpGQlZidVVRRHdGdzBuV3Z4S2swUmswSjJIWm9TM3dRUFZVMWtmTzlDZDU4ZE5Odm9ndGU1NmtkeEZ6cHJ0YVlBbkIzeVZkM2pkRHJXSmZoODM4WmZCQ29xN3FRUE5NVXlPeEZzVWxwMDV3ODlKTFFsMUdzTmRrSnVQWm91dktXRXNaN2lOVWNMRkdZbXNtZ2FqLTVkMnlYWjBodTJuVTluOGJjLWstNkpWS01HQ1lOYWRfS3ZWeFVqM0x3TmlkNk10QzRKVi1IcFk?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T15:31:00.000Z",
-      "summary": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release &nbsp;&nbsp; Fox Business",
-      "analysis": "Anthropic раскрыла подробности о рисках безопасности невыпущенной модели Model 7, несмотря на заявление генерального директора о том, что текущие модели не представляют чрезмерной угрозы. Это подчеркивает растущее напряжение между коммерческими интересами и необходимостью осторожного подхода к безопасности будущих систем ИИ. Ситуация иллюстрирует сложность установления единых порогов допустимого риска в быстро развивающейся отрасли.",
-      "lang": "en",
-      "title_ru": "Anthropic раскрывает риски безопасности невыпущенной Model 7 после того, как генеральный директор заявил, что ни одна из текущих моделей не представляет слишком высокого риска для выпуска - Fox Business",
-      "summary_ru": "Anthropic раскрывает риски безопасности невыпущенной Model 7 после того, как генеральный директор заявил, что ни одна из текущих моделей не представляет слишком высокого риска для выпуска Fox Business"
-    },
-    {
-      "id": "fain_1klnw3v",
-      "title": "The excellent Nothing Headphone (a) are down to just $109 right now",
-      "url": "https://9to5google.com/2026/12/14/the-excellent-nothing-headphone-a-are-down-to-just-109-right-now/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T15:29:27.000Z",
-      "summary": "If you’re looking for a great-sounding and striking pair of cans for day-to-day wear, the Nothing Headphone (a) are just $109 right now on Amazon, knocking almost 50% off the MSRP. more…",
-      "analysis": "Nothing Headphone (a) доступны на Amazon за 109 долларов, что составляет почти 50-процентную скидку от рекомендованной цены. Сочетание хорошего звучания и эффектного дизайна делает эти наушники привлекательным вариантом для ежедневного использования. Такое существенное снижение цены может временно усилить интерес потребителей к продукции Nothing.",
-      "lang": "en",
-      "title_ru": "Отличные Nothing Headphone (a) сейчас стоят всего $109",
-      "summary_ru": "Если вы ищете отличные по звучанию и эффектные наушники для повседневного использования, Nothing Headphone (a) сейчас стоят всего $109 на Amazon, что составляет почти 50% скидки от рекомендованной розничной цены."
-    },
-    {
-      "id": "fain_i5bjxa",
-      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-14T15:27:04.000Z",
-      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
-      "analysis": "Мета планировала сканировать миллионы физических книг в рамках «Проекта Веллум» для обучения своих ИИ-моделей, покупая экземпляры и потенциально уничтожая их при оцифровке. Внутренние документы, ставшие частью судебных исков о нарушении авторских прав, показывают попытку компании обойти проблемы пиратства при получении обучающих данных. Случай подчеркивает растущие юридические и этические риски использования защищенного контента для развития искусственного интеллекта.",
-      "lang": "en",
-      "title_ru": "Издатели заявляют, что Meta планировала операцию по сканированию книг для обучения ИИ на миллионах названий",
-      "summary_ru": "Meta стремилась избежать опасений по поводу пиратства книг при обучении своих моделей ИИ, закупая миллионы физических копий и пропуская их через промышленные сканеры — потенциально уничтожая их в этом процессе, по данным отчета Politico. Внутренние документы, раскрытые в рамках исков о нарушении авторского права против Meta, описывают «Project Vellum», операцию, которая на […]"
-    },
-    {
-      "id": "fain_1559ask",
-      "title": "Stack Overflow’s boss insists it isn’t dying",
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
-      "analysis": "Генеральный директор Stack Overflow отрицает угасание платформы, несмотря на растущее влияние ИИ-агентов, которые теперь пишут значительную часть кода. Развитие искусственного интеллекта кардинально меняет традиционную модель вопросов и ответов для разработчиков, заставляя платформу переосмыслить свою аудиторию и цель. Сохранение значимости Stack Overflow теперь напрямую зависит от способности адаптироваться к экосистеме автоматизированной разработки.",
-      "lang": "en",
-      "title_ru": "Руководитель Stack Overflow настаивает, что сервис не умирает",
-      "summary_ru": "Сегодня я разговариваю с генеральным директором Stack Overflow Prashanth Chandrasekar. Это уже третий раз, когда Prasanth участвует в шоу, и можно справедливо сказать, что наши беседы о том, что представляет собой Stack Overflow и для кого он предназначен, кардинально отличались каждый раз. Причина, конечно, в ИИ: агенты теперь пишут огромное количество кода, и Stack […]"
-    },
-    {
-      "id": "fain_1lifdi4",
-      "title": "The first Xreal Aura update improves hand tracking, thermals, wired mirror quality, and more",
-      "url": "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T14:56:39.000Z",
-      "summary": "Xreal Aura has been well received, but like any product, a few issues have been irritating users since the XR glasses dropped on October 28. more…",
-      "analysis": "Первое обновление для Xreal Aura устраняет основные нарекания пользователей, улучшая отслеживание рук, терморегуляцию и качество проводного зеркалирования. Гарнитура, вышедшая 28 октября, получила положительные отзывы, но 몇몇 проблем требовали быстрой корректировки. Апдейт подтверждает стремление разработчика оперативно дорабатывать устройство после релиза.",
-      "lang": "en",
-      "title_ru": "Первое обновление Xreal Aura улучшает отслеживание рук, тепловой режим, качество проводного зеркалирования и многое другое",
-      "summary_ru": "Xreal Aura была хорошо принята, но, как и любой продукт, несколько проблем раздражали пользователей с момента выхода XR-очков 28 октября. подробнее…"
-    },
-    {
-      "id": "fain_gp3iv7",
-      "title": "Anthropic CEO Says None of Its AI Too Risky to Release - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaklacXhDTUJIazBJa0ppSTBZbzFxenZhSE1TTFNweUl1MTRQalRjTml3NGpJalpubUtmMWJNNkJ4SWdXRXphYlF6UDBIQkFQSlB3T1l1RkxyWERtZm9PRUxSUEZzbVpqVWVablVKWnRvcThkUlZSdkthazBuNUh0NVNyWUVqdUhvSWlMOUo4ZTFzR1lWZlpfQVM5bGt0Z242MTRxQ29oeFJ3TUJr?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T14:56:33.000Z",
-      "summary": "Anthropic CEO Says None of Its AI Too Risky to Release &nbsp;&nbsp; Bloomberg",
-      "analysis": "Генеральный директор Anthropic заявил, что ни одна из текущих моделей компании не представляет избыточного риска для публичного выпуска. Это подчеркивает уверенность разработчика в своих методах обеспечения безопасности и соответствия ИИ человеческим ценностям. Заявление может усилить дискуссии о балансе между инновациями и регулированием в сфере искусственного интеллекта.",
-      "lang": "en",
-      "title_ru": "Генеральный директор Anthropic заявил, что ни один из ИИ компании не слишком рискован для выпуска — Bloomberg",
-      "summary_ru": "Генеральный директор Anthropic заявил, что ни один из ИИ компании не слишком рискован для выпуска Bloomberg"
-    },
-    {
-      "id": "fain_11xkh1g",
-      "title": "The Galaxy S26+ is at its cheapest price for months",
-      "url": "https://9to5google.com/2026/12/14/the-galaxy-s26-is-at-its-cheapest-price-for-months/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T14:40:46.000Z",
-      "summary": "If you’re shopping for a big-screen flagship without jumping into Ultra territory, the unlocked 256GB Samsung Galaxy S26+ in Black is down to $792.00 on Amazon. more…",
-      "analysis": "Samsung Galaxy S26+ в модификации 256 ГБ снова стал доступен по минимальной за несколько месяцев цене — 792 доллара на Amazon. Это выгодное предложение для тех, кто хочет крупный флагман, но не готов переплачивать за серию Ultra. Снижение стоимости делает модель привлекательным вариантом для покупки прямо сейчас.",
-      "lang": "en",
-      "title_ru": "Galaxy S26+ по самой низкой цене за последние месяцы",
-      "summary_ru": "Если вы ищете флагман с большим экраном, не выходя в серию Ultra, разблокированный Samsung Galaxy S26+ на 256 ГБ в чёрном цвете снизился в цене до $792.00 на Amazon. подробнее…"
     }
   ]
 }
