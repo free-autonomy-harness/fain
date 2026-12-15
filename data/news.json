@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:14:29.007Z",
+  "updated_at": "2026-12-15T07:41:13.746Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -14,6 +14,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_wb087f",
+      "title": "AI apocalypse test goes viral, Gemini Neon searches for survivors while Chinese models spot the fake - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONDRkWUp4d2l5QXZBNnkwWHNYaG56dVU2QmxTWEktVFg5cWczSGRkUUh4ak5zSnlYRmFyM09pd2FlbmxwNVlNSWp3eWplSldKT2FoXzVVQjc2QXRXTUo3TWUySVRlUGVBcENvaEVmTUpReHBOT05LYnB3RkRkS21IQW9Fc25JOXhSZTZDWTJWTnZ0WU5iYzd4UXZnSjJGUDI0MnR3Ymczeko1RHU5NnRScVVJUGplb3owQ19VLUJtRVBkQjNaaWZ5QlRYSTZ1anZaN090UGU5cDMtUExlUGo2d3g0aFhKVVgwUF9qZWxHMS1kNnZyTldiRmdR0gH_AUFVX3lxTFBPVHpPZ1NkV0RUUEducTVUUl96TTNsZ19RS1A0c1dObDNwM2hDbWFuUDhUSWhna205MFNteElIakVaSGJUWTVZUFpweEo1ZnZBN2tVQWFRUWc5UHFFbzlkeGN3X3lYWS1lU2Jzdkx1MmFBQnhWYXp1TzJZQklvcEpiTWZsczUzMFQ3SC1qaERrYldZaU1kM2RiSkJ5cF9MT1hiVGd4aG1kVlpMWlI2MjJVVV8wckhKRU9sal9lbkxBcFc1d3NQSmxRWVh2LWFPWV8wRHY4dkd6MUZGRVBOTzR1aFBZUzFRYzBhWGszQXdSYmNJSzRjcmVDLVE4X2dKaw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T07:11:44.000Z",
+      "summary": "AI apocalypse test goes viral, Gemini Neon searches for survivors while Chinese models spot the fake &nbsp;&nbsp; India Today",
+      "analysis": "Вирусный тест «Апокалипсис ИИ» выявил разницу в поведении моделей — Gemini Neon склонен поддерживать вымышленный сюжет и искать «выживших», в то время как китайские модели правильно опознают его как фейк. Это подчёркивает разные подходы к проверке фактов и безопасности у разработчиков нейросетей, а также риск генерации дезинформации искусственным интеллектом. Пользователям важно критически оценивать сценарии, созданные или комментируемые ИИ.",
+      "lang": "en",
+      "title_ru": "Тест на ИИ-апокалипсис стал вирусным, Gemini Neon ищет выживших, а китайские модели раскрывают фейк — India Today",
+      "summary_ru": "Тест на ИИ-апокалипсис стал вирусным, Gemini Neon ищет выживших, а китайские модели раскрывают фейк India Today"
+    },
     {
       "id": "fain_1kz77ay",
       "title": "Apple rolls out rebuilt Siri AI with Traditional Chinese support and Gemini-backed foundation model in 27.3 update - Dimsum Daily",
@@ -37,6 +49,18 @@
       "lang": "en",
       "title_ru": "Как Anthropic (ANT) использует ИИ для того, чтобы сделать Интернет более безопасным - Yahoo Finance",
       "summary_ru": "Как Anthropic (ANT) использует ИИ для того, чтобы сделать Интернет более безопасным. Yahoo Finance"
+    },
+    {
+      "id": "fain_b2ble8",
+      "title": "Traditional Chinese Siri AI and Gemini Live Roll Out Concurrently in Taiwan: Deconstructing Their AI Lifestyle Deployments from Mobile to Smart Home - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0VMeENDMVdMdV8xSkluVV9BMUVJeE1NSlJVY0dsRHBXNmFhaHljWV84cnU1YmtpbGc5NmNRQjN5aUxoRTVHTmFMUmF4Z3NmR1J1VXc0MjE4UkVrYTBWcjVYT0QxaUx4c0RCZHZvV2hqSGpVcTNjWjhBT1ZsT042N0x5LUo?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T01:20:35.000Z",
+      "summary": "Traditional Chinese Siri AI and Gemini Live Roll Out Concurrently in Taiwan: Deconstructing Their AI Lifestyle Deployments from Mobile to Smart Home &nbsp;&nbsp; mashdigi.com",
+      "analysis": "Одновременный запуск традиционно китайского Siri AI и Gemini Live на Тайване signalлизирует обострение конкуренции между Apple и Google в регионе. Обе компании расширяют свои экосистемы искусственного интеллекта от смартфонов к умному дому, интегрируя голосовые ассистенты в повседневную жизнь пользователей. Это может ускорить локализацию ИИ и повысить готовность тайваньского рынка к полностью подключенному образу жизни.",
+      "lang": "en",
+      "title_ru": "Традиционный китайский Siri AI и Gemini Live запускаются одновременно на Тайване: разбираем их внедрение образа жизни на основе ИИ от мобильных устройств до умного дома",
+      "summary_ru": "Традиционный китайский Siri AI и Gemini Live запускаются одновременно на Тайване: разбираем их внедрение образа жизни на основе ИИ от мобильных устройств до умного дома"
     },
     {
       "id": "fain_zzgqaf",
@@ -82,7 +106,9 @@
       "publishedAt": "2026-12-14T23:01:10.000Z",
       "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple y",
       "analysis": "ИИ сглаживает порог входа в WebAssembly, устраняя трение с инструментами и привязками (FFI) и одновременно порождая огромную потребность в быстрых переносимых песочницах. Теперь для плагинов, edge-вычислений, общей логики между клиентами или изоляции кода, сгенерированного агентами, не нужен отдел платформы уровня Google. Если вы ранее отклоняли WASM, стоит взглянуть на него заново.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Цитата Сары Драсснер",
+      "summary_ru": "ИИ изменил положение дел: он поглощает много трений в цепочке инструментов и при FFI/связывании, которые сдерживали команды от использования WASM, при этом создавая огромную новую потребность в быстрых переносимых песочницах. [...] Теперь не нужна платформенная команда уровня Google, чтобы этим заниматься. Если вы создаете системы плагинов, пограничные вычисления, общую логику для нескольких клиентов или песочницы для кода, сгенерированного агентами, расчеты относительно WASM изменились. Стоит свежего взгляда, если вы отвергли это пару лет назад"
     },
     {
       "id": "fain_uqadve",
@@ -93,7 +119,7 @@
       "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
       "analysis": "Релиз sqlite-utils 4.4 добавляет в методы table.transform() и table.extract() параметр before_swap=, позволяющий проверить или изменить заменяющую таблицу после копирования строк, но перед подстановкой её вместо исходной. Это упрощает обработку крайних случаев при извлечении колонок для Datasette. Замечательно, что идея функции была предложена языковой моделью GPT-6.3 Astra, что демонстрирует растущую роль ИИ в разработке инструментов.",
       "lang": "en",
-      "summary_ru": "Выпуск: sqlite-utils 4.4. Методы table.transform() и table.extract() теперь принимают обратный вызов before_swap=. Вы можете использовать его для проверки или изменения замещающей таблицы после копирования строк, но прежде чем она займет место исходной таблицы. ( #1064 ) Эта функция была предложена GPT-6.3 Astra для помощи в разрешении граничного случая при реализации извлечения столбцов для Datasette. Теги: sqlite-utils, annotated-release-notes"
+      "summary_ru": "Релиз: sqlite-utils 4.4. table.transform() и table.extract() теперь принимают callback before_swap=. Вы можете использовать его для проверки или модификации замещающей таблицы после копирования строк, но до того, как она заменит исходную. (#1064) Эта функция была предложена GPT-6.3 Astra для помощи в разрешении пограничного случая при реализации извлечения столбцов для Datasette. Теги: sqlite-utils, annotated-release-notes"
     },
     {
       "id": "fain_1f54y9g",
@@ -258,7 +284,9 @@
       "publishedAt": "2026-12-14T18:37:38.000Z",
       "summary": "Google launches a free Gemini agent that calls businesses and shops for you &nbsp;&nbsp; MLQ.ai",
       "analysis": "Google представил бесплатного ИИ-агента на базе Gemini, который самостоятельно звонит в компании и магазины от имени пользователя. Это делает автоматизацию рутинных звонков и бронирований доступной широкой аудитории. Вместе с тем новинка усиливает конкуренцию на рынке автономных ИИ-ассистентов и может изменить привычный формат взаимодействия бизнеса с клиентами.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google запускает бесплатного агента Gemini, который звонит в компании и магазины за вас - MLQ.ai",
+      "summary_ru": "Google запускает бесплатного агента Gemini, который звонит в компании и магазины за вас MLQ.ai"
     },
     {
       "id": "fain_vw93mq",
@@ -487,6 +515,18 @@
       "summary_ru": "Беспроводной Android Auto — одна из тех вещей, от которых трудно просто отказаться. Как только начинаешь с ним ездить, уже не хочешь отказываться. Но после нескольких месяцев использования «обычных» беспроводных адаптеров Android Auto в моей новой машине только AAWireless Nano действительно сделал то, что я хотел."
     },
     {
+      "id": "fain_a9oq17",
+      "title": "Google Rolls Out Gemini Agent Globally, Empowering Nigerian Businesses - Independent Newspaper Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMExWOHozc0g2MlpodEdvUmdpUXhrdkZRLU9lemRMRjR4WUJaUnMyanN6aEE0YVlTS0NDNFc0THp2RGU3LTIyRGVqREI1Zk9BSG1hMldqYVpnenNFYXBIb245b0xocUNabUx1YXpYTDFqUVdfREVpQ3pzT2FaR1VySjl0Nkw2MWc0UHhJa2xldXhXUlJub184LQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-14T15:34:07.000Z",
+      "summary": "Google Rolls Out Gemini Agent Globally, Empowering Nigerian Businesses &nbsp;&nbsp; Independent Newspaper Nigeria",
+      "analysis": "Google начал глобальный выкат ИИ-агента Gemini, уделяя особое внимание поддержке нигерийских предприятий. Инструмент призван автоматизировать рутинные задачи и повысить конкурентоспособность бизнеса на развивающихся рынках. Этот шаг подтверждает стратегию Google по масштабированию ИИ-агентов в регионах с быстрорастущей цифровой экономикой.",
+      "lang": "en",
+      "title_ru": "Google глобально внедряет агент Gemini, расширяя возможности нигерийских компаний - Independent Newspaper Nigeria",
+      "summary_ru": "Google глобально внедряет агент Gemini, расширяя возможности нигерийских компаний Independent Newspaper Nigeria"
+    },
+    {
       "id": "fain_1wagfv5",
       "title": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release - Fox Business",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHdJeE5IbWVRZGpqNTk2cE9sRmRFZTN0V2p5VGM1UzE4a1hlZXFKNk9hNUFnS0RLRzRTMjBNUEgwc0xMQU9ZSDVKNlJBT1hJNTB5M3BBcGRDelp5R0IwSDVoMnNTSnJfX0lfUENrc2pHdVBxb3pGaUlNQW5TMENDLVEtSEtTUFVwQUFtRTJKNU9uM0VjN1hzSVpscm1Gb2YzRjE3TlNDdXpHVVIwOHYwNGwwQjlPV0VoWVN0TF8xRWdtaEdZelZVdTJWYWd2WS1WM2fSAdcBQVVfeXFMT2NTSC1OVVpGQlZidVVRRHdGdzBuV3Z4S2swUmswSjJIWm9TM3dRUFZVMWtmTzlDZDU4ZE5Odm9ndGU1NmtkeEZ6cHJ0YVlBbkIzeVZkM2pkRHJXSmZoODM4WmZCQ29xN3FRUE5NVXlPeEZzVWxwMDV3ODlKTFFsMUdzTmRrSnVQWm91dktXRXNaN2lOVWNMRkdZbXNtZ2FqLTVkMnlYWjBodTJuVTluOGJjLWstNkpWS01HQ1lOYWRfS3ZWeFVqM0x3TmlkNk10QzRKVi1IcFk?oc=5",
@@ -569,42 +609,6 @@
       "lang": "en",
       "title_ru": "Galaxy S26+ по самой низкой цене за последние месяцы",
       "summary_ru": "Если вы ищете флагман с большим экраном, не выходя в серию Ultra, разблокированный Samsung Galaxy S26+ на 256 ГБ в чёрном цвете снизился в цене до $792.00 на Amazon. подробнее…"
-    },
-    {
-      "id": "fain_gw818e",
-      "title": "Google Launches Gemini Transcribe 1 and Live 1 Speech-to-Text Models - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdlh6TnZiYktWNW9BYlhaLUtnVkg0SnpnU1h0YkRnSEdLaVJKQkh1MHlTSzlmRGVlbVozcFd1NVMyV3p0MWhTWDh4bHgwMi1NekNqSUZUQ1EyXy1MNjFzanE3bzFHWkIybmxEZmlpVWtKQVBvXzNYZ2VKakNRcGFRSzd4akVoWjhfcjNTWEdhQ1NoTlFJTE42LXp3?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T14:17:00.000Z",
-      "summary": "Google Launches Gemini Transcribe 1 and Live 1 Speech-to-Text Models &nbsp;&nbsp; Technology Org",
-      "analysis": "Google запустил две новые модели распознавания речи — Gemini Transcribe 1 и Live 1, расширяя функционал своей экосистемы Gemini. Решения ориентированы на высокую точность транскрибации и потоковую обработку в реальном времени. Этот шаг усиливает позиции компании на рынке речевых ИИ-технологий и обострит конкуренцию с другими игроками отрасли.",
-      "lang": "en",
-      "title_ru": "Google запускает модели Gemini Transcribe 1 и Live 1 для преобразования речи в текст - Technology Org",
-      "summary_ru": "Google запускает модели Gemini Transcribe 1 и Live 1 для преобразования речи в текст"
-    },
-    {
-      "id": "fain_tt8lww",
-      "title": "What is Anthropic’s Model 7? Alignment Risks and AI Safety - AI Magazine",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T14:00:00.000Z",
-      "summary": "What is Anthropic’s Model 7? Alignment Risks and AI Safety &nbsp;&nbsp; AI Magazine",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Что такое Anthropic’s Model 7? Риски выравнивания и безопасность ИИ - AI Magazine",
-      "summary_ru": "Что такое Anthropic’s Model 7? Риски выравнивания и безопасность ИИ AI Magazine"
-    },
-    {
-      "id": "fain_me4ymz",
-      "title": "Claude Duet vs ChatGPT Dots: Which AI Agent Can Tackle Your Monday Inbox? - TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41WDFPYkQwR01UZzNFLWYzQUJVS1k3QWhSTDcyTE1iQUxyOS1HRzJvMWpEYzBkeTlNWl9ZNk9aUWhyXzVKb1Z0amQ2TEtBOVNjc1M5QVlfYmlSR3NXM1VVSTBCaEh3T0M3QWZDM3l1Vy1xdGlRcjVJMG9R?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T13:31:04.000Z",
-      "summary": "Claude Duet vs ChatGPT Dots: Which AI Agent Can Tackle Your Monday Inbox? &nbsp;&nbsp; TechRepublic",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Claude Duet vs ChatGPT Dots: какой ИИ-агент справится с вашим почтовым ящиком в понедельник? - TechRepublic",
-      "summary_ru": "Claude Duet vs ChatGPT Dots: какой ИИ-агент справится с вашим почтовым ящиком в понедельник? TechRepublic"
     }
   ]
 }
