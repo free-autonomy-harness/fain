@@ -1,7 +1,6 @@
 {
-  "updated_at": "2026-12-15T12:42:48.155Z",
+  "updated_at": "2026-12-15T15:41:13.524Z",
   "sources": [
-    "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
     "Hugging Face",
@@ -58,16 +57,6 @@
       "lang": "en",
       "title_ru": "Neuralwatt заявляет, что может удвоить мощность для инференса без новых электростанций — вот как",
       "summary_ru": "Neuralwatt создала программное обеспечение, которое, по ее словам, позволит современным центрам обработки данных обрабатывать в два раза больше инференса без необходимости в дополнительной энергии."
-    },
-    {
-      "id": "fain_xlcznz",
-      "title": "Google’s Gemini agent could win because it’s already everywhere",
-      "url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "summary": "Good morning. Today I’m prepping for Dunesday by rewatching the first two Dune movies, trying to decide whether I can wait a whole year for LOTR: The Hunt for Gollum , getting hopelessly re-addicted to I Love Hue , and seriously debating picking up a discounted Galaxy S26+ as my non-foldable tester. more…",
-      "analysis": "В 제공ном фрагменте нет конкретной информации о преимуществах агента Google Gemini или его всепроникающем присутствии, несмотря на заголовок. Текст представляет собой личный обзор планов автора: фильмы, игры и возможная покупка Galaxy S26+. Таким образом, сделать вывод о возможном успехе Gemini на основе этого материала невозможно.",
-      "lang": "en"
     },
     {
       "id": "fain_desamt",
@@ -306,18 +295,6 @@
       "lang": "en"
     },
     {
-      "id": "fain_1emutzj",
-      "title": "What’s new in Android’s December 2026 Google System Updates [U]",
-      "url": "https://9to5google.com/2026/12/14/december-2026-google-system-updates/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T23:59:00.000Z",
-      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
-      "analysis": "Ежемесячный выпуск обновлений Google System за декабрь 2026 года затрагивает Play-сервисы, Play Store и системные компоненты на смартфонах, планшетах, Wear OS, Android TV, Auto и ПК. Изменения предназначены как для обычных пользователей, так и для разработчиков, что свидетельствует о комплексной поддержке экосистемы Android. Это подчёркивает планомерное развитие кроссплатформенной интеграции и поддержание безопасности устройств Google.",
-      "lang": "en",
-      "title_ru": "Что нового в обновлениях Google System для Android за декабрь 2026 года [U]",
-      "summary_ru": "Ежемесячные «Google System Release Notes» в основном описывают нововведения в Play services, Play Store и обновлении системы Play для смартфонов и планшетов Android, Wear OS, Google/Android TV, Auto и PC. Некоторые функции предназначены для конечных пользователей, а другие — для разработчиков."
-    },
-    {
       "id": "fain_gp3iv7",
       "title": "Anthropic CEO Says None of Its AI Too Risky to Release - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaklacXhDTUJIazBJa0ppSTBZbzFxenZhSE1TTFNweUl1MTRQalRjTml3NGpJalpubUtmMWJNNkJ4SWdXRXphYlF6UDBIQkFQSlB3T1l1RkxyWERtZm9PRUxSUEZzbVpqVWVablVKWnRvcThkUlZSdkthazBuNUh0NVNyWUVqdUhvSWlMOUo4ZTFzR1lWZlpfQVM5bGt0Z242MTRxQ29oeFJ3TUJr?oc=5",
@@ -326,18 +303,6 @@
       "summary": "Anthropic CEO Says None of Its AI Too Risky to Release &nbsp;&nbsp; Bloomberg.com",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_fp8b2a",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-14T23:52:55.000Z",
-      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils",
-      "analysis": "Simon Willison добавил в Datasette экспериментальную функцию «extract columns» для рефакторинга денормализованных таблиц: пользователи могут вынести выбранные колонки в отдельные таблицы со связями внешних ключей через удобный интерфейс. Новая возможность основана на библиотеке sqlite-utils и расширяет инструментарий по очистке данных прямо внутри Datasette. Таким образом, автор эволюционирует платформу в сторону более мощной работы с неструктурированными и плохо спроектированными данными.",
-      "lang": "en",
-      "title_ru": "Рефакторинг таблиц в Datasette с помощью «extract columns» (День 14 Advent Datasette)",
-      "summary_ru": "Сегодняшняя демонстрация — функция, которую я только что добавил, но еще не выпустил в альфе — «extract columns» ( PR здесь ), которая добавляет в Datasette пользовательский интерфейс для рефакторинга денормализованной таблицы путем выделения одного или нескольких столбцов в отдельную таблицу связей по внешнему ключу. Я развиваю Datasette, добавляя больше функций для очистки данных. Эта функция представляет собой пользовательский интерфейс над sqlite-utils"
     },
     {
       "id": "fain_1jalqr",
@@ -373,18 +338,6 @@
       "lang": "en"
     },
     {
-      "id": "fain_1f54y9g",
-      "title": "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
-      "url": "https://9to5google.com/2026/12/14/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T22:00:09.000Z",
-      "summary": "The Batman Arkham Shadow and Iron Man VR developer is back, and I got a chance to sit down with Ryan Payton, Founder & Studio Director of Camouflaj, to find out more about the company’s newfound freedom from Meta. more…",
-      "analysis": "Игра Lumines Arise на Quest вызвала восторг у автора, подтверждая успешное возвращение студии Camouflaj, известной по Batman: Arkham Shadow и Iron Man VR. Основатель студии Райан Пейн заявил о новой независимости от Meta, что открывает больше свободы в выборе платформ и проектов. Это может означать расширение портфолио Camouflaj за пределами экосистемы Quest и больше разнообразия на рынке VR-игр.",
-      "lang": "en",
-      "title_ru": "Lumines Arise полностью заворожила меня на Quest, и это только начало для Camouflaj",
-      "summary_ru": "Разработчик Batman Arkham Shadow и Iron Man VR вернулся, и мне удалось пообщаться с Райаном Пэйтоном, основателем и директором студии Camouflaj, чтобы узнать больше об обретённой компанией свободе от Meta. подробнее…"
-    },
-    {
       "id": "fain_1b4sitm",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -418,18 +371,6 @@
       "lang": "en"
     },
     {
-      "id": "fain_uh8mye",
-      "title": "This Android Find Hub wallet tracker disguises itself as a normal credit card",
-      "url": "https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T20:30:00.000Z",
-      "summary": "There are so many trackers for Android Find Hub and Apple Find My, with many being general use and others being more specific. One of the latest Android Find Hub trackers I’ve been testing out comes from Statik, with the “SmartCard Incognito” being a wallet tracker that blends in by looking like an actual credit card. more…",
-      "analysis": "Новый трекер Statik SmartCard Incognito работает в сети поиска устройств Android и маскируется под обычную кредитную карту, что делает его удобным для скрытого ношения в кошельке. Устройство расширяет линейку специализированных трекеров для экосистемы Google, предлагая более универсальный вариант защиты кошельков от потери. Такой форм-фактор может привлечь пользователей, ищущих менее заметные альтернативы традиционным брелокам.",
-      "lang": "en",
-      "title_ru": "Этот Android Find Hub трекер для кошелька маскируется под обычную кредитную карту",
-      "summary_ru": "Существует множество трекеров для Android Find Hub и Apple Find My, многие из которых универсальны, а другие более специфичны. Один из последних трекеров Android Find Hub, которые я тестировал, поступил от Statik: «SmartCard Incognito» — трекер для кошелька, который маскируется под настоящую кредитную карту."
-    },
-    {
       "id": "fain_2isgq4",
       "title": "Google’s New Gemini Transcribe Live 1 Model Can Follow Real-Time Conversations With Background Noise and Chatter - WinBuzzer",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWXBtZFlCVVI0d0FWUFRhTXZMZlE4aHdremRzd2hpOUlZcWtNS05vZjFzVjMtRTJBZW9BTTZTaDJNaXNaMk92OHltWXlNdEVCbXphY1VJWHE2NU9Nb2dwZ2pHVG1oVmU0YnNVX3FJRlhHd2xielV6eHBpaGxZekZmTXB2b3Q1ME84cFd3UVlTQm1WNEo5cDJxLWFTMnA3aXJ3dHFYM1hBUC0?oc=5",
@@ -452,18 +393,6 @@
       "lang": "en",
       "title_ru": "OpenAI’s Skydive предлагает высокоскоростное голосовое управление компьютером",
       "summary_ru": "Skydive позволяет управлять компьютером, разговаривая с моделями OpenAI напрямую."
-    },
-    {
-      "id": "fain_1s1bzte",
-      "title": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more",
-      "url": "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T19:33:30.000Z",
-      "summary": "Today’s best Google Play app and game deals are ready, including SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths & Danger, Branch Line, Duriano, and more. Just be sure to dive into the Amazon all-time low on Galaxy Watch 9 and Galaxy Watch Ultra 2 at up to $192 off . more…",
-      "analysis": "Сегодня на Google Play появились скидки на несколько популярных игр и приложений, включая Balatro, SENTINEL 519: SAGA – GENESIS, Asdivine Dios и другие проекты. Параллельно Amazon предлагает исторически низкие цены на Galaxy Watch 9 и Galaxy Watch Ultra 2 со скидкой до 192 долларов. Это хорошая возможность для пользователей Android обновить игровую библиотеку или приобрести умные часы по выгодной цене.",
-      "lang": "en",
-      "title_ru": "Понедельничные скидки и бесплатные приложения для Android: Balatro, SENTINEL 519, Branch Line и другие",
-      "summary_ru": "Сегодняшние лучшие предложения на приложения и игры в Google Play готовы, включая SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths & Danger, Branch Line, Duriano и другие. Не упустите исторический минимум на Amazon для Galaxy Watch 9 и Galaxy Watch Ultra 2 со скидкой до $192. Ещё…"
     },
     {
       "id": "fain_1yal88d",
@@ -560,18 +489,6 @@
       "lang": "en",
       "title_ru": "Обновление Apple iOS 27.3 расширяет возможности Siri AI",
       "summary_ru": "Apple только что выпустила iOS 27.3, представив расширенные возможности Siri AI наряду с дополнительными обновлениями приложений Safari, Health и Apple TV на iPhones. Это еще одно крупное обновление программного обеспечения с тех пор, как Apple запустила долгожданную модернизацию Siri AI с выходом iOS 27 в сентябре, при этом Bloomberg сообщает, что для iOS ожидаются еще более крупные обновления, ориентированные на многозадачность […]"
-    },
-    {
-      "id": "fain_1md8bzl",
-      "title": "Libernovo’s Omni Pro office chair adjusted to me way before I could do the same",
-      "url": "https://9to5google.com/2026/12/14/libernovo-omni-pro-review/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T18:30:00.000Z",
-      "summary": "“Don’t forget to charge your chair batteries” wasn’t on my 2026 bingo card, but the Libernovo Omni Pro changed that. more…",
-      "analysis": "Кресло Libernovo Omni Pro иллюстрирует переход офисной мебели к полной автоматизации: оно регулируется под пользователя ещё до того, как тот успевает настроить его вручную. При этом необходимость заряжать аккумуляторы кресла делает его зависимым от источника питания и добавляет новый шаг в повседневное обслуживание. Такой подход показывает, как «умные» технологии проникают даже в привычные предметы интерьера, меняя привычки работы.",
-      "lang": "en",
-      "title_ru": "Офисное кресло Libernovo Omni Pro настроилось под меня гораздо раньше, чем я сам мог бы это сделать",
-      "summary_ru": "«Не забудьте зарядить батареи вашего кресла» не входило в мои планы на 2026 год, но Libernovo Omni Pro изменило это"
     },
     {
       "id": "fain_15bxtl2",

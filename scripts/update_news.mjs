@@ -201,6 +201,186 @@ async function fetchFeed(source, now) {
   }
 }
 
+// ---------- Тематический и рекламный фильтр (LLM step1 + fail-soft) ----------
+
+const MAX_SELECTION_CANDIDATES = 45;
+const MAX_SELECTED_ITEMS = 10;
+
+// Обычная цена или упоминание магазина сами по себе не означают рекламу:
+// например, новость об Amazon Nova или стоимости API должна остаться в ленте.
+const PROMOTIONAL_PATTERNS = [
+  /\b(?:deals|discount|discounts|discounted|price[ -]drop|on sale|freebies|coupon|promo[ -]?code|all[ -]time low|lowest price)\b/i,
+  /\b(?:save|off)\s*[$£€]\s*\d/i,
+  /[$£€]\s*\d(?:[\d.,]*)\s*(?:off|discount)\b/i,
+  /\b\d+(?:[.,]\d+)?\s*%\s*(?:off|discount)\b/i,
+  /\b(?:deal|sale)\b(?=[^.!?\n]{0,80}(?:[$£€]\s*\d|amazon|walmart|best buy|aliexpress))/i,
+  /\b(?:just|only)\s*[$£€]\s*\d/i,
+  /\b(?:now|currently)\b[^.!?\n]{0,60}\b(?:just|only)\s*[$£€]\s*\d/i,
+  /\b(?:buy|order|shop|purchase)\b[^.!?\n]{0,80}\b(?:amazon|walmart|best buy|aliexpress)\b/i,
+  /\b(?:amazon|walmart|best buy|aliexpress)\b[^.!?\n]{0,80}\b(?:deal|discount|sale|lowest|all[ -]time low|\d+\s*%\s*off)\b/i,
+  /\b(?:affiliate links?|sponsored (?:post|content|by)|partner content|paid partnership|advertorial)\b/i,
+  // [а-яё] вместо \w: в JS \w не матчит кириллицу, из-за чего
+  // «Партнёрский материал» и «скидкой» могли не пойматься.
+  /(?:на правах рекламы|партн[её]рск[а-яё]*\s+(?:материал[а-яё]*|текст[а-яё]*|контент[а-яё]*|публикац[а-яё]*|ссылк[а-яё]*)|промокод|купон|распродаж[а-яё]*|скидк[а-яё]*|купить\s+(?:на|в)\s+(?:amazon|aliexpress))/iu
+];
+
+// Маркеры ищутся только в исходных RSS-полях. Анализ модели нельзя
+// использовать: он может «додумать» ИИ-тему для потребительской новости.
+const AI_TOPIC_PATTERN = new RegExp(
+  [
+    "\\bai\\b",
+    "\\bartificial intelligence\\b",
+    "\\bmachine learning\\b",
+    "\\bdeep learning\\b",
+    "\\bneural (?:network|networks|net|nets)\\b",
+    "\\b(?:large |foundation |language )?language models?\\b",
+    "\\bllms?\\b",
+    "\\bgen(?:erative)?[ -]?ai\\b",
+    "\\btext[ -]to[ -](?:image|video|speech)\\b",
+    "\\bdiffusion models?\\b",
+    "\\b(?:ai[ -]?)?agents?\\b",
+    "\\bagentic\\b",
+    "\\binference\\b",
+    "\\bvibe[ -]?cod\\w*\\b",
+    "\\bopenai\\b",
+    "\\bchatgpt\\b",
+    "\\bgpt(?:[ -]?\\d|o\\d)\\w*\\b",
+    "\\banthropic\\b",
+    "\\bclaude\\b",
+    "\\bgemini\\b",
+    "\\bdeepmind\\b",
+    "\\bdeepseek\\b",
+    "\\bqwen\\b",
+    "\\bmistral\\b",
+    "\\bllama\\b",
+    "\\bperplexity\\b",
+    "\\bcopilot\\b",
+    "\\bxai\\b",
+    "\\bgrok\\b",
+    "\\bmidjourney\\b",
+    "\\bstable diffusion\\b",
+    "\\bhugging ?face\\b",
+    "\\bsora\\b",
+    "\\blyria\\b",
+    "\\bnotebooklm\\b",
+    "\\balphafold\\b",
+    "\\btensorflow\\b",
+    "\\bpytorch\\b",
+    "\\bcohere\\b",
+    "\\bmanus\\b",
+    "\\bkimi\\b",
+    "\\bcursor\\b",
+    "\\bwindsurf\\b",
+    "\\bsuno\\b",
+    "\\brunway\\b",
+    "\\bsiri\\b",
+    // [а-яё] вместо \\w: \\w не матчит кириллицу (искусственного интеллекта и т.п.).
+    "искусственн[а-яё]*\\s+интеллект[а-яё]*",
+    "\\bии\\b",
+    "нейросет[а-яё]*",
+    "нейронн[а-яё]*\\s+сет[а-яё]*",
+    "машинн[а-яё]*\\s+обучен[а-яё]*",
+    "языков[а-яё]*\\s+модел[а-яё]*",
+    "\\bинференс\\b"
+  ].join("|"),
+  "iu"
+);
+
+function newsSourceText(item) {
+  if (!item || typeof item !== "object") return "";
+  return [
+    item.rawTitle,
+    item.rawSnippet,
+    item.title,
+    item.summary,
+    item.title_ru,
+    item.summary_ru
+  ].filter(value => typeof value === "string").join("\n");
+}
+
+export function isPromotionalNewsItem(item) {
+  const text = newsSourceText(item);
+  return Boolean(text) && PROMOTIONAL_PATTERNS.some(pattern => pattern.test(text));
+}
+
+export function isAiNewsItem(item) {
+  const text = newsSourceText(item);
+  return Boolean(text) && !isPromotionalNewsItem(item) && AI_TOPIC_PATTERN.test(text);
+}
+
+export function buildSelectionPrompt(items) {
+  const candidates = items.map((item, id) => ({
+    id,
+    source: item.source || "",
+    title: item.rawTitle || item.title || "",
+    snippet: item.rawSnippet || item.summary || ""
+  }));
+  return `Ты — главный фильтр ИИ-новостей проекта fain.
+Из списка кандидатов выбери только прорывные и значимые новости строго про ИИ.
+СТРОГИЕ ПРАВИЛА:
+1. Центральная тема — ИИ: модели, исследования, функции, релизы ИИ-компаний и их инфраструктура.
+2. Отбрось бытовую электронику, игры и обычный софт, если ИИ не является центральной темой.
+3. Отбрось рекламу и партнёрские тексты: товары, скидки, deals, промокоды и предложения купить на Amazon — даже при упоминании ИИ.
+4. ПРАВИЛО ОДНОГО СЮЖЕТА: если сюжет один — выбери ОДНУ самую полную новость.
+5. Максимум ${MAX_SELECTED_ITEMS} новостей. Если подходящих нет, верни пустой массив.
+Верни строго JSON без пояснений: {"selectedIds": [числа id]}
+
+Кандидаты:
+${JSON.stringify(candidates)}`;
+}
+
+// null означает некорректный ответ и включает детерминированный fallback.
+// Валидный пустой selectedIds — осмысленный ответ «ничего не выбрано».
+export function parseSelectionResponse(raw, candidateCount) {
+  if (typeof raw !== "string") return null;
+  const start = raw.indexOf("{");
+  const end = raw.lastIndexOf("}");
+  if (start === -1 || end <= start) return null;
+  try {
+    const parsed = JSON.parse(raw.slice(start, end + 1));
+    if (!parsed || !Array.isArray(parsed.selectedIds)) return null;
+    const selectedIds = [];
+    const seen = new Set();
+    for (const id of parsed.selectedIds) {
+      if (!Number.isInteger(id) || id < 0 || id >= candidateCount || seen.has(id)) continue;
+      seen.add(id);
+      selectedIds.push(id);
+    }
+    // Все id в непустом ответе невалидны — модель не справилась с форматом:
+    // это мусорный ответ (null -> эвристика), а не «ничего не выбрано».
+    if (selectedIds.length === 0 && parsed.selectedIds.length > 0) return null;
+    return selectedIds;
+  } catch {
+    return null;
+  }
+}
+
+// Сначала жёсткий детерминированный gate не даёт рекламе и не-ИИ item
+// попасть даже в LLM-запрос. Затем один батч-вызов повторяет старый step1.
+// Без ключа, при сетевой ошибке или мусорном JSON остаются только item,
+// прошедшие ту же эвристику; сырой RSS без отбора никогда не публикуется.
+export async function selectAiNewsItems(items, options = {}) {
+  const pool = (Array.isArray(items) ? items : [])
+    .filter(isAiNewsItem)
+    .slice(0, MAX_SELECTION_CANDIDATES);
+  const fallback = pool.slice(0, MAX_SELECTED_ITEMS);
+  const apiKey = String(options.apiKey ?? process.env.NVIDIA_API_KEY ?? "").trim();
+  if (!apiKey || pool.length === 0) return fallback;
+
+  const raw = await fetchNvidia(apiKey, buildSelectionPrompt(pool), {
+    model: options.model,
+    fetchImpl: options.fetchImpl,
+    timeoutMs: options.timeoutMs,
+    logger: options.logger
+  });
+  const selectedIds = parseSelectionResponse(raw, pool.length);
+  if (selectedIds === null) {
+    options.logger?.warn?.("NVIDIA отбор сюжетов недоступен: используется тематическая эвристика");
+    return fallback;
+  }
+  return selectedIds.slice(0, MAX_SELECTED_ITEMS).map(id => pool[id]);
+}
+
 // ---------- Опциональный ИИ-анализ через NVIDIA (ключ только из env) ----------
 
 const NVIDIA_ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions";
@@ -463,7 +643,10 @@ function loadNews(filePath) {
 async function main() {
   const now = Date.now();
   const news = loadNews(NEWS_FILE.pathname);
-  const existingUrls = new Set(news.items.map(item => normalizeUrl(item.url)).filter(Boolean));
+  // Чистим и старый backlog: иначе опубликованная до появления фильтра
+  // реклама оставалась бы в ленте ещё до 30 дней.
+  const existingItems = news.items.filter(isAiNewsItem);
+  const existingUrls = new Set(existingItems.map(item => normalizeUrl(item.url)).filter(Boolean));
 
   const results = await Promise.allSettled(
     RSS_SOURCES.map(source => fetchFeed(source, now))
@@ -482,11 +665,12 @@ async function main() {
   }
 
   const built = incoming.map(item => buildItem(item, item.source)).filter(Boolean);
-  await enhanceWithNvidia(built);
+  const selected = await selectAiNewsItems(built);
+  await enhanceWithNvidia(selected);
 
   // Перевод после слияния: первыми — самые свежие item, включая уже лежащие
   // в news.json без title_ru (старый backlog догоняется по бюджету вызовов).
-  const merged = mergeNewsItems(news.items, built, now);
+  const merged = mergeNewsItems(existingItems, selected, now);
   await translateNewsItems(merged);
 
   const sources = [...new Set(merged.map(item => item.source).filter(Boolean))].sort();
@@ -502,7 +686,7 @@ async function main() {
   const failed = results.filter(result => result.status === "rejected").length;
   const translated = merged.filter(item => item.title_ru || item.summary_ru).length;
   console.log(`Обновлено: ${new Date(now).toISOString()}`);
-  console.log(`Источников в ленте: ${sources.length}, новых: ${built.length}, переведено: ${translated}, всего item: ${merged.length}, ошибок источников: ${failed}`);
+  console.log(`Источников в ленте: ${sources.length}, кандидатов: ${built.length}, отобрано: ${selected.length}, переведено: ${translated}, всего item: ${merged.length}, ошибок источников: ${failed}`);
 }
 
 if (import.meta.main) {
