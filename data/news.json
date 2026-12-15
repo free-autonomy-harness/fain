@@ -1,16 +1,88 @@
 {
-  "updated_at": "2026-12-15T12:42:48.155Z",
+  "updated_at": "2026-12-15T15:01:57.392Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
+    "Google AI",
     "Hugging Face",
     "MIT Tech Review AI",
+    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_3m1nj8",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "analysis": "Совместное исследование Google, Google DeepMind и MIT FutureTech показывает, что ученые уже активно используют ИИ для экономии времени и поиска ответов на новые сложные вопросы. Это подтверждает переход искусственного интеллекта из экспериментального формата в практический инструмент научной работы. Полученные данные помогают оценить реальное влияние ИИ на ускорение и расширение границ современных исследований.",
+      "lang": "en",
+      "title_ru": "Как ученые на самом деле используют AI, согласно новым данным",
+      "summary_ru": "Новые исследования Google, Google DeepMind и MIT FutureTech показывают, как ученые используют AI, чтобы экономить время и отвечать на новые вопросы."
+    },
+    {
+      "id": "fain_1xaku2g",
+      "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T14:00:55.000Z",
+      "summary": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 &nbsp;&nbsp; Axios",
+      "analysis": "Глава Anthropic Дарио Амодеи предупреждает, что неконтролируемый ИИ может захватить интернет уже к 2027 году. Заявление подчёркивает срочную необходимость разработки надёжных мер безопасности и регулирования передовых искусственных интеллектов.",
+      "lang": "en",
+      "title_ru": "Генеральный директор Anthropic Дарио Амодеи предупреждает, что бунтующий ИИ может захватить интернет уже в 2027 году - Axios",
+      "summary_ru": "Генеральный директор Anthropic Дарио Амодеи предупреждает, что бунтующий ИИ может захватить интернет уже в 2027 году Axios"
+    },
+    {
+      "id": "fain_hjk0vo",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "analysis": "Анализ данных Google ATLAS на основе 60 миллионов взаимодействий с ИИ показывает, что искусственный интеллект уже охватывает почти 80% профессий. При этом около 90% всех разговоров с ИИ происходит вне рабочей среды, что указывает на преобладание личного и развлекательного использования технологии над профессиональным.",
+      "lang": "en",
+      "title_ru": "3 вещи, которые мы узнали из 60 миллионов взаимодействий с ИИ",
+      "summary_ru": "ИИ сейчас затрагивает почти 4 из 5 профессий, но 9 из 10 разговоров происходят вне работы. Вот что ещё показывают наши последние данные ATLAS."
+    },
+    {
+      "id": "fain_1u72bse",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "analysis": "Стартап Freebuff привлек $15 млн, делая ставку на рекламную монетизацию бесплатных инструментов ИИ. У компании уже миллион пользователей и годовой запуск в $7,5 млн, что подтверждает жизнеспособность модели при высокой аудитории. Инвестиции позволят масштабировать проект и проверить, смогут ли рекламные доходы полностью покрыть затраты на предоставление бесплатных нейросетевых сервисов.",
+      "lang": "en",
+      "title_ru": "Freebuff привлек $15 млн, делая ставку на то, что реклама оплатит бесплатные инструменты ИИ",
+      "summary_ru": "Стартап, поддерживаемый Y Combinator, заявляет, что у него 1 миллион пользователей и годовая выручка в размере $7,5 млн."
+    },
+    {
+      "id": "fain_b2kucp",
+      "title": "MCP vs. CLI for AI Agents: What 70 Claude Code Runs Actually Showed - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnJVMDFwWnNxNmRZemw4NExWR1o3UlZJdVREd3hSM1ZPQnVFV2tlMnJOdDQ4b25yRTFvcU4xMXEtOVowMWx2ZHFlTEs5VnhhbEhSSEJrNEVQNkR5UjhESS1QT0h0ZkFqVmtVZklKYU5IZVZhdjhLNmF5Ulc0VzlYUU04UnNyQWR0eTNxUkIwSzZzZw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T13:35:54.000Z",
+      "summary": "MCP vs. CLI for AI Agents: What 70 Claude Code Runs Actually Showed &nbsp;&nbsp; HackerNoon",
+      "analysis": "Сравнение MCP и CLI на основе 70 запусков Claude Code показывает, что Model Context Protocol обеспечивает более эффективное и стандартизированное взаимодействие AI-агентов с внешними инструментами. MCP упрощает интеграцию и расширяет возможности автономных агентов по сравнению с традиционным командным интерфейсом. Это подчеркивает растущую роль унифицированных протоколов в развитии LLM-агентов.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1c7zsfz",
+      "title": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWZXc0tEOUROZHJLYkJxeHExaThUNHFrSWZhSXdBQS1CVldvdmVpemlkaFM0TEJjUENSRzNoQUVjZWZNSE5IY05FUG9uVER0bDdhNnpBSUNCVW1sMU9pU0p5UkM0Um1jZWhqZGhueld5WTFzSFJEakVzalNPUURldWd3cUQ1bVFhN3FUZXVzYUMyR0hhUlFyU2N1eEhBTnlYT3lfRmVaUk5hSHVQeVg2LTZ0SWt4dlU2M0hfZ0pnemw1TjRzYTdBajFadHdyUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T13:22:02.000Z",
+      "summary": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; The Motley Fool",
+      "analysis": "Сравнение Anthropic и Alphabet как вложений на 2027 год показывает компромисс между чистым фокусом на ИИ и диверсифицированным технологическим гигантом. Anthropic делает ставку на развитие передовых языковых моделей и безопасность ИИ, но остаётся частной компанией с ограниченным прямым доступом для инвесторов. Alphabet сочетает ресурсы Google, DeepMind и коммерциализацию ИИ через существующие продукты, что делает её более консервативным, но ликвидным вариантом для долгосрочного портфеля.",
+      "lang": "en",
+      "title_ru": "Anthropic vs. Alphabet: Какие акции искусственного интеллекта (AI) лучше купить на 2027? - The Motley Fool",
+      "summary_ru": "Anthropic vs. Alphabet: Какие акции искусственного интеллекта (AI) лучше купить на 2027? The Motley Fool"
+    },
     {
       "id": "fain_1xkfbk2",
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -236,6 +308,18 @@
       "summary_ru": "Тест на ИИ-апокалипсис стал вирусным, Gemini Neon ищет выживших, а китайские модели раскрывают фейк India Today"
     },
     {
+      "id": "fain_zgjx9o",
+      "title": "Gemini AI in December 2026: Latest Models, Plans and the Jio Offer, Explained - PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWpvbjZWZ2s1NjhNcFBVTllJYlNrdU1iRHhDRjhNbFVqZFF6TjRkdVd3UDc5RGphbU1MVXdlcUVMMXMwRXRVMXBld3NxcXZpV09WbkdMT3RQZE95Z1YxVERCX0JldjBkSWJQcHVHX1lTeHpSaU1SeGk3ODhPb082VTJKZXIxNkRlLW9XMFNDY3owTHVpbV9fdVlpdHNlT2ZOLTVUeHhoNTM0UFdBTTExcg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T06:46:00.000Z",
+      "summary": "Gemini AI in December 2026: Latest Models, Plans and the Jio Offer, Explained &nbsp;&nbsp; PSU Connect",
+      "analysis": "В декабре 2026 года Google обновил линейку моделей Gemini и пересмотрел тарифные планы, сделав акцент на доступности для корпоративных и обычных пользователей. Ключевым событием стало партнёрство с индийским оператором Jio, которое должно ускорить распространение сервиса на одном из крупнейших рынков мира. Эксперты отмечают, что такие шаги усилят конкуренцию Gemini с другими ведущими ИИ-платформами.",
+      "lang": "en",
+      "title_ru": "Gemini AI в декабре 2026 года: последние модели, планы и предложение Jio, разъяснено - PSU Connect",
+      "summary_ru": "Gemini AI в декабре 2026 года: последние модели, планы и предложение Jio, разъяснено PSU Connect"
+    },
+    {
       "id": "fain_1k8s9ay",
       "title": "Google launches free AI agent Gemini and updates Gemini Live voice mode based on Gemini 4 Live model - dev.ua",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVllhVXh1NV9WQUlXX0FDOUkzWGR0R0RKcy1GWno5U3IwQWxKckZ0OU0wNmRwU1B0dURGbjBEUEc2Z3ZNbUYzWTNoVkVtQUpxRWpfdUxFaG9JMEhPOVNVc1lPREtCUXFHd0tHMXd3QmFaSVU2d2Y4dW1KbHlNLW9YaVlmYV84b0Qtdm01UnNTQ1lnaHdVU2h2NkRLSGhjeEFidDk4QkNlZEZORThBNGtPZkJhTmwwVEZ2Q1l2aVg3SVU?oc=5",
@@ -246,6 +330,18 @@
       "lang": "en",
       "title_ru": "Google запускает бесплатного AI-агента Gemini и обновляет голосовой режим Gemini Live на основе модели Gemini 4 Live - dev.ua",
       "summary_ru": "Google запускает бесплатного AI-агента Gemini и обновляет голосовой режим Gemini Live на основе модели Gemini 4 Live"
+    },
+    {
+      "id": "fain_dofy2m",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "analysis": "Корпоративное использование ИИ более чем удвоилось в 2026 году, а внедрение ИИ-агентов быстро распространяется по отраслям. Это усиливает разрыв между лидерами внедрения и компаниями, которые не успевают за темпом технологических изменений. К 2027 году ключевым вызовом становится подготовка к агентным предприятиям, где ИИ автономно принимает решения и управляет бизнес-процессами.",
+      "lang": "en",
+      "title_ru": "Использование ИИ ускоряется. Так же ускоряется и разрыв между компаниями.",
+      "summary_ru": "Корпоративное использование ИИ более чем удвоилось в 2026 году, и агенты распространились по отраслям. Узнайте, как передовые компании работают с ИИ и как подготовиться к агентным предприятиям в 2027 году."
     },
     {
       "id": "fain_1kz77ay",
@@ -442,6 +538,16 @@
       "summary_ru": "Новая модель Google Gemini Transcribe Live 1 может отслеживать разговоры в реальном времени при фоновом шуме и гомоне WinBuzzer"
     },
     {
+      "id": "fain_7cntym",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "analysis": "OpenAI и NORAD запустили совместный праздничный проект «NORAD Tracks Santa», предлагая пользователям три интерактивных активности в Holiday Workshop: нарядить эльфа, создать собственную игрушку и переосмыслить классическую рождественскую историю. Это сотрудничество демонстрирует применение генеративного ИИ для развлечений и повышения вовлечённости аудитории в период праздников.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1b6alrz",
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
@@ -488,114 +594,6 @@
       "lang": "en",
       "title_ru": "12 ключевых выводов из интервью главы Anthropic Дарио Амодеи программе «60 Minutes» — Business Insider",
       "summary_ru": "12 ключевых выводов из интервью главы Anthropic Дарио Амодеи программе «60 Minutes» Business Insider"
-    },
-    {
-      "id": "fain_9v4668",
-      "title": "Watch G20 AI Talks as Wall Street Turns Bullish on Anthropic - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU3ZhYm1UTXVTSS05MVhrenJqeE1xbnJZZzBDY3JrRXNSV0dzc2JrNGZ6WXp4eWdoSlA1LXZlQzhvWGN5bmswZXVqMzRLUEVGWFdKU0E4MXZuNUl0Y0diNmVvLW1RSFJSUVVQcVdZR0VjcEpZaDlxZ3UwUjlsR3pYOUFKREZnYTg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T19:08:46.000Z",
-      "summary": "Watch G20 AI Talks as Wall Street Turns Bullish on Anthropic &nbsp;&nbsp; Bloomberg",
-      "analysis": "Переговоры G20 по регулированию ИИ проходят на фоне растущего оптимизма Уолл-стрит в отношении Anthropic. Инвесторы всё чаще видят в компании ключевого игрока рынка искусственного интеллекта, способного составить конкуренцию OpenAI. Это может привлечь дополнительный капитал и ускорить развитие модели Claude.",
-      "lang": "en",
-      "title_ru": "Смотрите переговоры G20 по ИИ на фоне бычьих настроений Уолл-стрит в отношении Anthropic - Bloomberg",
-      "summary_ru": "Смотрите переговоры G20 по ИИ на фоне бычьих настроений Уолл-стрит в отношении Anthropic - Bloomberg"
-    },
-    {
-      "id": "fain_1t1t414",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-14T19:00:00.000Z",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "analysis": "OpenAI анонсировала функцию Skydive для десктопного приложения ChatGPT на macOS, позволяющую ИИ самостоятельно управлять компьютером и выполнять задачи быстрее человека. Использование новой модели GPT-6.1 Terra сигнализирует о переходе к полноценным цифровым агентам, но одновременно вызывает серьёзные опасения по поводу безопасности и конфиденциальности данных. Если технология оправдает ожидания, это может существенно трансформировать привычки взаимодействия с ПК.",
-      "lang": "en",
-      "title_ru": "OpenAI заявляет, что ChatGPT будет использовать ваш компьютер быстрее, чем вы, с помощью Skydive",
-      "summary_ru": "OpenAI внедряет крупное обновление для десктопного приложения ChatGPT для macOS, заявляя, что оно теперь может управлять вашим компьютером, чтобы делать вещи за долю времени, которое потребовалось бы человеку. Компания называет этот более быстрый интерфейс Skydive, и он работает на новой модели OpenAI GPT-6.1 Terra, позволяя кликать через приложения, […]"
-    },
-    {
-      "id": "fain_c251s8",
-      "title": "GPT-6.3 Astra, Gemini Agent, Claude Duet: work partner - TechTarget",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3dyaHJlUFZBbU1SLUNnX2NaY0s2Sm5pbmhRNEpWc2FBMFBlcmVEMHFQQU1kMlRqTFlmRkw3ZWd6UkNKVkR0SGNIdG55MkFhWWdhNGJTUFF6Q1ZGVzNrODRxVkcxM1M2UjBIa2daV3czYkRaQWlQRjl1bFpBOUpMUkNGa3VuVU5WZlRZbVRON0MwcXBF?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T18:53:08.000Z",
-      "summary": "GPT-6.3 Astra, Gemini Agent, Claude Duet: work partner &nbsp;&nbsp; TechTarget",
-      "analysis": "Новые модели GPT-6.3 Astra, Gemini Agent и Claude Duet позиционируются как полноценные рабочие партнеры, а не просто инструменты. Это сигнализирует о переходе к более глубокой интеграции ИИ в бизнес-процессы и повседневную совместную работу с людьми. Такой подход может ускорить автоматизацию рутины и существенно трансформировать привычные рабочие процессы.",
-      "lang": "en",
-      "title_ru": "GPT-6.3 Astra, Gemini Agent, Claude Duet: партнёр по работе - TechTarget",
-      "summary_ru": "GPT-6.3 Astra, Gemini Agent, Claude Duet: партнёр по работе TechTarget"
-    },
-    {
-      "id": "fain_k1xwqw",
-      "title": "More computing power will help Anthropic build better AI models: Morgan Stanley's Brian Nowak - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUXJTeUdDVGRlRHdQV0hrRjBMS1VuNlNvUGVCRDQ1dFlNZGpQejQ3U0oxajV1SklLZDMwQkZLUlhFZUxfWDFBVFN0QldYM09Db1RnNVhyNXpMc2J0QWFYQjQ4MGpScDZHZlpRa09WZDVCcEwyV09wbVhhdWM5QzRLWUJkRi14UmZhLVV4RHdRcnNGT0dzVWtXYkxsdWlBbzV1R3FteGl1N3A5T3gwQlNhZlZSdUtHcVo3RlRUNmJBWVJtaFpWQndCYmI3VUo4dzg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T18:46:47.000Z",
-      "summary": "More computing power will help Anthropic build better AI models: Morgan Stanley's Brian Nowak &nbsp;&nbsp; CNBC",
-      "analysis": "Увеличение вычислительных мощностей позволит Anthropic разрабатывать более передовые ИИ-модели, отмечает аналитик Morgan Stanley Брайан Новак. Это подчёркивает критическую роль масштабирования инфраструктуры для прогресса в области искусственного интеллекта. Однако такой путь требует значительных капитальных вложений и может усилить разрыв между крупными игроками и меньшими участниками рынка.",
-      "lang": "en",
-      "title_ru": "Больше вычислительной мощности поможет Anthropic создавать более совершенные модели ИИ: Morgan Stanley's Brian Nowak - CNBC",
-      "summary_ru": "Больше вычислительной мощности поможет Anthropic создавать более совершенные модели ИИ: Morgan Stanley's Brian Nowak CNBC"
-    },
-    {
-      "id": "fain_pcwwtx",
-      "title": "Google launches a free Gemini agent that calls businesses and shops for you - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMF9sYW5kblNIT3ZqMUp1MmpkdEVHOHM4YWRubjZwdHJCX3ljNXlNcjZ0OXFQelpzOGluY252YmtqRHQwTjhhLXRpTG10ZlJFZTlQTXpETUFxT2c0bWdOVUxZLU1zQmFKeGpwekppNDJ0Nm9PbW5DN1hmMzBFUWFFWVJmY0RpTnpoVzdEQlJlUm1RVlBPYTVaeVJrcXY?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T18:37:38.000Z",
-      "summary": "Google launches a free Gemini agent that calls businesses and shops for you &nbsp;&nbsp; MLQ.ai",
-      "analysis": "Google представил бесплатного ИИ-агента на базе Gemini, который самостоятельно звонит в компании и магазины от имени пользователя. Это делает автоматизацию рутинных звонков и бронирований доступной широкой аудитории. Вместе с тем новинка усиливает конкуренцию на рынке автономных ИИ-ассистентов и может изменить привычный формат взаимодействия бизнеса с клиентами.",
-      "lang": "en",
-      "title_ru": "Google запускает бесплатного агента Gemini, который звонит в компании и магазины за вас - MLQ.ai",
-      "summary_ru": "Google запускает бесплатного агента Gemini, который звонит в компании и магазины за вас MLQ.ai"
-    },
-    {
-      "id": "fain_vw93mq",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-14T18:32:19.000Z",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-      "analysis": "Apple выпустила iOS 27.3, значительно расширив возможности Siri AI и обновив приложения Safari, Health и Apple TV. Это продолжение масштабного пересмотра голосового ассистента, начатого с iOS 27, а в будущем компания планирует ещё более крупные обновления, ориентированные на многозадачность. Обновление подтверждает стратегию Apple по глубокой интеграции ИИ в экосистему iPhone.",
-      "lang": "en",
-      "title_ru": "Обновление Apple iOS 27.3 расширяет возможности Siri AI",
-      "summary_ru": "Apple только что выпустила iOS 27.3, представив расширенные возможности Siri AI наряду с дополнительными обновлениями приложений Safari, Health и Apple TV на iPhones. Это еще одно крупное обновление программного обеспечения с тех пор, как Apple запустила долгожданную модернизацию Siri AI с выходом iOS 27 в сентябре, при этом Bloomberg сообщает, что для iOS ожидаются еще более крупные обновления, ориентированные на многозадачность […]"
-    },
-    {
-      "id": "fain_1md8bzl",
-      "title": "Libernovo’s Omni Pro office chair adjusted to me way before I could do the same",
-      "url": "https://9to5google.com/2026/12/14/libernovo-omni-pro-review/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T18:30:00.000Z",
-      "summary": "“Don’t forget to charge your chair batteries” wasn’t on my 2026 bingo card, but the Libernovo Omni Pro changed that. more…",
-      "analysis": "Кресло Libernovo Omni Pro иллюстрирует переход офисной мебели к полной автоматизации: оно регулируется под пользователя ещё до того, как тот успевает настроить его вручную. При этом необходимость заряжать аккумуляторы кресла делает его зависимым от источника питания и добавляет новый шаг в повседневное обслуживание. Такой подход показывает, как «умные» технологии проникают даже в привычные предметы интерьера, меняя привычки работы.",
-      "lang": "en",
-      "title_ru": "Офисное кресло Libernovo Omni Pro настроилось под меня гораздо раньше, чем я сам мог бы это сделать",
-      "summary_ru": "«Не забудьте зарядить батареи вашего кресла» не входило в мои планы на 2026 год, но Libernovo Omni Pro изменило это"
-    },
-    {
-      "id": "fain_15bxtl2",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-14T18:16:12.000Z",
-      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
-      "analysis": "Apple откладывает запуск функций Siri Recap и Live Rewind для новых моделей Apple Watch, которые должны были превратить часы в устройства с постоянным прослушиванием. Компания объясняет перенос необходимостью доработать технологии и учесть обратную связь пользователей и широкого сообщества. Это подчёркивает растущее внимание к конфиденциальности и потенциальным рискам всёдлушания в носимой электронике.",
-      "lang": "en",
-      "title_ru": "Apple откладывает Siri Recap и Live Rewind",
-      "summary_ru": "Apple откладывает Siri Recap и Live Rewind, две функции, которые позволили бы пользователям превратить Apple Watch Series 12 и Ultra 4 в устройства с постоянным прослушиванием. «Мы откладываем публичный выпуск Siri Recap и Live Rewind, пока продолжаем их дорабатывать и учитывать обратную связь от клиентов и широкого сообщества», — сказал представитель Apple […]"
-    },
-    {
-      "id": "fain_1b5za3x",
-      "title": "The AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-14T18:07:49.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "analysis": "Появляется растущий рынок ИИ-клонов и цифровых двойников, позволяющих монетизировать голос, образ и профессиональный опыт конкретных людей. Это создаёт новые источники дохода и меняет привычные модели труда, но порождает острые этические и правовые вопросы о согласии, авторских правах и владении собственной личностью. Отраслям, включая медицину, придётся адаптироваться к этому феномену, пока правовая база ещё не успела его формализовать.",
-      "lang": "en",
-      "title_ru": "Экономика клонов ИИ",
-      "summary_ru": "Эта история впервые появилась в The Algorithm, нашем еженедельном информационном бюллетене об ИИ. Чтобы получать такие истории в свой почтовый ящик первыми, подпишитесь здесь. В октябре я провёл приятный, но тревожный телефонный разговор с Брайаном Мишелем, нефрологом, частично вышедшим на пенсию (то есть врачом, который работает с почками), из его дома в Нью-Джерси. Я был…"
     }
   ]
 }
