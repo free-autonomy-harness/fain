@@ -1,18 +1,219 @@
 {
-  "updated_at": "2026-12-15T15:01:57.392Z",
+  "updated_at": "2026-12-15T18:02:42.674Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
     "Google AI",
+    "Google DeepMind",
     "Hugging Face",
     "MIT Tech Review AI",
     "OpenAI",
-    "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1w26ju8",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "summary": "",
+      "analysis": "Google DeepMind представил Lyria 4 — обновлённую модель генерации музыки, которая смещает акцент с полной автоматизации на взаимодействие с музыкантом. Система позиционируется как инструмент со-производства, помогающий авторам сочинять, аранжировать и дорабатывать треки в режиме реального времени. Это отражает общий тренд индустрии: генеративный ИИ в музыке становится гибридным соавтором, а не заменой человеческому креативу.",
+      "lang": "en",
+      "title_ru": "Lyria 4: Эволюция генерации музыки в со-создание"
+    },
+    {
+      "id": "fain_5rmuvb",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "summary": "",
+      "analysis": "NVIDIA совместно с Kumo-Labs представила модель для предсказаний на табличных данных, которая добавляет возможности инконтекстного обучения в больших языковых моделях. Это позволяет LLM эффективнее обрабатывать структурированные данные без необходимости дообучения, расширяя сценарии применения ИИ в аналитике и бизнесе. Инновация может значительно ускорить работу с таблицами и реляционными данными в корпоративных решениях.",
+      "lang": "en",
+      "title_ru": "NVIDIA Kumo-Labs Tabular Language Prediction Model привносит Tabular In-Context Learning в LLMs"
+    },
+    {
+      "id": "fain_janq17",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "summary": "",
+      "analysis": "Новость от Google DeepMind демонстрирует, как модели серии Gemini уже внедряются в научные рабочие процессы для ускорения исследований. ИИ помогает ученым быстрее обрабатывать объемные данные, генерировать гипотезы и сокращать путь от постановки задачи к экспериментальным результатам. Это еще один пример растущей роли больших языковых моделей в современной науке.",
+      "lang": "en",
+      "title_ru": "Как Gemini 4 помогает ученым ускорить их исследования"
+    },
+    {
+      "id": "fain_tqjqif",
+      "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
+      "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T17:36:19.000Z",
+      "summary": "Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows. more…",
+      "analysis": "Google продолжает расширять интеграцию Gemini с экосистемой Apple, добавляя в macOS-приложение поддержку Messages, Mail и других сервисов. Одновременно компания делает функцию «использования компьютера» бесплатной, открывая агентные возможности для более широкого круга пользователей. Эти шаги направлены на укрепление позиций Gemini в конкуренции с другими ИИ-ассистентами на персональных компьютерах.",
+      "lang": "en",
+      "title_ru": "Gemini для Mac получает Messages, Mail и другие интеграции с Apple, поскольку использование компьютера становится бесплатным",
+      "summary_ru": "После вчерашнего объявления о Gemini agent Google выпускает крупные обновления для приложения Gemini на Mac и Windows."
+    },
+    {
+      "id": "fain_lbfq0q",
+      "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC30 Fresno",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzVjUm05eUJ0WWxRNWktak0xaWZBdGk4bmJoaWVSZWhHRFZZVDZmWjB6czE3VDNpR2tseUpid1pfZFRoektKZ3ZudEF5RVlMWUlWeFc1akVEdWdnZm1rVkFqYmM4YUdYS0pwcm92dG9OUmpSM2trY3JlNEZ0bmhacnYzVVF0TW1CRnA3YzVBT2Z4VXNwX1dEM2Y3QjhHanpZbW9CempSWWJJYThBMEtPQWdydmJkYUxx?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T17:35:03.000Z",
+      "summary": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns &nbsp;&nbsp; ABC30 Fresno",
+      "analysis": "Активист объявил голодовку у штаб-квартиры Anthropic в Сан-Франсиско из-за опасений по поводу безопасности искусственного интеллекта. Акция подчеркивает растущее общественное давление на компании, разрабатывающие передовые модели ИИ, и требование ужесточить регулирование и повысить прозрачность в вопросах безопасности.",
+      "lang": "en",
+      "title_ru": "Активист объявил голодовку возле штаб-квартиры Anthropic в Сан-Франциско из-за опасений по поводу безопасности ИИ - ABC30 Fresno",
+      "summary_ru": "Активист объявил голодовку возле штаб-квартиры Anthropic в Сан-Франциско из-за опасений по поводу безопасности ИИ ABC30 Fresno"
+    },
+    {
+      "id": "fain_r6hj8q",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "analysis": "ИИ-модель Gemini 4 вместе с платформой Google Antigravity применяется для ускорения научных открытий в квантовой физике, биологии белков и научном моделировании. Это иллюстрирует растущую роль генеративного ИИ в автоматизации исследований и обработке сложных данных. Интеграция таких технологий может существенно сократить путь от гипотезы до экспериментального подтверждения.",
+      "lang": "en",
+      "title_ru": "Как Gemini 4 помогает ученым ускорить их исследования",
+      "summary_ru": "Узнайте, как Gemini 4 и Google Antigravity ускоряют открытия в квантовой физике, биологии белков и научном моделировании."
+    },
+    {
+      "id": "fain_gtmhe4",
+      "title": "Anthropic Just Had the Biggest IPO in History, Yet Its 43-Year-Old CEO Says He Doesn’t ‘Know How’ AI Works - Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2ViT2x4TXk2cnZyeVdIMGRyeDZ3T1I1OEtRVHlqbkx2Y2JrVVFMMUY3TTcwSW5ydXZmRkpSM1ljM096a2RONlRRczNRdHlYZEtCSk1US3BnX2diSEk3anMwc0ZDeHNBTXBJM29yb0UzbFVXY1ZROGNfVHpZVzBDVUc2OEZwSF8wTEFwYkVoeFY1SkZ3bEcyX3ZOZWFzRTBjNzB1c3BPZ0dhTE5adzYwekNGQlpBbno2T3R4RnZaQjI5NllLYmR1QURqUFVVOURuWWx2NV9vYWRfZGlxcEE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T17:12:09.000Z",
+      "summary": "Anthropic Just Had the Biggest IPO in History, Yet Its 43-Year-Old CEO Says He Doesn’t ‘Know How’ AI Works &nbsp;&nbsp; Entrepreneur",
+      "analysis": "Несмотря на рекордный IPO Anthropic, признание её 43-летнего CEO в том, что он не до конца понимает, как работает ИИ, подчёркивает проблему «чёрного ящика» в больших языковых моделях. Это может вызвать опасения у инвесторов и регуляторов относительно безопасности и предсказуемости технологии. Ситуация показывает, что коммерческий успех не устраняет необходимость в исследованиях интерпретируемости и надёжности ИИ.",
+      "lang": "en",
+      "title_ru": "Anthropic провела крупнейший IPO в истории, но её 43-летний генеральный директор говорит, что не знает, «как работает» AI - Entrepreneur",
+      "summary_ru": "Anthropic провела крупнейший IPO в истории, но её 43-летний генеральный директор говорит, что не знает, «как работает» AI Entrepreneur"
+    },
+    {
+      "id": "fain_5gv818",
+      "title": "Deals: Pixel Watch 5 $170 off, Sony 1000XM4C $120 off, Amazon Bee AI devices from $52, more",
+      "url": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T16:53:02.000Z",
+      "summary": "Alongside the ongoing Galaxy Watch 9 and Galaxy Watch Ultra 2 deals, we are taking another look at the best Google holiday deals today before they are gone for good – $100 off all Pixel Watch 5 models (this one is $170 off ), the massive $450 price drops on Google Pixel 11 Pro XL , and open-box offers at up to $520 off . Those deals join all-time low pricing on Amazon’s new Bee personal AI wearable and magnetic phone attachment from $52 , the Ama",
+      "analysis": "Крупные праздничные скидки охватили устройства Google: Pixel Watch 5 подешевели на $100–170, Pixel 11 Pro XL — на $450, а товары с открытой упаковкой предлагаются со скидкой до $520. Параллельно на Amazon появились недорогие носимые ИИ-устройства Bee и магнитные крепления от $52. Акции носят ограниченный характер и, вероятно, завершатся после праздничного сезона.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1j9xt7x",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T16:46:04.000Z",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
+      "analysis": "Фонд Wikimedia сообщил о утроении затрат на оборудование до 13 млн долларов в год из-за дефицита комплектующих и растущего трафика от ботов, работающих на ИИ. Это создаёт серьёзное финансовое давление на некоммерческую организацию, поддерживающую Википедию. Вероятно, фонду придётся оптимизировать инфраструктуру или искать дополнительные источники финансирования.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1j8btz9",
+      "title": "Anthropic says 97% of messages in its public channels are written by AI agents - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDdUWXlDeEJNXzR5SFNudnF3a3BXSmgxX1VYY2J5d2pJTkZkeERNMjJJd1dteHBIVzVVYm9sY1NlNnBQQUM5NmRRUm9WRFh4ektqeGxma3p4TTZkNUp5WnM5MkkyLWFoZUR0dmxVQ1NLUkV3ODRNREwyeFVMZjR1MFVKVDZmUkJhalNDa2FqUEJKay03bXdvNGRiVm0?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T16:36:00.000Z",
+      "summary": "Anthropic says 97% of messages in its public channels are written by AI agents &nbsp;&nbsp; Business Insider",
+      "analysis": "Заявление Anthropic о том, что 97% сообщений в её публичных каналах написаны ИИ-агентами, показывает, насколько глубоко автоматизация проникла в цифровые коммуникации, включая среду разработчиков искусственного интеллекта. Это вызывает опасения относительно подлинности онлайн-дискуссий и сигнализирует о переходе к управлению сообществами преимущественно машинными агентами.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_a9j8z3",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T16:30:00.000Z",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_15z40dq",
+      "title": "A new NVIDIA Shield TV could be coming soon",
+      "url": "https://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T16:05:33.000Z",
+      "summary": "After seven long years, we could finally get a follow-up to the NVIDIA Shield TV ready to take on the living room once again. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_rs4k1p",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-15T16:03:16.000Z",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_13sofpd",
+      "title": "New Nest Wifi Pro and Google Home Speaker updates roll out [U: Firmware versions]",
+      "url": "https://9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T16:01:00.000Z",
+      "summary": "With the latest Google Home release notes , there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1rvm6n0",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "summary": "",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1dcb0pn",
+      "title": "Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start",
+      "url": "https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T15:34:16.000Z",
+      "summary": "The Batman Arkham Shadow and Iron Man VR developer is back, and I got a chance to sit down with Ryan Payton, Founder & Studio Director of Camouflaj, to find out more about the company’s newfound freedom from Meta. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1s27mz1",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "summary": "",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_333wew",
+      "title": "Three Garmin watches are now under $200 for a limited time (and several more are just $250)",
+      "url": "https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T15:12:40.000Z",
+      "summary": "Garmin’s Vivoactive and Forerunner lines are on sale, plus the company has lots of other options for just $50 more. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1dankju",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T15:11:14.000Z",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_3m1nj8",
       "title": "How scientists really use AI, according to new data",
@@ -60,6 +261,16 @@
       "lang": "en",
       "title_ru": "Freebuff привлек $15 млн, делая ставку на то, что реклама оплатит бесплатные инструменты ИИ",
       "summary_ru": "Стартап, поддерживаемый Y Combinator, заявляет, что у него 1 миллион пользователей и годовая выручка в размере $7,5 млн."
+    },
+    {
+      "id": "fain_vkly4w",
+      "title": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXkwZGQwNmlReXEtQXVwMjZOd01lN3NIUFBUSVhNWVZGWE9SSDF5Q1RaNmJobWNzRl9wR01sR2UzdTJVLXViQlFCbmRjWFhiRklPeW9SWmNWVFNsSHFCTWktcjA5OEd3U2Y0VG03ZGV4aGxxTE1tOG5UU3hFR05nTnNXRkVLaDREenQwRXh1bTUxcW5pR2NhQ0RaRVhta2xqN0hERElxUHF5TEVS?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T13:42:00.000Z",
+      "summary": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? &nbsp;&nbsp; Nasdaq",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_b2kucp",
@@ -284,6 +495,16 @@
       "summary_ru": "Сегодняшние роботы отлично планируют, но не могут надежно или достаточно быстро выполнять эти планы. Никакое количество семантического понимания, интернет-данных или видео людей, выполняющих задачи, не решит эту проблему, равно как и наблюдение за человеком. Каждую задачу нужно отрабатывать на собственном теле робота. Чтобы понять, почему, взгляните на…"
     },
     {
+      "id": "fain_1byndu9",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_1u3a2ao",
       "title": "Evidence from scaling agents at Anthropic - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
@@ -354,246 +575,6 @@
       "lang": "en",
       "title_ru": "Apple выпускает переработанный Siri AI с поддержкой традиционного китайского языка и базовой моделью на базе Gemini в обновлении 27.3 - Dimsum Daily",
       "summary_ru": "Apple выпускает переработанный Siri AI с поддержкой традиционного китайского языка и базовой моделью на базе Gemini в обновлении 27.3 Dimsum Daily"
-    },
-    {
-      "id": "fain_1ong2xy",
-      "title": "How Anthropic (ANT) Is Using AI to Make the Internet More Secure - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGp3WnpOVEU3dktKUWY4OVBjY1JPbXNsNjVJV1FXZWdaZnRyZkJMakFjbGxicHE1dzR6SUtLMDliX1RoWWJLUVZGQkpwdzRGdWNOTHdVQlRRRFV2V0Z2Y2Jwbm5BM3JYdUlaZXdNZ1ZsbXFmUHVhNTFBM3hxcVMwZi0zVlh3Y24xbjNYVmdiZVEwNjBaRjhERHBQMA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-15T01:47:00.000Z",
-      "summary": "How Anthropic (ANT) Is Using AI to Make the Internet More Secure &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "Антропник использует свои ИИ-модели для повышения безопасности интернета, в частности для выявления угроз и защиты от автоматизированных атак. Это подчеркивает растущую роль генеративного ИИ в кибербезопасности и может укрепить позиции компании на рынке корпоративных решений. Однако отсутствие деталей о конкретных продуктах затрудняет оценку реальной эффективности инициативы.",
-      "lang": "en",
-      "title_ru": "Как Anthropic (ANT) использует ИИ для того, чтобы сделать Интернет более безопасным - Yahoo Finance",
-      "summary_ru": "Как Anthropic (ANT) использует ИИ для того, чтобы сделать Интернет более безопасным. Yahoo Finance"
-    },
-    {
-      "id": "fain_b2ble8",
-      "title": "Traditional Chinese Siri AI and Gemini Live Roll Out Concurrently in Taiwan: Deconstructing Their AI Lifestyle Deployments from Mobile to Smart Home - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0VMeENDMVdMdV8xSkluVV9BMUVJeE1NSlJVY0dsRHBXNmFhaHljWV84cnU1YmtpbGc5NmNRQjN5aUxoRTVHTmFMUmF4Z3NmR1J1VXc0MjE4UkVrYTBWcjVYT0QxaUx4c0RCZHZvV2hqSGpVcTNjWjhBT1ZsT042N0x5LUo?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-15T01:20:35.000Z",
-      "summary": "Traditional Chinese Siri AI and Gemini Live Roll Out Concurrently in Taiwan: Deconstructing Their AI Lifestyle Deployments from Mobile to Smart Home &nbsp;&nbsp; mashdigi.com",
-      "analysis": "Одновременный запуск традиционно китайского Siri AI и Gemini Live на Тайване signalлизирует обострение конкуренции между Apple и Google в регионе. Обе компании расширяют свои экосистемы искусственного интеллекта от смартфонов к умному дому, интегрируя голосовые ассистенты в повседневную жизнь пользователей. Это может ускорить локализацию ИИ и повысить готовность тайваньского рынка к полностью подключенному образу жизни.",
-      "lang": "en",
-      "title_ru": "Традиционный китайский Siri AI и Gemini Live запускаются одновременно на Тайване: разбираем их внедрение образа жизни на основе ИИ от мобильных устройств до умного дома",
-      "summary_ru": "Традиционный китайский Siri AI и Gemini Live запускаются одновременно на Тайване: разбираем их внедрение образа жизни на основе ИИ от мобильных устройств до умного дома"
-    },
-    {
-      "id": "fain_zzgqaf",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T00:46:47.000Z",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "analysis": "Oracle заявила, что полностью обеспечена средствами на развитие ИИ-инфраструктуры до 2030 года, игнорируя скептиков. Однако остаточные обязательства по контрактам подчеркивают разрыв между капитальными вложениями и текущей выручкой. Это свидетельствует об амбициозных долгосрочных планах компании, но сохраняет финансовые риски, если монетизация ИИ не оправдает ожиданий.",
-      "lang": "en",
-      "title_ru": "Oracle игнорирует медведей на рынке AI, заявляя, что полностью профинансирована до 2030 года для развития AI-инфраструктуры",
-      "summary_ru": "Тем не менее, оставшиеся обязательства Oracle по исполнению иллюстрируют разрыв между капитальными вложениями и выручкой."
-    },
-    {
-      "id": "fain_1mwho9q",
-      "title": "Google DeepMind exec says Gemini 4 could launch much earlier than year-end - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVG1aX2xZZEpwZkoxbmJMSUtjNmtqQ1FBX002RDNKUDRlcUhuSWR0dXVpejVINXZDVkowaEt3clZtT3NUdUJES0ZLNkFTVl9GVnF5a1Fhdzk3ZEd6TUpJbkVSU19qamVMR3F1YXB6eG1ySXZXa01EbjJlZEhiaVppaFZxMm9RQTVmc2dmNkN4NlY4eE8xLUxHcnRCM2NFb2NuR2hBSUVKc2NDMHlfNzNON1BhMFJhcTVuc2U2QXkxNTM?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-15T00:39:52.000Z",
-      "summary": "Google DeepMind exec says Gemini 4 could launch much earlier than year-end &nbsp;&nbsp; scanx.trade",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1emutzj",
-      "title": "What’s new in Android’s December 2026 Google System Updates [U]",
-      "url": "https://9to5google.com/2026/12/14/december-2026-google-system-updates/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T23:59:00.000Z",
-      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
-      "analysis": "Ежемесячный выпуск обновлений Google System за декабрь 2026 года затрагивает Play-сервисы, Play Store и системные компоненты на смартфонах, планшетах, Wear OS, Android TV, Auto и ПК. Изменения предназначены как для обычных пользователей, так и для разработчиков, что свидетельствует о комплексной поддержке экосистемы Android. Это подчёркивает планомерное развитие кроссплатформенной интеграции и поддержание безопасности устройств Google.",
-      "lang": "en",
-      "title_ru": "Что нового в обновлениях Google System для Android за декабрь 2026 года [U]",
-      "summary_ru": "Ежемесячные «Google System Release Notes» в основном описывают нововведения в Play services, Play Store и обновлении системы Play для смартфонов и планшетов Android, Wear OS, Google/Android TV, Auto и PC. Некоторые функции предназначены для конечных пользователей, а другие — для разработчиков."
-    },
-    {
-      "id": "fain_gp3iv7",
-      "title": "Anthropic CEO Says None of Its AI Too Risky to Release - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaklacXhDTUJIazBJa0ppSTBZbzFxenZhSE1TTFNweUl1MTRQalRjTml3NGpJalpubUtmMWJNNkJ4SWdXRXphYlF6UDBIQkFQSlB3T1l1RkxyWERtZm9PRUxSUEZzbVpqVWVablVKWnRvcThkUlZSdkthazBuNUh0NVNyWUVqdUhvSWlMOUo4ZTFzR1lWZlpfQVM5bGt0Z242MTRxQ29oeFJ3TUJr?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T23:56:35.000Z",
-      "summary": "Anthropic CEO Says None of Its AI Too Risky to Release &nbsp;&nbsp; Bloomberg.com",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_fp8b2a",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-14T23:52:55.000Z",
-      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils",
-      "analysis": "Simon Willison добавил в Datasette экспериментальную функцию «extract columns» для рефакторинга денормализованных таблиц: пользователи могут вынести выбранные колонки в отдельные таблицы со связями внешних ключей через удобный интерфейс. Новая возможность основана на библиотеке sqlite-utils и расширяет инструментарий по очистке данных прямо внутри Datasette. Таким образом, автор эволюционирует платформу в сторону более мощной работы с неструктурированными и плохо спроектированными данными.",
-      "lang": "en",
-      "title_ru": "Рефакторинг таблиц в Datasette с помощью «extract columns» (День 14 Advent Datasette)",
-      "summary_ru": "Сегодняшняя демонстрация — функция, которую я только что добавил, но еще не выпустил в альфе — «extract columns» ( PR здесь ), которая добавляет в Datasette пользовательский интерфейс для рефакторинга денормализованной таблицы путем выделения одного или нескольких столбцов в отдельную таблицу связей по внешнему ключу. Я развиваю Datasette, добавляя больше функций для очистки данных. Эта функция представляет собой пользовательский интерфейс над sqlite-utils"
-    },
-    {
-      "id": "fain_1jalqr",
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-14T23:01:10.000Z",
-      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple y",
-      "analysis": "ИИ сглаживает порог входа в WebAssembly, устраняя трение с инструментами и привязками (FFI) и одновременно порождая огромную потребность в быстрых переносимых песочницах. Теперь для плагинов, edge-вычислений, общей логики между клиентами или изоляции кода, сгенерированного агентами, не нужен отдел платформы уровня Google. Если вы ранее отклоняли WASM, стоит взглянуть на него заново.",
-      "lang": "en",
-      "title_ru": "Цитата Сары Драсснер",
-      "summary_ru": "ИИ изменил положение дел: он поглощает много трений в цепочке инструментов и при FFI/связывании, которые сдерживали команды от использования WASM, при этом создавая огромную новую потребность в быстрых переносимых песочницах. [...] Теперь не нужна платформенная команда уровня Google, чтобы этим заниматься. Если вы создаете системы плагинов, пограничные вычисления, общую логику для нескольких клиентов или песочницы для кода, сгенерированного агентами, расчеты относительно WASM изменились. Стоит свежего взгляда, если вы отвергли это пару лет назад"
-    },
-    {
-      "id": "fain_uqadve",
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-14T22:41:58.000Z",
-      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
-      "analysis": "Релиз sqlite-utils 4.4 добавляет в методы table.transform() и table.extract() параметр before_swap=, позволяющий проверить или изменить заменяющую таблицу после копирования строк, но перед подстановкой её вместо исходной. Это упрощает обработку крайних случаев при извлечении колонок для Datasette. Замечательно, что идея функции была предложена языковой моделью GPT-6.3 Astra, что демонстрирует растущую роль ИИ в разработке инструментов.",
-      "lang": "en",
-      "summary_ru": "Релиз: sqlite-utils 4.4. Методы table.transform() и table.extract() теперь принимают обратный вызов before_swap=. С его помощью можно осмотреть или изменить замещающую таблицу после копирования строк, но до того, как она займёт место исходной. (#1064) Эта функция была предложена GPT-6.3 Astra для помощи в решении граничного случая при реализации извлечения столбцов для Datasette. Теги: sqlite-utils, annotated-release-notes"
-    },
-    {
-      "id": "fain_1pmtkcm",
-      "title": "Trump Accounts Get Boost from Anthropic Co-Founder—How It Impacts Kids - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUNSbGlqVVgzWk1HcThsZjl0eUZHeWRjbXRBNUFUVG5ZV0s3N1A2ckV0TlVZb2NRYVBsQ2lHd1ZNUC1raU5EQzZRZUhlMFA1b3JqTUduUnZFUDFjQnZxQ3lfWVNZZ1lSRlJ3UTFJaGd5UHhMMzkwZHdxWmZhbFhsamFrSHpxQ1NNaFQxdnRIdE5taklZdWt0SnVNSV9jNVRRbDNOSzVoUEtlTkNYelM0czNiVWx1V1Jvb2pWSUp2Nmt4NzdLbXVaaGkxTUdkS0NPRDQybXVrVDZoQUs1UUlV?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T22:24:00.000Z",
-      "summary": "Trump Accounts Get Boost from Anthropic Co-Founder—How It Impacts Kids &nbsp;&nbsp; Newsweek",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1f54y9g",
-      "title": "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
-      "url": "https://9to5google.com/2026/12/14/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T22:00:09.000Z",
-      "summary": "The Batman Arkham Shadow and Iron Man VR developer is back, and I got a chance to sit down with Ryan Payton, Founder & Studio Director of Camouflaj, to find out more about the company’s newfound freedom from Meta. more…",
-      "analysis": "Игра Lumines Arise на Quest вызвала восторг у автора, подтверждая успешное возвращение студии Camouflaj, известной по Batman: Arkham Shadow и Iron Man VR. Основатель студии Райан Пейн заявил о новой независимости от Meta, что открывает больше свободы в выборе платформ и проектов. Это может означать расширение портфолио Camouflaj за пределами экосистемы Quest и больше разнообразия на рынке VR-игр.",
-      "lang": "en",
-      "title_ru": "Lumines Arise полностью заворожила меня на Quest, и это только начало для Camouflaj",
-      "summary_ru": "Разработчик Batman Arkham Shadow и Iron Man VR вернулся, и мне удалось пообщаться с Райаном Пэйтоном, основателем и директором студии Camouflaj, чтобы узнать больше об обретённой компанией свободе от Meta. подробнее…"
-    },
-    {
-      "id": "fain_1b4sitm",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-14T21:49:44.000Z",
-      "summary": "",
-      "analysis": "Исследователи из Hugging Face предлагают подход Programmatic Inference, при котором запросы к модели компилируются в самопроверяющиеся программы. Это позволяет формально верифицировать выводы нейросети и снизить вероятность галлюцинаций при генерации структурированных ответов. Метод сочетает гибкость больших языковых моделей с надежностью символьного исполнения кода.",
-      "lang": "en",
-      "title_ru": "Программный вывод: компиляция запросов в самопроверяющиеся программы"
-    },
-    {
-      "id": "fain_16o63yi",
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14T20:41:52.000Z",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "analysis": "Perplexity привлекла финансирование по оценке в $35 млрд с участием Nvidia, что подчёркивает высокий интерес инвесторов к поисковой платформе на базе ИИ. Успешный переход в корпоративный сегмент подтверждает жизнеспособность бизнес-модели за пределами потребительского рынка. Это усиливает позиции стартапа в гонке за переосмыслением интернет-поиска с помощью языковых моделей.",
-      "lang": "en",
-      "title_ru": "Perplexity привлекла инвестиции при оценке в $35 млрд с участием Nvidia",
-      "summary_ru": "Переход Perplexity к корпоративному ИИ дает результаты."
-    },
-    {
-      "id": "fain_1yy5x30",
-      "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks - Axios",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T20:38:37.000Z",
-      "summary": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks &nbsp;&nbsp; Axios",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_uh8mye",
-      "title": "This Android Find Hub wallet tracker disguises itself as a normal credit card",
-      "url": "https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T20:30:00.000Z",
-      "summary": "There are so many trackers for Android Find Hub and Apple Find My, with many being general use and others being more specific. One of the latest Android Find Hub trackers I’ve been testing out comes from Statik, with the “SmartCard Incognito” being a wallet tracker that blends in by looking like an actual credit card. more…",
-      "analysis": "Новый трекер Statik SmartCard Incognito работает в сети поиска устройств Android и маскируется под обычную кредитную карту, что делает его удобным для скрытого ношения в кошельке. Устройство расширяет линейку специализированных трекеров для экосистемы Google, предлагая более универсальный вариант защиты кошельков от потери. Такой форм-фактор может привлечь пользователей, ищущих менее заметные альтернативы традиционным брелокам.",
-      "lang": "en",
-      "title_ru": "Этот Android Find Hub трекер для кошелька маскируется под обычную кредитную карту",
-      "summary_ru": "Существует множество трекеров для Android Find Hub и Apple Find My, многие из которых универсальны, а другие более специфичны. Один из последних трекеров Android Find Hub, которые я тестировал, поступил от Statik: «SmartCard Incognito» — трекер для кошелька, который маскируется под настоящую кредитную карту."
-    },
-    {
-      "id": "fain_2isgq4",
-      "title": "Google’s New Gemini Transcribe Live 1 Model Can Follow Real-Time Conversations With Background Noise and Chatter - WinBuzzer",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWXBtZFlCVVI0d0FWUFRhTXZMZlE4aHdremRzd2hpOUlZcWtNS05vZjFzVjMtRTJBZW9BTTZTaDJNaXNaMk92OHltWXlNdEVCbXphY1VJWHE2NU9Nb2dwZ2pHVG1oVmU0YnNVX3FJRlhHd2xielV6eHBpaGxZekZmTXB2b3Q1ME84cFd3UVlTQm1WNEo5cDJxLWFTMnA3aXJ3dHFYM1hBUC0?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-14T20:22:16.000Z",
-      "summary": "Google’s New Gemini Transcribe Live 1 Model Can Follow Real-Time Conversations With Background Noise and Chatter &nbsp;&nbsp; WinBuzzer",
-      "analysis": "Google представил модель Gemini Transcribe Live 1 для потоковой транскрибирования разговоров в реальном времени. Новая технология устойчива к фоновому шуму и побочной речи, что значительно повышает точность распознавания в шумной обстановке. Это расширяет возможности ИИ в организации встреч, звонков и доступности для пользователей с нарушениями слуха.",
-      "lang": "en",
-      "title_ru": "Новая модель Google Gemini Transcribe Live 1 может отслеживать разговоры в реальном времени при фоновом шуме и гомоне - WinBuzzer",
-      "summary_ru": "Новая модель Google Gemini Transcribe Live 1 может отслеживать разговоры в реальном времени при фоновом шуме и гомоне WinBuzzer"
-    },
-    {
-      "id": "fain_7cntym",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "analysis": "OpenAI и NORAD запустили совместный праздничный проект «NORAD Tracks Santa», предлагая пользователям три интерактивных активности в Holiday Workshop: нарядить эльфа, создать собственную игрушку и переосмыслить классическую рождественскую историю. Это сотрудничество демонстрирует применение генеративного ИИ для развлечений и повышения вовлечённости аудитории в период праздников.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1b6alrz",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14T19:38:11.000Z",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "analysis": "Новый проект OpenAI Skydive позволяет управлять компьютером голосом через прямую интеграцию с языковыми моделями, исключая необходимость в клавиатуре и мыши. Такой подход обещает существенно ускорить взаимодействие с ПК и сделать его более интуитивным, но одновременно вызывает опасения по поводу конфиденциальности и безопасности постоянного аудиопотока.",
-      "lang": "en",
-      "title_ru": "OpenAI’s Skydive предлагает высокоскоростное голосовое управление компьютером",
-      "summary_ru": "Skydive позволяет управлять компьютером, разговаривая с моделями OpenAI напрямую."
-    },
-    {
-      "id": "fain_1s1bzte",
-      "title": "Monday’s Android app deals and freebies: Balatro, SENTINEL 519, Branch Line, more",
-      "url": "https://9to5toys.com/2026/12/14/todays-highlight-google-play-deals-61/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-14T19:33:30.000Z",
-      "summary": "Today’s best Google Play app and game deals are ready, including SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths & Danger, Branch Line, Duriano, and more. Just be sure to dive into the Amazon all-time low on Galaxy Watch 9 and Galaxy Watch Ultra 2 at up to $192 off . more…",
-      "analysis": "Сегодня на Google Play появились скидки на несколько популярных игр и приложений, включая Balatro, SENTINEL 519: SAGA – GENESIS, Asdivine Dios и другие проекты. Параллельно Amazon предлагает исторически низкие цены на Galaxy Watch 9 и Galaxy Watch Ultra 2 со скидкой до 192 долларов. Это хорошая возможность для пользователей Android обновить игровую библиотеку или приобрести умные часы по выгодной цене.",
-      "lang": "en",
-      "title_ru": "Понедельничные скидки и бесплатные приложения для Android: Balatro, SENTINEL 519, Branch Line и другие",
-      "summary_ru": "Сегодняшние лучшие предложения на приложения и игры в Google Play готовы, включая SENTINEL 519: SAGA – GENESIS, Balatro, RPG Asdivine Dios, Tokyo Debunker: Urban Legends, Paths & Danger, Branch Line, Duriano и другие. Не упустите исторический минимум на Amazon для Galaxy Watch 9 и Galaxy Watch Ultra 2 со скидкой до $192. Ещё…"
-    },
-    {
-      "id": "fain_1yal88d",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14T19:32:28.000Z",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "analysis": "Apple не включит функции Siri Recap и Live Rewind в ближайшее обновление ПО, продолжая дорабатывать свои инструменты Audio Intelligence. Параллельно компания постепенно внедряет новые ИИ-возможности Siri в приложения и устройства. Это свидетельствует об осторожной стратегии Apple в отношении сложных функций искусственного интеллекта.",
-      "lang": "en",
-      "title_ru": "Apple сообщает, что Siri Recap и Live Rewind не будут включены в последнее обновление ПО",
-      "summary_ru": "Apple сообщает, что продолжает дорабатывать свои функции Audio Intelligence, одновременно внедряя новые инструменты Siri AI в своих приложениях и устройствах."
-    },
-    {
-      "id": "fain_16z1mt9",
-      "title": "12 Takeaways From Anthropic CEO Dario Amodei's '60 Minutes' Interview - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUdTcDBjTHBwcTEwUDlBbUtuSjlhYkpkaE9TbGtCUVh5MFhSdXRlS1pJcEJrOUtLdXdndmVaQk9GcmR3Vk5HUGN4XzNSWkd3U2ZMQXVObzg4a1JfUWhELWhzMzVLUW1hMGNoYlNwdGFlMndXQzZyZEdRZ1hodUxDMHhpWFNvYWRuVUNpaWxvbGtBa3BPelRYTWhodHZrd2ZWS2QxdA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-14T19:17:00.000Z",
-      "summary": "12 Takeaways From Anthropic CEO Dario Amodei's '60 Minutes' Interview &nbsp;&nbsp; Business Insider",
-      "analysis": "В интервью для 60 Minutes глава Anthropic Дарио Амойди, вероятно, акцентировал внимание на безопасности ИИ, развитии модели Claude и перспективах создания общего искусственного интеллекта. Основные выводы касаются баланса между коммерциализацией и ответственным развитием технологий, а также позиции компании на фоне конкуренции с OpenAI и Google. Интервью подчеркивает растущее влияние Anthropic в глобальной дискуссии о регулировании ИИ.",
-      "lang": "en",
-      "title_ru": "12 ключевых выводов из интервью главы Anthropic Дарио Амодеи программе «60 Minutes» — Business Insider",
-      "summary_ru": "12 ключевых выводов из интервью главы Anthropic Дарио Амодеи программе «60 Minutes» Business Insider"
     }
   ]
 }
