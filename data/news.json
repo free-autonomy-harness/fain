@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:34:26.240Z",
+  "updated_at": "2026-12-16T10:07:58.276Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -8,6 +8,42 @@
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_12kngo4",
+      "title": "Airbus logs 65 priority-zero security flaws by August as AI cuts exploit windows toward one hour - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc3g2MUs4ZnY2V3c0LWpHSFBYejVVMUdUdDhleTFNZWlNdS1qbXZyUzdGMG5qQmhlLTJiTG95M1piRlQtSGFIUGFjaGVBcUJ1Zk1NX25zRFgzQnE5Sk9MaHRiY0tLX1RuOTdJeE50MHd5bHFGUnFmUERKdC1NRnJfTUtNSVd2cGRaNS14MHJXdjd5VVp3WlcwVnJsdE5oQlhGZy1PY3FhUXB5Q1lWQmY5NFdZTjlxV211?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T09:49:14.000Z",
+      "summary": "Airbus logs 65 priority-zero security flaws by August as AI cuts exploit windows toward one hour &nbsp;&nbsp; MLQ.ai",
+      "analysis": "За восемь месяцев Airbus зафиксировал 65 критических уязвимостей нулевого приоритета, что отражает растущее давление на корпоративную безопасность. Сокращение окна эксплуатации угроз до одного часа под влиянием ИИ заставляет компании переходить к автоматизированному обнаружению и мгновенному патчингу. Без быстрого реагирования риск массовых атак на критическую инфраструктуру значительно возрастает.",
+      "lang": "en",
+      "title_ru": "Airbus к августу зафиксировал 65 уязвимостей безопасности с приоритетом «ноль», поскольку AI сокращает окна эксплуатации до одного часа — MLQ.ai",
+      "summary_ru": "Airbus к августу зафиксировал 65 уязвимостей безопасности с приоритетом «ноль», поскольку AI сокращает окна эксплуатации до одного часа MLQ.ai"
+    },
+    {
+      "id": "fain_36qi0u",
+      "title": "Google Unveils Lyria 4 Music AI Model And Gemini Decision 2 For Advanced AI Creation, Decision-Making - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREFzb0VvZ013Xzl5Yy12MWFFbksyelVVSXBMazI5VDAwbTJ1WHJpZ0s0Vm9yRklwZ2EwU0Y5TGxwbG1UZUNnWGdtelFxZ2RtclA3YThZVElLT0x6YlRESlNkdE9qVmJrS3FKVUQ1S0NXbXlCNXRWa0FYVHhETWdYaFY3eDFaUi1BRkswcXM4WUxXT0hmLWN3RFJGMTd5Y0prQTRPR2l0RE9uNVNnTjZDbU50VVdvZXY5SlJ3cTJvX0VLci1iSUdSN3Y5cEJvTnFkWTRCVFJR0gHbAUFVX3lxTFBObks5OHNtZ3RfdjBObnQ5bUY2eUNndVhVbENpZVpyT2FyblRLVHltMVgwVHFQaGtnYXRZWjJGT3l1NThXSmN0cFc2U3ZHQ09SRHlzNEREOEFnc3U0dUxOdG9RZDE1ZzlCMnMwOTh0WFpqVFVMUWpVQTVkWXltOG15OGpTUl9ZcVAwbmhMUjVMMnlZT0RzVzQ2aVhURDB4SXROLXp1YlJUS0xPZnZDQmMtekxtUDg4VnNjODVMbkVwZ2ZEWTlQUjJabHo4UzFORC1kY3hxbXo2UHlrbw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T09:35:28.000Z",
+      "summary": "Google Unveils Lyria 4 Music AI Model And Gemini Decision 2 For Advanced AI Creation, Decision-Making &nbsp;&nbsp; ETV Bharat",
+      "analysis": "Google анонсировал две новые модели ИИ — Lyria 4 для генерации музыки и Gemini Decision 2 для принятия сложных решений. Это расширяет присутствие компании в сфере креативного контента и бизнес-аналитики, усиливая позиции в гонке за лидерство в генеративном ИИ. Новые решения указывают на стремление Google создать универсальную экосистему ИИ как для творчества, так и для корпоративного применения.",
+      "lang": "en",
+      "title_ru": "Google представляет Lyria 4 Music AI Model и Gemini Decision 2 для продвинутого создания с помощью ИИ и принятия решений - ETV Bharat",
+      "summary_ru": "Google представляет Lyria 4 Music AI Model и Gemini Decision 2 для продвинутого создания с помощью ИИ и принятия решений ETV Bharat"
+    },
+    {
+      "id": "fain_1l114n1",
+      "title": "Gemini Decision 2 Arrives With 13 More Points at the Same Price - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQenhXeVRfaGdmbDFwdFA0cFFiUEw0UHJLT1oxVlJBRTNDUV9NNDBtNng1MXRuSERXeVpLUnZRSTZwc3AydkdUSXd1YWttb1VHMS1ldkNFYnFqa2txeW5iMEZRQkt5VFpQVmFOVklndGZaMkplSWpKSy13MXRpbXJDZXpUV09lV0pjX2xld05wUXg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T09:05:17.000Z",
+      "summary": "Gemini Decision 2 Arrives With 13 More Points at the Same Price &nbsp;&nbsp; Pasquale Pillitteri",
+      "analysis": "Обновление Gemini Decision 2 демонстрирует рост показателей на 13 пунктов без изменения цены, что значительно улучшает соотношение цены и качества решения. Такое сочетание более высокой производительности и сохранённой стоимости делает продукт более конкурентоспособным на рынке. Вероятно, это усилит позиции разработчика в сегменте, где ключевыми факторами остаются эффективность и доступность.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2 выходит на 13 баллов больше по той же цене - Pasquale Pillitteri",
+      "summary_ru": "Gemini Decision 2 выходит на 13 баллов больше по той же цене Pasquale Pillitteri"
+    },
     {
       "id": "fain_g3wdvr",
       "title": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support - Moneycontrol.com",
@@ -33,6 +69,18 @@
       "summary_ru": "Запуск Gemini Decision 2: как работает модель скоринга NeoTeo"
     },
     {
+      "id": "fain_erwjyl",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T05:41:34.000Z",
+      "summary": "Policy principles for embedding independent evaluators in frontier AI companies &nbsp;&nbsp; Anthropic",
+      "analysis": "Anthropic предложила набор принципов внедрения независимых оценщиков в передовые ИИ-компании с целью усиления надзора за безопасностью фундаментальных моделей. Инициатива подчеркивает растущую роль внешнего аудита и независимой проверки систем ИИ наряду с их внутренней разработкой. Это может стать основой для отраслевых стандартов или будущего регулирования в сфере переднего края ИИ.",
+      "lang": "en",
+      "title_ru": "Принципы политики внедрения независимых оценщиков в компании с передовым ИИ - Anthropic",
+      "summary_ru": "Принципы политики внедрения независимых оценщиков в компании с передовым ИИ Anthropic"
+    },
+    {
       "id": "fain_88a3uz",
       "title": "Google Launches Gemini Decision 2 With Just 120ms Latency - Analytics India Magazine",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZndQMG9HckV3cVRGbndlUlY4U3FPdTdmYk8ycmJhTDkxZzdBVlZzVU00STRFX3VicDlISnE1TFNGR3pQc3I3d0dleDVrOWZlNzJDeXVMRlJHVDhUalJieXVibnU5TU1yei1oZGo0cHZab1FMVW9OMXI0WDNZMGt2U25oRm9FY2FuYVZHRURmS3kwVUlfdERGUGJnMA?oc=5",
@@ -52,7 +100,8 @@
       "publishedAt": "2026-12-16T05:30:37.000Z",
       "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permissio",
       "analysis": "Выпуск Datasette 1.0a49 добавляет функцию извлечения столбцов, которая позволяет выносить выбранные колонки в отдельные таблицы со связями через внешние ключи. Также в релизе представлен новый API Explorer и улучшена система отслеживания и отладки проверок прав доступа. Обновление упрощает рефакторинг структуры данных и аудит безопасности в проекте.",
-      "lang": "en"
+      "lang": "en",
+      "summary_ru": "Релиз: datasette 1.0a49. Самую большую функцию этого релиза я осветил в этом видео пару дней назад: извлечение столбцов, позволяющее выбрать один или несколько столбцов в таблице и вынести их в другую таблицу, связанную внешним ключом. Релиз также включает новый обозреватель API — попробуйте его здесь, — а также улучшенную систему отслеживания и отладки проверок прав доступа. Datasette отслеживает 200 последних проверок прав"
     },
     {
       "id": "fain_to1no7",
@@ -115,6 +164,18 @@
       "summary_ru": "Google выпустила свою модель принятия решений 'Gemini Decision 2', которая может принимать на вход текст, изображения, аудио, видео и PDF-файлы, и достигла наивысшей в мире производительности в сравнительных тестах. GIGAZINE"
     },
     {
+      "id": "fain_1uqd2hs",
+      "title": "Google launches Gemini Decision 2 with faster AI decision-making - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejlyMVhvSHZlQlNnRXFxam54SjlESEY5T3lQQWZORFh4a1dSTmJFN09vbzluNDRBQUY3RGtwYW1oa1gxcWVaTVVScG9tdDVaRU1LUHhYZXhSY0xHQlQwTVFiekphZnRzb0hzUnkzQ2JGbklsQlFQX1FjNTBwOG41S0pTOHhjV2l0YV9FRWpWZmNsR0JBVE5QNkpnQ1Fkc0N1bnJzd3lxZkZITVVHM3lvRUV3?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T04:46:07.000Z",
+      "summary": "Google launches Gemini Decision 2 with faster AI decision-making &nbsp;&nbsp; NewsBytes",
+      "analysis": "Google представил Gemini Decision 2 — обновление модели, ориентированное на ускорение принятия решений ИИ. Новая версия призвана повысить эффективность работы с комплексными задачами и корпоративными процессами. Это шаг в направлении более автономных и оперативно реагирующих ИИ-агентов.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Decision 2 с более быстрым принятием решений ИИ - NewsBytes",
+      "summary_ru": "Google запускает Gemini Decision 2 с более быстрым принятием решений ИИ NewsBytes"
+    },
+    {
       "id": "fain_1cl66w8",
       "title": "Google introduces Gemini Decision 2 with 256K context, faster processing and improved accuracy - FoneArena.com",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGtVOVN2dVFJNS1LT3VFNTNxN090STBqdGROdmxSSzBOQ013aThwc3JPSkRycW1UWTlpSlpDeU9wYVVRMTE3UVp3ZUJ6Q0pRblpDeFU5M3ZJUFJPMEt4YmpUbXIySWNJVU5pZ0hZaFJTdjhjckcxNmk0QUw5UUFHeVp30gGHAUFVX3lxTE5hcG1CWlpTRHNNSndUSnRZYWpVNzM2dEttZ1EwSGkxcTZJeXc2N1dQVXBDQVp1UGNqM0Y1cDVXZEdWcmxwN01nMS1iNGZfWloxd2ttZV9sdTYzdXl4SVBFVXBkMGotNnZYeTFXZkRLZXVNclI1azRwLTlseTRncGRhaGk1dUhUMA?oc=5",
@@ -125,6 +186,18 @@
       "lang": "en",
       "title_ru": "Google представляет Gemini Decision 2 с контекстом 256K, более быстрой обработкой и повышенной точностью - FoneArena.com",
       "summary_ru": "Google представляет Gemini Decision 2 с контекстом 256K, более быстрой обработкой и повышенной точностью - FoneArena.com"
+    },
+    {
+      "id": "fain_azd5oh",
+      "title": "Google DeepMind Announces Gemini Decision 2 With 123-Millisecond Scoring - www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pUjZ1LVFJVlJxTWJHcUZ1VFdpYVVZWWxVR1BpMzR1TDNjTTFPeTFGaEFEZDgyMzZleGEwcG1sd3RDTDBDN3lzUDJDT2VyODlyNG4zOXhwSHl3cDg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T04:09:00.000Z",
+      "summary": "Google DeepMind Announces Gemini Decision 2 With 123-Millisecond Scoring &nbsp;&nbsp; www.tokenpost.com",
+      "analysis": "Google DeepMind представил Gemini Decision 2 с временем оценки решений всего 123 миллисекунды. Это существенно ускоряет процесс принятия решений ИИ, расширяя возможности для приложений в реальном времени и автономных агентных workflow. Такая скорость может усилить позиции Google в конкуренции за разработку быстрых автономных ИИ-систем.",
+      "lang": "en",
+      "title_ru": "Google DeepMind анонсировала Gemini Decision 2 с 123-миллисекундным оцениванием",
+      "summary_ru": "Google DeepMind анонсировала Gemini Decision 2 с 123-миллисекундным оцениванием www.tokenpost.com"
     },
     {
       "id": "fain_1qzxk1p",
@@ -209,6 +282,18 @@
       "lang": "en",
       "title_ru": "Gemini Decision 2 от Google – цена и новые функции - Meteora Web",
       "summary_ru": "Gemini Decision 2 от Google – цена и новые функции Meteora Web"
+    },
+    {
+      "id": "fain_13dhfhx",
+      "title": "Google's Gemini Decision 2 Ties for #1 on Decision Index at 79 - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2xxRGZtTlMtQzZjdGgwejlhY0ZhTnJUMkkxdzZpWnYzcFZ5SUV4WEVEZ1RjNVZjbFBnc3FFQUVvcHdvcC1EUldxVHdFUzBqWDNaSEhxM2ZmLTcyLTBhaDlacGpYbDJad0hwZEpaYl9FSUxqelhkeHh2V1E3dEU4NWxXRlY0X2RSZnpPRWFwUy0?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T02:00:07.000Z",
+      "summary": "Google's Gemini Decision 2 Ties for #1 on Decision Index at 79 &nbsp;&nbsp; AI Weekly",
+      "analysis": "Google Gemini Decision 2 разделил первое место в Decision Index с результатом 79 баллов, что подтверждает высокую конкурентоспособность модели в задачах принятия решений. Достижение подчёркивает прогресс Google в сегменте передовых ИИ-систем, хотя индекс оценивает лишь один аспект возможностей нейросетей.",
+      "lang": "en",
+      "title_ru": "Google's Gemini Decision 2 делит первое место в Decision Index с 79 баллами — AI Weekly",
+      "summary_ru": "Google's Gemini Decision 2 делит первое место в Decision Index с 79 баллами AI Weekly"
     },
     {
       "id": "fain_bd2xtg",
@@ -391,6 +476,18 @@
       "summary_ru": "Ультранизкая задержка! Анонсирована модель быстрого принятия решений нового поколения «Gemini Decision 2» jetstream.blog"
     },
     {
+      "id": "fain_1lcrst6",
+      "title": "Anthropic Says AI Has Reached a Point Where Humans Can No Longer Keep Up - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVpBSkdLNnB6YTZBNG1pMHdCS1dfZUxZRFpFX19ST1VUOWJsRVJYSE5vcmhDU3ZBeGNiOGJfS0xtUlRIOTRNMTJlVzVvemNoZk9GcTE2dU44UzVPWUZUMElrVTZobTJ6Z2NBblIxZVdSS0lscGpfTGlCTW5ZcUFfbDhTbFZtN2p4VkFsTlBxaGItdw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T23:10:00.000Z",
+      "summary": "Anthropic Says AI Has Reached a Point Where Humans Can No Longer Keep Up &nbsp;&nbsp; Yahoo Tech",
+      "analysis": "Компания Anthropic утверждает, что ИИ достиг стадии, при которой люди больше не могут успеть за темпами его развития и эффективно контролировать его. Это усиливает опасения по поводу потери человеческого надзора над передовыми системами вроде Claude. Ситуация требует срочного поиска новых подходов к безопасности и согласованию интересов ИИ и человека.",
+      "lang": "en",
+      "title_ru": "Anthropic заявляет, что ИИ достиг точки, где люди больше не могут идти в ногу - Yahoo Tech",
+      "summary_ru": "Anthropic заявляет, что ИИ достиг точки, где люди больше не могут идти в ногу Yahoo Tech"
+    },
+    {
       "id": "fain_1f12gzj",
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
@@ -399,7 +496,7 @@
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз datasette-agent-sandbox-sprites 0.1a0. Новый плагин для Datasette Agent, который позволяет сессиям вашего агента выполнять код в песочнице на базе новых Sprites 2.0 от Fly. Подробности — в видеодемо сегодня. Теги: datasette-agent, datasette, fly, sandboxing"
+      "summary_ru": "Релиз: datasette-agent-sandbox-sprites 0.1a0 Новый плагин для Datasette Agent, который позволяет сессиям вашего агента выполнять код в песочнице, работающей на новых Sprites 2.0 от Fly. Подробности в сегодняшнем видео-демо. Теги: datasette-agent , datasette , fly , sandboxing"
     },
     {
       "id": "fain_6a9y5k",
@@ -501,86 +598,6 @@
       "publishedAt": "2026-12-15T22:13:27.000Z",
       "summary": "Gemini Decision 2 Matches GLiDE’s Score at Higher Test Cost &nbsp;&nbsp; The Defiant",
       "analysis": "Gemini Decision 2 показала результаты на уровне GLiDE, однако ценой более высоких затрат на тестирование. Равенство по баллам при увеличенных расходах делает модель менее привлекательной с точки зрения стоимостной эффективности. Это может сдерживать её коммерческое внедрение до дальнейшей оптимизации затрат.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_zwqhdf",
-      "title": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price - StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUk1d0JrRkE1cUNwZGMzUWFIU0tNbEdwX29uOHFPblFyMkNCcndJVEg2WHZocDBGcmVmT3l2WVlFcGJrQW1TSFZ2RkJ5U19JaFlQMEJKUEFIcE55UjhlOWp3b1ZIMzc1SjdHT3B2NmhKWm9IdGg0QWhod0ozZ1Jzc3dDcnp4azdjVjAzM1RLZlROUUZTdDV6RGRZLXRmZTJkVzBXdzhjeUVQZjJtV250N241cExPMUVhVFlrb09wbzhlZWc4Uy1tdFhDOXZrQQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-15T22:07:30.000Z",
-      "summary": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price &nbsp;&nbsp; StreetInsider",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_11urqsn",
-      "title": "Humans can no longer keep pace with AI, says British Anthropic exec - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHVXcWF3NWhjRl9wS3ZfTEFOZzc0U2RGY2JOYnUzNS1jQ1Q4RlNIWk8wOV84OHpRZ1pHUHJua2RMTHp2SVZESmQ0VG5saXp1WDRZSHF5T0NicHN1WDU1dXZ1cnN5MGVMbW1kZlJfa196enpkY3hvY3k3cDRFVHNlQnBTUkVGc3Y4UV9j?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-15T22:05:37.000Z",
-      "summary": "Humans can no longer keep pace with AI, says British Anthropic exec &nbsp;&nbsp; Yahoo Tech",
-      "analysis": "Выступление представителя Anthropic подчёркивает растущий разрыв между скоростью развития искусственного интеллекта и способностью человека адаптироваться к этим изменениям. Это сигнал о необходимости срочно выработать нормы регулирования и меры безопасности, чтобы управление ИИ оставалось эффективным. Без такого подхода риск потери контроля над технологиями значительно возрастает.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_17plze8",
-      "title": "Google releases Gemini Decision 2 to score AI choices at unchanged API prices - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdl8yYW4tcXhjZW1hMF94NDJDQnd6UkpZWGoxT1N0QXZqMzBRdmJSS05wZ1YxS0FOcGZfeklBRUJKUlFkUUE3ZmlXNWo3YTZpb0M5ZGxIU1UxMFpsQzFpd045M1RUSGxzNWswTEJJT3JSSVVNRFR0WjduWmZBZ2g0REJ3em51cjZVYWd0b1ZNcDcycTFCREFhTmhudEtwQ0hxRmxFTGE5ZngwMXpDNUZKXw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-15T22:03:39.000Z",
-      "summary": "Google releases Gemini Decision 2 to score AI choices at unchanged API prices &nbsp;&nbsp; Superpower Daily",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1xaku2g",
-      "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 - Axios",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-15T22:01:44.000Z",
-      "summary": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027 &nbsp;&nbsp; Axios",
-      "analysis": "Предупреждение главы Anthropic Дарио Амойди о возможном захвате интернета неконтролируемым ИИ уже к 2027 году усиливает дискуссию о рисках автономных систем и необходимости срочного регулирования. Поскольку оценка исходит от руководителя одной из ведущих ИИ-компаний, она придает серьезный вес опасениям по поводу безопасности и согласования моделей с человеческими целями. Такие заявления могут ускорить разработку мер по контролю за ИИ и защите критической инфраструктуры.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_di8y88",
-      "title": "The Fitbit Air never goes on sale, but there are still ways to save a few bucks",
-      "url": "https://9to5google.com/2026/12/15/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T22:00:00.000Z",
-      "summary": "Google’s Fitbit Air is a very affordable screenless fitness tracker, but we’re always looking out for ways to save a few bucks here or there, especially as tech prices are constantly going up. The Fitbit Air is never on sale, but you can undercut the $99 price and save money in other ways too. Here’s how. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_9v3m8u",
-      "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVThQWVd4ckxVaDNwVnBKSGNiYm5vVWRQVVk5cjFFbW9yMWhPUzlkeG90eEJBSVVUa016OXVSNnRmMU5zQVFTMm1wNy1xd1F1TDFVQmUwaWZDY0laS0hLakp3eXN0Q1hWREdjOG9BUHZnYUI3RlFsQU45N0ZvZUlKdFVldVBjUXJ5bE1kQUFBejdMYm5aWFF6MC1vSXY?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-15T21:52:00.000Z",
-      "summary": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic &nbsp;&nbsp; Nasdaq",
-      "analysis": "Анализ указывает на высокую инвестиционную привлекательность сектора ИИ на фоне роста Anthropic и распространения её модели Claude. Эксперты рекомендуют сочетать акции Anthropic с другими лидерами отрасли для диверсификации рисков и захвата роста рынка генеративного ИИ. Конкретные тикеры и финансовые прогнозы требуют ознакомления с полной версией материала на Nasdaq.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1rq0eew",
-      "title": "Gemini Decision 2: A frontier decision model - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-15T21:51:41.000Z",
-      "summary": "Gemini Decision 2: A frontier decision model &nbsp;&nbsp; blog.google",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1kf4gn2",
-      "title": "The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time",
-      "url": "https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T21:50:26.000Z",
-      "summary": "If you didn’t get the chance to grab a Meta Quest 3S for Black Friday, or you just need a few stocking stuffers for your VR gamer kids or friends, now’s a great time to get in on the fun. more…",
-      "analysis": "",
       "lang": "en"
     }
   ]
