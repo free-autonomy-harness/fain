@@ -113,7 +113,7 @@ export function prepareText(text) {
 }
 
 // Запрет summary≈title: нормализованное равенство или isSimilar >= 0.5.
-// Проверяет пары (title, summary) и (title_ru, summary_ru), если présentes.
+// Проверяет пары (title, summary) и (title_ru, summary_ru), если обе есть.
 export function isSummaryCloseToTitle(title, summary) {
   if (!title || !summary) return false;
   const normalize = text => stripPublisherSuffix(decodeEntities(String(text)))
@@ -221,8 +221,11 @@ export function buildItem(raw, sourceName) {
   const summary = prepareText(raw.rawSnippet || raw.description || "");
   const url = raw.url || raw.link || "";
   if (!title || !url) return null;
-  const pubDate = raw.publishedAt ? new Date(raw.publishedAt) : new Date();
-  const publishedAt = Number.isNaN(pubDate.getTime()) ? "" : pubDate.toISOString();
+  // Даты нет / она невалидна — оставляем пустую строку: валидация такой item
+  // отбросит (никакой подмены на now здесь нет).
+  const pubDate = raw.publishedAt ? new Date(raw.publishedAt) : null;
+  const publishedAt =
+    pubDate && !Number.isNaN(pubDate.getTime()) ? pubDate.toISOString() : "";
   return {
     id: generateId(url),
     title,
@@ -501,6 +504,17 @@ export function filterRecentItems(items, now = Date.now()) {
   return items.filter(item => isValidNewsItem(item, now));
 }
 
+// Инвариант записи: sources — отсортированный distinct source записанных item.
+export function computeSources(items) {
+  return [
+    ...new Set(
+      (Array.isArray(items) ? items : [])
+        .map(item => (item && typeof item.source === "string" ? item.source : ""))
+        .filter(Boolean)
+    )
+  ].sort();
+}
+
 // Слияние существующих item с входящим батчем:
 // - существующие и входящие проходят валидацию и запрет summary≈title;
 // - дедуп по normalizeUrl и по isSimilarTitle (против сохранённых и внутри батча);
@@ -530,6 +544,15 @@ export function mergeNewsItems(existing, incoming, now = Date.now()) {
       return;
     }
     if (isSummaryCloseToTitle(cleaned.title, cleaned.summary)) {
+      stats.droppedSummaryEqTitle++;
+      return;
+    }
+    // Пара (title_ru, summary_ru) у уже хранимых item — тоже запрет summary≈title.
+    if (
+      typeof cleaned.title_ru === "string" && cleaned.title_ru.trim() &&
+      typeof cleaned.summary_ru === "string" && cleaned.summary_ru.trim() &&
+      isSummaryCloseToTitle(cleaned.title_ru, cleaned.summary_ru)
+    ) {
       stats.droppedSummaryEqTitle++;
       return;
     }
@@ -611,7 +634,8 @@ async function main() {
 
   await translateNewsItems(items);
 
-  // Запрет summary≈title для переведённых пар title_ru/summary_ru (если présentes).
+  // Запрет summary≈title для пар title_ru/summary_ru, появившихся при переводе
+  // (у хранимых item пара уже проверена в mergeNewsItems).
   const afterTranslation = [];
   for (const item of items) {
     if (
@@ -626,7 +650,7 @@ async function main() {
   }
   items = afterTranslation;
 
-  const sources = [...new Set(items.map(item => item.source).filter(Boolean))].sort();
+  const sources = computeSources(items);
 
   const output = {
     updated_at: new Date(now).toISOString(),

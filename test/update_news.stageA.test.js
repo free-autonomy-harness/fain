@@ -11,7 +11,8 @@ import {
   isSummaryCloseToTitle,
   prepareText,
   isValidNewsItem,
-  mergeNewsItems
+  mergeNewsItems,
+  computeSources
 } from "../scripts/update_news.mjs";
 
 // Время прогона — дата замера из ишью.
@@ -115,6 +116,15 @@ describe("Этап A — очистка перед записью и валид�
     assert.ok(!isValidNewsItem({ ...base, id: "" }, NOW));
   });
 
+  it("buildItem без publishedAt не выдумывает now — валидация такой item отбросит", () => {
+    const built = buildItem({ url: "https://example.com/no-date", rawTitle: "Some title here", rawSnippet: "some summary text here" }, "S");
+    assert.strictEqual(built.publishedAt, "");
+    assert.ok(!isValidNewsItem(built, NOW));
+    // невалидная строка даты — тоже пустая строка, не now
+    const bad = buildItem({ url: "https://example.com/bad-date", rawTitle: "Some title here", rawSnippet: "some summary text here", publishedAt: "not-a-date" }, "S");
+    assert.strictEqual(bad.publishedAt, "");
+  });
+
   it("parseFeedXml не clamp'ит будущую дату", () => {
     const future = new Date(NOW + 2 * 60 * 60 * 1000).toISOString();
     const xml = `<rss version="2.0"><channel><item><title>Future</title><link>https://example.com/future</link><pubDate>${new Date(future).toUTCString()}</pubDate><description>some summary text here</description></item></channel></rss>`;
@@ -146,6 +156,20 @@ describe("Этап A — дедуп и запрет summary≈title в mergeNews
     assert.strictEqual(items.length, 1);
     assert.strictEqual(items[0].url, "https://example.com/direct");
     assert.strictEqual(stats.droppedTitleDup, 1);
+  });
+
+  it("хранимый item с summary_ru ≈ title_ru отбрасывается при слиянии", () => {
+    const existing = item({
+      id: generateId("https://example.com/ru-pair"),
+      url: "https://example.com/ru-pair",
+      title: "Google Gemini Decision 2 launch details",
+      title_ru: "Google Gemini решение 2 детали запуска",
+      summary: "some summary text here",
+      summary_ru: "Google Gemini решение 2 детали запуска"
+    });
+    const { items, stats } = mergeNewsItems([existing], [], NOW);
+    assert.strictEqual(items.length, 0);
+    assert.strictEqual(stats.droppedSummaryEqTitle, 1);
   });
 
   it("summary = title с разделителем &nbsp;&nbsp; → item отсутствует в выводе", () => {
@@ -187,14 +211,25 @@ describe("Этап A — дедуп и запрет summary≈title в mergeNews
       summary: "some summary text here",
       publishedAt: new Date(NOW - index * 60 * 60 * 1000).toISOString()
     }));
-    const { items } = mergeNewsItems(existing, [], NOW);
+    const { items, stats } = mergeNewsItems(existing, [], NOW);
     assert.strictEqual(items.length, 50);
+    // stats.kept — принятые кандидаты до лимита 50; в stdout kept = записанные item
+    assert.strictEqual(stats.kept, 55);
     for (let i = 1; i < items.length; i++) {
       assert.ok(new Date(items[i - 1].publishedAt).getTime() >= new Date(items[i].publishedAt).getTime());
     }
-    const sources = [...new Set(items.map(i => i.source))].sort();
-    // sources в mergeNewsItems не возвращаются — проверяем уникальность и сортировку на стороне вызова
-    assert.ok(sources.length > 0);
+    // sources — тот же код, что пишет main(): отсортированный distinct source записанных item
+    assert.deepEqual(computeSources(items), ["9to5Google", "Google AI", "OpenAI"]);
+    assert.deepEqual(
+      computeSources(items),
+      [...new Set(items.map(i => i.source))].sort()
+    );
+  });
+
+  it("computeSources: пустые/битые source отбрасываются, результат отсортирован и уникален", () => {
+    assert.deepEqual(computeSources([{ source: "B" }, { source: "A" }, { source: "B" }, null, { source: "" }, {}]), ["A", "B"]);
+    assert.deepEqual(computeSources([]), []);
+    assert.deepEqual(computeSources(null), []);
   });
 
   it("перефразы с isSimilar < 0.5 не дедупятся (ограничение, фиксируется для Этапа B)", () => {
