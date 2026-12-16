@@ -9,6 +9,7 @@ const REPO_ROOT = new URL("../", SCRIPT_DIR);
 const NEWS_FILE = new URL("data/news.json", REPO_ROOT);
 
 const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
+const ONE_HOUR_MS = 60 * 60 * 1000; // допустимое влияние будущего времени
 const MAX_ITEMS = 50;
 const FETCH_TIMEOUT_MS = 15000;
 
@@ -61,11 +62,76 @@ export function generateId(url) {
   return `fain_${fnv1a32(normalizeUrl(url))}`;
 }
 
+// ---------- Текст и метрика похожести Этапа A (из старого worker.js) ----------
+
+// Суффикс издателя «- <Издатель>» в конце заголовка/сводки.
+// Regex зафиксирован задачей: \s+[-–—]\s+[A-Za-z0-9.&'\s]{2,35}$
+export function stripPublisherSuffix(text) {
+  if (!text) return "";
+  return String(text).replace(/\s+[-–—]\s+[A-Za-z0-9.&'\s]{2,35}$/, "").trim();
+}
+
+// Стоп-слова для токенизации (зафиксированы задачей).
+const STOP_WORDS = new Set([
+  "the", "and", "for", "with", "from", "that", "this", "its",
+  "new", "now", "how", "why", "what", "launches", "announces",
+  "introduces", "releases", "says", "after", "over", "into",
+  "more", "about", "can", "will", "just"
+]);
+
+// Токенизация по зафиксированной метрике:
+// stripPublisherSuffix → lower → HTML-сущности (&nbsp; → пробел и др.)
+// → всё кроме [a-z0-9] в пробел → слова длинее 2 без стоп-слов.
+export function tokenizeTitle(str) {
+  if (!str) return [];
+  let s = stripPublisherSuffix(String(str));
+  s = s.toLowerCase();
+  s = decodeEntities(s);
+  s = s.replace(/[^a-z0-9\s]/g, " ");
+  return s.split(/\s+/).filter(w => w.length > 2 && !STOP_WORDS.has(w));
+}
+
+// Containment-похожесть (не Жаккард): matches / min(lenA, lenB) >= 0.5.
+// Меньше 3 токенов с любой стороны — не похожи.
+export function isSimilarTitle(a, b) {
+  const tokensA = tokenizeTitle(a);
+  const tokensB = tokenizeTitle(b);
+  if (tokensA.length < 3 || tokensB.length < 3) return false;
+  const setB = new Set(tokensB);
+  let matches = 0;
+  for (const token of tokensA) if (setB.has(token)) matches++;
+  return matches / Math.min(tokensA.length, tokensB.length) >= 0.5;
+}
+
+// Очистка текста записи: суффикс издателя + сущности + схлопывание пробелов.
+// Применяется к title и summary до любых сравнений и до записи.
+export function prepareText(text) {
+  if (!text) return "";
+  return stripPublisherSuffix(cleanText(String(text)))
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Запрет summary≈title: нормализованное равенство или isSimilar >= 0.5.
+// Проверяет пары (title, summary) и (title_ru, summary_ru), если présentes.
+export function isSummaryCloseToTitle(title, summary) {
+  if (!title || !summary) return false;
+  const normalize = text => stripPublisherSuffix(decodeEntities(String(text)))
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+  const nTitle = normalize(title);
+  const nSummary = normalize(summary);
+  if (nTitle && nTitle === nSummary) return true;
+  return isSimilarTitle(title, summary);
+}
+
 // ---------- XML / текст ----------
 
 function decodeEntities(str) {
   if (!str) return "";
   return String(str)
+    .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
@@ -133,8 +199,10 @@ export function parseFeedXml(xml, sourceName, now = Date.now()) {
 
     if (!rawTitle || !link) continue;
 
-    let pubTime = dateStr ? Date.parse(dateStr.trim()) : nowTs;
-    if (Number.isNaN(pubTime) || pubTime > nowTs) pubTime = nowTs;
+    let pubTime = dateStr ? Date.parse(dateStr.trim()) : NaN;
+    // Не валидная дата — item не пишется (отбросится валидацией при сборке).
+    // Будущую дату не clamp'им в now — отбрасывается валидацией, если now+1ч.
+    if (Number.isNaN(pubTime)) continue;
     if (nowTs - pubTime > THIRTY_DAYS_MS) continue;
 
     items.push({
@@ -148,17 +216,19 @@ export function parseFeedXml(xml, sourceName, now = Date.now()) {
   return items;
 }
 
-function buildItem(raw, sourceName) {
-  const title = cleanText(raw.rawTitle || raw.title || "");
-  const summary = cleanText(raw.rawSnippet || raw.description || "");
+export function buildItem(raw, sourceName) {
+  const title = prepareText(raw.rawTitle || raw.title || "");
+  const summary = prepareText(raw.rawSnippet || raw.description || "");
   const url = raw.url || raw.link || "";
   if (!title || !url) return null;
+  const pubDate = raw.publishedAt ? new Date(raw.publishedAt) : new Date();
+  const publishedAt = Number.isNaN(pubDate.getTime()) ? "" : pubDate.toISOString();
   return {
     id: generateId(url),
     title,
     url,
     source: sourceName,
-    publishedAt: raw.publishedAt ? new Date(raw.publishedAt).toISOString() : new Date().toISOString(),
+    publishedAt,
     summary,
     analysis: "",
     lang: guessLang(title || summary)
@@ -192,12 +262,12 @@ async function fetchTextWithTimeout(url, timeoutMs) {
 
 async function fetchFeed(source, now) {
   const xml = await fetchTextWithTimeout(source.url, FETCH_TIMEOUT_MS);
-  if (!xml) return [];
+  if (!xml) return { items: [], failed: true };
   try {
-    return parseFeedXml(xml, source.name, now);
+    return { items: parseFeedXml(xml, source.name, now), failed: false };
   } catch (err) {
     console.warn(`Ошибка парсинга ${source.name}: ${err.message}`);
-    return [];
+    return { items: [], failed: false };
   }
 }
 
@@ -403,45 +473,96 @@ export async function translateNewsItems(items, options = {}) {
 
 // ---------- Чтение / слияние / запись ленты ----------
 
-export function isValidNewsItem(item) {
-  return Boolean(
-    item &&
-    (typeof item.id === "string" || typeof item.id === "number") &&
-    typeof item.title === "string" &&
-    typeof item.url === "string" &&
-    typeof item.source === "string" &&
-    typeof item.summary === "string" &&
-    typeof item.publishedAt === "string"
-  );
+// Валидация записи перед записью (отбрасывается item, не прогон):
+// id непустой; title/url/source — непустые строки; url — http(s) и парсится;
+// summary непустой; publishedAt — валидная ISO-дата, не старше 30 дней и не
+// больше now+1ч (будущее — DROP, не clamp).
+export function isValidNewsItem(item, now = Date.now()) {
+  if (!item || typeof item.id !== "string" || !item.id) return false;
+  if (typeof item.title !== "string" || !item.title.trim()) return false;
+  if (typeof item.url !== "string" || !item.url.trim()) return false;
+  if (typeof item.source !== "string" || !item.source.trim()) return false;
+  if (typeof item.summary !== "string" || !item.summary.trim()) return false;
+  let urlObj;
+  try {
+    urlObj = new URL(item.url);
+  } catch {
+    return false;
+  }
+  if (!/^https?:$/i.test(urlObj.protocol)) return false;
+  const timestamp = Date.parse(item.publishedAt);
+  if (Number.isNaN(timestamp)) return false;
+  const age = now - timestamp;
+  return age >= -ONE_HOUR_MS && age <= THIRTY_DAYS_MS;
 }
 
-export function filterRecentItems(items, now) {
+export function filterRecentItems(items, now = Date.now()) {
   if (!Array.isArray(items)) return [];
-  return items.filter(item => {
-    if (!isValidNewsItem(item)) return false;
-    const timestamp = new Date(item.publishedAt).getTime();
-    return !Number.isNaN(timestamp) && now - timestamp <= THIRTY_DAYS_MS;
-  });
+  return items.filter(item => isValidNewsItem(item, now));
 }
 
-// Слияние старых и новых предметов по канонической ссылке.
-// Применяются TTL 30 дней, сортировка по publishedAt desc и лимит 50 item.
-export function mergeNewsItems(existing, incoming, now) {
+// Слияние существующих item с входящим батчем:
+// - существующие и входящие проходят валидацию и запрет summary≈title;
+// - дедуп по normalizeUrl и по isSimilarTitle (против сохранённых и внутри батча);
+// - при конфликте побеждает уже опубликованный item; внутри батча
+//   (сортировка по publishedAt desc) — первый встреченный;
+// - TTL 30 дней, сортировка desc, лимит 50.
+// Возвращает { items, stats } со счётчиками приёма.
+export function mergeNewsItems(existing, incoming, now = Date.now()) {
+  const stats = {
+    kept: 0,
+    droppedUrlDup: 0,
+    droppedTitleDup: 0,
+    droppedSummaryEqTitle: 0,
+    droppedInvalid: 0
+  };
   const byUrl = new Map();
-  for (const item of Array.isArray(existing) ? existing : []) {
-    if (isValidNewsItem(item)) byUrl.set(normalizeUrl(item.url), item);
-  }
-  for (const item of Array.isArray(incoming) ? incoming : []) {
-    if (!isValidNewsItem(item)) continue;
-    const key = normalizeUrl(item.url);
-    if (!key) continue;
+  const keptTitles = [];
+
+  const accept = item => {
+    const cleaned = {
+      ...item,
+      title: prepareText(item.title || ""),
+      summary: prepareText(item.summary || "")
+    };
+    if (!isValidNewsItem(cleaned, now)) {
+      stats.droppedInvalid++;
+      return;
+    }
+    if (isSummaryCloseToTitle(cleaned.title, cleaned.summary)) {
+      stats.droppedSummaryEqTitle++;
+      return;
+    }
+    const key = normalizeUrl(cleaned.url);
+    if (!key || byUrl.has(key)) {
+      stats.droppedUrlDup++;
+      return;
+    }
+    if (keptTitles.some(existingTitle => isSimilarTitle(existingTitle, cleaned.title))) {
+      stats.droppedTitleDup++;
+      return;
+    }
+    Object.assign(item, cleaned);
     byUrl.set(key, item);
-  }
-  return filterRecentItems(Array.from(byUrl.values()), now)
-    .sort(
-      (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
-    )
-    .slice(0, MAX_ITEMS);
+    keptTitles.push(cleaned.title);
+    stats.kept++;
+  };
+
+  for (const item of Array.isArray(existing) ? existing : []) accept(item);
+
+  const batch = [...(Array.isArray(incoming) ? incoming : [])].sort(
+    (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || 0
+  );
+  for (const item of batch) accept(item);
+
+  return {
+    items: Array.from(byUrl.values())
+      .sort(
+        (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || 0
+      )
+      .slice(0, MAX_ITEMS),
+    stats
+  };
 }
 
 function loadNews(filePath) {
@@ -463,46 +584,70 @@ function loadNews(filePath) {
 async function main() {
   const now = Date.now();
   const news = loadNews(NEWS_FILE.pathname);
-  const existingUrls = new Set(news.items.map(item => normalizeUrl(item.url)).filter(Boolean));
 
   const results = await Promise.allSettled(
     RSS_SOURCES.map(source => fetchFeed(source, now))
   );
 
-  const seenUrls = new Set(existingUrls);
-  const incoming = [];
+  let sourcesFailed = 0;
+  const rawItems = [];
   for (const result of results) {
-    if (result.status !== "fulfilled") continue;
-    for (const raw of result.value) {
-      const key = normalizeUrl(raw.url);
-      if (!key || seenUrls.has(key)) continue;
-      seenUrls.add(key);
-      incoming.push(raw);
+    if (result.status !== "fulfilled") {
+      sourcesFailed++;
+      continue;
     }
+    const { items, failed } = result.value;
+    if (failed) sourcesFailed++;
+    rawItems.push(...items);
   }
 
-  const built = incoming.map(item => buildItem(item, item.source)).filter(Boolean);
+  const candidates = rawItems.length;
+  const built = rawItems.map(item => buildItem(item, item.source)).filter(Boolean);
   await enhanceWithNvidia(built);
 
-  // Перевод после слияния: первыми — самые свежие item, включая уже лежащие
-  // в news.json без title_ru (старый backlog догоняется по бюджету вызовов).
   const merged = mergeNewsItems(news.items, built, now);
-  await translateNewsItems(merged);
+  let items = merged.items;
+  const stats = merged.stats;
 
-  const sources = [...new Set(merged.map(item => item.source).filter(Boolean))].sort();
+  await translateNewsItems(items);
+
+  // Запрет summary≈title для переведённых пар title_ru/summary_ru (если présentes).
+  const afterTranslation = [];
+  for (const item of items) {
+    if (
+      typeof item.title_ru === "string" && item.title_ru.trim() &&
+      typeof item.summary_ru === "string" && item.summary_ru.trim() &&
+      isSummaryCloseToTitle(item.title_ru, item.summary_ru)
+    ) {
+      stats.droppedSummaryEqTitle++;
+      continue;
+    }
+    afterTranslation.push(item);
+  }
+  items = afterTranslation;
+
+  const sources = [...new Set(items.map(item => item.source).filter(Boolean))].sort();
 
   const output = {
     updated_at: new Date(now).toISOString(),
     sources,
-    items: merged
+    items
   };
 
   writeFileSync(NEWS_FILE.pathname, JSON.stringify(output, null, 2) + "\n", "utf8");
 
-  const failed = results.filter(result => result.status === "rejected").length;
-  const translated = merged.filter(item => item.title_ru || item.summary_ru).length;
-  console.log(`Обновлено: ${new Date(now).toISOString()}`);
-  console.log(`Источников в ленте: ${sources.length}, новых: ${built.length}, переведено: ${translated}, всего item: ${merged.length}, ошибок источников: ${failed}`);
+  const kept = items.length;
+  console.log(
+    JSON.stringify({
+      candidates,
+      kept,
+      droppedUrlDup: stats.droppedUrlDup,
+      droppedTitleDup: stats.droppedTitleDup,
+      droppedSummaryEqTitle: stats.droppedSummaryEqTitle,
+      droppedInvalid: stats.droppedInvalid,
+      sourcesFailed
+    })
+  );
 }
 
 if (import.meta.main) {
