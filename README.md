@@ -59,6 +59,25 @@ node scripts/update_news.mjs
 - русскоязычные источники (`lang: "ru"`) и уже переведённые item не тратят бюджет вызовов; перевод принимается, только если модель ответила кириллицей, иначе item остаётся с оригиналом (fail-soft),
 - падение одного источника не валит обновление (`Promise.allSettled`).
 
+## Приёмка ленты: этап A (детерминированная)
+
+Перед записью в `data/news.json` каждый кандидат из RSS проходит детерминированную приёмку — без LLM, без оценки релевантности, без тегов:
+
+1. **Очистка `title` и `summary`** — `stripPublisherSuffix` (regex `\s+[-–—]\s+[A-Za-z0-9.&'\s]{2,35}$` убирает суффикс издателя вида `- Newsweek`), декодирование HTML-сущностей (`&nbsp;` → пробел) и схлопывание пробелов. Чистка применяется до любых сравнений и до записи.
+2. **Дедуп** — по `normalizeUrl` и по похожести заголовков `isSimilarTitle` против уже опубликованных item и внутри входящего батча. При конфликте побеждает уже опубликованный item; внутри батча (сортировка по `publishedAt` по убыванию) — первый встреченный.
+3. **Запрет summary≈title** — для пар `(title, summary)` и `(title_ru, summary_ru)` (если présentes): нормализованное равенство или `isSimilarTitle ≥ 0.5` → item целиком не пишется в `data/news.json`.
+4. **Валидация перед записью** — отбрасывается item, не весь прогон: `id` непустой; `title`/`url`/`source` — непустые строки; `url` — http(s) и парсится через `new URL()`; `summary` непустой; `publishedAt` — валидная ISO-дата, не старше 30 дней и не больше `now + 1ч` (будущее отбрасывается, не подменяется `now`, как было раньше).
+5. **Инварианты записи** — сортировка по `publishedAt` по убыванию, не более 50 item, `sources` — отсортированный distinct `source` записанных item, `updated_at` — время прогона. Существующие item из `data/news.json` проходят ту же валидацию и дедуп при каждой записи, поэтому легаси-мусор не переживает фикс.
+
+**Метрика похожести (зафиксирована, копируется из старого `worker.js`).**
+tokenize: `stripPublisherSuffix` → нижний регистр → HTML-сущности (`&nbsp;` → пробел) → всё кроме `[a-z0-9]` в пробел → слова длинее 2 без стоп-слов (`the`, `and`, `for`, `with`, `from`, `that`, `this`, `its`, `new`, `now`, `how`, `why`, `what`, `launches`, `announces`, `introduces`, `releases`, `says`, `after`, `over`, `into`, `more`, `about`, `can`, `will`, `just`).
+`isSimilar(a, b)`: если токенов < 3 — `false`, иначе `matches / min(lenA, lenB) ≥ 0.5` (containment, не Жаккард).
+
+**Отчёт прогона** — одна строка в stdout в формате JSON:
+`{candidates, kept, droppedUrlDup, droppedTitleDup, droppedSummaryEqTitle, droppedInvalid, sourcesFailed}`.
+
+LLM-отбор, LLM-редактор, теги и перевод — отдельные Этапы B и C после слияния этого этапа; здесь они не выполняются.
+
 ## Публикация в Telegram: `scripts/publish_telegram.mjs`
 
 Node 22+, без npm-зависимостей. Читает `data/news.json` и постит **новые** новости (id которых ещё нет в `data/tg_state.json`) в Telegram-канал через Bot API (`sendMessage`).
