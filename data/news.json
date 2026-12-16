@@ -1,15 +1,49 @@
 {
-  "updated_at": "2026-12-16T17:50:50.370Z",
+  "updated_at": "2026-12-16T17:58:52.872Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
+    "Ars Technica AI",
     "Gemini & Frontier Radar",
-    "Google AI",
     "Google DeepMind",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_fpz0hk",
+      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:49:54.000Z",
+      "summary": "Meet the new Gemini agent, built to stay steps ahead &nbsp;&nbsp; blog.google",
+      "analysis": "Google анонсировал нового агента Gemini, созданного для проактивного действия и опережения потребностей пользователей. Это означает переход от обычных чат-ботов к автономным ИИ-агентам, способным решать сложные задачи без постоянного контроля. Инновация усиливает конкуренцию на рынке ИИ-помощников и может переформатировать привычки взаимодействия с технологиями.",
+      "lang": "en",
+      "title_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди",
+      "summary_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди blog.google"
+    },
+    {
+      "id": "fain_99n2j0",
+      "title": "Google will pay $1B FTC settlement, let kids opt out of AI in schools",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-16T17:49:10.000Z",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "analysis": "Google согласился выплатить $1 млрд по урегулированию с Федеральной торговой комиссией США и предоставить школьникам возможность отказаться от использования ИИ в обучении. Решение стало следствием давления регулятора и требований родителей, обеспокоенных безопасностью применения нейросетей в школах. Это усиливает ответственность технологических компаний за конфиденциальность несовершеннолетних при внедрении искусственного интеллекта в образование.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_e3mew2",
+      "title": "Google launches Gemini Titanium AI model for cybersecurity, claims it found 140 unknown vulnerabilities in... - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUThQNUVQYmZqTWNTN2NxVlNTMUZJcEUwN3ZOQjhZSURBeXN1T25KcUtwVDBrN1V4eS1PU1lSZm5NdzlfZG5lYWppclpENkNKZXBJN2xGT2xUWDV1NHMwRU83TVo0OF9Ua1NCZlBkMHNEWnBPWjd2WDJZX21xdnZXcmVNeUVCTzdvN1drMGphb3FnYXo5QlQtR0d1Zkk3cDZvZjFCMHV2dU10bVR4Q3pIVkd3eHJHd3I1MERrUmw2UjU4WHFRMnFIRXg5dXZZbVpuX29zaVdCaGlOSWhlMTlReEFMeDAtSktBYk9tVWFPcXplbkpMT2FPZXpnMUpoUjBnSVFDUjZuRdIBjAJBVV95cUxPUkV3WjVicl9jV0Uwei1VS1p0MTNHUTZGZjJiVEFRRjlwc1VzTjNCeXFjUVB4c3Q4TWhrSmNGV3haYWJSNExvVXQydUxvZHlnZGFDaGt5cTVkSzBaejkwVVJjcnRGZFV3RHZXSkxZOGcwN2tVM2VJc2xEWmJkRzR4VUdfckZuZXItOUw5ZzlnUVlYbFFKTUtxRlZpczE4QjRrMm9nazQyc2l3VHJWSWNVQmRTRDA1Z0JWN2F3S3hVVThnSC1TOEM2VEZMb0dtekVZRkxWQm51bUVRRWJTbEpNQUJoc0lYLTdReGpQT2Y5N3E2WERmNVAyTVJqNjl1c0hBUGsxcllvdUFMY3hN?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:40:51.000Z",
+      "summary": "Google launches Gemini Titanium AI model for cybersecurity, claims it found 140 unknown vulnerabilities in... &nbsp;&nbsp; Moneycontrol.com",
+      "analysis": "Google анонсировал специализированную ИИ-модель Gemini Titanium для кибербезопасности, которая, по заявлению компании, обнаружила 140 ранее неизвестных уязвимостей. Это подчёркивает растущую роль искусственного интеллекта в proactive поиске угроз и укреплении защиты цифровых инфраструктур. Однако результаты ещё требуют независимой верификации.",
+      "lang": "en",
+      "title_ru": "Google запускает ИИ-модель Gemini Titanium для кибербезопасности, заявляет, что обнаружила 140 неизвестных уязвимостей в... - Moneycontrol.com",
+      "summary_ru": "Google запускает ИИ-модель Gemini Titanium для кибербезопасности, заявляет, что обнаружила 140 неизвестных уязвимостей в... Moneycontrol.com"
+    },
     {
       "id": "fain_13mzja2",
       "title": "Google launches Gemini Titanium, a cyber model only approved partners can use - Pasquale Pillitteri",
@@ -21,6 +55,18 @@
       "lang": "en",
       "title_ru": "Google запускает Gemini Titanium, кибермодель, доступную только утвержденным партнерам - Pasquale Pillitteri",
       "summary_ru": "Google запускает Gemini Titanium, кибермодель, доступную только утвержденным партнерам Pasquale Pillitteri"
+    },
+    {
+      "id": "fain_2m30jp",
+      "title": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcktWX0puTHpCTm9HbjFveUhzbFZYQTVIemUxMV85RS1SaFd4RXVhQW16cGxUTTVBMFBOT0psc19mbHhBVzNvR2xINTYzdndTNFlzREwwNGh5c0dRSTA3SUpkVl85V19tMnF4c282cVFSZ19GZTk5Vnk4TWU0WkZ2RmhRLVVLc3pEZk9raGMzSlIzeXNVS1pBejFiQjFGUmVsb3Bjb2tvZE14bWN5bnFPM2k5MXFfcFJmTXZMbUtQbTJGcHNzdjNKcTA1a09rUQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:40:34.000Z",
+      "summary": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race &nbsp;&nbsp; TradingView",
+      "analysis": "Google запускает Gemini Titanium, усиливая позиции в быстрорастущем сегменте кибербезопасности на основе ИИ. Это отражает обострение конкуренции между технологическими гигантами за интеграцию нейросетей в обнаружение и нейтрализацию угроз. Инновация может ускорить внедрение генеративного ИИ в корпоративную защиту и увеличить давление на конкурентов.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Titanium на фоне обострения гонки в сфере ИИ-кибербезопасности - TradingView",
+      "summary_ru": "Google запускает Gemini Titanium на фоне обострения гонки в сфере ИИ-кибербезопасности TradingView"
     },
     {
       "id": "fain_d7qv4d",
@@ -71,6 +117,16 @@
       "summary_ru": "ИИ пока не уничтожает рабочие места в США, говорит Anthropic The Decoder"
     },
     {
+      "id": "fain_kw0jht",
+      "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T17:08:15.000Z",
+      "summary": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade &nbsp;&nbsp; Bloomberg.com",
+      "analysis": "Фьючерсы на американские акции растут на фоне ралли бумаг Anthropic, которое оживило торговлю в секторе искусственного интеллекта. Это усиливает интерес инвесторов к ИИ-инструментам и может способствовать дальнейшему росту связанных ценных бумаг. Аналитики рассматривают такое движение как признак устойчивого спроса на технологии ИИ несмотря на общую рыночную волатильность.",
+      "lang": "en"
+    },
+    {
       "id": "fain_tourjr",
       "title": "Google Unveils Gemini Titanium for Advanced Cyber Defense - SQ Magazine",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xd1hyZHpqTjRoT3NhdUhMalIzTmw1ZzFwTmNhOGFwMkRtMUJyanlsOUEwNi1TeUxNellFQXNoekNmRmdhVUU1VXEwZmpEM05HdWZUUk04WGRSNUFqY3RlMmV6SHkxajM2TEdGNGhzUmNBTm51LThB?oc=5",
@@ -117,6 +173,42 @@
       "summary_ru": "В прошлом году редизайн Material 3 Expressive приложения Phone by Google удалил вкладку Contacts, но теперь она возвращается."
     },
     {
+      "id": "fain_zbbgyr",
+      "title": "Google Debuts Gemini Titanium Cyber Model on Fairwind Beacon - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc241dHk1QXkwa2s0dzNKSHdCMmhxQXhwUjJYc0U0d0k3UnZ5OWEwUHE1a0dXRlJpd3BSaVlrOU1PcVNCejVjLVd3V1FWR2xqMk9Xek5rRHRDWUowOS1yd0RHekkySzVTbkJ1cHU3bkpWZ2hTRzBHdTk2Um1IMmxoVmlmY0tsczZFbWNmUXdONWU?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:58:27.000Z",
+      "summary": "Google Debuts Gemini Titanium Cyber Model on Fairwind Beacon &nbsp;&nbsp; AI Weekly",
+      "analysis": "Google анонсировал выпуск специализированной модели Gemini Titanium Cyber на платформе Fairwind Beacon. Это смещает фокус компании с универсальных чат-ботов на целевые решения для автономной киберзащиты и реаного реагирования на инциденты. Запуск усиливает конкуренцию на рынке frontier AI и может ускорить внедрение ИИ-агентов в корпоративные сети.",
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium Cyber Model на Fairwind Beacon - AI Weekly",
+      "summary_ru": "Google представляет Gemini Titanium Cyber Model на Fairwind Beacon AI Weekly"
+    },
+    {
+      "id": "fain_1kfo482",
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T16:58:15.000Z",
+      "summary": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ &nbsp;&nbsp; The New York Times",
+      "analysis": "Штаты США начали судебные иски против компаний в области ИИ, применяя к ним юридическую доктрину «ультраопасной деятельности». Такой подход может стать прецедентом для ужесточения ответственности разработчиков за последствия своих систем и ускорить появление новых нормативных ограничений для отрасли.",
+      "lang": "en",
+      "title_ru": "Штаты подают в суд на компании A.I. из-за «сверхопасной деятельности» — The New York Times",
+      "summary_ru": "Штаты подают в суд на компании A.I. из-за «сверхопасной деятельности» — The New York Times"
+    },
+    {
+      "id": "fain_qum2qp",
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T16:56:37.000Z",
+      "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight &nbsp;&nbsp; Reuters",
+      "analysis": "Четыре американских штата подали иски против американских и китайских компаний в сфере ИИ, требуя независимого надзора за безопасностью их технологий. Это сигнализирует о растущем регуляторном давлении и юридических рисках для разработчиков искусственного интеллекта на фоне опасений по поводу неконтролируемого развития отрасли. Иск может усилить фрагментацию глобального регулирования ИИ и осложнить выход компаний на рынки с жесткими требованиями к безопасности.",
+      "lang": "en",
+      "title_ru": "Четыре штата США подают в суд на американских и китайских гигантов ИИ, требуя независимого надзора за безопасностью — Reuters",
+      "summary_ru": "Четыре штата США подают в суд на американских и китайских гигантов ИИ, требуя независимого надзора за безопасностью — Reuters"
+    },
+    {
       "id": "fain_1o37ht3",
       "title": "Gemini Titanium vs Qwen 4 Max: 4x Input, 6.7x Output - OrcaRouter",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBbWllaVBGLUloaWZvZl9ER1ZtZnlsMV96VndRVFp5QTcwYVczS0cxSnlkUGRJOGdySEZGV2F2TUNpSFZNb1VoOFNsWnF1bnB3UlBQMUdkclozMncwM3ExMm1QNmRWWjJCZWhJdw?oc=5",
@@ -136,7 +228,9 @@
       "publishedAt": "2026-12-16T16:52:55.000Z",
       "summary": "Google unveils Gemini Titanium, its most powerful AI cybersecurity model yet &nbsp;&nbsp; Neowin",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium, свою самую мощную ИИ-модель для кибербезопасности на сегодняшний день - Neowin",
+      "summary_ru": "Google представляет Gemini Titanium, свою самую мощную ИИ-модель для кибербезопасности на сегодняшний день Neowin"
     },
     {
       "id": "fain_1hfxk3d",
@@ -452,92 +546,6 @@
       "summary": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours &nbsp;&nbsp; VentureBeat",
       "analysis": "Google представил специализированную ИИ-модель Gemini Titanium для кибербезопасности, которая за 48 часов обнаружила более 100 критических уязвимостей. Достижение подчеркивает растущую эффективность автоматизированного поиска угроз и потенциал нейросетей в ускорении аудита кода. Такие технологии могут существенно сместить баланс между защитой и атакой, сделав выявление уязвимостей более масштабным.",
       "lang": "en"
-    },
-    {
-      "id": "fain_167dbny",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_z4qc51",
-      "title": "Gemini Titanium is Google’s new frontier cybersecurity model - 9to5Google",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SbG5pRDVMbVRpSFVxZV9yWUljUHdlQ2lRczB2cFZPeUZlUFhHN0VCb3Z3YUJCZnFZYmhlRnJNa2lnSEJTWEFuVnVyWnZKeXFYU242TWpRSHE2Q2pSZUpz?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "summary": "Gemini Titanium is Google’s new frontier cybersecurity model &nbsp;&nbsp; 9to5Google",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1fqj5vg",
-      "title": "Advancing the Model Hardware Standard with Arm - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T15:58:11.000Z",
-      "summary": "Advancing the Model Hardware Standard with Arm &nbsp;&nbsp; Anthropic",
-      "analysis": "Anthropic совместно с Arm разрабатывает общий стандарт оборудования для оптимизации ИИ-моделей. Инициатива направлена на повышение эффективности и производительности запуска нейросетей на архитектуре Arm. Это может ускорить внедрение искусственного интеллекта на энергоэффективных устройствах и унифицировать аппаратные требования к моделям.",
-      "lang": "en",
-      "title_ru": "Развитие стандарта аппаратного обеспечения для моделей с Arm - Anthropic",
-      "summary_ru": "Развитие стандарта аппаратного обеспечения для моделей с Arm Anthropic"
-    },
-    {
-      "id": "fain_1n12vff",
-      "title": "Give the gift that finds the draft: Thermal Master’s thermal cameras are all on sale",
-      "url": "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T15:55:27.000Z",
-      "summary": "I’d be willing to bet that if you give someone a thermal camera for Christmas, you’ll know which window in the living room needs new weatherstripping before everyone’s finished opening presents. And if you’re already thinking about which window you’d check first, you might want to pick one up for yourself. more…",
-      "analysis": "Продажа тепловизионных камер Thermal Master делает этот нишевый инструмент более доступным для широкой аудитории. Устройство позволяет быстро выявлять сквозняки и места утечки тепла в доме, что особенно актуально в преддверии зимы. Такой гаджет может стать необычным, но практичным новогодним подарком для заботящихся об энергоэффективности людей.",
-      "lang": "en",
-      "title_ru": "Подарите подарок, который найдет сквозняк: все тепловизоры Thermal Master со скидкой",
-      "summary_ru": "Я готов поспорить, что если вы подарите кому-то тепловизор на Рождество, вы узнаете, какое окно в гостиной требует нового уплотнителя, прежде чем все закончат вскрывать подарки. И если вы уже думаете, какое окно проверить первым, возможно, стоит приобрести один для себя."
-    },
-    {
-      "id": "fain_kbbd8y",
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T15:54:58.000Z",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "analysis": "Оценочная стоимость Ramp почти удвоилась за полгода и достигла $78 млрд, что подтверждает высокий интерес инвесторов к автоматизации корпоративных финансов на базе ИИ. Третий раунд финансирования в этом году на сумму $3 млрд позволит компании ускорить развитие платформы и расширить набор инструментов с искусственным интеллектом. Быстрый рост капитализации свидетельствует об укреплении позиций Ramp на рынке fintech-решений для бизнеса.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_ful81d",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T15:45:27.000Z",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
-      "analysis": "Adobe отвечает на критику креативов и добавляет в Photoshop и Lightroom возможность полностью отключить все функции генеративного ИИ. Это даёт профессионалам больше контроля над рабочим процессом и прозрачность в использовании инструментов. Решение показывает, что компания готова балансировать между внедрением нейросетей и запросами пользователей, не желающих работать с AI.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_10epehn",
-      "title": "Google debuts Gemini Titanium model for cybersecurity - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYnRVREZseGtiakhiOExiSE03VEtXaXFaOG9hUGN2MS0zTzJ4OUxtc2FZempHR2hiOFRpVm92QjJnNHRuVDFOOF9TTW5GR2VXUVpMNUtaUkZnRG5xM3Rzb19YSDFmVmQwQm0zSnIyRXZyTWtybjlIOUZseTE2d0pUc19HSGNPcC1OU29lYzRPUVY3LWtkNkRKV3VMdmI?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T15:42:24.000Z",
-      "summary": "Google debuts Gemini Titanium model for cybersecurity &nbsp;&nbsp; CNBC",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1w1lmwt",
-      "title": "Discord is rolling out its blazing-fast new client to Nitro users today",
-      "url": "https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T15:41:24.000Z",
-      "summary": "Discord’s new Rust-based client is ready for public testing, and Nitro users get to try it out first. more…",
-      "analysis": "Discord начинает публичное тестирование нового клиента на Rust, который сначала получат подписчики Nitro. Переход на этот язык программирования должен заметно ускорить работу приложения и повысить его стабильность. Поэтапный выпуск позволит компании выявить ошибки перед широким распространением клиента среди всех пользователей.",
-      "lang": "en",
-      "title_ru": "Discord начинает выпускать свой новый сверхбыстрый клиент для пользователей Nitro сегодня",
-      "summary_ru": "Новый клиент Discord на базе Rust готов к публичному тестированию, и пользователи Nitro смогут попробовать его первыми."
     }
   ]
 }
