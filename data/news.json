@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:14:27.681Z",
+  "updated_at": "2026-12-16T06:35:30.497Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,64 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_g3wdvr",
+      "title": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOWtzYmdHRU5sWGV3UWJEaDBHZFVNT0s1bW1RcVZFZ0FIc0c2S2dJR1k1N3RzYm03alpDNTRsOGJzcWFxaXU1UVVVd0RXc01wWmtlcDA2blFrSVlCUWZPaWdKVlZwcnZDZDBPa3ZYOFhZRFRnZEhtUjJvWDM1aEc3a1daZUJ1LWVJcFRJdGY3cjcxMUVhakNNRFJPU0VISDl2WEFMRGdYRUhhbjVPalpIWlJoeVNURUpheVQyRU9CMS1fWVh4Z25iUnVGSFNjVnZBQTI3aXZ4cFl0bzVTZ1pBSFoxUlFueUtqR2NMUjZ2ONIB9AFBVV95cUxOWW9VSHZxRml3MWRoWWljVG9JRHR0SENJUVVDZXVqZ1hRaWpJRFVsNzhRLWxfZVFsVFdpb014dWpyUlJBMkUyYWp3QW9MZ0lXRUxiQUNtbjd6M3NnQ3V5X25wem9DakRfMVBObTBwSkFaT3prYmtnZlljUFM1M2RHVWhFUmVZSVFEUWwxRWM2TFJXM1Z2RWVydkp0S05WVGNRakE1TmhoNWliS1RQay1FTTJUUWpOLS1rZjRDdG9TQUF4TE10cFQ1QUlLV3FTOHRCMm5VaERMc1NnM3BWVWxZNk9Fb0lnRWFNODJTNjRvMXdQWDBI?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T06:13:22.000Z",
+      "summary": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support &nbsp;&nbsp; Moneycontrol.com",
+      "analysis": "Google анонсировал выпуск модели Gemini Decision 2, которая работает быстрее и поддерживает мультимодальный ввод. Это strengthening позиций компании на рынке ИИ направлено на улучшение пользовательского опыта и интеграцию в экосистему Google. Новая модель должна повысить конкурентоспособность продуктов компании против конкурентов вроде OpenAI и Anthropic.",
+      "lang": "en",
+      "title_ru": "Google запускает модель Gemini Decision 2 с более быстрым временем отклика и поддержкой мультимодального ввода - Moneycontrol.com",
+      "summary_ru": "Google запускает модель Gemini Decision 2 с более быстрым временем отклика и поддержкой мультимодального ввода Moneycontrol.com"
+    },
+    {
+      "id": "fain_13epiod",
+      "title": "Gemini Decision 2 launch: how its scoring model works - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HNjhGYnh6NlFlc1dQdEQ1bk9OSmdyaWJTU0FqekZJcTFjakFkbEh4amk4YnpPVm5YQXJNUUZoWFV6YVlJMHozN05iZGRsUzJ3VVZWNjFpUGhIV0RiajhYd09aaFJUeHRUeGdkbG43bXdDZURTSXU2dFFORGYxWk0?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T05:47:34.000Z",
+      "summary": "Gemini Decision 2 launch: how its scoring model works &nbsp;&nbsp; NeoTeo",
+      "analysis": "Запуск Gemini Decision 2 представляет обновлённую scoring-модель для автоматизированного принятия решений, что может повысить точность и скорость обработки данных. Новая версия направлена на улучшение оценки рисков и оптимизацию бизнес-процессов в экосистеме Gemini. Это укрепляет конкурентные позиции продукта на рынке передовых инструментов ИИ-аналитики.",
+      "lang": "en",
+      "title_ru": "Запуск Gemini Decision 2: как работает модель скоринга - NeoTeo",
+      "summary_ru": "Запуск Gemini Decision 2: как работает модель скоринга NeoTeo"
+    },
+    {
+      "id": "fain_88a3uz",
+      "title": "Google Launches Gemini Decision 2 With Just 120ms Latency - Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZndQMG9HckV3cVRGbndlUlY4U3FPdTdmYk8ycmJhTDkxZzdBVlZzVU00STRFX3VicDlISnE1TFNGR3pQc3I3d0dleDVrOWZlNzJDeXVMRlJHVDhUalJieXVibnU5TU1yei1oZGo0cHZab1FMVW9OMXI0WDNZMGt2U25oRm9FY2FuYVZHRURmS3kwVUlfdERGUGJnMA?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T05:37:12.000Z",
+      "summary": "Google Launches Gemini Decision 2 With Just 120ms Latency &nbsp;&nbsp; Analytics India Magazine",
+      "analysis": "Google запустил Gemini Decision 2 с rekordной задержкой всего 120 мс, что делает модель пригодной для задач в реальном времени и автономных агентов. Такой уровень отклика существенно расширяет сценарии применения ИИ в принятии решений и укрепляет позиции Google на рынке быстрых frontier-моделей.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Decision 2 с задержкой всего 120 мс - Analytics India Magazine",
+      "summary_ru": "Google запускает Gemini Decision 2 с задержкой всего 120 мс Analytics India Magazine"
+    },
+    {
+      "id": "fain_wz389f",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permissio",
+      "analysis": "Выпуск Datasette 1.0a49 добавляет функцию извлечения столбцов, которая позволяет выносить выбранные колонки в отдельные таблицы со связями через внешние ключи. Также в релизе представлен новый API Explorer и улучшена система отслеживания и отладки проверок прав доступа. Обновление упрощает рефакторинг структуры данных и аудит безопасности в проекте.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1cpxq2s",
+      "title": "Anthropic Leads AI Stock Rebound as Chip Demand Fears Ease - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEN5QmlfdElZdGJINW02OW9GckcxTlg3b203bUZRV2JrVUtlVGRpRUlud0lRMDAydFdUSncxSHZsckFaZTQwNGtMUkhSTEpSMmZ1V3F5a2ZSNVRVSnJuTjNrME9VOHdGZS1rNDVWSDg0cjl0VlZtOVBiUVp5OUFzTFZCc3NXdXNta1VKUW5kOEVld25zZkZWZG5uYWdxS2tJTDZwMXdoQlpsQnZENEE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T05:04:00.000Z",
+      "summary": "Anthropic Leads AI Stock Rebound as Chip Demand Fears Ease &nbsp;&nbsp; Bloomberg",
+      "analysis": "Акции компаний в сфере искусственного интеллекта пошли в рост под руководством Anthropic на фоне ослабления опасений по поводу спроса на чипы. Это свидетельствует о восстановлении инвесторского доверия к ИИ-сектору и связанной с ним инфраструктуре. Стабилизация рынка полупроводников может способствовать дальнейшему росту капитализации ИИ-компаний.",
+      "lang": "en",
+      "title_ru": "Anthropic лидирует в восстановлении акций ИИ на фоне ослабления опасений по поводу спроса на чипы - Bloomberg",
+      "summary_ru": "Anthropic лидирует в восстановлении акций ИИ на фоне ослабления опасений по поводу спроса на чипы Bloomberg"
+    },
     {
       "id": "fain_q7cxrn",
       "title": "What is Gemini Decision 2? Google's new AI model scores choices instead of writing answers - Nacionale",
@@ -32,6 +90,18 @@
       "lang": "en",
       "title_ru": "Google представляет Gemini Decision 2 с контекстом 256K, более быстрой обработкой и повышенной точностью - FoneArena.com",
       "summary_ru": "Google представляет Gemini Decision 2 с контекстом 256K, более быстрой обработкой и повышенной точностью - FoneArena.com"
+    },
+    {
+      "id": "fain_1qzxk1p",
+      "title": "Nemotron 3.5 Decision vs Gemini Decision 1: Same 66, Opposite Bets - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93YVp2QUk2bVFxV2hLamlsWXNSb08xWTBfZXBQcDduMTRPd2tJZTdnQlNhd3pBNTFtRVdhVEo5QjNZYWNZOWtQZ1FweXRMeDBlMExOVDN5SUprdjltc2tEVG9ESUY1N2tmRWRPcllHOUJHRWd4cnBReGt2bVRTQQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T03:45:32.000Z",
+      "summary": "Nemotron 3.5 Decision vs Gemini Decision 1: Same 66, Opposite Bets &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Nemotron 3.5 и Gemini Decision 1 совпадают в 66 % случаев при принятии решений, что указывает на высокую степень согласия между моделями. Однако в оставшихся ситуациях их прогнозы оказываются противоположными, что подчёркивает разницу в их стратегиях или обучающих данных. Такая информация может быть полезна для оптимизации маршрутизации запросов через OrcaRouter.",
+      "lang": "en",
+      "title_ru": "Nemotron 3.5 Decision vs Gemini Decision 1: Те же 66, противоположные ставки - OrcaRouter",
+      "summary_ru": "Nemotron 3.5 Decision vs Gemini Decision 1: Те же 66, противоположные ставки OrcaRouter"
     },
     {
       "id": "fain_1dn5u00",
@@ -282,7 +352,7 @@
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-agent-sandbox-sprites 0.1a0 Новый плагин для Datasette Agent, который позволяет сессиям вашего агента выполнять код в песочнице на базе новых Sprites 2.0 от Fly. Подробности — в сегодняшнем видео-демо. Теги: datasette-agent, datasette, fly, sandboxing"
+      "summary_ru": "Релиз: datasette-agent-sandbox-sprites 0.1a0. Новый плагин для Datasette Agent, который позволяет вашим сессиям агентов выполнять код в песочнице, работающей на новых Sprites 2.0 от Fly. Смотрите видеодемонстрацию сегодня для подробностей. Теги: datasette-agent, datasette, fly, sandboxing"
     },
     {
       "id": "fain_6a9y5k",
@@ -293,7 +363,7 @@
       "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-agent-sandbox 0.1a0. Базовая абстракция, которая в настоящее время поддерживает только datasette-agent-sandbox-sprites. Теги: datasette-agent, sandboxing, datasette"
+      "summary_ru": "Релиз: datasette-agent-sandbox 0.1a0 Базовая абстракция, которая в настоящее время обеспечивает работу только datasette-agent-sandbox-sprites. Теги: datasette-agent , sandboxing , datasette"
     },
     {
       "id": "fain_4jsocv",
@@ -328,7 +398,7 @@
       "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-secrets 0.3a1 Этот плагин позволяет управлять секретами (API-ключи и прочее) напрямую в экземпляре Datasette, сохраняя их как зашифрованные значения в вашей базе данных internal.db. Новый выпуск исправляет одну мелкую ошибку и обновляет интерфейс. Теги: datasette"
+      "summary_ru": "Релиз: datasette-secrets 0.3a1 Этот плагин позволяет управлять секретами (ключи API и тому подобное) напрямую в экземпляре Datasette, храня их в виде зашифрованных значений в вашей базе данных internal.db. Новый выпуск исправляет одну незначительную ошибку и обновляет пользовательский интерфейс. Теги: datasette"
     },
     {
       "id": "fain_zeue5u",
@@ -338,7 +408,9 @@
       "publishedAt": "2026-12-15T22:24:46.000Z",
       "summary": "Anthropic's 43,000 AI agents at work: The takeaways &nbsp;&nbsp; Constellation Research",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "43 000 AI-агентов Anthropic на работе: основные выводы — Constellation Research",
+      "summary_ru": "43 000 AI-агентов Anthropic на работе: основные выводы — Constellation Research"
     },
     {
       "id": "fain_zw90k7",
@@ -497,66 +569,6 @@
       "source": "9to5Google",
       "publishedAt": "2026-12-15T21:12:44.000Z",
       "summary": "HTC is a legendary name in smartphones and VR, and while it’s not the most relevant today, the company’s hardware still stands up today with some wild new software hacks. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_ikq3tm",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-15T21:09:49.000Z",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ddc8uj",
-      "title": "Android Canary 2612 rolling out with new Color filter",
-      "url": "https://9to5google.com/2026/12/15/android-canary-2612/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T20:58:23.000Z",
-      "summary": "Google is following this month’s Android 18 Beta launch with Android Canary 2612 for Pixel devices. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_5h8zes",
-      "title": "Options Action: Anthropic bucks AI trend - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0dlakRiLWl2aWxrcjJHY1NyaHowYmFpX0Fub1Jnc3FzQ2FSN3h3QWdaV1pwOWJuS1NKb2JXcEtWSll5b3M3X0N6NGJvdDlQM2twS3huc1VucDFwS19tRDl5Tkk2S0ZJdmRUdW1SdHk1WUoyb0JjTHY3Wjl5T1U1bWxKRzV5REtWY3c?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-15T20:57:49.000Z",
-      "summary": "Options Action: Anthropic bucks AI trend &nbsp;&nbsp; CNBC",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_25xbuk",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T20:49:47.000Z",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1n0h531",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T20:28:45.000Z",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_19t77a",
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T19:48:51.000Z",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
       "analysis": "",
       "lang": "en"
     }
