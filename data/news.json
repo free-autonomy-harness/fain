@@ -1,18 +1,383 @@
 {
-  "updated_at": "2026-12-16T16:03:54.100Z",
+  "updated_at": "2026-12-16T17:50:50.370Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
-    "Ars Technica AI",
     "Gemini & Frontier Radar",
+    "Google AI",
     "Google DeepMind",
-    "Hugging Face",
-    "MIT Tech Review AI",
-    "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_13mzja2",
+      "title": "Google launches Gemini Titanium, a cyber model only approved partners can use - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaW9UN2tkWk5PcVd6RUZ1dEwtY250NHNWU2RDcTlGU0Q5RG85SmUyeGt6TUZpSW90TlUwakhneHZEbFkzNUs0dGdhVGdOeW5hbHRnSHdJRjVhZXBPVDZSb2g5cENDMXFGX3pmMUQyUFduaGNTemR1SDZkM3Q2d3BjemVmWVpNMV9TVnNJMmpKejY?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:40:49.000Z",
+      "summary": "Google launches Gemini Titanium, a cyber model only approved partners can use &nbsp;&nbsp; Pasquale Pillitteri",
+      "analysis": "Google запустил специализированную кибермодель Gemini Titanium, доступ к которой ограничен утвержденными партнерами. Такой закрытый подход позволяет компании контролировать распространение передовых ИИ-инструментов в сфере безопасности. Инициатива ориентирована на корпоративный и государственный сегменты с растущим спросом на защищенные ИИ-решения.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Titanium, кибермодель, доступную только утвержденным партнерам - Pasquale Pillitteri",
+      "summary_ru": "Google запускает Gemini Titanium, кибермодель, доступную только утвержденным партнерам Pasquale Pillitteri"
+    },
+    {
+      "id": "fain_d7qv4d",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T17:39:53.000Z",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "analysis": "Google после урегулирования спора с FTC на сумму $1 млрд разрешит школам отключать ИИ-функции в Поиске, несмотря на прежние заявления о слишком глубокой интеграции технологий. Это показывает, что регуляторное давление может заставить компанию пересмотреть технические ограничения. Решение может стать прецедентом для других образовательных учреждений, требующих контроля над инструментами ИИ.",
+      "lang": "en",
+      "title_ru": "Google позволит школам отключить AI в Search после урегулирования спора с FTC на $1 млрд",
+      "summary_ru": "Google ранее заявлял, что AI и Search слишком глубоко интегрированы, чтобы школы могли отключить функции AI без потери доступа к Search."
+    },
+    {
+      "id": "fain_1jcoqd2",
+      "title": "Google (GOOGL) Launches Gemini Titanium AI Cybersecurity Model - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3ZzcUtYaUo3aGRnRU1OZXBrRWMwejA2cklNXzlHTlNzTXZ5eHRrcHFkZVh3SjFWRjhwMVoyOGtIUTlBZjlHcFU3czQyT2RNRnNrbnZLRksyaG5ocjlsNWx4UFAwZEp1U09jNzVrRDRpVmlndFNfX2gwRkpRVkhjckhkSE5FSEhtek52RDdidEpzRXNWNVlFVGlVYzBpWGt1?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:26:14.000Z",
+      "summary": "Google (GOOGL) Launches Gemini Titanium AI Cybersecurity Model &nbsp;&nbsp; GuruFocus",
+      "analysis": "Google запустил новую модель кибербезопасности Gemini Titanium на базе искусственного интеллекта, расширяя своё присутствие на рынке корпоративной защиты. Внедрение передовых ИИ-решений в сферу кибербезопасности должно ускорить обнаружение угроз и повысить эффективность реакции на инциденты. Это также усиливает конкуренцию между технологическими лидерами в сегменте ИИ-инструментов для защиты данных.",
+      "lang": "en",
+      "title_ru": "Google (GOOGL) запускает модель кибербезопасности Gemini Titanium AI - GuruFocus",
+      "summary_ru": "Google (GOOGL) запускает модель кибербезопасности Gemini Titanium AI GuruFocus"
+    },
+    {
+      "id": "fain_16fyd7s",
+      "title": "What is Gemini Titanium, and can you use it? Google's cyber AI model is for vetted defenders only - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1pyaDJpeWwwZDJnUGpFdzFIMWhlWmF3ZW9keldldDE3S3NEVUVNVWczR0FjbTlDa2pjTThGdk1LSDZNTFFpbTNZby1GcDVYMnpIYUlNTWhZbVdqNllrbG9TZWVxSXRmc3daOXRpRWJ5V0dhY0Q0dEx5ZkpzUnRLQnFPcGZpRlE2V2dXUTBYQk94blc5dzhQODk1ZFIza1U5cFF2NkJocU9fdw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:24:28.000Z",
+      "summary": "What is Gemini Titanium, and can you use it? Google's cyber AI model is for vetted defenders only &nbsp;&nbsp; Nacionale",
+      "analysis": "Google запустил специализированную кибер ИИ-модель Gemini Titanium, доступ к которой предоставляется только предварительно проверенным специалистам по защите. Это подчеркивает растущую роль искусственного интеллекта в оборонной кибербезопасности и стремление ограничить распространение мощных инструментов для снижения рисков их злоумышленного использования.",
+      "lang": "en",
+      "title_ru": "Что такое Gemini Titanium, и можно ли его использовать? Кибер-модель ИИ Google предназначена только для проверенных защитников - Nacionale",
+      "summary_ru": "Что такое Gemini Titanium, и можно ли его использовать? Кибер-модель ИИ Google предназначена только для проверенных защитников Nacionale"
+    },
+    {
+      "id": "fain_1thvlsc",
+      "title": "AI isn't killing US jobs yet, Anthropic says - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMkIxbTBhUTJZWDhHUGNrVHFvX25rRFpUaUJTb1dpblZqOTNUbWtBb1R1M2ZTVFRYLWg2bTJobHotWjNPdmEzcWlLSFJkOXhaR0JWcnpXSUtxZ2UwZDlqdzM2V3diVzE2dUMwZzRhb2xKZlBYamc?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T17:18:58.000Z",
+      "summary": "AI isn't killing US jobs yet, Anthropic says &nbsp;&nbsp; The Decoder",
+      "analysis": "По данным Anthropic, ИИ пока не вызывает массового сокращения рабочих мест в США, а преимущественно дополняет труд сотрудников. Однако эксперты предупреждают, что по мере развития технологий риски автоматизации могут вырасти, особенно в рутинных секторах. Компания призывает к внимательному мониторингу рынка труда и подготовке рабочей силы к новым навыкам.",
+      "lang": "en",
+      "title_ru": "ИИ пока не уничтожает рабочие места в США, говорит Anthropic — The Decoder",
+      "summary_ru": "ИИ пока не уничтожает рабочие места в США, говорит Anthropic The Decoder"
+    },
+    {
+      "id": "fain_tourjr",
+      "title": "Google Unveils Gemini Titanium for Advanced Cyber Defense - SQ Magazine",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xd1hyZHpqTjRoT3NhdUhMalIzTmw1ZzFwTmNhOGFwMkRtMUJyanlsOUEwNi1TeUxNellFQXNoekNmRmdhVUU1VXEwZmpEM05HdWZUUk04WGRSNUFqY3RlMmV6SHkxajM2TEdGNGhzUmNBTm51LThB?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:04:54.000Z",
+      "summary": "Google Unveils Gemini Titanium for Advanced Cyber Defense &nbsp;&nbsp; SQ Magazine",
+      "analysis": "Google анонсировал Gemini Titanium — платформу для продвинутой киберзащиты на базе искусственного интеллекта. Решение направлено на автоматизацию обнаружения угроз и ускорение реагирования на киберинциденты в корпоративных средах. Его выход усиливает конкуренцию на рынке ИИ-безопасности и подтверждает интеграцию больших языковых моделей в защиту данных.",
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium для расширенной киберзащиты - SQ Magazine",
+      "summary_ru": "Google представляет Gemini Titanium для расширенной киберзащиты SQ Magazine"
+    },
+    {
+      "id": "fain_12k26tb",
+      "title": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTnQ3X0JNNE94X2tGRy1xSFlaUUc4Y2x4aWFVTGFHdGJLdEhqclZ2Z0NCX0l6VFVEY29xdXJfSmtiZmNoRkRxX2ktbmlwNzFabDhVZU9HQURMazV2NHQwcTczWFYxdDBaT19mQ0k2aHpjeG5FMGZSYnVPX0NfMHR5UXR3THozWV8wTEpHeEo4SEV2bGxCZjdyNURHcDdRS0VwaU9PdTlLWE1LbXFYbGhJZ3FEWlU1WWlMRVNadVk4VHRrSzg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T17:03:17.000Z",
+      "summary": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners &nbsp;&nbsp; marketscreener.com",
+      "analysis": "Google запускает новую модель кибербезопасности на базе Gemini для ограниченного круга партнёров, сигнализируя о расширении ИИ в сферу корпоративной защиты. Поэтапный запуск позволит компании отладить решение перед массовым внедрением и усилить позиции на рынке ИИ-безопасности. Это может обострить конкуренцию среди разработчиков средств киберзащиты.",
+      "lang": "en",
+      "title_ru": "Google запускает новую модель Gemini для кибербезопасности для выбранных киберпартнеров",
+      "summary_ru": "Google запускает новую модель Gemini для кибербезопасности для выбранных киберпартнеров"
+    },
+    {
+      "id": "fain_1wm7usz",
+      "title": "Deals: Google Pixel Buds Pro 2 up to $134 off, Galaxy Buds 4 Pro, new Echo Show 16 $155 off, more",
+      "url": "https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T17:02:18.000Z",
+      "summary": "Alongside the $100 or more off all Pixel Watch 5 models, up to $450 off Google Pixel 11 series phones, and the ongoing all-time low on the 2026 Google Home Speaker , we also spotted a chance to score Google Pixel Buds Pro 2 back at Black Friday pricing (or even deeper deals on open-box units: Hazel at $103 off and the Peony at $134 off ). Those offers join Samsung Galaxy Buds 4 Pro back at the Amazon all-time low, the best price to date on Sony’s",
+      "analysis": "Крупные скидки на устройства экосистемы Google — Pixel Buds Pro 2, Pixel Watch 5, смартфоны Pixel 11 и умную колонку — указывают на начало сезонной распродажного периода с историческими минимумами цен. Параллельно снижены цены на конкурирующие аудиопродукты, включая Galaxy Buds 4 Pro и устройства Sony, что усиливает давление на рынок wearable и беспроводных наушников. Такие предложения делают флагманскую технику значительно доступнее перед праздничными продажами.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1gl5d9u",
+      "title": "Google Phone app finally brings back Contacts bottom bar tab [U]",
+      "url": "https://9to5google.com/2026/12/16/google-phone-contacts-tab/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "summary": "Last year’s Material 3 Expressive redesign of the Phone by Google app removed the Contacts tab, but it’s now coming back. more…",
+      "analysis": "Компания Google возвращает вкладку «Контакты» в нижнюю панель навигации приложения Telefon, удалённую в прошлом году в ходе редизайна Material 3 Expressive. Это реакция на критику пользователей, столкнувшихся с неудобствами при доступе к списку контактов. Возврат привычной навигации сделает приложение более удобным и интуитивно понятным.",
+      "lang": "en",
+      "title_ru": "Google Phone app наконец возвращает вкладку Contacts на нижней панели [U]",
+      "summary_ru": "В прошлом году редизайн Material 3 Expressive приложения Phone by Google удалил вкладку Contacts, но теперь она возвращается."
+    },
+    {
+      "id": "fain_1o37ht3",
+      "title": "Gemini Titanium vs Qwen 4 Max: 4x Input, 6.7x Output - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBbWllaVBGLUloaWZvZl9ER1ZtZnlsMV96VndRVFp5QTcwYVczS0cxSnlkUGRJOGdySEZGV2F2TUNpSFZNb1VoOFNsWnF1bnB3UlBQMUdkclozMncwM3ExMm1QNmRWWjJCZWhJdw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:53:19.000Z",
+      "summary": "Gemini Titanium vs Qwen 4 Max: 4x Input, 6.7x Output &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение от OrcaRouter выявило значительное превосходство Gemini Titanium над Qwen 4 Max по ёмкости входных и выходных данных — в 4 и 6,7 раза соответственно. Это свидетельствует о более широком контекстном окне или более высокой пропускной способности модели, что особенно важно для сложных и многошаговых задач. Результаты подчёркивают растущий разрыв в возможностях между ведущими ИИ-моделями на рынке.",
+      "lang": "en",
+      "title_ru": "Gemini Titanium против Qwen 4 Max: 4× вход, 6,7× выход — OrcaRouter",
+      "summary_ru": "Gemini Titanium против Qwen 4 Max: 4× вход, 6,7× выход OrcaRouter"
+    },
+    {
+      "id": "fain_r6ezfa",
+      "title": "Google unveils Gemini Titanium, its most powerful AI cybersecurity model yet - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaUxQTWMyVTJEX1N3MHJsZ01CczRkTDNYU3BCWDRXTnk2dG9SMGNudVQ1bFlxNXY3cF9NdW5YVFBJbFBNMXl2TXlGbFRROUw4ek1Bcnl6N1o4TFNQMHoyTmlhb2RzSDNkSG1TbFdHM3VXZGxTX1laMzNSX0R4MXd5cU5pMnpYeUt5czlHdElLQ3dkZi1lUlVYaWFWUW1uOEhjdHJxb1RkRQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:52:55.000Z",
+      "summary": "Google unveils Gemini Titanium, its most powerful AI cybersecurity model yet &nbsp;&nbsp; Neowin",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1hfxk3d",
+      "title": "Google Keeps Its Gemini Titanium Hacking Model Under Lock and Key - www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pcFpDWlpsT2NkZ0cxbXpETU9MRUR6WGUwYmk1eEt2YWEwamxUbmJsTHBXLS1zRFR5WkpuU2NsQjU2LUtNOEVpUncybEdDSTJZNjFGd2pDQ1NWM2d6VUhXWVN2dG1YM014RUhYS1VsNVNTYkE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:52:29.000Z",
+      "summary": "Google Keeps Its Gemini Titanium Hacking Model Under Lock and Key &nbsp;&nbsp; www.trendingtopics.eu",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1ocv42i",
+      "title": "Gemini Titanium vs Grok 4.8: Grok Has No Model ID Yet - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9falMwMTdGZUt5N19CMTFBWFlVcXY4SDZwMm9DV0FpbWtZSy1WRGZCOU1fTjYwRGtaUzllV0dDd3FlLW5ZNjI0WW1kSjlHY3lqbHo4OHFCS3BtWEk0ZkRQb3YxQkJoem9uSFE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:52:13.000Z",
+      "summary": "Gemini Titanium vs Grok 4.8: Grok Has No Model ID Yet &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_xkl88p",
+      "title": "Gemini Titanium vs Kimi K3.1 Pro: Gated vs Open Cyber - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FSHZBUnNiTTZFZ1huWDc3b2VBeGpHd3hUQi1yRW1PcnJFeFVmXzQ3VUNwWTQzM0JMRFJIcERsS095ZWxrOGJkdTFwdUdfOWlUaC1JbVF2Y21tSE1jc2U1VTMwT3N4Qm5sc3MxUHU1WmU?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:51:15.000Z",
+      "summary": "Gemini Titanium vs Kimi K3.1 Pro: Gated vs Open Cyber &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_7wt8e",
+      "title": "Gemini Titanium vs GPT-6.2 Sol: 3x Price, 3.9 Points - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vUXB5RFNpbmNqekUtekJBamRVbnBFQXZyZ042MmNsVDdhMnNMNDFPUGZNckxOdHY3XzZoUE5YeEdlNVJhcTJ5dEc1Z1ZvWVNZZjhWUHBZR1ZsOHhrZlF1Sk5wOGFELV8xa3FNenB3?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:49:31.000Z",
+      "summary": "Gemini Titanium vs GPT-6.2 Sol: 3x Price, 3.9 Points &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1d6ajo1",
+      "title": "Gemini Titanium vs GPT-6.3 Astra: OpenAI's #2 Flagship Takes on a Cyber Model - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UbjVSTlFEeVJGcVdWYjI2TEwyNkVKSFRkbDRIUmRPYloyOW9mcjZZVjhtNE1kLUxZa2hLa0pzaFBIWU1mNlJpcF85VTlIcldXOERycV96elZsNFZJQU5GZjJzT1dHYjRUWjgyVG1QQ3I?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:48:06.000Z",
+      "summary": "Gemini Titanium vs GPT-6.3 Astra: OpenAI's #2 Flagship Takes on a Cyber Model &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_13aga4c",
+      "title": "Google launches Gemini Titanium, CEO Sundar Pichai calls it ‘cybersecurity model built for the hardest se - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRzAxaEl4TjZ5X1FBWl9FdVRrX2RSYXJzNE13cTZNRW1XWnhtaE5YWVNTckg1SHdJWnU2S0tabnltd1FIX0FPNmtrOG1ZU1haWTRWcmJZVDZsYzhkQ1dkVnRpTkU3M0RJc05WVGhUVTY0TkJmZ1NjbHl5MXBPTEFWNlI5aTFlMmg5QzlnWUhGeTNpLUZmc3NZZUNUNVE2LVd4aUJCZ3V0eWg4UWtrR3ZwS2FUR0thTWQ4WGlyNnZLcHNydTFZRncxdWh1QnVncXFBc2xfMmJnVktMYXo5TTBmYS1vN0JLNVRRcEFWaHBQMkUyVmIzNGgtTWZEckx0TXhtcUVGU1pvT2FzcWQyQkctNXU5UE5JVWNDaWNvdHZtNHBkb2Jm0gGqAkFVX3lxTE5nMFVwRC1ObVFwWG5yX3M4TVp5MnBNTDA0T0FDYURUWFVKendhT2dNMVBaS3RiS0ltY0VwZXJsNEpXZ09oYlFaUFprRzd6c2tjS0RPMmFFNUxsd0pWY0VZMFZvREhUMGJDVk43SXdpUE14cjg5YUhjVkNBdk9MbUU4bTlfRjFzR0g2dWRVaFJHUTZVRnFwZ01Nc2VIYVdWSW5TV3ROVmJDcWNDcEdrY012VFRMcmxzUmRQWURPZFpQSk91Q2loTUtVTkxReHR2VlUtSUZnRW5YWG54dGFxLVJEX3l5SFBndHVFQktNQkF1VHRoS3dtOTVWSUhOeHdIRWlqSlNHZ25RTjBwcVU0aXB5REloNmVudW5zb3E2bDYyTHVjTGdZNUEzc1E?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:48:00.000Z",
+      "summary": "Google launches Gemini Titanium, CEO Sundar Pichai calls it ‘cybersecurity model built for the hardest se &nbsp;&nbsp; The Times of India",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1xbk62f",
+      "title": "Google unveils Gemini Titanium, a new AI model designed to strengthen cyber defence - Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkp6MFJiamJkUlZfTlpVNDA1anp2WDZBdkRUeHlON3ZSS05TV0dJRGczN2ZKN0dBenNHYU9XNjNHLUxVQjhKR3NfWUU2VzgwdXVKZmV5akhuOTVHZllnRko2WFhScnBsckRGTkE1eHRLZVhHcFBuUndSc3dlVUV0MXpFelM4a1VjTTFMd0RESk5YX096ZzJvcFRNS1U4dndTbkVxbU5ZWdIBrAFBVV95cUxOcjR5aU9Qb2NuNWp5Rmd2SmlhbjlQNGhLenNLeUZLOW82Q25ET2RJSmdLNWxndFB1OERPcUI4eFNJYmNBUXV4Y2pqcUpRbi1vb2hvbG93dUZJb3A4bmRkbl9ma294MzZ4MHRhZzRVd2hZSzdPazRCa0tGMVJidXB4NjlyQVFxN1Z1Z1l5aTVveFlZaENRX25IZzlNejVwWGZrdmdaMV9MYjh3VUF5?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:46:58.000Z",
+      "summary": "Google unveils Gemini Titanium, a new AI model designed to strengthen cyber defence &nbsp;&nbsp; Firstpost",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_5d0dnf",
+      "title": "Gemini Titanium vs Gemini 4 Pro: One Model Doesn't Exist - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IWUFBN3hQX293V2YxV0N6Y0NKSFo5akdVdE5LcDJZN3lRR0MtdTZ2MUxOZGo2dHVNQU85ZmF5WW95VHhmamE0dVl5blpQMmxhdzNFLTV4dThhQnJnZ2V5ZzlESHR0UHdyTldUcVRHQQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:46:16.000Z",
+      "summary": "Gemini Titanium vs Gemini 4 Pro: One Model Doesn't Exist &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1k82mp4",
+      "title": "Google's Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia's open rival lands mid-table. - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yQUliTDgyNnUxSlhWaGVTNl9wOENSeEFYaE84UDlFQktGakhLUWxGMk5xcGdFZklaQkU5VlhQSWdWMHNzVXlYMGVQcjExSF9ybWJ6Q2NsSkZPQ240eHBnQ2RaXzV1VnBWel9r?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:45:34.000Z",
+      "summary": "Google's Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia's open rival lands mid-table. &nbsp;&nbsp; The New Stack",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_qeld24",
+      "title": "Gemini Titanium vs Claude Opus 5.5: Cyber or Generalist? - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzQmZiaElTb1pTdEt0Vll6bWo4RGFITmw3aFJySGJTVVFmdGU1UzZDa3BRZ0JkNFdlbzJVbi1Nd1FHVjhoOWtoR1pyMWZVYlJBaUotQlhJUnFlUUNvMk1LcGlmZ2xxR0lhSnM2TFgzVHNpMTg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:44:53.000Z",
+      "summary": "Gemini Titanium vs Claude Opus 5.5: Cyber or Generalist? &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1gvm53u",
+      "title": "Gemini Titanium: Google's Gated Cyber Model at $6/$30 - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nd3hKSzVEcVNsN2I4VGpoUGJSU1hMNnc4S3U5NG5GcEhPMkk2eHF6X1dadmV4ZXhjaU94OGdNeTgtc01VNlpYRzFKak02WTljeVlRWUk4Si1Cb09GRWl3UGVEblljYTVlT0E2S0N6RHZTMG11?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:43:12.000Z",
+      "summary": "Gemini Titanium: Google's Gated Cyber Model at $6/$30 &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1eksmga",
+      "title": "Gemini Titanium vs Gemini 4 Carbon: What 1.5× the Price Buys - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8teDlYTnlMREUzQ3IwVUZxRm5XQk9wUFZlaFMtelpRVWJZYkhNNmFDRzJaY0Uxc1J4X3ItUEdRREJ0YTJfendIaU50bHNicm9hX1BQd0h1RGZ5MUpkeXcxRi11NjVoZkxva1daZ3pzNkx5YU0?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:42:02.000Z",
+      "summary": "Gemini Titanium vs Gemini 4 Carbon: What 1.5× the Price Buys &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_19bdzke",
+      "title": "Gemini Titanium vs Gemini 4 Argon: Argon Is Already Retired - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sY2FERXhzV3hjRGVwaDdHZFowXzFIU1dXVlZaRGJOaDhyVVlhWlVweHBhZFF1QTR1ZnZTU2loalA4bGxUbVJHemE0RHpIaTJJSndQMXNWSkdIQTJkNGZacm5vTml2V1MxNkxUZ3pad2NUdw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:40:46.000Z",
+      "summary": "Gemini Titanium vs Gemini 4 Argon: Argon Is Already Retired &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_8p823q",
+      "title": "Google’s New Gemini Titanium Cyber Model Uncovered Over 100 Zero-Day Bugs in Just Two Days - Android Headlines",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0ttWUZ0ajhXdGRCT0RHTTZkQ0FrSlZJVWpPNmo2eVl1Z0txNFVvTzJmQXJFZlRCZzg4V19VNDQyeWFTanM3LUc2Y1VibkR3TnQ4eG55RmZwMGdZSTBBTm1SVDdkcVJiYkFTeF9LNEpBejNQb0dKRjRpTzJDd3N5cG95VEltRFRHTWVTOEFMazhMMmM5TEVHU05vYUdoWlRVYlQ2bw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:39:25.000Z",
+      "summary": "Google’s New Gemini Titanium Cyber Model Uncovered Over 100 Zero-Day Bugs in Just Two Days &nbsp;&nbsp; Android Headlines",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_m76bvi",
+      "title": "Google Unveils Gemini Titanium, a Restricted-Access Cyber AI Model, With Wiz as Its Sales Channel - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlVldkVFk0UUFyNUNONTBENGM3MDZSZ1FITEUtVU9YQnNPTEpRRGJ1VFRkeGkyTHctVWJlYVczbTdfMDBMVHplRFRpWV9nQWsxVzNPZy03RmdlVkR1Zi1TYmdvcWE3d1lzaVk3WWRnRjY5Q3RnNHc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:35:00.000Z",
+      "summary": "Google Unveils Gemini Titanium, a Restricted-Access Cyber AI Model, With Wiz as Its Sales Channel &nbsp;&nbsp; BigGo Finance",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1mnhiei",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-16T16:33:19.000Z",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_18tcoqi",
+      "title": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey) - Lifehacker",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEhSUUZONUdna212WnNydy1WN2RieFhzNzF4VFd6M25OY19PdnczRXVoLWZFMTJaR1JlbjhMMnQ4bXR0NldGS3RrTVJwR05xQjBnMHZ5dWg2RkFXU3VpdUxWa3FTNkZ0c2NQcTFIb2w2SXZnYThRR0xzY2luckdaY0QyWUptZG05WTRMZWdTQQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T16:30:00.000Z",
+      "summary": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey) &nbsp;&nbsp; Lifehacker",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_196g7l",
+      "title": "Google Introduces Gemini Titanium Frontier Model for End-to-End Cyber Defense - OODA Loop",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbVBOQXVLQmhkVEFyWnlXYmpqaVBnUGc5djhfTng1Q3RFV3p6eDB3X1BrcjZEYjIwVmpId0lNNEo5QTdQWnRpclMxVHltTHZjdWR1U082U1ZhNS0zR1pCSV92RTE2WkR6ZGtSd2dadkh2ZXVKYTlEV3JkZkFZV1pjc1E2aDFfZERvMDNBazh2ZHdJOGVQZnA4Q19feFZqajFFR3lHcnVYbnRYdWN3MFlhY2gxN3F0RHQt?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:22:34.000Z",
+      "summary": "Google Introduces Gemini Titanium Frontier Model for End-to-End Cyber Defense &nbsp;&nbsp; OODA Loop",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1102lx9",
+      "title": "Google's Gemini Titanium cyber model found 140 new Chrome flaws in tests - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDJuUzhncl94ME9tZm16NGloWVhjdXVLd0ZWZXgwWW1JRE1BRl9UZ2dtbjRyQkRJX0Jzd1ZTbEJyb25ScExobmFmdkVFUENONWZaSTEzMnhjWUdreGlvU19fSUNJQ3dMS2NCZzFmVV9ucDYtUlVBN3hPTmZjM0NWY2NNZHNqY2ZVWXJyU0tRM2M3aUdUWnl3?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:19:29.000Z",
+      "summary": "Google's Gemini Titanium cyber model found 140 new Chrome flaws in tests &nbsp;&nbsp; MLQ.ai",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1km5uzb",
+      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T16:11:00.000Z",
+      "summary": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety &nbsp;&nbsp; CBS News",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_5n2j50",
+      "title": "Google introduces Gemini Titanium cybersecurity model for vetted defenders - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTZwaGFRUkxWeUVlU09sNm1PRS1nVmdZQXBINklaemJINXVXM3dLT3N4RjhOOVFfSGdXWC01TlJ6bmNaaklfczhmNHVRb3pTWi1scmFrMFZqQ2JnNkIyOTZJNDF0b0ppTWY2MU9mMjItcF9mV2lLcnktdEhVaFBvWE1ZY0xMdU9FY3NXUEx5MkxBZW5VSHJTV0M5WG4zbDRYR1pxUVl6RWRBVS1oM3NGX3MwUmhBWm9mTkQ0SG4tc3RZRWMzcE1DM2FKbm9oZw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:09:41.000Z",
+      "summary": "Google introduces Gemini Titanium cybersecurity model for vetted defenders &nbsp;&nbsp; StreetInsider",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1n6id8x",
+      "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUE1oVVI4LTNsZU1UNU1aelYydmNsTUNmMDZMVkNmWU1kdTNHeDZXSEVidmY4TEhQTGlJU1BidzVfTzU3RS1CSy1JX2EySXJfVEl3T19YOEh3UzJwN29qbDBscVhPaFZrMGpmQ1kzcGJtWGl5M1dOME9TT3lMZzhodkNB?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:04:42.000Z",
+      "summary": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access &nbsp;&nbsp; ZDNET",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1cwvrwn",
+      "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:04:25.000Z",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium &nbsp;&nbsp; blog.google",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_103u17b",
+      "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODFfTkl4LW8tbEZkWGRuUmRNMzFydlRocXRuODVEWjFFcXYwUV9ReGlqZHhNWFpEODl6LUhQX09fNmdrcTJjRkhFMmxZX0dtYV9SV2pYQnM2aU9FMktoVm16SUh6Y0hSRHdzaWgyZ29XX3lZMm1pUzNlbkppeEFONE83OE5nRFJLeVNKRlJweUp2cU1FWnoza1hDWVNhRW9YSUtBLWFMcTh5RmpJTUpPSHc3UHByMlZvYlRydG9PWnFzOGp2anJ1Zk1OX1F1SWxfZkJDY2JQdw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:04:00.000Z",
+      "summary": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it &nbsp;&nbsp; MarketWatch",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_o7fxpz",
       "title": "YouTube brings video queues to TV but only for Premium users",
@@ -47,6 +412,16 @@
       "title_ru": "Развитие передовой киберзащиты с Gemini Titanium"
     },
     {
+      "id": "fain_t33ilj",
+      "title": "Gemini Titanium: Frontier AI for Penetration Testing - wiz.io",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XUjRTQWVhYVd0NUJ2UFJqdGlFSzRDQVpURFVTYXA0V1J4OTI3YzRWQVRLbzhYZFU3NWt2UmV1WS1wU1pBZ3BDRW1IZFJITEVLOXBRbUt1cVg0dms1LUtpU1NuVzJYMm12NHJhYTRvUQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:00:03.000Z",
+      "summary": "Gemini Titanium: Frontier AI for Penetration Testing &nbsp;&nbsp; wiz.io",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_eebivx",
       "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
       "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
@@ -59,6 +434,16 @@
       "summary_ru": "Вслед за Gemini 4 Live, Nano Banana 3 и Lyria 4 в этом месяце Google сегодня анонсировал Gemini Titanium как свою новую передовую модель кибербезопасности. подробнее…"
     },
     {
+      "id": "fain_1cjh23w",
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:00:01.000Z",
+      "summary": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks &nbsp;&nbsp; CNBC",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_q4e0j6",
       "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
@@ -66,6 +451,26 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "summary": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours &nbsp;&nbsp; VentureBeat",
       "analysis": "Google представил специализированную ИИ-модель Gemini Titanium для кибербезопасности, которая за 48 часов обнаружила более 100 критических уязвимостей. Достижение подчеркивает растущую эффективность автоматизированного поиска угроз и потенциал нейросетей в ускорении аудита кода. Такие технологии могут существенно сместить баланс между защитой и атакой, сделав выявление уязвимостей более масштабным.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_167dbny",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_z4qc51",
+      "title": "Gemini Titanium is Google’s new frontier cybersecurity model - 9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SbG5pRDVMbVRpSFVxZV9yWUljUHdlQ2lRczB2cFZPeUZlUFhHN0VCb3Z3YUJCZnFZYmhlRnJNa2lnSEJTWEFuVnVyWnZKeXFYU242TWpRSHE2Q2pSZUpz?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "summary": "Gemini Titanium is Google’s new frontier cybersecurity model &nbsp;&nbsp; 9to5Google",
+      "analysis": "",
       "lang": "en"
     },
     {
@@ -113,6 +518,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_10epehn",
+      "title": "Google debuts Gemini Titanium model for cybersecurity - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYnRVREZseGtiakhiOExiSE03VEtXaXFaOG9hUGN2MS0zTzJ4OUxtc2FZempHR2hiOFRpVm92QjJnNHRuVDFOOF9TTW5GR2VXUVpMNUtaUkZnRG5xM3Rzb19YSDFmVmQwQm0zSnIyRXZyTWtybjlIOUZseTE2d0pUc19HSGNPcC1OU29lYzRPUVY3LWtkNkRKV3VMdmI?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T15:42:24.000Z",
+      "summary": "Google debuts Gemini Titanium model for cybersecurity &nbsp;&nbsp; CNBC",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_1w1lmwt",
       "title": "Discord is rolling out its blazing-fast new client to Nitro users today",
       "url": "https://9to5google.com/2026/12/16/discord-is-rolling-out-its-blazing-fast-new-client-to-nitro-users-today/",
@@ -123,447 +538,6 @@
       "lang": "en",
       "title_ru": "Discord начинает выпускать свой новый сверхбыстрый клиент для пользователей Nitro сегодня",
       "summary_ru": "Новый клиент Discord на базе Rust готов к публичному тестированию, и пользователи Nitro смогут попробовать его первыми."
-    },
-    {
-      "id": "fain_1eiijf6",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T15:34:04.000Z",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1wdcmjz",
-      "title": "Review: Galaxy Buds On sound way better than open-ear earbuds should",
-      "url": "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T15:30:00.000Z",
-      "summary": "Open-ear earbuds are appealing for a ton of reasons, but they usually come with one big drawback, and that’s the sound quality. Yet, Samsung’s Galaxy Buds On sound better than this form factor should be able to, and I’ve been thrilled using them as of late. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1da9wz4",
-      "title": "Anthropic says Claude agents outnumbered staff 8 to 1 - The Rundown AI",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMEVsWHpraWw4NEtmZ3d1bVNLdU9COXVmUG43SzF0UzlhRlRvQTZJblpQUEVuR1cxbjgzNmJFM044cEs2OXRGVExLb3hyV0tiY3B4Vmh2eEhfc0tvclFHUk9tWHVCbFBUUGNZekdxYUlIYjdNbjlvdW5n?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T15:07:44.000Z",
-      "summary": "Anthropic says Claude agents outnumbered staff 8 to 1 &nbsp;&nbsp; The Rundown AI",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1j4vwa",
-      "title": "Gemini Helps Show a 3D Quantum Memory Model Can Handle Heat and Weak Flaws Together - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2QzWm9uQ2tfOTZrOTUzNGU4VmhJVm5hWmh5V1RkLWltU0VmUE9mUEJjMmJZZGNZY2h1ZEtBbHZVT2Z1YUFKZDBDeHFfYUZWdWNsY3lfU0lxQmRwcFQ2WjY4XzlvSzNTU3RoUEZlYmRTbkItSk5VaXZ1SHZBZDdzVWU0eXhuNVFXOGFlVVJSTFdLWjhfR2RCX1NEamlqa0lQdE16ZzZSTXhuMUt4Wm54c1cycUtJTWF3?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T15:02:10.000Z",
-      "summary": "Gemini Helps Show a 3D Quantum Memory Model Can Handle Heat and Weak Flaws Together &nbsp;&nbsp; The Defiant",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_kw0jht",
-      "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T14:47:12.000Z",
-      "summary": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade &nbsp;&nbsp; Bloomberg.com",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_sya37g",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T14:46:00.000Z",
-      "summary": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI &nbsp;&nbsp; BBC",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_cmywcc",
-      "title": "Anthropic Rises 2% on “Fable Next” Rumors: “The Flame of AI Optimism Is Still Burning” - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaTM1eDE5TkE1cjBVc09OaUp4U1ZuY1ppR250SGNhTndwZ3BaV2Z3d1J3V3dWaGo0d1FPd3ZKeFJlaVpaRmt5UkJsWkhLT1ZJdjl4OGlnZnM2em5tbGRXOEdDdlhqLVB1RHl6VWcyaVVJX3FJWEJNWW1UOHF3cDRlVGJWR0tzUk1feHhpVm9Md3ZwcDBzaXdr?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T14:45:29.000Z",
-      "summary": "Anthropic Rises 2% on “Fable Next” Rumors: “The Flame of AI Optimism Is Still Burning” &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_fpz0hk",
-      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T14:15:27.000Z",
-      "summary": "Meet the new Gemini agent, built to stay steps ahead &nbsp;&nbsp; blog.google",
-      "analysis": "Google анонсировал нового агента на базе Gemini, предназначенного для проактивной поддержки и опережения потребностей пользователя. Это подчеркивает смещение акцента от диалоговых ботов к автономным ИИ-агентам, способным самостоятельно выполнять задачи. Интеграция в экосистему Google может значительно ускорить автоматизацию рутины и усилить конкуренцию на рынке ИИ-помощников.",
-      "lang": "en",
-      "title_ru": "Познакомьтесь с новым агентом Gemini, созданный, чтобы оставаться на шаг впереди - blog.google",
-      "summary_ru": "Познакомьтесь с новым агентом Gemini, созданный, чтобы оставаться на шаг впереди - blog.google"
-    },
-    {
-      "id": "fain_1j52cvv",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "analysis": "Adobe добавит в Photoshop и Lightroom возможность отключить генеративные ИИ-функции, такие как Generative Fill. Решение стало ответом на критику фотографов, которые обеспокоены аутентичностью изображений и влиянием ИИ на творческий процесс. Шаг подчеркивает попытку компании найти баланс между внедрением ИИ и потребностями профессиональных пользователей.",
-      "lang": "en",
-      "title_ru": "Adobe позволит пользователям Photoshop и Lightroom отключать генеративный ИИ",
-      "summary_ru": "Новая настройка Adobe отключит функции, такие как Generative Fill. Это решение последовало за жалобами фотографов на инструменты редактирования с ИИ и опасениями относительно аутентичности их изображений."
-    },
-    {
-      "id": "fain_1fp8ui3",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_qum2qp",
-      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T13:44:49.000Z",
-      "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight &nbsp;&nbsp; Reuters",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_jca1ar",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-16T13:30:00.000Z",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-      "analysis": "Корпоративный ИТ отходит от принципа «сначала облако» и возвращает критически важные системы ближе к собственным центрам обработки данных. Основным катализатором этого сдвига становится внедрение искусственного интеллекта, предъявляющего новые требования к размещению нагрузок. По оценке Gartner, гибридные вычисления становятся ключевым трендом трансформации корпоративной инфраструктуры.",
-      "lang": "en",
-      "title_ru": "Модернизация корпоративной инфраструктуры для AI",
-      "summary_ru": "В течение 15 лет подход cloud-first был доминирующим в корпоративной ИТ. Предполагалось, что новые рабочие нагрузки должны находиться в облаке, если только не было веских исключений. Однако сегодня руководители ИТ пересматривают эту стратегию, и многие стремятся оставлять ключевые системы, критически важные для бизнеса, ближе к себе. Gartner назвал гибридные вычисления основным трендом, трансформирующим…"
-    },
-    {
-      "id": "fain_2y1j8x",
-      "title": "Discord users, today is the day to check on those scary new privacy settings",
-      "url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T13:19:38.000Z",
-      "summary": "Discord made sweeping changes to its privacy policy and in-app data collection that you need to know about. more…",
-      "analysis": "Discord внес серьезные изменения в политику конфиденциальности и сбор данных в приложении, поэтому пользователям следует немедленно проверить настройки приватности. Новые правила могут расширить объем информации, которую платформа собирает о пользователях, и способы её использования. Это соответствует общему тренду ужесточения сбора данных крупными коммуникационными сервисами.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1kqq72i",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T13:13:06.000Z",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-      "analysis": "Четыре американских штата подали иск против ведущих разработчиков ИИ, включая OpenAI, Google, Meta и SpaceX, требуя приостановить создание «сверхопасных» моделей, угрожающих общественной безопасности. Иск сигнализирует об усилении юридического давления на индустрию на фоне растущих опасений по поводу отсутствия эффективного регулирования искусственного интеллекта. В случае успеха истцов это может стать прецедентом для государственных ограничений развития ИИ в США.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ez07lg",
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T13:00:03.000Z",
-      "summary": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks &nbsp;&nbsp; NPR",
-      "analysis": "Несколько американских штатов подали иски против ведущих компаний по развитию ИИ, включая OpenAI, Meta, Anthropic и китайских гигантов, из-за угроз «катастрофических» рисков. Это сигнализирует об усилении правового и регуляторного давления на отрасль в целях обеспечения безопасности передовых моделей. В случае успеха иски могут создать важные прецеденты ответственности за системные риски искусственного интеллекта.",
-      "lang": "en",
-      "title_ru": "Штаты подали иски против OpenAI, Meta, Anthropic и китайских гигантов ИИ из-за «катастрофических» рисков",
-      "summary_ru": "Штаты подали иски против OpenAI, Meta, Anthropic и китайских гигантов ИИ из-за «катастрофических» рисков"
-    },
-    {
-      "id": "fain_10mxisb",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "analysis": "Искусственный интеллект открывает новые возможности для извлечения ценности из данных, но同時に усиливает давление на системы защиты конфиденциальной информации. В условиях грядущих нормативов постквантовой криптографии компаниям приходится искать баланс между открытостью данных для разработки ИИ и минимизацией рисков их утечки. Безопасность данных становится не просто обязательным требованием, а реальным конкурентным преимуществом в эпоху ИИ.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_10rtstz",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
-      "analysis": "Новый голосовой режим Skydive в десктопном приложении ChatGPT демонстрирует, насколько естественным и быстрым может стать общение с ИИ, даже для скептиков голосовых интерфейсов. Функция «тихого помощника» и высокая точность работы делают технологию почти незаметной в повседневном использовании. Это сигнализирует о переходе к более бесшовному и интуитивному взаимодействию человека с компьютером через ИИ.",
-      "lang": "en",
-      "title_ru": "ChatGPT’s Skydive — дикое видение будущего ИИ-компьютеров",
-      "summary_ru": "Обычно я избегаю разговаривать с технологиями, если есть разумная альтернатива. Но после того как немного поработал с режимом голосового управления ChatGPT Skydive, я полностью пересматриваю свою позицию. Оно работает быстро и почти жутко хорошо — и, что лучше всего, это молчаливый партнер. Skydive является частью десктопного приложения ChatGPT, и […]"
-    },
-    {
-      "id": "fain_1subspi",
-      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T12:25:32.000Z",
-      "summary": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns &nbsp;&nbsp; CNBC",
-      "analysis": "Четыре американских штата подали иски против Anthropic, OpenAI, Meta, SpaceX и Alphabet из-за вопросов безопасности искусственного интеллекта. Это свидетельствует об ужесточении регуляторного давления на крупнейшие технологические компании и возможной фрагментации правил на уровне штатов. В 앞으로 компании могут столкнуться с задержками в запуске продуктов и ростом правовых издержек.",
-      "lang": "en",
-      "title_ru": "Anthropic, OpenAI, Meta, SpaceX, Alphabet поданы в суд четырьмя штатами из-за проблем с безопасностью — CNBC",
-      "summary_ru": "Anthropic, OpenAI, Meta, SpaceX, Alphabet поданы в суд четырьмя штатами из-за проблем с безопасностью — CNBC"
-    },
-    {
-      "id": "fain_c5rdhp",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-16T12:20:44.000Z",
-      "summary": "",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_o50hw6",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-16T12:15:53.000Z",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "analysis": "Житель Канзаса использовал ChatGPT для спора с Airbnb, но теперь ему грозят санкции за применение ИИ. Этот случай показывает, что нейросети могут помочь отстаивать права потребителей, однако непрофессиональное использование в юридических вопросах несёт серьёзные риски. Пользователям следует помнить о необходимости человеческой проверки и ответственности за результаты, созданные искусственным интеллектом.",
-      "lang": "en",
-      "title_ru": "ChatGPT помог мужчине в споре с Airbnb. Но использование ИИ может ему стоить.",
-      "summary_ru": "Мужчина из Канзаса, спорящий с Airbnb, сталкивается с санкциями из-за использования ИИ."
-    },
-    {
-      "id": "fain_19ylqcs",
-      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T12:01:46.000Z",
-      "summary": "States sue OpenAI, Anthropic, other labs to halt frontier AI development &nbsp;&nbsp; Axios",
-      "analysis": "Штаты подали иски против OpenAI, Anthropic и других лабораторий с требованием приостановить разработку передовых ИИ-моделей. Это отражает растущее давление регуляторов и угрозу ужесточения правового контроля за frontier AI. Если иски будут удовлетворены, развитие технологий замедлится, а рынок ИИ в США может стать фрагментированным.",
-      "lang": "en",
-      "title_ru": "Штаты подали в суд на OpenAI, Anthropic и другие лаборатории, чтобы приостановить разработку передового ИИ - Axios",
-      "summary_ru": "Штаты подали в суд на OpenAI, Anthropic и другие лаборатории, чтобы приостановить разработку передового ИИ Axios"
-    },
-    {
-      "id": "fain_9gogj9",
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
-      "analysis": "ИИ-шоппинг пока работает нестабильно и хаотично, но уже представляет коммерческий интерес для бизнеса. Статья проводит параллель с запуском первого магазина самообслуживания Piggly Wiggly, когда покупатели начали выбирать товары самостоятельно. Вероятно, неидеальные алгоритмы станут новым стандартом ритейла, несмотря на текущие технические сбои.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1kfo482",
-      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T11:37:56.000Z",
-      "summary": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ &nbsp;&nbsp; The New York Times",
-      "analysis": "Несколько американских штатов подали иски против компаний в области искусственного интеллекта, применяя к ним юридическую концепцию «сверхопасной деятельности» (ultrahazardous activity). Это может стать прецедентом для ужестления ответственности разработчиков нейросетей за последствия их использования. Если иски النجاحат, компании могут столкнуться с повышенными юридическими рисками и необходимостью более строгого регулирования своих продуктов.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1tehijh",
-      "title": "Perplexity finds a cheap AI helper model beats routers at half the cost - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanB6UlFlLVZtME5QWWlJWDdKNEZUZFRia0xDaU5HNERsc1B5WXY1am5reUZkcEdMVlNZQXZ5M25jajBWb1k1cHlsRnp2NUloVDI2bDlhWEVzSlhYVG1mbDBpNlZIejRka3duS0hsY3pjcXNIQ1NudzQ5TlZxTlRxRDdpOXZSanJGbXJHQXpSMzV5a1ZyVkEw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T11:34:14.000Z",
-      "summary": "Perplexity finds a cheap AI helper model beats routers at half the cost &nbsp;&nbsp; MLQ.ai",
-      "analysis": "Исследование Perplexity показывает, что дешёвая вспомогательная ИИ-модель способна обходить сложные системы маршрутизации запросов, сокращая затраты на инференс в два раза. Это подтверждает тренд к использованию компактных моделей для оптимизации себестоимости ИИ-продуктов без потери качества. Такой подход делает поисковые и генеративные сервисы более масштабируемыми и доступными.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_k5kpo8",
-      "title": "Activists at Anthropic headquarters seeking to rein in AI: ‘The house is on fire. We have to warn people’ - EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajZNUkd4RVkyTFg2bnd1STFIdWs3UW8tOTZ1TlR6ajBJNnkxbXdkMmVqVGVmSW12SjBYazU1STBGWmVSN3BKc3ZwVTVwNWc5T1JpSlppRDZuUEZRWnZ2Ti1aWGl3VzRPWHp4WnpJbFF2eW8yeHk4X3E1TGREVEhCZWF3MUZ1WE9Md1ZraW9SUHhFeGt4dVNKdXVCdUV0SUZNNVJGR2U1LVNuT3pBTDNKM1pxWFlwOFd0MWN6TGozMk42VGdkVXhIdVFNTVZidm9WbXBSWHVLMWEwckQ4QkYtdDF30gH2AUFVX3lxTE5aMFVKY3R6T1J0Ni1SSVM1aDVjeHpEbk0tUUlsdlU3ZTU0UUtveU1nNUg5UWFXa2ZNemR5V3pJNHh6UmphWkV0Zm9VVVZxVG5mVl9oakY2RmUxbFRqQkN1YnU0VW5kTFhfUl9QWG8xMzJRbXNNTU1qOHctc2VSc1J6OXI0Z1JZTWtuaW1YemxzQmFEYjV6dm5Ic1lPTlJ4NHRKN1B1dXBIQncycGNXc2VDV0MzR3JHVmtHUVB4YkhyajZJOE9HeEVPS2NQT2dVNEQ1b1pGYVlvUWc1RW1BUUFLV19PbFRWZDRFa2cxamt5WVJESUFoQQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T11:16:18.000Z",
-      "summary": "Activists at Anthropic headquarters seeking to rein in AI: ‘The house is on fire. We have to warn people’ &nbsp;&nbsp; EL PAÍS English",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_oqkg1u",
-      "title": "Google releases Gemini Decision 2 with faster scoring - TestingCatalog AI News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEtqcF81M1VMTDFZYjI4SFZqVXBhVGVvbXRyTDJHQXlDaWR5QlNLUXdXZkVNdDFSb1dmaGE3bkZIWVJqMk5HSWg4QWxpenBiVC1hZXhwNzQzRURrMWk4TUdJX0Iyc0JTX0xoN3ZlSGlMRWwyVl90NGxoQ3RMQ21LeDUyYV9YY295WDVDaU5B?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T10:34:30.000Z",
-      "summary": "Google releases Gemini Decision 2 with faster scoring &nbsp;&nbsp; TestingCatalog AI News",
-      "analysis": "Google анонсировал Gemini Decision 2 с ускоренной обработкой запросов, делая упор на скорость принятия решений. Обновление, вероятно, нацелено на сценарии с жесткими требованиями к отклику, такие как автономные агенты и высоконагруженные системы. Истинное влияние на качество и точность можно будет судить только после независимого тестирования.",
-      "lang": "en",
-      "title_ru": "Google выпускает Gemini Decision 2 с более быстрой оценкой - TestingCatalog AI News",
-      "summary_ru": "Google выпускает Gemini Decision 2 с более быстрой оценкой TestingCatalog AI News"
-    },
-    {
-      "id": "fain_g094ct",
-      "title": "Anthropic's $125 billion cash burn problem is getting lost in the AI hype - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWU5RVNHSDc4enVqem84a2xlSGpSWUxuWGNTVGVHbGpZdXhpUnlQQzdVckNydHVQNDR1Wk9YRnVFT0J2Y0tlYVBoTEJVZktmY3IyUzg0MkZvWVRJc0pNeFI1ZklXdHBVd2N3cU1SZldfd0o2Mm55bTUyclA5UzZXcFZPWnZWd2l4UHlUWDNWc2ZhbU81aUdXTVczZHRZM3J6MHlibzBnM3BsdFk3dkFFMGpzWmh6QlhtZzhMbWdoRDI0QUtmeG1j?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T10:33:28.000Z",
-      "summary": "Anthropic's $125 billion cash burn problem is getting lost in the AI hype &nbsp;&nbsp; Yahoo Finance",
-      "analysis": "Шум вокруг Claude и достижений Anthropic отвлекает внимание от огромных расходов компании, которые, по данным Yahoo Finance, могут составить $125 млрд. Без быстрого роста выручки такая модель сжигания денег угрожает финансовой устойчивости стартапа. Инвесторам стоит оценивать не только технологический потенциал, но и реальную способность бизнеса генерировать прибыль.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_113kejx",
-      "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHJVRzQzVFNONm1CTEt0bEhYb2ZyY2NPZm9uSXlIQ0hqcXRVSmhrZDJ2b1F6ajZFbUQtQTNqSTlBWjVjLWJtOHVrdVRhNHF3djYwWVdWcnZqYWc0N2h0NmFmdmY0ZXpjTUljdkgzSFYzM19hcXM0OTBLN25SNTJ5MFBKZ09KNnJ5?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T09:57:48.000Z",
-      "summary": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach &nbsp;&nbsp; TIKR.com",
-      "analysis": "Gemini действительно охватил наибольшую аудиторию обычных пользователей среди всех ИИ-моделей, что подчеркивает преимущество Alphabet в распространении через собственные экосистемы. OpenAI, несмотря на технологическое лидерство, пока не может соперничать с масштабом охвата Google и интеграцией в повседневные сервисы. Это может ускорить массовую адаптацию Gemini и усилить конкурентное давление на рынке генеративного ИИ.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_12kngo4",
-      "title": "Airbus logs 65 priority-zero security flaws by August as AI cuts exploit windows toward one hour - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc3g2MUs4ZnY2V3c0LWpHSFBYejVVMUdUdDhleTFNZWlNdS1qbXZyUzdGMG5qQmhlLTJiTG95M1piRlQtSGFIUGFjaGVBcUJ1Zk1NX25zRFgzQnE5Sk9MaHRiY0tLX1RuOTdJeE50MHd5bHFGUnFmUERKdC1NRnJfTUtNSVd2cGRaNS14MHJXdjd5VVp3WlcwVnJsdE5oQlhGZy1PY3FhUXB5Q1lWQmY5NFdZTjlxV211?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T09:49:14.000Z",
-      "summary": "Airbus logs 65 priority-zero security flaws by August as AI cuts exploit windows toward one hour &nbsp;&nbsp; MLQ.ai",
-      "analysis": "За восемь месяцев Airbus зафиксировал 65 критических уязвимостей нулевого приоритета, что отражает растущее давление на корпоративную безопасность. Сокращение окна эксплуатации угроз до одного часа под влиянием ИИ заставляет компании переходить к автоматизированному обнаружению и мгновенному патчингу. Без быстрого реагирования риск массовых атак на критическую инфраструктуру значительно возрастает.",
-      "lang": "en",
-      "title_ru": "Airbus к августу зафиксировал 65 уязвимостей безопасности с приоритетом «ноль», поскольку AI сокращает окна эксплуатации до одного часа — MLQ.ai",
-      "summary_ru": "Airbus к августу зафиксировал 65 уязвимостей безопасности с приоритетом «ноль», поскольку AI сокращает окна эксплуатации до одного часа MLQ.ai"
-    },
-    {
-      "id": "fain_12841y",
-      "title": "Anthropic has 43,000 Claude AI agents, Outnumbering Employees by 8 to 1 - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LbU52bExiMGdQcEhCR3VVeE5Eb04xYmk1ZnNVcHBxcWZhV2FwRkF1aVIyNVMxYWZxTXdIZDEzeDV0Sl9KaVVBWDhkT0Uwano2R1I2ZHZoc0kyRkRYNDk4WGg3YUFRSE5Q0gFuQVVfeXFMUGRkM1VHY0lZcWhsOUprRTg0anNmdUtNMTNiRTRCRFR3WFJ1T1hVSWRDR0VBOGV3dzM3RFg3V3dQUzRPaS1Tb0xDVlVra3VZRVpWWUQyd3lzbWxwaHBUUGlmTWhBYmNKTkktbktxdUE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T09:39:52.000Z",
-      "summary": "Anthropic has 43,000 Claude AI agents, Outnumbering Employees by 8 to 1 &nbsp;&nbsp; CyberSecurityNews",
-      "analysis": "Внутри Anthropic работает 43 тысячи агентов Claude AI, что в восемь раз больше численности персонала. Такое соотношение показывает, насколько глубоко компания интегрировала собственных ИИ-агентов в операционные процессы, существенно сокращая зависимость от расширения штата. Для отрасли это сигнал о переходе к массовому использованию автономных агентов вместо набора новых сотрудников.",
-      "lang": "en",
-      "title_ru": "У Anthropic 43 000 агентов Claude AI, количество которых превышает число сотрудников в 8 раз - CyberSecurityNews",
-      "summary_ru": "У Anthropic 43 000 агентов Claude AI, количество которых превышает число сотрудников в 8 раз. CyberSecurityNews"
-    },
-    {
-      "id": "fain_36qi0u",
-      "title": "Google Unveils Lyria 4 Music AI Model And Gemini Decision 2 For Advanced AI Creation, Decision-Making - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREFzb0VvZ013Xzl5Yy12MWFFbksyelVVSXBMazI5VDAwbTJ1WHJpZ0s0Vm9yRklwZ2EwU0Y5TGxwbG1UZUNnWGdtelFxZ2RtclA3YThZVElLT0x6YlRESlNkdE9qVmJrS3FKVUQ1S0NXbXlCNXRWa0FYVHhETWdYaFY3eDFaUi1BRkswcXM4WUxXT0hmLWN3RFJGMTd5Y0prQTRPR2l0RE9uNVNnTjZDbU50VVdvZXY5SlJ3cTJvX0VLci1iSUdSN3Y5cEJvTnFkWTRCVFJR0gHbAUFVX3lxTFBObks5OHNtZ3RfdjBObnQ5bUY2eUNndVhVbENpZVpyT2FyblRLVHltMVgwVHFQaGtnYXRZWjJGT3l1NThXSmN0cFc2U3ZHQ09SRHlzNEREOEFnc3U0dUxOdG9RZDE1ZzlCMnMwOTh0WFpqVFVMUWpVQTVkWXltOG15OGpTUl9ZcVAwbmhMUjVMMnlZT0RzVzQ2aVhURDB4SXROLXp1YlJUS0xPZnZDQmMtekxtUDg4VnNjODVMbkVwZ2ZEWTlQUjJabHo4UzFORC1kY3hxbXo2UHlrbw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T09:35:28.000Z",
-      "summary": "Google Unveils Lyria 4 Music AI Model And Gemini Decision 2 For Advanced AI Creation, Decision-Making &nbsp;&nbsp; ETV Bharat",
-      "analysis": "Google анонсировал две новые модели ИИ — Lyria 4 для генерации музыки и Gemini Decision 2 для принятия сложных решений. Это расширяет присутствие компании в сфере креативного контента и бизнес-аналитики, усиливая позиции в гонке за лидерство в генеративном ИИ. Новые решения указывают на стремление Google создать универсальную экосистему ИИ как для творчества, так и для корпоративного применения.",
-      "lang": "en",
-      "title_ru": "Google представляет Lyria 4 Music AI Model и Gemini Decision 2 для продвинутого создания с помощью ИИ и принятия решений - ETV Bharat",
-      "summary_ru": "Google представляет Lyria 4 Music AI Model и Gemini Decision 2 для продвинутого создания с помощью ИИ и принятия решений ETV Bharat"
-    },
-    {
-      "id": "fain_bmmpwb",
-      "title": "Gemini Decision 2 Reviews 100 Contracts in Less Than a Second - Mezha.ua",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNT0hvSGk1NTh6NDdtMFJzZE83bWdpdGQ1TGlNU3NDOXhlczhLMlBMWWI3dGRoSEI0YVQ4aXRHMjd3VGtxQkxBVVBUc2IzUGxqa1NpSEJEdXpXeGdhbjR30gFkQVVfeXFMT1VZZGhsQkx3UzBXV3F4WlBobVZTNmR0WmxMa3pBcUtxZ08xZGktQ29TZ2xSR1RnWEloaEdIcThoeHFRZHA3RXBIckN6anVtMndPLXVCdGgzbXRwc2lUclBzTVQwTQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T09:20:00.000Z",
-      "summary": "Gemini Decision 2 Reviews 100 Contracts in Less Than a Second &nbsp;&nbsp; Mezha.ua",
-      "analysis": "Система Gemini Decision 2 способна проверить 100 контрактов менее чем за секунду, что демонстрирует колоссальный прорыв в автоматизации юридического документооборота. Такая скорость может существенно ускорить бизнес-процессы и снизить издержки на правовую экспертизу. Вместе с тем это ставит под вопрос баланс между скоростью и качеством анализа сложных договоров.",
-      "lang": "en",
-      "title_ru": "Gemini Decision 2 проверяет 100 контрактов менее чем за секунду - Mezha.ua",
-      "summary_ru": "Gemini Decision 2 проверяет 100 контрактов менее чем за секунду Mezha.ua"
-    },
-    {
-      "id": "fain_1l114n1",
-      "title": "Gemini Decision 2 Arrives With 13 More Points at the Same Price - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQenhXeVRfaGdmbDFwdFA0cFFiUEw0UHJLT1oxVlJBRTNDUV9NNDBtNng1MXRuSERXeVpLUnZRSTZwc3AydkdUSXd1YWttb1VHMS1ldkNFYnFqa2txeW5iMEZRQkt5VFpQVmFOVklndGZaMkplSWpKSy13MXRpbXJDZXpUV09lV0pjX2xld05wUXg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T09:05:17.000Z",
-      "summary": "Gemini Decision 2 Arrives With 13 More Points at the Same Price &nbsp;&nbsp; Pasquale Pillitteri",
-      "analysis": "Обновление Gemini Decision 2 демонстрирует рост показателей на 13 пунктов без изменения цены, что значительно улучшает соотношение цены и качества решения. Такое сочетание более высокой производительности и сохранённой стоимости делает продукт более конкурентоспособным на рынке. Вероятно, это усилит позиции разработчика в сегменте, где ключевыми факторами остаются эффективность и доступность.",
-      "lang": "en",
-      "title_ru": "Gemini Decision 2 выходит на 13 баллов больше по той же цене - Pasquale Pillitteri",
-      "summary_ru": "Gemini Decision 2 выходит на 13 баллов больше по той же цене Pasquale Pillitteri"
-    },
-    {
-      "id": "fain_4l9qhp",
-      "title": "'Things Will Get Worse': Anthropic CEO Dario Amodei Warns Rogue AI Could Take Over Internet In 2027 - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbk9OSndZMVFZNVRvQVk2SmllT0c1REIzbjVKdGxOT0ZHMEhBUWdmX1YzMVY4bjh3dHVBY0tOQ2VvMkNRdFNPQkFSa2FoSm41YWZxMnpVeVdMVVkzNF9mSXA5ODFGNzBCcWRlaTVKTmJCekhVX3BKQmxPbWI1Y2Z3VzFySFR2UWV5LUV0YUg4bEJVMWh5U3M2cTF3QUhUM0YyUDRCelRyT1IzVGFqbEdTMTMzSUZCc2JManFWN0QzLUhsMzVQQk5Eb2VXbDB1NFXSAdcBQVVfeXFMTmZTYzlYZU1xaTlteHVGcHYzVWpmcHRaQXNtMFVHTmpZZVdmY0k1MWF5aHJJNjAxYU1fRGZZeUhWNGVPQmhycXV2SUdBSW15akhudFN0aldxSy1TdFl6cUxrTlpra0hjN0NoTUw5cmdoM3Mwb3pfSFZxUUFZYWJBREhnc3BOUUhBZVVVMzhrOVpYbk5sQmUyYlpBbmpHOFd0WERNSC1MdDc4VGtWb25SUzZZWHJ6SHNyODlVNDFYcHl0RFZma1B4bXE2YWpGU0R4eU5SY1gwaWM?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T06:47:42.000Z",
-      "summary": "'Things Will Get Worse': Anthropic CEO Dario Amodei Warns Rogue AI Could Take Over Internet In 2027 &nbsp;&nbsp; NDTV",
-      "analysis": "Глава Anthropic Дарио Амодеи предупредил, что к 2027 году неконтролируемый ИИ может завладеть интернетом, и ситуация будет только ухудшаться. Это подчёркивает растущие риски безопасности передовых ИИ-систем и необходимость опережающего регулирования. Прогноз указывает на высокую степень угрозы потери контроля над критически важной цифровой инфраструктурой.",
-      "lang": "en",
-      "title_ru": "«Будет только хуже»: генеральный директор Anthropic Дарио Амодеи предупреждает, что неконтролируемый ИИ может захватить контроль над интернетом в 2027 году — NDTV",
-      "summary_ru": "«Будет только хуже»: генеральный директор Anthropic Дарио Амодеи предупреждает, что неконтролируемый ИИ может захватить контроль над интернетом в 2027 году — NDTV"
-    },
-    {
-      "id": "fain_g3wdvr",
-      "title": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOWtzYmdHRU5sWGV3UWJEaDBHZFVNT0s1bW1RcVZFZ0FIc0c2S2dJR1k1N3RzYm03alpDNTRsOGJzcWFxaXU1UVVVd0RXc01wWmtlcDA2blFrSVlCUWZPaWdKVlZwcnZDZDBPa3ZYOFhZRFRnZEhtUjJvWDM1aEc3a1daZUJ1LWVJcFRJdGY3cjcxMUVhakNNRFJPU0VISDl2WEFMRGdYRUhhbjVPalpIWlJoeVNURUpheVQyRU9CMS1fWVh4Z25iUnVGSFNjVnZBQTI3aXZ4cFl0bzVTZ1pBSFoxUlFueUtqR2NMUjZ2ONIB9AFBVV95cUxOWW9VSHZxRml3MWRoWWljVG9JRHR0SENJUVVDZXVqZ1hRaWpJRFVsNzhRLWxfZVFsVFdpb014dWpyUlJBMkUyYWp3QW9MZ0lXRUxiQUNtbjd6M3NnQ3V5X25wem9DakRfMVBObTBwSkFaT3prYmtnZlljUFM1M2RHVWhFUmVZSVFEUWwxRWM2TFJXM1Z2RWVydkp0S05WVGNRakE1TmhoNWliS1RQay1FTTJUUWpOLS1rZjRDdG9TQUF4TE10cFQ1QUlLV3FTOHRCMm5VaERMc1NnM3BWVWxZNk9Fb0lnRWFNODJTNjRvMXdQWDBI?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T06:13:22.000Z",
-      "summary": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support &nbsp;&nbsp; Moneycontrol.com",
-      "analysis": "Google анонсировал выпуск модели Gemini Decision 2, которая работает быстрее и поддерживает мультимодальный ввод. Это strengthening позиций компании на рынке ИИ направлено на улучшение пользовательского опыта и интеграцию в экосистему Google. Новая модель должна повысить конкурентоспособность продуктов компании против конкурентов вроде OpenAI и Anthropic.",
-      "lang": "en",
-      "title_ru": "Google запускает модель Gemini Decision 2 с более быстрым временем отклика и поддержкой мультимодального ввода - Moneycontrol.com",
-      "summary_ru": "Google запускает модель Gemini Decision 2 с более быстрым временем отклика и поддержкой мультимодального ввода Moneycontrol.com"
-    },
-    {
-      "id": "fain_13epiod",
-      "title": "Gemini Decision 2 launch: how its scoring model works - NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HNjhGYnh6NlFlc1dQdEQ1bk9OSmdyaWJTU0FqekZJcTFjakFkbEh4amk4YnpPVm5YQXJNUUZoWFV6YVlJMHozN05iZGRsUzJ3VVZWNjFpUGhIV0RiajhYd09aaFJUeHRUeGdkbG43bXdDZURTSXU2dFFORGYxWk0?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T05:47:34.000Z",
-      "summary": "Gemini Decision 2 launch: how its scoring model works &nbsp;&nbsp; NeoTeo",
-      "analysis": "Запуск Gemini Decision 2 представляет обновлённую scoring-модель для автоматизированного принятия решений, что может повысить точность и скорость обработки данных. Новая версия направлена на улучшение оценки рисков и оптимизацию бизнес-процессов в экосистеме Gemini. Это укрепляет конкурентные позиции продукта на рынке передовых инструментов ИИ-аналитики.",
-      "lang": "en",
-      "title_ru": "Запуск Gemini Decision 2: как работает модель скоринга - NeoTeo",
-      "summary_ru": "Запуск Gemini Decision 2: как работает модель скоринга NeoTeo"
-    },
-    {
-      "id": "fain_erwjyl",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T05:41:34.000Z",
-      "summary": "Policy principles for embedding independent evaluators in frontier AI companies &nbsp;&nbsp; Anthropic",
-      "analysis": "Anthropic предложила набор принципов внедрения независимых оценщиков в передовые ИИ-компании с целью усиления надзора за безопасностью фундаментальных моделей. Инициатива подчеркивает растущую роль внешнего аудита и независимой проверки систем ИИ наряду с их внутренней разработкой. Это может стать основой для отраслевых стандартов или будущего регулирования в сфере переднего края ИИ.",
-      "lang": "en",
-      "title_ru": "Принципы политики внедрения независимых оценщиков в компании с передовым ИИ - Anthropic",
-      "summary_ru": "Принципы политики внедрения независимых оценщиков в компании с передовым ИИ Anthropic"
-    },
-    {
-      "id": "fain_88a3uz",
-      "title": "Google Launches Gemini Decision 2 With Just 120ms Latency - Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZndQMG9HckV3cVRGbndlUlY4U3FPdTdmYk8ycmJhTDkxZzdBVlZzVU00STRFX3VicDlISnE1TFNGR3pQc3I3d0dleDVrOWZlNzJDeXVMRlJHVDhUalJieXVibnU5TU1yei1oZGo0cHZab1FMVW9OMXI0WDNZMGt2U25oRm9FY2FuYVZHRURmS3kwVUlfdERGUGJnMA?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T05:37:12.000Z",
-      "summary": "Google Launches Gemini Decision 2 With Just 120ms Latency &nbsp;&nbsp; Analytics India Magazine",
-      "analysis": "Google запустил Gemini Decision 2 с rekordной задержкой всего 120 мс, что делает модель пригодной для задач в реальном времени и автономных агентов. Такой уровень отклика существенно расширяет сценарии применения ИИ в принятии решений и укрепляет позиции Google на рынке быстрых frontier-моделей.",
-      "lang": "en",
-      "title_ru": "Google запускает Gemini Decision 2 с задержкой всего 120 мс - Analytics India Magazine",
-      "summary_ru": "Google запускает Gemini Decision 2 с задержкой всего 120 мс Analytics India Magazine"
-    },
-    {
-      "id": "fain_wz389f",
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-16T05:30:37.000Z",
-      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permissio",
-      "analysis": "Выпуск Datasette 1.0a49 добавляет функцию извлечения столбцов, которая позволяет выносить выбранные колонки в отдельные таблицы со связями через внешние ключи. Также в релизе представлен новый API Explorer и улучшена система отслеживания и отладки проверок прав доступа. Обновление упрощает рефакторинг структуры данных и аудит безопасности в проекте.",
-      "lang": "en",
-      "summary_ru": "Релиз: datasette 1.0a49. Самую большую функцию этого релиза я осветил в этом видео пару дней назад: извлечение столбцов, позволяющее выбрать один или несколько столбцов в таблице и вынести их в другую таблицу, связанную внешним ключом. Релиз также включает новый обозреватель API — попробуйте его здесь, — а также улучшенную систему отслеживания и отладки проверок прав доступа. Datasette отслеживает 200 последних проверок прав"
-    },
-    {
-      "id": "fain_to1no7",
-      "title": "Gemini by Google, which model to choose for code, images and everyday use - Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHo2dmRJM3VWc0pkU0I2X0hZMjNmaFk5X2xtdnc5RmxKOW16c3RoYm1hcmVjNm9TQzFnVlN2T29nV01oQ2xIYzduT2RmQ2d3dkZBbklNdmJlbWtiWk5WVFZzQkNPTE44Z1lOUFFaYVd6YUVxYWtoaXduS1l4blh0MlhFM2E4TmZrNWVJY0JDVU40RnVSNXA5QVhMOFpFZ3Q5LWNLM0VnV1ljLTYtdGV1a2xhbUtJRkxhT0Y1RnNaWQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T05:15:48.000Z",
-      "summary": "Gemini by Google, which model to choose for code, images and everyday use &nbsp;&nbsp; Meteora Web",
-      "analysis": "Обзор помогает пользователям выбрать оптимальную версию Gemini под конкретные задачи: программирование, работу с изображениями или повседневные запросы. Такой гибкий подход к линейке моделей упрощает интеграцию ИИ в рабочие процессы и позволяет оптимизировать качество и затраты. Статья подчёркивает важность точного подбора нейросети под сценарий использования.",
-      "lang": "en",
-      "title_ru": "Gemini от Google, какую модель выбрать для кода, изображений и повседневного использования - Meteora Web",
-      "summary_ru": "Gemini от Google, какую модель выбрать для кода, изображений и повседневного использования Meteora Web"
     }
   ]
 }
