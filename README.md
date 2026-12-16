@@ -59,7 +59,21 @@ node scripts/update_news.mjs
 - русскоязычные источники (`lang: "ru"`) и уже переведённые item не тратят бюджет вызовов; перевод принимается, только если модель ответила кириллицей, иначе item остаётся с оригиналом (fail-soft),
 - падение одного источника не валит обновление (`Promise.allSettled`).
 
-## Публикация в Telegram: `scripts/publish_telegram.mjs`
+## Этап B: LLM-отбор и дедуп событий
+
+После приёмки этапа A (валидация, дедуп по URL и похожим заголовкам, `summary≉title`) новые кандидаты проходят LLM-отбор (`selectAiNewsItems` в `scripts/update_news.mjs`, экспортируется для тестов):
+
+- Кандидаты сортируются по `publishedAt` desc (тай-брейк — `normalizedUrl` asc) и обрезаются до 45; в LLM уходят только `{id, title, snippet (summary до 450 символов), source, publishedAt, radar}` — полный текст по URL не запрашивается.
+- `radar` ставится механически: `source` ∈ {«Anthropic & Claude Radar», «Gemini & Frontier Radar»} или матчит `/Radar\s*$/i`; остальные — прямые источники. Список `RSS_SOURCES` не меняется.
+- В промпт добавляется контекст «уже опубликовано»: события ленты с `|publishedAt − publishedAt кандидата| ≤ 7 дней` (не более 50, только `title/source/publishedAt`).
+- Рубрика IN/OUT: выбираются только значимые события строго про ИИ с субъектом и действием. Выходят не-ИИ гаджеты, любая реклама/скидки/партнёрские тексты (в т.ч. фикстура «Nothing Headphone за $109»), инвестиционные советы без события, мнения/how-to без нового события, дайджесты, рутинные упоминания ИИ.
+- Один вызов LLM на прогон через существующий шов `fetchNvidia` (опции `apiKey/model/fetchImpl/timeoutMs` инъектируются, как в `enhanceWithNvidia`). Ответ — строго `{"selectedIds": [...]}`, уникальные id из отправленных, не более 10.
+- Fail-closed: нет `NVIDIA_API_KEY` (0 вызовов), ошибка/таймаут сети, пустой или битый ответ, пустой `selectedIds` — новые не публикуются, старая лента записывается как есть, `exit 0`. Эвристического отката (PR #20) нет.
+- Единственный детерминированный пост-фильтр: если в выбранных вместе с прямым кандидатом есть radar с `isSimilarTitle ≥ 0.5` — radar выбывает (счётчик `droppedRadarDup`).
+- Отбор стоит после приёмки этапа A и **до** `enhanceWithNvidia`/`translateNewsItems`/слияния; невыбранные кандидаты в enhance/translate/Telegram не попадают.
+- Лог расширен строкой `Отбор ИИ-кандидатов: selectionStatus=..., selectionReason=..., sentToLlm=..., selected=..., droppedRadarDup=...`.
+
+## Публикацию в Telegram: `scripts/publish_telegram.mjs`
 
 Node 22+, без npm-зависимостей. Читает `data/news.json` и постит **новые** новости (id которых ещё нет в `data/tg_state.json`) в Telegram-канал через Bot API (`sendMessage`).
 

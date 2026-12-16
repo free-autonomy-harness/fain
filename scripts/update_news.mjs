@@ -35,6 +35,40 @@ const RSS_SOURCES = [
   { name: "9to5Google", url: "https://9to5google.com/feed/" }
 ];
 
+// Источники-«радары» (Google News): source ∈ списка или /Radar\s*$/i.
+const RADAR_SOURCE_NAMES = new Set(["Anthropic & Claude Radar", "Gemini & Frontier Radar"]);
+const RADAR_SOURCE_RE = /Radar\s*$/i;
+
+export function isRadarSource(source) {
+  const name = String(source || "").trim();
+  return RADAR_SOURCE_NAMES.has(name) || RADAR_SOURCE_RE.test(name);
+}
+
+// Метрика сходства заголовков этапа A (#294): токены без стоп-слов,
+// доля совпадений по меньшему множеству ≥ 0.5. Этап A в базовом дереве
+// отсутствует, поэтому метрика локальна и повторяет референс worker.js;
+// при слиянии #294 объединить с реализацией этапа A.
+const TITLE_STOP_WORDS = new Set(["the", "and", "for", "with", "from", "that", "this", "its", "new", "now", "how", "why", "what", "launches", "announces", "introduces", "releases", "says", "after", "over", "into", "more", "about", "can", "will", "just"]);
+
+export function tokenizeTitle(str) {
+  if (!str) return [];
+  return String(str)
+    .toLowerCase()
+    .replace(/[^a-z0-9\sа-яё]/gi, " ")
+    .split(/\s+/)
+    .filter(w => w.length > 2 && !TITLE_STOP_WORDS.has(w));
+}
+
+export function isSimilarTitle(titleA, titleB) {
+  const tokensA = tokenizeTitle(titleA);
+  const tokensB = tokenizeTitle(titleB);
+  if (tokensA.length < 3 || tokensB.length < 3) return false;
+  const setB = new Set(tokensB);
+  let matches = 0;
+  for (const t of tokensA) if (setB.has(t)) matches++;
+  return matches / Math.min(tokensA.length, tokensB.length) >= 0.5;
+}
+
 const EMPTY_SEED = { updated_at: null, sources: [], items: [] };
 
 // ---------- URL / идентификаторы ----------
@@ -401,6 +435,158 @@ export async function translateNewsItems(items, options = {}) {
   return items;
 }
 
+// ---------- Этап B: LLM-отбор ИИ-сюжетов и дедуп событий (fail-closed) ----------
+
+const SELECTION_MAX_CANDIDATES = 45;
+const SELECTION_MAX_SELECTED = 10;
+const SELECTION_DEDUP_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+const SELECTION_CONTEXT_LIMIT = 50;
+const SELECTION_SNIPPET_MAX = 450;
+
+// Кандидаты для LLM: publishedAt desc, тай-брейк normalizedUrl asc, не более 45.
+export function sortCandidatesForSelection(candidates) {
+  return (Array.isArray(candidates) ? candidates : [])
+    .filter(item => item && typeof item === "object")
+    .slice()
+    .sort((a, b) => {
+      const byDate = Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+      if (!Number.isNaN(byDate) && byDate !== 0) return byDate;
+      return normalizeUrl(a.url).localeCompare(normalizeUrl(b.url));
+    })
+    .slice(0, SELECTION_MAX_CANDIDATES);
+}
+
+function toSelectionPayload(item) {
+  return {
+    id: item.id,
+    title: typeof item.title === "string" ? item.title : "",
+    snippet: String(item.summary || "").slice(0, SELECTION_SNIPPET_MAX),
+    source: typeof item.source === "string" ? item.source : "",
+    publishedAt: item.publishedAt,
+    radar: isRadarSource(item.source)
+  };
+}
+
+// «Уже опубликовано»: items ленты в пределах ±7 дней хотя бы от одного
+// отправленного кандидата, не более 50. В промпт идут только title/source/publishedAt.
+function buildAlreadyPublishedContext(existingItems, sentCandidates) {
+  const times = sentCandidates
+    .map(item => Date.parse(item.publishedAt))
+    .filter(t => !Number.isNaN(t));
+  if (times.length === 0) return [];
+  return (Array.isArray(existingItems) ? existingItems : [])
+    .filter(isValidNewsItem)
+    .filter(item => {
+      const t = Date.parse(item.publishedAt);
+      if (Number.isNaN(t)) return false;
+      return times.some(ct => Math.abs(t - ct) <= SELECTION_DEDUP_WINDOW_MS);
+    })
+    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
+    .slice(0, SELECTION_CONTEXT_LIMIT)
+    .map(item => ({ title: item.title, source: item.source, publishedAt: item.publishedAt }));
+}
+
+export function buildSelectionPrompt(candidatePayloads, alreadyPublished) {
+  return [
+    "Ты — редактор ИИ-ленты новостей. Отбери кандидатов, которые являются значимыми событиями строго про ИИ.",
+    "",
+    "Событие = субъект + действие (кто/что сделал что: релиз, анонс, исследование, изменение доступности/политики, инцидент). Если из title+snippet нельзя назвать оба (субъект и действие) — кандидат OUT.",
+    "",
+    "IN (нужно ВСЁ сразу): значимое событие строго про ИИ — запуск/доступность модели или ИИ-продукта, исследовательский результат/бенчмарк/датасет, существенное изменение политики/доступа к ИИ-сервису, крупный инцидент ИИ-системы. Одно событие — максимум один кандидат.",
+    "",
+    "OUT (любой пункт): не-ИИ потребительская электроника и гаджеты без ИИ-события; реклама в любой форме — товары, цены, скидки, промокоды, партнёрские/дилерские тексты, «купите на Amazon», affiliate, sponsored, обзоры товара с ценой, deals-дайджесты; инвестиционные советы «какие AI-акции купить» без ИИ-события; мнения/how-to без нового события; дайджесты/подборки без одного конкретного события; рутинное упоминание ИИ в не-ИИ сюжете.",
+    "",
+    "Дедупликация событий: два кандидата — одно событие, если тот же субъект + то же действие и даты в пределах 7 дней (абсолютная разница publishedAt ≤ 7×24ч) — выбери один, самый полный; при равнозначности приоритет прямому источнику над radar. Кандидат, чьё событие уже есть в already published за 7 дней — OUT.",
+    "",
+    "Ответь СТРОГО JSON без пояснений и markdown, в формате:",
+    '{"selectedIds": ["id1", "id2"]}',
+    "Массив строк: уникальные id только из списка CANDIDATES, не более 10. Если ни один кандидат не подходит — верни {\"selectedIds\": []}.",
+    "",
+    "ALREADY PUBLISHED (событие отсюда не выбирать):",
+    JSON.stringify(alreadyPublished),
+    "",
+    "CANDIDATES:",
+    JSON.stringify(candidatePayloads)
+  ].join("\n");
+}
+
+// Строгая валидация ответа: {"selectedIds": [...]} — объект, массив уникальных
+// строк, подмножество отправленных id, длина ≤ 10. Любое нарушение — битый ответ.
+export function parseSelectionResponse(raw, sentIds) {
+  if (typeof raw !== "string") return { ok: false, reason: "llm-invalid-response" };
+  let parsed;
+  try {
+    parsed = JSON.parse(raw.trim());
+  } catch {
+    return { ok: false, reason: "llm-invalid-response" };
+  }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    return { ok: false, reason: "llm-invalid-response" };
+  }
+  const ids = parsed.selectedIds;
+  if (!Array.isArray(ids)) return { ok: false, reason: "llm-invalid-response" };
+  if (ids.length > SELECTION_MAX_SELECTED) return { ok: false, reason: "llm-invalid-response" };
+  const seen = new Set();
+  for (const id of ids) {
+    if (typeof id !== "string") return { ok: false, reason: "llm-invalid-response" };
+    if (seen.has(id)) return { ok: false, reason: "llm-invalid-response" };
+    seen.add(id);
+    if (!sentIds.has(id)) return { ok: false, reason: "llm-invalid-response" };
+  }
+  if (ids.length === 0) return { ok: false, empty: true, reason: "llm-empty-selection" };
+  return { ok: true, ids };
+}
+
+// Этап B: LLM-отбор. Fail-closed: при любой ошибке selected = [].
+// Возвращает { selected, status, reason, sentToLlm, droppedRadarDup }.
+// selected — объекты кандидатов в порядке кандидатов (порядок LLM игнорируется).
+export async function selectAiNewsItems(candidates, existingItems, options = {}) {
+  const sent = sortCandidatesForSelection(candidates);
+  if (sent.length === 0) {
+    return { selected: [], status: "no-candidates", reason: "no-candidates", sentToLlm: 0, droppedRadarDup: 0 };
+  }
+
+  const apiKey = String(options.apiKey ?? process.env.NVIDIA_API_KEY ?? "").trim();
+  if (!apiKey) {
+    return { selected: [], status: "fail-closed", reason: "no-api-key", sentToLlm: 0, droppedRadarDup: 0 };
+  }
+
+  const payloads = sent.map(toSelectionPayload);
+  const alreadyPublished = buildAlreadyPublishedContext(existingItems, sent);
+  const prompt = buildSelectionPrompt(payloads, alreadyPublished);
+
+  const raw = await fetchNvidia(apiKey, prompt, {
+    model: options.model,
+    fetchImpl: options.fetchImpl,
+    timeoutMs: options.timeoutMs,
+    logger: options.logger
+  });
+  if (raw === null) {
+    return { selected: [], status: "fail-closed", reason: "llm-unavailable", sentToLlm: sent.length, droppedRadarDup: 0 };
+  }
+
+  const parsed = parseSelectionResponse(raw, new Set(sent.map(item => item.id)));
+  if (!parsed.ok) {
+    return { selected: [], status: "fail-closed", reason: parsed.reason, sentToLlm: sent.length, droppedRadarDup: 0 };
+  }
+
+  const wanted = new Set(parsed.ids);
+  let selected = sent.filter(item => wanted.has(item.id));
+
+  // Единственный детерминированный пост-фильтр: radar + прямой кандидат с
+  // isSimilarTitle ≥ 0.5 в selected одновременно — radar выбрасывается.
+  const directs = selected.filter(item => !isRadarSource(item.source));
+  let droppedRadarDup = 0;
+  selected = selected.filter(item => {
+    if (!isRadarSource(item.source)) return true;
+    const dup = directs.some(direct => isSimilarTitle(item.title, direct.title));
+    if (dup) droppedRadarDup++;
+    return !dup;
+  });
+
+  return { selected, status: "ok", reason: null, sentToLlm: sent.length, droppedRadarDup };
+}
+
 // ---------- Чтение / слияние / запись ленты ----------
 
 export function isValidNewsItem(item) {
@@ -482,11 +668,16 @@ async function main() {
   }
 
   const built = incoming.map(item => buildItem(item, item.source)).filter(Boolean);
-  await enhanceWithNvidia(built);
+
+  // Этап B: LLM-отбор до enhance/translate/merge. Не выбранные кандидаты
+  // в enhance/translate/ленту/Telegram не попадают. Fail-closed: новые items не добираются.
+  const selection = await selectAiNewsItems(built, news.items, { apiKey: process.env.NVIDIA_API_KEY });
+  const selected = selection.selected;
+  await enhanceWithNvidia(selected);
 
   // Перевод после слияния: первыми — самые свежие item, включая уже лежащие
   // в news.json без title_ru (старый backlog догоняется по бюджету вызовов).
-  const merged = mergeNewsItems(news.items, built, now);
+  const merged = mergeNewsItems(news.items, selected, now);
   await translateNewsItems(merged);
 
   const sources = [...new Set(merged.map(item => item.source).filter(Boolean))].sort();
@@ -502,7 +693,8 @@ async function main() {
   const failed = results.filter(result => result.status === "rejected").length;
   const translated = merged.filter(item => item.title_ru || item.summary_ru).length;
   console.log(`Обновлено: ${new Date(now).toISOString()}`);
-  console.log(`Источников в ленте: ${sources.length}, новых: ${built.length}, переведено: ${translated}, всего item: ${merged.length}, ошибок источников: ${failed}`);
+  console.log(`Источников в ленте: ${sources.length}, новых: ${selected.length}, кандидатов: ${built.length}, переведено: ${translated}, всего item: ${merged.length}, ошибок источников: ${failed}`);
+  console.log(`Отбор ИИ-кандидатов: selectionStatus=${selection.status}, selectionReason=${selection.reason}, sentToLlm=${selection.sentToLlm}, selected=${selection.selected.length}, droppedRadarDup=${selection.droppedRadarDup}`);
 }
 
 if (import.meta.main) {
