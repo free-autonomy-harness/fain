@@ -1,14 +1,11 @@
 {
-  "updated_at": "2026-12-16T01:19:25.514Z",
+  "updated_at": "2026-12-16T03:13:34.635Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Gemini & Frontier Radar",
-    "Google AI",
     "Google DeepMind",
-    "Hugging Face",
-    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
@@ -37,6 +34,18 @@
       "lang": "en",
       "title_ru": "Google устанавливает миграцию и лимиты данных Gemini Decision 2 - Limapagi",
       "summary_ru": "Google устанавливает миграцию и лимиты данных Gemini Decision 2 Limapagi"
+    },
+    {
+      "id": "fain_1vc7lw0",
+      "title": "Google Launches Gemini Decision 2 for Faster AI Decisions - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ySThuQkJab0hZNXkyOFl6TmJtbmpQSWt6RG1hSWZ3aFJjbVFCY1hVcHJmWmdjVmQwNmcwYV94a1dWMXBqc0ZHV0liR09POUFzUm95VktwcGVmaTlweGMxXy00Qmg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T00:34:30.000Z",
+      "summary": "Google Launches Gemini Decision 2 for Faster AI Decisions &nbsp;&nbsp; cwibc.co.id",
+      "analysis": "Google анонсировал Gemini Decision 2 — новую версию модели, ориентированную на ускорение принятия решений ИИ. Это позволяет компании укрепить позиции в секторе корпоративной автоматизации и конкурировать с другими разработчиками автономных агентов. Ожидается, что обновление сократит время отклика и повысит точность сложных бизнес-задач.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Decision 2 для более быстрого принятия решений с помощью ИИ - cwibc.co.id",
+      "summary_ru": "Google запускает Gemini Decision 2 для более быстрого принятия решений с помощью ИИ cwibc.co.id"
     },
     {
       "id": "fain_caeoo0",
@@ -70,7 +79,21 @@
       "publishedAt": "2026-12-16T00:04:40.000Z",
       "summary": "Google’s Gemini Decision 2 skips the essay and shares a benchmark crown &nbsp;&nbsp; Digg",
       "analysis": "Новая версия Gemini от Google делит лидирующие позиции в бенчмарках, при этом отказываясь от развёрнутой аргументации в стиле эссе. Это позволяет модели оставаться лаконичной и эффективной, не уступая в точности конкурентам. Подобный подход говорит о приоритете баланса между качеством ответов и вычислительными затратами.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google Gemini Decision 2 не пишет эссе и делит первенство в бенчмарках — Digg",
+      "summary_ru": "Google Gemini Decision 2 не пишет эссе и делит первенство вベンчмарках Digg"
+    },
+    {
+      "id": "fain_7sgst",
+      "title": "Google prepares Lyria 4 music model and Gemini Decision 2 - TestingCatalog AI News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGpFQWVHa0RSX0lBR2x4cWhCelZnV3dxZk40UVA0VGhoQXFqbkhnajhSSDBvYTRBWk41dTRxekkzQUI2OTlGM1B2MXdndzA3WGxkTGpHVGFvZjlDMnkzVlhIODM1aUZVUHFDSzlpVEZiSUFIVk1yQ3ZlR0lsa0RzczJWQTdhc09uNWdoZmZ6WE13cVE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T00:04:29.000Z",
+      "summary": "Google prepares Lyria 4 music model and Gemini Decision 2 &nbsp;&nbsp; TestingCatalog AI News",
+      "analysis": "Google готовит выпуск музыкальной модели Lyria 4 и обновлённой версии Gemini Decision 2, что свидетельствует о расширении компании в области генеративного аудио и принятия решений. Эти разработки подчёркивают стремление Google усилить позиции на рынке ИИ, предлагая специализированные решения для творчества и аналитики. Новые модели должны помочь корпорации конкурировать с другими лидерами отрасли в сфере мультимодальных и узкоспециализированных нейросетей.",
+      "lang": "en",
+      "title_ru": "Google готовит музыкальную модель Lyria 4 и Gemini Decision 2 - TestingCatalog AI News",
+      "summary_ru": "Google готовит музыкальную модель Lyria 4 и Gemini Decision 2 TestingCatalog AI News"
     },
     {
       "id": "fain_19pfhgp",
@@ -80,7 +103,9 @@
       "publishedAt": "2026-12-15T23:54:07.000Z",
       "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Toda",
       "analysis": "Выпуск Fly Sprites 2.0 позволяет интегрировать изолированную среду выполнения кода в Datasette Agent для импорта произвольных данных и сложных операций очистки, недоступных через чистый SQL. Использование песочницы Fly повышает безопасность при запуске пользовательского кода в рамках инструмента. Это расширяет функциональные возможности Datasette Agent, сохраняя защищенность среды выполнения.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Использование Fly Sprites в качестве изолированной среды выполнения кода для Datasette Agent (Advent Day 15)",
+      "summary_ru": "Использование Fly Sprites в качестве изолированной среды выполнения кода для Datasette Agent (Advent Day 15) Fly.io выпустила Sprites 2.0 сегодня — улучшенную версию своего продукта для изоляции Sprites, о котором я впервые написал ещё в январе. Я искал способы добавить изолированное выполнение кода в Datasette Agent, чтобы поддерживать такие вещи, как импорт произвольных данных и запуск операций очистки данных, которые невозможно выразить только с помощью SQL-запросов. Toda"
     },
     {
       "id": "fain_y70km8",
@@ -131,6 +156,18 @@
       "summary_ru": "Google Представляет ИИ-модель принятия решений следующего поколения Gemini Decision 2: Улучшенная производительность и скорость по неизменным ценам 富途牛牛"
     },
     {
+      "id": "fain_1ulju8",
+      "title": "Ultra-Low Latency! Next-Generation Fast Decision Model “Gemini Decision 2” Announced - jetstream.blog",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EYXBPX3pwdzhPZklsQmpERS1aYmxoaTd6WTFveURweG8xQWc0aUd2cVZkQXU1WXlScU5FX1VXR1o1dzMwRi1tQ0ZVMjBoUkdVUDhRTEVRVQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T23:25:07.000Z",
+      "summary": "Ultra-Low Latency! Next-Generation Fast Decision Model “Gemini Decision 2” Announced &nbsp;&nbsp; jetstream.blog",
+      "analysis": "Анонс Gemini Decision 2 с акцентом на сверхмалую задержку свидетельствует о переходе в развитии ИИ от наращивания размера моделей к оптимизации скорости принятия решений. Новая модель ориентирована на критически важные для времени сценарии — финансы, автономные системы и промышленную автоматизацию. Если характеристики подтвердятся, решение может усилить конкуренцию на рынке пограничных моделей и ускорить внедрение ИИ в оперативные бизнес-процессы.",
+      "lang": "en",
+      "title_ru": "Ультранизкая задержка! Анонсирована модель быстрого принятия решений нового поколения «Gemini Decision 2» — jetstream.blog",
+      "summary_ru": "Ультранизкая задержка! Анонсирована модель быстрого принятия решений нового поколения «Gemini Decision 2» jetstream.blog"
+    },
+    {
       "id": "fain_1f12gzj",
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
@@ -138,7 +175,8 @@
       "publishedAt": "2026-12-15T22:58:14.000Z",
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "summary_ru": "Релиз: datasette-agent-sandbox-sprites 0.1a0. Новый плагин для Datasette Agent, который позволяет сессиям вашего агента выполнять код в песочнице на базе нового Sprites 2.0 от Fly. Подробности — в сегодняшней видео-демонстрации. Теги: datasette-agent , datasette , fly , sandboxing"
     },
     {
       "id": "fain_6a9y5k",
@@ -148,7 +186,8 @@
       "publishedAt": "2026-12-15T22:50:58.000Z",
       "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "summary_ru": "Релиз: datasette-agent-sandbox 0.1a0. Базовая абстракция, которая в настоящее время поддерживает только datasette-agent-sandbox-sprites. Теги: datasette-agent, sandboxing, datasette"
     },
     {
       "id": "fain_4jsocv",
@@ -158,7 +197,9 @@
       "publishedAt": "2026-12-15T22:45:52.000Z",
       "summary": "Gemini Decision 2 Ties for Top Spot on Artificial Analysis Decision Index &nbsp;&nbsp; news.lavx.hu",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Decision 2 делит первое место в индексе Artificial Analysis Decision Index",
+      "summary_ru": "Gemini Decision 2 делит первое место в индексе Artificial Analysis Decision Index"
     },
     {
       "id": "fain_1hcytqg",
@@ -168,7 +209,9 @@
       "publishedAt": "2026-12-15T22:45:00.000Z",
       "summary": "Google Launches Gemini Decision 2 Model with Enhanced Accuracy and Speed &nbsp;&nbsp; Blockchain News",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Decision 2 Model с повышенной точностью и скоростью - Blockchain News",
+      "summary_ru": "Google запускает Gemini Decision 2 Model с повышенной точностью и скоростью Blockchain News"
     },
     {
       "id": "fain_1844b5a",
@@ -178,7 +221,8 @@
       "publishedAt": "2026-12-15T22:27:05.000Z",
       "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "summary_ru": "Релиз: datasette-secrets 0.3a1 Этот плагин позволяет управлять секретами (API-ключи и прочее) напрямую в экземпляре Datasette, сохраняя их как зашифрованные значения в вашей базе данных internal.db. Новый выпуск исправляет одну мелкую ошибку и обновляет интерфейс. Теги: datasette"
     },
     {
       "id": "fain_zeue5u",
@@ -221,6 +265,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_w2oc7s",
+      "title": "Gemini Decision 2 Matches GLiDE’s Score at Higher Test Cost - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU05SVGRkRU5OckdfOHh2UlZ4VTlpME1peGp3LTVqb2hsTmtjV1N0NzhaOWxhbFlKd1p0bnV1LTlNSjdHZlRFSHNuQ2QyQ3llRW1iWHFpNnZEYnhna0RBVlRySFJ3X3B3dGFUSWNnT2dIQ2MxTDEzQVZRRExSQXlZWWF3U2VVZEN2c3Jua2VmamNyZTlmUWN2Rg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-15T22:13:27.000Z",
+      "summary": "Gemini Decision 2 Matches GLiDE’s Score at Higher Test Cost &nbsp;&nbsp; The Defiant",
+      "analysis": "Gemini Decision 2 показала результаты на уровне GLiDE, однако ценой более высоких затрат на тестирование. Равенство по баллам при увеличенных расходах делает модель менее привлекательной с точки зрения стоимостной эффективности. Это может сдерживать её коммерческое внедрение до дальнейшей оптимизации затрат.",
+      "lang": "en"
+    },
+    {
       "id": "fain_zwqhdf",
       "title": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price - StreetInsider",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUk1d0JrRkE1cUNwZGMzUWFIU0tNbEdwX29uOHFPblFyMkNCcndJVEg2WHZocDBGcmVmT3l2WVlFcGJrQW1TSFZ2RkJ5U19JaFlQMEJKUEFIcE55UjhlOWp3b1ZIMzc1SjdHT3B2NmhKWm9IdGg0QWhod0ozZ1Jzc3dDcnp4azdjVjAzM1RLZlROUUZTdDV6RGRZLXRmZTJkVzBXdzhjeUVQZjJtV250N241cExPMUVhVFlrb09wbzhlZWc4Uy1tdFhDOXZrQQ?oc=5",
@@ -228,6 +282,16 @@
       "publishedAt": "2026-12-15T22:07:30.000Z",
       "summary": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price &nbsp;&nbsp; StreetInsider",
       "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_11urqsn",
+      "title": "Humans can no longer keep pace with AI, says British Anthropic exec - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHVXcWF3NWhjRl9wS3ZfTEFOZzc0U2RGY2JOYnUzNS1jQ1Q4RlNIWk8wOV84OHpRZ1pHUHJua2RMTHp2SVZESmQ0VG5saXp1WDRZSHF5T0NicHN1WDU1dXZ1cnN5MGVMbW1kZlJfa196enpkY3hvY3k3cDRFVHNlQnBTUkVGc3Y4UV9j?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-15T22:05:37.000Z",
+      "summary": "Humans can no longer keep pace with AI, says British Anthropic exec &nbsp;&nbsp; Yahoo Tech",
+      "analysis": "Выступление представителя Anthropic подчёркивает растущий разрыв между скоростью развития искусственного интеллекта и способностью человека адаптироваться к этим изменениям. Это сигнал о необходимости срочно выработать нормы регулирования и меры безопасности, чтобы управление ИИ оставалось эффективным. Без такого подхода риск потери контроля над технологиями значительно возрастает.",
       "lang": "en"
     },
     {
@@ -480,57 +544,6 @@
       "analysis": "Google DeepMind представил Lyria 4 — обновлённую модель генерации музыки, которая смещает акцент с полной автоматизации на взаимодействие с музыкантом. Система позиционируется как инструмент со-производства, помогающий авторам сочинять, аранжировать и дорабатывать треки в режиме реального времени. Это отражает общий тренд индустрии: генеративный ИИ в музыке становится гибридным соавтором, а не заменой человеческому креативу.",
       "lang": "en",
       "title_ru": "Lyria 4: Эволюция генерации музыки в со-создание"
-    },
-    {
-      "id": "fain_5rmuvb",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-15T18:00:53.000Z",
-      "summary": "",
-      "analysis": "NVIDIA совместно с Kumo-Labs представила модель для предсказаний на табличных данных, которая добавляет возможности инконтекстного обучения в больших языковых моделях. Это позволяет LLM эффективнее обрабатывать структурированные данные без необходимости дообучения, расширяя сценарии применения ИИ в аналитике и бизнесе. Инновация может значительно ускорить работу с таблицами и реляционными данными в корпоративных решениях.",
-      "lang": "en",
-      "title_ru": "NVIDIA Kumo-Labs Tabular Language Prediction Model привносит Tabular In-Context Learning в LLMs"
-    },
-    {
-      "id": "fain_68k0a2",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-15T18:00:31.000Z",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_kn5fsm",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_dk8ptl",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_100h0gr",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "analysis": "",
-      "lang": "en"
     }
   ]
 }
