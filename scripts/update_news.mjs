@@ -270,7 +270,7 @@ async function fetchFeed(source, now) {
     return { items: parseFeedXml(xml, source.name, now), failed: false };
   } catch (err) {
     console.warn(`Ошибка парсинга ${source.name}: ${err.message}`);
-    return { items: [], failed: false };
+    return { items: [], failed: true }; // парсинг не удался — считаем источник упавшим
   }
 }
 
