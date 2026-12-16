@@ -1,16 +1,122 @@
 {
-  "updated_at": "2026-12-16T03:13:34.635Z",
+  "updated_at": "2026-12-16T05:14:27.681Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
-    "Ars Technica AI",
     "Gemini & Frontier Radar",
-    "Google DeepMind",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_q7cxrn",
+      "title": "What is Gemini Decision 2? Google's new AI model scores choices instead of writing answers - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2dXNS1Vd1RKLURjbmRsNkExTHR1d0NZdlEyV3lub1lVWjBsVG1vazRNVHVnMll1RmZvaHA0SWxQd05XUzZsd1RaX3FQYzl2blFQTkQyWjJVTE5pekUybWZtMDM1cHMtU0tQS1BXUkg3ZGliTE5McGR6VzhtMmY0aGl1ZVBaWm9zUGhaUmFISG1hcTdxTnlrTndDalo4WUtHZ0doUg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T04:58:17.000Z",
+      "summary": "What is Gemini Decision 2? Google's new AI model scores choices instead of writing answers &nbsp;&nbsp; Nacionale",
+      "analysis": "Google анонсировал Gemini Decision 2 — модель, которая не пишет ответы, а оценивает и ранжирует предложенные варианты решений. Это смещает фокус ИИ с генерации контента на поддержку принятия решений, что может повысить точность в аналитике и стратегическом планировании. Такой подход также помогает снизить риск галлюцинаций за счёт опоры на существующие альтернативы.",
+      "lang": "en",
+      "title_ru": "Что такое Gemini Decision 2? Новая ИИ-модель Google оценивает варианты вместо того чтобы писать ответы",
+      "summary_ru": "Что такое Gemini Decision 2? Новая ИИ-модель Google оценивает варианты вместо того чтобы писать ответы"
+    },
+    {
+      "id": "fain_1cl66w8",
+      "title": "Google introduces Gemini Decision 2 with 256K context, faster processing and improved accuracy - FoneArena.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGtVOVN2dVFJNS1LT3VFNTNxN090STBqdGROdmxSSzBOQ013aThwc3JPSkRycW1UWTlpSlpDeU9wYVVRMTE3UVp3ZUJ6Q0pRblpDeFU5M3ZJUFJPMEt4YmpUbXIySWNJVU5pZ0hZaFJTdjhjckcxNmk0QUw5UUFHeVp30gGHAUFVX3lxTE5hcG1CWlpTRHNNSndUSnRZYWpVNzM2dEttZ1EwSGkxcTZJeXc2N1dQVXBDQVp1UGNqM0Y1cDVXZEdWcmxwN01nMS1iNGZfWloxd2ttZV9sdTYzdXl4SVBFVXBkMGotNnZYeTFXZkRLZXVNclI1azRwLTlseTRncGRhaGk1dUhUMA?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T04:20:47.000Z",
+      "summary": "Google introduces Gemini Decision 2 with 256K context, faster processing and improved accuracy &nbsp;&nbsp; FoneArena.com",
+      "analysis": "Google анонсировал Gemini Decision 2 с контекстным окном на 256K токенов, что значительно расширяет возможности анализа длинных текстов и сложных запросов. Улучшение скорости обработки и точности делает модель более привлекательной для корпоративных и высоконагруженных задач. Новый релиз укрепляет позиции Google в гонке передовых языковых моделей.",
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Decision 2 с контекстом 256K, более быстрой обработкой и повышенной точностью - FoneArena.com",
+      "summary_ru": "Google представляет Gemini Decision 2 с контекстом 256K, более быстрой обработкой и повышенной точностью - FoneArena.com"
+    },
+    {
+      "id": "fain_1dn5u00",
+      "title": "Gemini Decision 2: What It Does, Price and How to Try It - Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rd3hSR3NrQzJHb1NFOV9UWUMyamdELWtRMkFEM0JwcGNUOW9uSnEya1FBY3VjSC03RU5raFJYUXFXOU1MdDBMOVdBd1VWZnI1d0JzRmxYWmNjdy1W?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T03:43:26.000Z",
+      "summary": "Gemini Decision 2: What It Does, Price and How to Try It &nbsp;&nbsp; Digital Boom",
+      "analysis": "В материале представлен обзор новой версии Gemini Decision 2, включая её ключевые функции, стоимость и способы доступа для пользователей. Однако в приведённом фрагменте отсутствуют конкретные цифры и подробности, что затрудняет оценку реальной востребованности продукта. Анонс свидетельствует о продолжении разработки инструментов Gemini для принятия решений, но требует уточнения официальными источниками.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2: Что он делает, цена и как попробовать - Digital Boom",
+      "summary_ru": "Gemini Decision 2: Что он делает, цена и как попробовать &nbsp;&nbsp; Digital Boom"
+    },
+    {
+      "id": "fain_1po9hyz",
+      "title": "Gemini Decision 2 vs Gemini Decision 1: What 13 Points Buy - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kZmFhVlhPQkI5dGZ6WnpvU0U0SzlyWFpLaF91ZldjaXcyTmE1QWFUVGpOZ0N4RlZZajJpbzNScXVaWjUtTjRxeUsxbWg5aEt4RDZMX25tcXl3ZndXcXVtR0dNVVpVVm5Za1lYY2dYNTFmQWRRN3hMSg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T03:43:00.000Z",
+      "summary": "Gemini Decision 2 vs Gemini Decision 1: What 13 Points Buy &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение Gemini Decision 2 и Gemini Decision 1 от OrcaRouter фиксирует разницу в 13 баллов, что, по данным источника, отражает прирост возможностей новой версии. Это дает пользователям ориентир для оценки целесообразности перехода с учетом соотношения затрат и качества принятия решений. Такой обзор помогает различать поколения моделей при построении стратегии маршрутизации запросов.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2 против Gemini Decision 1: что дают 13 баллов — OrcaRouter",
+      "summary_ru": "Gemini Decision 2 против Gemini Decision 1: что дают 13 баллов — OrcaRouter"
+    },
+    {
+      "id": "fain_1tj1wqt",
+      "title": "Gemini Decision 2 vs Microsoft-Decision-1.1: 11 Points Apart - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYU0Nod1QxUjEyZ1FaejJlYktMVzV5T1l0THowR3QzMkdWaUF1RHpUeGdLb0pnYk5CRmh4WV9hT0M2T081aDJKMHpyYzM3MXNaZ2tMZk5qbWVac1ZISFdHX3lhdXVBWEhrbmVBUnNJUnE4dW5NQV9rTzRzeWd6Ync?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T03:42:01.000Z",
+      "summary": "Gemini Decision 2 vs Microsoft-Decision-1.1: 11 Points Apart &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение Gemini Decision 2 и Microsoft Decision-1.1, проведенное OrcaRouter, зафиксировало разрыв в 11 баллов в пользу модели Google. Это указывает на заметное превосходство Gemini Decision 2 по ключевым метрикам принятия решений. Данные укрепляют позиции Google в гонке frontier-моделей ИИ-агентов.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2 vs Microsoft-Decision-1.1: разница в 11 баллов - OrcaRouter",
+      "summary_ru": "Gemini Decision 2 vs Microsoft-Decision-1.1: разница в 11 баллов - OrcaRouter"
+    },
+    {
+      "id": "fain_gl65x4",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "analysis": "Мета запускает приложение Muse в Индии сразу после того, как вынудила сторонний клиент Instinct уйти с WhatsApp. На старте сервис будет доступен только для пользователей iOS, что свидетельствует о стратегии компании по закрытию экосистемы и вытеснению независимых альтернатив. Вероятно, это усилит контроль Meta над мессенджерным рынком в регионе.",
+      "lang": "en",
+      "title_ru": "Meta запускает Muse в Индии после удаления Instinct из WhatsApp",
+      "summary_ru": "Приложение Muse будет доступно только на iOS в Индии на момент запуска"
+    },
+    {
+      "id": "fain_1uvxjw0",
+      "title": "Google’s Top-Ranked Decision-Making Model: 1-Second 100-PDF Scanning, 42% Speed Boost, Unchanged Pricing - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11Nmg1ZGxRM3VXNjRfakM3NW8wdm52X0lrLVE4X0RhMzBvQ1NmaFo1UUZscWoxekpCOVVmcFNqa0ZTVi1mTlhHT2ZNTmI3emhOYjA0?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T03:40:49.000Z",
+      "summary": "Google’s Top-Ranked Decision-Making Model: 1-Second 100-PDF Scanning, 42% Speed Boost, Unchanged Pricing &nbsp;&nbsp; 36Kr",
+      "analysis": "Google представил высокорейтинговую модель принятия решений, которая сканирует 100 PDF-файлов за одну секунду и работает на 42% быстрее при неизменных ценах. Сочетание рекордной скорости и доступности укрепляет позиции компании на рынке корпоративного ИИ и автоматической обработки документов. Это может усилить давление на конкурентов и ускорить внедрение таких технологий в бизнесе.",
+      "lang": "en",
+      "title_ru": "Google's Лучшая в рейтинге модель принятия решений: сканирование 100 PDF за 1 секунду, рост скорости на 42%, цены без изменений — 36Kr",
+      "summary_ru": "Google's Лучшая в рейтинге модель принятия решений: сканирование 100 PDF за 1 секунду, рост скорости на 42%, цены без изменений — 36Kr"
+    },
+    {
+      "id": "fain_bd2xtg",
+      "title": "Google: Releasing Gemini Decision 2, Our Late - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVJhTThBWmR1LVNUTXJ1Nks3NVFPRkg0WU9lSWNsYjk2S0QwanV0X3VaN002djJaYlVMRGNFMG50Tmx5SUl0allDaEU4RllZZHZsenVOUktTMElxRmNvbWhyaU9nUU5BLVQxOFppa21nU0Z6UGRPUW9aUUZVel9NaHdOSGFUUUF3ZmpGc25uSXhJZ0ZrdGhxWkZsUG1FVkMySlhVUVpOekh2UXJVb1Nv?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T01:57:09.000Z",
+      "summary": "Google: Releasing Gemini Decision 2, Our Late &nbsp;&nbsp; Moomoo",
+      "analysis": "Google анонсировал выпуск Gemini Decision 2, расширяя линейку ИИ-моделей для автоматизированного принятия решений. Судя по данным, продукт выходит с опозданием относительно конкурентов, что может замедлить его распространение на рынке. Тем не менее, интеграция с экосистемой Gemini и ресурсами Google обеспечит ему спрос среди корпоративных клиентов.",
+      "lang": "en",
+      "title_ru": "Google: Выпускаем Gemini Decision 2, наше позднее - Moomoo",
+      "summary_ru": "Google: Выпускаем Gemini Decision 2, наше позднее Moomoo"
+    },
+    {
+      "id": "fain_11sqzjj",
+      "title": "Gemini Decision 2: Google's Faster Decision Model - Talk Android",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVBWSW54aUdzanEyTW10dmxzZVZOeFNjMEV2bV9rYlBJZDdnbjVtal82a2lYOURUMXhmV1JIZFEyVnRPRHJseWk5cnFNZ2Q0VFE5bW9LSXJhRzNmbGxkdWlmaThqZE1SRVdFWGFqSmp5ZTBycnk0OWY3dHRTWDRmNw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T01:25:03.000Z",
+      "summary": "Gemini Decision 2: Google's Faster Decision Model &nbsp;&nbsp; Talk Android",
+      "analysis": "Google анонсировал Gemini Decision 2 — более быструю модель принятия решений, направленную на ускорение работы ИИ-сервисов. Ключевым улучшением стало снижение задержек при обработке запросов, что должно сделать систему эффективнее в задачах реального времени. Подробности об архитектуре и сравнительных тестах пока не раскрыты.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2: более быстрая модель принятия решений от Google - Talk Android",
+      "summary_ru": "Gemini Decision 2: более быстрая модель принятия решений от Google Talk Android"
+    },
     {
       "id": "fain_12yjb8b",
       "title": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
@@ -176,7 +282,7 @@
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-agent-sandbox-sprites 0.1a0. Новый плагин для Datasette Agent, который позволяет сессиям вашего агента выполнять код в песочнице на базе нового Sprites 2.0 от Fly. Подробности — в сегодняшней видео-демонстрации. Теги: datasette-agent , datasette , fly , sandboxing"
+      "summary_ru": "Релиз: datasette-agent-sandbox-sprites 0.1a0 Новый плагин для Datasette Agent, который позволяет сессиям вашего агента выполнять код в песочнице на базе новых Sprites 2.0 от Fly. Подробности — в сегодняшнем видео-демо. Теги: datasette-agent, datasette, fly, sandboxing"
     },
     {
       "id": "fain_6a9y5k",
@@ -453,97 +559,6 @@
       "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_1hvjito",
-      "title": "Review: Amazon’s Alexa Tablet 11 is a remarkably good choice, especially when it’s on sale",
-      "url": "https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T19:30:49.000Z",
-      "summary": "The Android tablet space isn’t as bare as it once was, but knowing which model to recommend isn’t always easy. With its new Alexa Tablet 11, though, Amazon scores an easy win – when the sale price kicks in, at least. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1rii1h3",
-      "title": "Google Fi network switching rolls out on Pixel 9 or newer",
-      "url": "https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T19:11:39.000Z",
-      "summary": "Following last month’s announcement , Google Fi confirmed today that “super network automatic switching is now live” for the Pixel 9, 10, and 11. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_8cwr33",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-15T19:00:00.000Z",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1s67n7j",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-15T18:49:20.000Z",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ksrdo9",
-      "title": "Muse AI now has a Windows app",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-15T18:46:25.000Z",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1bmwxhv",
-      "title": "Today’s Android app deals and freebies: FrogBoy, Paper Mayhem, Overrogue, more",
-      "url": "https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T18:39:47.000Z",
-      "summary": "Today’s best Google Play app and game deals are ready, including FrogBoy, Paper Mayhem, Market Street Tycoon Simulator, Football Drama, RPG Overrogue, RPG Alphadia Genesis, and more. Alongside the Amazon all-time low on Galaxy Watch 9 and Galaxy Watch Ultra 2 at up to $192 off , we are also featuring the ongoing Google holiday deals with Pixel 11 Pro up to $520 off and Pixel Watch 5 $170 off as well as up to 60% off Amazon Devices : Echo gear, th",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1lf2gvm",
-      "title": "Anthropic cofounder Jack Clark hits back at critics who accuse the company of ‘regulatory capture’ - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWm85dTk0SU4ybldGLW5rQWVINTFLZGluSUQ4d3pscmdBclpqLUpVcHhfenhkLUtuakZlNWJONmVJOWUwYlJEcTl2bFU3ek5mYm9PUFVwYUVmR2tScjlaX2tiWjlBLVQ5RDNfV2pxVThkZE0yVWFmSGxnVG9VRWo1SWo4aEdzWVM5dldSTW9YYlBad1l0T0ZjV25WSl8zb1h0TTN1MS0tb2djTWJfYXBDSWx2aEJESTU5U1dVZkFJWTBKQQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-15T18:26:00.000Z",
-      "summary": "Anthropic cofounder Jack Clark hits back at critics who accuse the company of ‘regulatory capture’ &nbsp;&nbsp; Fortune",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1t1w1gw",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-15T18:12:17.000Z",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1w26ju8",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "Google DeepMind",
-      "publishedAt": "2026-12-15T18:01:30.000Z",
-      "summary": "",
-      "analysis": "Google DeepMind представил Lyria 4 — обновлённую модель генерации музыки, которая смещает акцент с полной автоматизации на взаимодействие с музыкантом. Система позиционируется как инструмент со-производства, помогающий авторам сочинять, аранжировать и дорабатывать треки в режиме реального времени. Это отражает общий тренд индустрии: генеративный ИИ в музыке становится гибридным соавтором, а не заменой человеческому креативу.",
-      "lang": "en",
-      "title_ru": "Lyria 4: Эволюция генерации музыки в со-создание"
     }
   ]
 }
