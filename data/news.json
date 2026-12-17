@@ -1,16 +1,88 @@
 {
-  "updated_at": "2026-12-17T17:33:11.363Z",
+  "updated_at": "2026-12-17T18:28:25.269Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Gemini & Frontier Radar",
     "Google AI",
-    "MIT Tech Review AI",
+    "Hugging Face",
+    "OpenAI",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_mg9bel",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-17T18:12:25.000Z",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+      "analysis": "Новая функция Quick Write в десктопном приложении Claude позволяет диктовать текст напрямую в любые сторонние приложения и веб-сайты под Windows, Mac и Linux, минуя необходимость копирования из самого чат-бота. Это делает взаимодействие с ИИ более бесшовным и существенно ускоряет ввод текста в рабочих процессах. Таким образом, Anthropic расширяет экосистему Claude из отдельного интерфейса в системный уровень ввода.",
+      "lang": "en",
+      "title_ru": "Теперь вы можете использовать Claude для диктовки текста в других приложениях и на веб-сайтах",
+      "summary_ru": "Новая бета-функция quick write в приложении Claude для рабочего стола позволяет диктовать текст через ИИ прямо в других приложениях на Windows, Mac и Linux, вместо копирования диктовок из приложения Claude. После включения quick write в настройках Claude вы можете нажать на текстовое поле в […]"
+    },
+    {
+      "id": "fain_dhh5oj",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T18:09:35.000Z",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "analysis": "Lovable выходит за рамки веб-разработки, позволяя пользователям создавать, тестировать и публиковать нативные приложения для iOS и Android с помощью ИИ. Это существенно снижает порог входа в мобильную разработку и ускоряет вывод продуктов в App Store и Google Play. Такое расширение укрепляет позиции платформы в сегменте no-code/low-code решений.",
+      "lang": "en",
+      "title_ru": "Lovable теперь позволяет vibe-кодить нативные приложения для iOS и Android",
+      "summary_ru": "Конструктор приложений на базе ИИ расширяет возможности за пределы веб-приложений, помогая пользователям создавать, тестировать и публиковать нативные мобильные приложения в магазинах приложений Apple и Google."
+    },
+    {
+      "id": "fain_u2uszi",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T18:00:31.000Z",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "analysis": "Мета открыла доступ к голосовой модели Muse для внешних разработчиков, позволяя интегрировать её в собственные приложения без обучения с нуля. Это расширяет возможности создания голосовых интерфейсов и укрепляет позиции компании на рынке Voice AI. Решение направлено на привлечение сторонних сервисов в экосистему Meta.",
+      "lang": "en",
+      "title_ru": "Meta’s Muse хочет стать голосом вашего приложения",
+      "summary_ru": "Та же модель, которая обеспечивает голосовые взаимодействия Muse, теперь доступна разработчикам."
+    },
+    {
+      "id": "fain_1l2gncv",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T18:00:08.000Z",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "analysis": "Компания Anthropic расширяет голосовые возможности Claude, добавляя управление задачами, создание писем и живой перевод разговоров. Это делает Claude более универсальным помощником для повседневной продуктивности и межкультурной коммуникации. Обновление усиливает позиции Claude в сегменте голосовых ИИ-интерфейсов.",
+      "lang": "en",
+      "title_ru": "Claude теперь позволит запускать задачи и писать электронные письма голосом",
+      "summary_ru": "Claude теперь также может переводить разговор с другим человеком в реальном времени"
+    },
+    {
+      "id": "fain_1c1r73m",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "summary": "",
+      "analysis": "Версия Granite Switch 4.1.2 направлена на расширение возможностей frontier-моделей, вероятно, за счёт модульного или переключаемого архитектурного подхода. Размещение на Hugging Face упрощает доступ к модели и её интеграцию в существующие пайплайны разработки. Ожидается, что обновление улучшит баланс между качеством генерации и вычислительной эффективностью.",
+      "lang": "en",
+      "title_ru": "Granite Switch 4.1.2: расширение передовых моделей с помощью Granite Switch"
+    },
+    {
+      "id": "fain_1skxvzm",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T17:42:57.000Z",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "analysis": "Правлению Nvidia предстоит дать публичные показания по делу о предполагаемой контрабанде чипов для ИИ в Китай. Раздраженные законодателями требуют от компании разъяснений о её роли в обходе экспортных ограничений. Ситуация усиливает регуляторное давление и геополитические риски для Nvidia на фоне ужесточения американского контроля над технологиями.",
+      "lang": "en",
+      "title_ru": "Правлению Nvidia предписано дать публичные показания о контрабанде чипов в следующем году",
+      "summary_ru": "Раздраженные законодатели хотят получить больше ответов о роли Nvidia в предполагаемой контрабанде ИИ-чипов в Китай."
+    },
     {
       "id": "fain_9h7kmx",
       "title": "Mistral 5.0 Flash vs Gemini 4 Carbon: 48x Cost Gap - OrcaRouter",
@@ -91,7 +163,9 @@
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "analysis": "Новое приложение Google Finance для iOS позволяет отслеживать инвестиционные портфели в режиме реального времени и получать мгновенную аналитику на базе искусственного интеллекта. Запуск на платформе Apple расширяет аудиторию сервиса и усиливает конкуренцию на рынке мобильных финансовых инструментов.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Попробуйте новое приложение Google Finance на iOS для получения рыночных данных в реальном времени и мгновенных инсайтов.",
+      "summary_ru": "Новое приложение Google Finance теперь доступно на iOS. Отслеживайте инвестиционные портфели с данными в реальном времени и получайте мгновенные инсайты на базе ИИ. Скачайте приложение уже сегодня."
     },
     {
       "id": "fain_1j8vs8o",
@@ -113,7 +187,9 @@
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "summary": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work &nbsp;&nbsp; SiliconANGLE",
       "analysis": "Углубление интеграции Box с Claude от Anthropic расширяет возможности ИИ-агентов по автономной обработке корпоративного контента и данным. Это позволит автоматизировать более сложные многшаговые бизнес-процессы, снижая нагрузку на сотрудников. Тем самым Box укрепляет свои позиции на рынке интеллектуального управления контентом.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Box укрепляет интеграцию с Anthropic's Claude, чтобы AI-агенты могли справляться с более сложной работой - SiliconANGLE",
+      "summary_ru": "Box укрепляет интеграцию с Anthropic's Claude, чтобы AI-агенты могли справляться с более сложной работой SiliconANGLE"
     },
     {
       "id": "fain_99knlp",
@@ -126,6 +202,40 @@
       "lang": "en",
       "title_ru": "Pocket сообщает о продаже 600 тыс. устройств, готовясь запустить агента для автоматизации работы",
       "summary_ru": "Сейчас у Pocket годовая выручка по текущим темпам составляет $200 млн против $100 млн ранее в этом году, а на программное обеспечение приходится 30%–40% выручки."
+    },
+    {
+      "id": "fain_1q5dj5d",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "analysis": "Отчёт OpenAI подводит итоги роли ChatGPT в выборах 2026 года, когда нейросеть помогала избирателям находить достоверную информацию. В документе освещаются меры по предотвращению злонамеренного использования ИИ и защите избирательных систем. Компания подчёркивает важность баланса между доступностью информации и безопасностью демократических процессов.",
+      "lang": "en",
+      "title_ru": "Глобальный отчет после выборов",
+      "summary_ru": "OpenAI анализирует, как ChatGPT помог избирателям находить достоверную информацию в 2026 году. Отчет охватывает усилия по ограничению неправомерного использования ИИ и защите избирательных систем."
+    },
+    {
+      "id": "fain_r4t82h",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "analysis": "Google AI представил EmbeddingGemma — специализированную модель для биомедицинских эмбеддингов. Она обеспечивает приватный мультимодальный поиск и классификацию по текстам, изображениям и single-cell-данным. Это упрощает создание защищённых решений для медицинских исследований и диагностики.",
+      "lang": "en",
+      "title_ru": "Представляем EmbeddingGemma для биомедицины",
+      "summary_ru": "Создавайте приватный мультимодальный поиск и классификацию по тексту, изображениям и одноклеточным данным с помощью EmbeddingGemma для биомедицины."
+    },
+    {
+      "id": "fain_wag48d",
+      "title": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas - Endpoints News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjh0WjBwMENxS2Z0SUtFTHFwMkRLTmhXbjZhZ1dGd01sdHEzc0tkWTR5Und2djB3N214RnRzVXNtS0h0cTRfZUJJeXk5SWJFY1ZzT2ljTXg3TlpJR3F6NE05Tk4zNGJVTDBwVjFUejhROFpaaW5IU1NzbUxIVURIUmlQOFNHeWpDcDFSVVJlM2xXR3hvLU53cUV1MA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas &nbsp;&nbsp; Endpoints News",
+      "analysis": "Компания Anthropic запустила открытый каталог Claude Conjectures, включающий сотни научных идей, сгенерированных искусственным интеллектом. Инициатива демонстрирует растущую роль нейросетей в формулировании исследовательских гипотез и ускорении научных открытий. Открытый доступ к каталогу позволит ученым по всему миру проверять и развивать предложения Claude.",
+      "lang": "en"
     },
     {
       "id": "fain_1ev8jl1",
@@ -145,6 +255,16 @@
       "publishedAt": "2026-12-17T16:43:31.000Z",
       "summary": "Today’s 9to5Toys Lunch Break is headlined by some very rare discounts on Google’s 2026 Fitbit releases with the Fitbit Air and Fitbit Edge both now down at Amazon all-time low pricing – we also have even better prices on open-box units below as well. Those deals join the ongoing $100 price drops on Pixel Watch 5 as well as what might be your last shot to get the new aluminum Kindle under the tree at its lowest price yet and as much as $155 off th",
       "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_kzqo2",
+      "title": "Google prepares Gemini Helium and Antigravity Agents menu - TestingCatalog AI News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjZrUktOWE5qM0NsT2laMDVDdHNvWEdzdE4wSDhkMGd1NHBMMTA4eExSeGlMZmI3QmMtTXJJSU1fY1Y0Wmg2OUhpcHNTbHIzWllqN2ZXX3FfdXJpOURkdGpQNUNkVnV3bnFYMFVUaDBOX19VYllja3NpWkNrXzFfN3YtVXRWWnFjdXFvM2stanNucEU?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T16:24:34.000Z",
+      "summary": "Google prepares Gemini Helium and Antigravity Agents menu &nbsp;&nbsp; TestingCatalog AI News",
+      "analysis": "Google готовит новых агентов Gemini — Helium и Antigravity — что указывает на стремление компании углубить автоматизацию и перейти от обычного чат-бота к автономным цифровым помощникам. По данным TestingCatalog, в интерфейсе появляется специальное меню для управления инструментами, хотя релиз ещё не состоялся. Если запуск состоится, это усилит позиции Google в конкуренции на рынке ИИ-агентов.",
       "lang": "en"
     },
     {
@@ -174,6 +294,16 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-17T15:48:46.000Z",
       "summary": "Meet the new Gemini agent, built to stay steps ahead &nbsp;&nbsp; blog.google",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1jch1cn",
+      "title": "Google Gemini Notebook Claims 93% Fewer AI Hallucinations - AI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU1zOXg5Tlc3MHNJMFB2QnpoUDFldmpVTVU4UmJEM2NBdFFkTjRFLUhVeE5yUnlSSkxmZ0s0R0FKMGt2MHpPYzlMMndRcEhRWER1dkg5YUMwbllLc1cwTE44M3VHY3RtZUVvWUpsU3JsRVR3RHNPM0tNazBJUTZyQUJiT1BqWXdrNDMtV1FWQzN1d0JOSzAzd0tpT0ZhUXdVRHV6WnBkS0tUYzR3ZTVTcWdjdU9Zdw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T15:30:00.000Z",
+      "summary": "Google Gemini Notebook Claims 93% Fewer AI Hallucinations &nbsp;&nbsp; AI Magazine",
       "analysis": "",
       "lang": "en"
     },
@@ -392,6 +522,16 @@
       "summary_ru": "Google представляет модель ИИ Gemini Titanium для кибербезопасности - Türkiye Today"
     },
     {
+      "id": "fain_j5bhkr",
+      "title": "Anthropic’s AI Regulatory Agenda Threatens Competition and Speech - National Review",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "summary": "Anthropic’s AI Regulatory Agenda Threatens Competition and Speech &nbsp;&nbsp; National Review",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_8q1bm7",
       "title": "Google Launches Gemini Titanium AI Model for Cybersecurity - ForkLog",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0ZOa0tFajd4bEhYdGN6UW05WWZKU1FiSTBhRU5XeWFKNmRDZTQ1V29sY1lINmNRMkc0UExzZXB1Z2JxUl90cDBWNVNMOEpjZHVFY2N3MHE2T1ZMSGNKRU1Zbi1LYjB1RjNCeWMyc2dBN1M5eTdFMk9hZzFIMkRiZHdBYUVWM3JObFE?oc=5",
@@ -436,144 +576,6 @@
       "summary": "Google Gemini offers critical infrastructure organisations first access to new Titanium cybersecurity model &nbsp;&nbsp; Telecompaper",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_161n6sk",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-17T09:40:09.000Z",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "analysis": "2026 год стал переломным для искусственного интеллекта: технологии применяются для массовых кибератак, решения сложнейших математических задач и даже самоулучшения. Одновременно влияние сосредотачивается у небольшого числа стран и компаний, в то время как Китай быстро сокращает разрыв, усиливая геополитическую конкуренцию.",
-      "lang": "en",
-      "title_ru": "Эти 10 графиков показывают, что изменилось в ИИ в 2026 году",
-      "summary_ru": "Это был безумный год для ИИ. Технология используется для запуска масштабных кибератак по всему миру, решения некоторых из самых сложных задач математики, а также для самосовершенствования. В то же время бум в сфере ИИ продолжает концентрировать власть среди горстки стран и компаний, и Китай быстро догоняет…"
-    },
-    {
-      "id": "fain_qum2qp",
-      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T09:30:49.000Z",
-      "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight &nbsp;&nbsp; Reuters",
-      "analysis": "Четыре американских штата подали иски против американских и китайских гигантов ИИ, требуя внедрения независимого надзора за безопасностью. Иск свидетельствует о растущем регуляторном давлении на разработчиков нейросетей на фоне опасений по поводу рисков для общества. Делопроизводство может стать прецедентом для ужесточения государственного контроля за ИИ и повлиять на глобальные стандарты безопасности.",
-      "lang": "en",
-      "title_ru": "Четыре штата США подали в суд на американских и китайских гигантов ИИ, требуя независимого надзора за безопасностью - Reuters",
-      "summary_ru": "Четыре штата США подали в суд на американских и китайских гигантов ИИ, требуя независимого надзора за безопасностью"
-    },
-    {
-      "id": "fain_1vnf3pf",
-      "title": "Google Launches Gemini Titanium, a Cybersecurity Model for Vetted Partners Only - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnUtSmVicXY3ZDNLdnQ1SHN5LTBJcjNrYzZienNnbzF1MEtOc0pxYmk1alFlR2kyRmVPdzctRDBLLThVOW1ZTHFSSkxSYmJYUkhtRUxXb3E4c09HZ3VCbnBHVEhSSS1CSVJmZ1BNNHNtVGdjUGtpcE5ZeTVUbHFTRFNuaGJzWUtSRFcycUJYZEVtQnNJWG5RWGludW85QQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T09:03:00.000Z",
-      "summary": "Google Launches Gemini Titanium, a Cybersecurity Model for Vetted Partners Only &nbsp;&nbsp; Technology Org",
-      "analysis": "Google анонсировал Gemini Titanium — специализированную ИИ-модель для кибербезопасности, доступную только проверенным партнерам. Ограниченный доступ указывает на фокус компании на корпоративном сегменте и стремление минимизировать риски злоупотреблений мощными инструментами защиты. Запуск усиливает конкуренцию на рынке ИИ-решений для противодействия киберугрозам.",
-      "lang": "en",
-      "title_ru": "Google запускает Gemini Titanium, модель кибербезопасности только для проверенных партнеров - Technology Org",
-      "summary_ru": "Google запускает Gemini Titanium, модель кибербезопасности только для проверенных партнеров Technology Org"
-    },
-    {
-      "id": "fain_gtqvg6",
-      "title": "A new weapon in cyber defence? Google unveils Gemini Titanium AI model - ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHdBamtHRWVMaEs1a0E5OE5UZjYzTXB2LTEyaGo1UlV2dmx0QkMxRHI2Y2dlNUtCUmlJTk92Unl5MlgtbDAwNW9ZU2syaXVqb1NGNFpuTVZlZ0lPLXVHOWEtY2lzdEdHdGpodUFkOU1BVDBMUHVWUHJseURCY18zMHJLZTlBOEZLMFp2WVN5TzR2SGE1ZEJfYzlfUGdNRW12RnY0TnhUY1l1T2tHNFdYOF9KZmVtdnRFTlB6N2pTLVNWUEhHRHV6aGczZGE0R3g4SnFBZHNQazE2XzjSAeABQVVfeXFMUG1Jdk1ENUstNHhlVWJCWHVobG5IaFRkUHAzSkdnYktYXzJmZ19sNkN6azhLMWhGbDZPMkVUeUtTeDVCTFlYN2J3STdGb25TSFJ4NW5ZaVBtVFFyc2luNVlueFBmZmRsVTA3Nk85N1BVVmF6cXNxOHlRdnhxeUlzZzMtM2JCb24tWlN6VlRoUWRUMklybVdjZFJYNkhYM2xkRWdjSEFLVW5vRzFVbk8tZEpHakc2N1pjWnFseWhqLTdyNmVIdHhka2RZVVhoR1RkZFZpSWR6V2UxOEMzQWJCQjE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T08:29:51.000Z",
-      "summary": "A new weapon in cyber defence? Google unveils Gemini Titanium AI model &nbsp;&nbsp; ET Enterprise AI",
-      "analysis": "Google анонсировал новую ИИ-модель Gemini Titanium, позиционируя её как инструмент для укрепления киберзащиты и автоматизации обнаружения угроз. Выход решения усиливает конкуренцию в сегменте ИИ для кибербезопасности и может ускорить переход компаний к интеллектуальному реагированию на инциденты. Эксперты отмечают, что такие модели могут существенно повысить эффективность защиты от всё более сложных кибератак.",
-      "lang": "en",
-      "title_ru": "Новое оружие в киберзащите? Google представляет модель Gemini Titanium AI - ET Enterprise AI",
-      "summary_ru": "Новое оружие в киберзащите? Google представляет модель Gemini Titanium AI ET Enterprise AI"
-    },
-    {
-      "id": "fain_10as053",
-      "title": "Anthropic billionaire cofounder warns people to ‘get some sleep over Christmas’ because 2027 will be 10 times harder thanks to AI - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0JSWXZocC1SZFBSdjVoMG5hTlIxYlZiTG9yV1pUcGFWdWtuczEzUEhYQ0NqUG9GdmUtWDREeDJxb3h5Mm04N2oxUm1TdHNNaFlGNzBxQzNjMVVjcmZ3M2w0SU0tUXQ2UU96LWxpenk4bV9SdXB6ZHNoYXV4YTg3QlByV3N2MkJfZUd6TzlLZDR6cjhMZG5PbmRfS25vOTlZTHpr?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T08:02:00.000Z",
-      "summary": "Anthropic billionaire cofounder warns people to ‘get some sleep over Christmas’ because 2027 will be 10 times harder thanks to AI &nbsp;&nbsp; Yahoo Tech",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_rom91c",
-      "title": "Google launches Gemini Titanium cybersecurity model, claims 140 Chromium flaws found - Free Press Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRm9abXJDeUFVSlNGN0tOTkFCNGR6Tl9rZy1kZ19xTC1URnU2X3lGblN4cTNuRXZqbDdTNlUybVlkWWlDVnU1ekVSdXlteGNHam0zakJYcS1ud2t0TUljZVVEdWg1S3ZfcDR1VGJRR1VwLUdrWWR2ZWZlbGYxcWstdTQyU0kxZUsxNmlXUm5MLTNtZVM4Yk5NVnJYRVFjQ01MbFNzVl9qcmNocjZyWVBMY0JnTnBlYVBicXFmMGRNVXd6bHfSAcgBQVVfeXFMTjlnVy1hNnBVbmNmRDVyLXl1cldFdm5hNzhrdU5tVFMyNUx1anhNTWtVaTJqb0MxaHJtWmI0SFYzZFc2ODhoeFRkdlFsaXg4dV9id3p5UExVakpkdVlSbkJBTk1nd0FqejhfaXR4ZGVIR0tVMFFVWjRwRDNpZ1A2RWJSMUVmU21xNzZMSnNPV08wd3A0QUdxQzlkZnZvTU03WXdOd2ltVHR4NV8xOWJ2bmxNN2MxN2ZubnFrTGRCaG53Ukp0UE92TFo?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T07:59:06.000Z",
-      "summary": "Google launches Gemini Titanium cybersecurity model, claims 140 Chromium flaws found &nbsp;&nbsp; Free Press Kashmir",
-      "analysis": "Google представил специализированную кибербезопасную модель Gemini Titanium, которая уже выявила 140 уязвимостей в коде Chromium. Это демонстрирует растущую роль ИИ в автоматизированном поиске ошибок в критически важном программном обеспечении. Успех модели может ускорить патчинг браузеров, но также поднимает вопросы о раскрытии уязвимостей и потенциальном их злоупотреблении.",
-      "lang": "en",
-      "title_ru": "Google запускает модель кибербезопасности Gemini Titanium, заявляет, что обнаружено 140 уязвимостей Chromium",
-      "summary_ru": "Google запускает модель кибербезопасности Gemini Titanium, заявляет, что обнаружено 140 уязвимостей Chromium Free Press Kashmir"
-    },
-    {
-      "id": "fain_1ioluut",
-      "title": "Finds vulnerabilities and suggests fixes: Google introduces the Gemini Titanium AI model - Root-Nation.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1VZZy1aZVR3NEFEd3V4VU4yQTk2SVY4OE1KVDJqZGQ0bVZUVjhYMUMyWVU3bHltdVhJNWFGZ245X2FnejRMZERLMEU3SXhEUzdIVHdxQmxiMmxiUnZoeGxnZmJwZkItNXRWT0EwdjZDcmtyRkp5eDVwWC1tQWd0bHdYLWhCaVRMOWp2S2pBMjNXR3RxSDVF?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T07:00:02.000Z",
-      "summary": "Finds vulnerabilities and suggests fixes: Google introduces the Gemini Titanium AI model &nbsp;&nbsp; Root-Nation.com",
-      "analysis": "Google представил специализированную модель Gemini Titanium, ориентированную на поиск уязвимостей в коде и автоматическое предложение способов их устранения. Это расширяет применение больших языковых моделей в кибербезопасности и может ускорить процессы DevSecOps за счёт автоматизации рутинного аудита. Эффективность такого инструмента всё ещё требует независимой проверки на реальных кодовых базах.",
-      "lang": "en",
-      "title_ru": "Находит уязвимости и предлагает исправления: Google представляет ИИ-модель Gemini Titanium - Root-Nation.com",
-      "summary_ru": "Находит уязвимости и предлагает исправления: Google представляет ИИ-модель Gemini Titanium Root-Nation.com"
-    },
-    {
-      "id": "fain_10v9yne",
-      "title": "Gemini Titanium: Google Launches First Dedicated Frontier Cyber AI Model - CXOToday.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcm5UQVRjMmFFSFZQSEkySnE1XzdOZHRaZ2lnNGVzTThSS1lyaU83a29ocFlPYUtwVFN6UE44Z3ViYnJFYUhGeVBLUW1BNmlScVVIcEhzYWdFZlZobzJoTnRjQllwSHctVDFSSFNoNFMza3M5cmRZUDlldHV6Yl82V3RzWHZOVm9pWDVkSUJnd05LYmV1SjFFNHR5SGNydjM3T1l2YlVlcXpac00?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T06:42:12.000Z",
-      "summary": "Gemini Titanium: Google Launches First Dedicated Frontier Cyber AI Model &nbsp;&nbsp; CXOToday.com",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_xu7act",
-      "title": "𝐆𝐨𝐨𝐠𝐥𝐞 𝐥𝐚𝐮𝐧𝐜𝐡𝐞𝐬 𝐆𝐞𝐦𝐢𝐧𝐢 𝐀𝐈 𝐦𝐨𝐝𝐞𝐥 𝐭𝐡𝐚𝐭 𝐜𝐚𝐧 𝐰𝐚𝐭𝐜𝐡, 𝐥𝐢𝐬𝐭𝐞𝐧 𝐚𝐧𝐝 𝐬𝐩𝐞𝐚𝐤 𝐬𝐢𝐦𝐮𝐥𝐭𝐚𝐧𝐞𝐨𝐮𝐬𝐥𝐲 Google has launched Gemini Live Duplex 1, its first artificial intelligence model capable of processing live video and listening to users while - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOaFpMN1RLWEs5ejA1ZlJxZnJTZXhIdVpiTXd4X3d2emw5ZTRmclhBX3p1UmFFaUE2ODZjUXJuZVVjSWxpMFVNbHFReDRFLWhsMWxYVHlVR0JuVGZ2TGtCNTZtaTZsN25zQ2cxalpCMDVxRWxIMWlaZFRVNnhnTXJaWGNDb3BIR09JQXVQejhYNFFhdkFLRWhVb2YyZVZiYmIzTXJMOUcxV1otWHhJQlpYZ0RIMlpHRTlWbjJUdkNRUkFQb0o0MUFFeEZKTThnOXRXcE1LZURHNEYyMVFGRHl5cjMyaEwtb2lDX0t2bVZDdXpfenF5bmZ0XzNDUzJ3MEpJemJla1d3TE1vdGpuR1loQ1FTNVpzMEVuWUdHRHl1bjFoRmVKcFJyMTdQei1zWERFSnM0cUJoWVJ4SzdoRnJ0Nks3MVVJMzRtMDBBdzI3b3VpN2VsZzFvbGphNTB0Q05iODZQT3A1ZXRIMEktZjFBc3VJazZkeVZ6cnpJRVo3NU9TdzhiVFhQZ01LU2ZsZlBJX25iZXdUVTFWVE5xLXhEYkpZRXh4ZWpqbEtoWlhrcmlqTVpKNENEclhOdWpPNUttSUpXamxHeXNCRnlxWGxEOFNVTTJOaURjZWRaUg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T06:41:22.000Z",
-      "summary": "𝐆𝐨𝐨𝐠𝐥𝐞 𝐥𝐚𝐮𝐧𝐜𝐡𝐞𝐬 𝐆𝐞𝐦𝐢𝐧𝐢 𝐀𝐈 𝐦𝐨𝐝𝐞𝐥 𝐭𝐡𝐚𝐭 𝐜𝐚𝐧 𝐰𝐚𝐭𝐜𝐡, 𝐥𝐢𝐬𝐭𝐞𝐧 𝐚𝐧𝐝 𝐬𝐩𝐞𝐚𝐤 𝐬𝐢𝐦𝐮𝐥𝐭𝐚𝐧𝐞𝐨𝐮𝐬𝐥𝐲 Google has launched Gemini Live Duplex 1, its first artificial intelligence model capable of processing live video and listening to users while &nbsp;&nbsp; LinkedIn",
-      "analysis": "Google запустил мультимодальную модель Gemini, которая одновременно обрабатывает живое видео, слушает пользователя и говорит с ним в реальном времени. Это делает взаимодействие с ИИ более естественным и приближает его к полноценному общению в режиме онлайн. Новое решение усиливает позиции Google в конкуренции с другими разработчиками искусственного интеллекта.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_110ckag",
-      "title": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk9XOURvbi1IbWNrSWtnU1ZZNU55bjRTOFRnWEN5ZTBNNjdOV3p3VnJQSzRwejJvYnQ2amluTUM4ZDBadTVocG5YX01kc3M4bXhWalhwWVgyVTFyMFFkLXZEYkxJc0lsYU5DQV9JNU9pUmpQT3pMYW9ZdnpXbXZhVUtiNDcweXV5amVBUmVyOEJhRkZiSXZtT0hFRDktd1pCNjI0?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T05:46:21.000Z",
-      "summary": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Google запустил Gemini Titanium — ограниченную ИИ-модель, специализированную на задачах кибербезопасности. Маршрутизация через платформу Wiz подчёркивает интеграцию с облачной безопасностью и контроль доступа для корпоративных клиентов. Это сигнализирует о смещении фокуса крупных техногигантов к закрытым профильным моделям для защиты от киберугроз.",
-      "lang": "en",
-      "title_ru": "Google представляет Gemini Titanium, ограниченную кибер-модель, маршрутизируемую через Wiz - OrcaRouter",
-      "summary_ru": "Google представляет Gemini Titanium, ограниченную кибер-модель, маршрутизируемую через Wiz OrcaRouter"
-    },
-    {
-      "id": "fain_1l275rd",
-      "title": "Google releases Gemini Titanium model to take on GPT Astra, Claude Mythos - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX2kzWDA3RXlMVy1kNW90NFYxdlFoeUZFb3NyMlJvYTJlOFA0Q3gwSHd2R2h2RkY4cmljQVV0d1VMMW5fSDZIelRsbGxEWlk1SU1tdnVyT21RM3ZQTF9FT0JKLU9GeGpPaUFSME5XazA5cDN1N1cyWWRhcGNJUnMtR1BBTU9yeXFvam1HdFBha3k3aWl4OGZJbG92SDNCSGhPa0w4V202V1NIdVFxem12b1JGc1gxazhicTlhYzZDQWdXWm5HZExYMXdPZDNyeHJrVm0zakQ1MUxSbjBVbFhzcdIB5gFBVV95cUxOU3dfYnIxWE9wUFZQRDA0UlFtX0lXUHJJeWZxOS1XN3hOQ3BzRnRaZkxCY0dVVnhiTlpLWEx6b0lLbWhOOWtWVUI5bEstUm1PRnp5eGExOHB0c1V1Y2Z0eldhR01tVGcySTRhdGdXYU9reVM2dG9YYm9oYVZHZ2ZPTEtKUGVsX3hReG4yUmFNYXowVHd3Y3BmZ21RZW80SE5GM1Q4UDNrYWoydDVQVjl1elctdk1namYtcm1uVExWblR3azJ2Mmxta0ZnLVZXWFZRaTlMajVLOVFxckFiNlVSVy05STN6Zw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T05:45:41.000Z",
-      "summary": "Google releases Gemini Titanium model to take on GPT Astra, Claude Mythos &nbsp;&nbsp; Business Standard",
-      "analysis": "Google анонсировал новую модель Gemini Titanium, позиционируя её как прямую конкуренцию GPT Astra от OpenAI и Claude Mythos от Anthropic. Этот шаг подчёркивает обостряющуюся битву за лидерство на рынке передовых больших языковых моделей и стремление технологических гигантов оперативно обновлять свои продукты. Выход Titanium может ускорить внедрение ИИ в корпоративные решения и усилить давление на остальных игроков сегмента.",
-      "lang": "en",
-      "title_ru": "Google выпускает модель Gemini Titanium для конкуренции с GPT Astra и Claude Mythos - Business Standard",
-      "summary_ru": "Google выпускает модель Gemini Titanium для конкуренции с GPT Astra и Claude Mythos Business Standard"
-    },
-    {
-      "id": "fain_1wyjnyk",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "analysis": "Стартап Higgsfield быстро набирает обороты на рынке генеративного ИИ-видео благодаря востребованному продуктовому подходу. Сооснователи компании делают ставку на удержание технологического превосходства над растущим числом конкурентов. Этот тренд подтверждает растущий интерес бизнеса и пользователей к инструментам создания контента с помощью нейросетей.",
-      "lang": "en",
-      "title_ru": "Как Higgsfield построил быстрорастущий бизнес вокруг ИИ-видео",
-      "summary_ru": "Сооснователь Higgsfield объясняет, что стоит за стремительным ростом ИИ-стартапа в сфере видео и как он планирует опережать конкурентов."
     }
   ]
 }
