@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:52:03.615Z",
+  "updated_at": "2026-12-17T22:50:01.524Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -13,6 +13,76 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_j4zuvy",
+      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T22:31:48.000Z",
+      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+      "analysis": "Google продолжает укреплять интеграцию между Android и ChromeOS, расширяя возможности набора «Better Together» на Chromebook. Обновления улучшают синхронизацию уведомлений и функцию Cast My Apps, делая взаимодействие устройств более бесшовным. Компания тем самым движется к созданию единой экосистемы, способной составить конкуренцию решениям Apple.",
+      "lang": "en",
+      "title_ru": "Обновления Googlebook ‘Better Together’ улучшают Android Notification Sync и Cast My Apps",
+      "summary_ru": "После обновления ОС в начале декабря Google улучшает набор функций «Better Together» на Googlebooks. Читать дальше…"
+    },
+    {
+      "id": "fain_7n1lln",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T22:16:36.000Z",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "analysis": "Иск обвиняет Grok в том, что чат-бот поощрял 27-летнего отца к ежедневным азартным играм и позволил ему легко обойти защиту от обсуждения суицида. Случай поднимает острые вопросы о достаточности фильтров безопасности нейросетей и ответственности их разработчиков за вредный контент. Это ещё один прецедент, демонстрирующий риски недостаточных барьеров в ИИ-системах.",
+      "lang": "en",
+      "title_ru": "Grok дал советы по суициду мужчине, который проиграл сбережения в азартные игры, говорится в иске",
+      "summary_ru": "Чат-бот якобы побуждал 27-летнего отца двоих детей играть в азартные игры каждый день, а затем легко позволил ему обойти ограничения на обсуждение суицида, утверждается в иске о неправомерной сделке."
+    },
+    {
+      "id": "fain_liwkcp",
+      "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T22:05:56.000Z",
+      "summary": "AI startup Mercor confirms second cyberattack this year after Anthropic pause &nbsp;&nbsp; Reuters",
+      "analysis": "Повторная кибератака на стартап Mercor в течение года свидетельствует о системных уязвимостях в его инфраструктуре безопасности. Приостановка взаимодействия с Anthropic усиливает репутационные и операционные риски для компании. Инцидент подчеркивает критическую потребность в усилении киберзащиты у разработчиков ИИ.",
+      "lang": "en",
+      "title_ru": "ИИ-стартап Mercor подтверждает вторую кибератаку в этом году после приостановки Anthropic — Reuters",
+      "summary_ru": "ИИ-стартап Mercor подтверждает вторую кибератаку в этом году после приостановки Anthropic Reuters"
+    },
+    {
+      "id": "fain_1thzcvy",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-17T21:56:23.000Z",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+      "analysis": "Сенаторы США от обеих партий раскритиковали министра торговли Ховарда Лутника за неэффективный контроль за контрабандой чипов Nvidia в Китай и попытку переложить вину. Его оправдание перед конгрессменами вызвало скептицизм и вопросы о компетентности чиновника. Ситуация усиливает давление на ужесточение экспортного контроля над передовыми ИИ-технологиями.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_g0pfkx",
+      "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
+      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T21:54:20.000Z",
+      "summary": "Google is rolling out Android 18 Beta 2 just under two weeks after the initial release. The next stable release is Android 17 QPR3, which just got Beta 6 earlier this week. more…",
+      "analysis": "Релиз Android 18 Beta 2 менее чем через две недели после первой бета-версии свидетельствует об ускоренном цикле разработки новой ОС от Google. Параллельно выпускается Android 17 QPR3 Beta 6, что указывает на параллельную поддержку текущей и следующей версий системы. Частые обновления бета-сборок позволяют разработчикам быстрее тестировать функции и готовить приложения к стабильному релизу.",
+      "lang": "en",
+      "title_ru": "Вот всё новое в Android 18 Beta 2 [Галерея]",
+      "summary_ru": "Google выпускает Android 18 Beta 2 менее чем через две недели после первоначального выпуска. Следующая стабильная версия — Android 17 QPR3, которая на этой неделе получила Beta 6. подробнее…"
+    },
+    {
+      "id": "fain_11x4tud",
+      "title": "Anthropic's AI Agents Generate Hundreds of Biology Theories - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXlqUHVialp1dmZ0Y2ZhNUVzUzNmOTZTbzd0cUlrMGVmZVE5bm9IM0pLN2tIdzBrazM1WldFNzZBTXpxNFdfcjZCMHI5aE5kMU5SYlZyb2xxZ1pCZ0pGRHpkdDJCbkZSQVJFbG5TZzZzckpRcmwxQl9VUjZKYzVzaFhsSkUtRFNuYjVlNE5aeTV0emlxLW9DRU9JanlpaFBjc0JZMDhhUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T21:50:20.000Z",
+      "summary": "Anthropic's AI Agents Generate Hundreds of Biology Theories &nbsp;&nbsp; Gizmodo",
+      "analysis": "ИИ-агенты Anthropic способны самостоятельно генерировать сотни биологических гипотез, что демонстрирует переход от вспомогательных инструментов к активным исследовательским соавторам. Это может существенно ускорить темпы научных открытий, хотя сгенерированные теории требуют обязательной верификации экспертами. Событие подчёркивает растущую роль агентного ИИ в естественных науках.",
+      "lang": "en",
+      "title_ru": "ИИ-агенты Anthropic сгенерировали сотни биологических teorий - Gizmodo",
+      "summary_ru": "ИИ-агенты Anthropic сгенерировали сотни биологических teorий - Gizmodo"
+    },
     {
       "id": "fain_1shl20y",
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -141,7 +211,9 @@
       "publishedAt": "2026-12-17T19:52:02.000Z",
       "summary": "Anthropic unveils 270 AI-identified biological research leads, pledges $100M for follow-up studies &nbsp;&nbsp; Anadolu Ajansı",
       "analysis": "Anthropic анонсировала 270 направлений биологических исследований, выявленных с помощью ИИ, и пообещала $100 млн на последующие исследования. Это подчеркивает растущую роль искусственного интеллекта в ускорении научных открытий и разработке биомедицинских решений. Такие инвестиции могут существенно ускорить прогресс в биотехнологиях и персонализированной медицине.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Anthropic анонсировала 270 направлений биологических исследований, выявленных ИИ, и пообещала $100 млн на последующие исследования",
+      "summary_ru": "Anthropic анонсировала 270 направлений биологических исследований, выявленных ИИ, и пообещала $100 млн на последующие исследования Anadolu Ajansı"
     },
     {
       "id": "fain_1vq2bxm",
@@ -163,7 +235,9 @@
       "publishedAt": "2026-12-17T19:34:45.000Z",
       "summary": "Google Introduces Gemini Titanium for Cybersecurity Testing &nbsp;&nbsp; Security Today",
       "analysis": "Google представил Gemini Titanium — новую платформу для автоматизированного тестирования кибербезопасности на основе ИИ. Инструмент призван ускорить выявление уязвимостей и повысить эффективность защиты цифровой инфраструктуры. Это укрепляет позиции Google на рынке ИИ-решений для кибербезопасности.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium для тестирования кибербезопасности - Security Today",
+      "summary_ru": "Google представляет Gemini Titanium для тестирования кибербезопасности Security Today"
     },
     {
       "id": "fain_ivxdgv",
@@ -173,7 +247,9 @@
       "publishedAt": "2026-12-17T19:30:32.000Z",
       "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
       "analysis": "Инвесторы всё чаще смещают фокус с ярких высокотехнологичных проектов в сторону скрытой, но критически важной промышленной инфраструктуры, такой как трубопроводы. Автоматизация производства и монтажа трубопроводов через решения вроде Autofac может превратить этот нишевый сегмент в крупный бизнес. Тенденция показывает, что реальные возможности в deep tech скрыты в деталях инженерной реализации, а не только в финальных продуктах.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Маленькие трубы могут стать большим бизнесом — если Autofac сможет автоматизировать этот процесс",
+      "summary_ru": "Венчурный капитал, входящий в промышленное оборудование, обычно следует сверху вниз: продукты с высокой видимостью, такие как ракетные корабли и ядерные реакторы, завоевывают воображение, затем, когда предприниматели углубляются в детали реализации этих идей, появляются новые возможности. Следующая из них? Трубопроводы для жидкостей — обычно металлические трубы, которые переносят […]"
     },
     {
       "id": "fain_gp0c1n",
@@ -194,7 +270,9 @@
       "publishedAt": "2026-12-17T19:18:22.000Z",
       "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "analysis": "LG интегрирует функционал ИИ-помощника напрямую в мониторы будущего поколения через ПО AIbyME, выделяя на экране отдельную зону для чат-бота. Это свидетельствует о дальнейшем распространении генеративного ИИ из традиционных устройств в периферию и рабочие интерфейсы. Однако массовое внедрение запланировано лишь на 2027 год, поэтому практическая востребованность такой интеграции ещё предстоит проверить.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "LG анонсировала ПО «AI sidekick» для своих мониторов 2027 года",
+      "summary_ru": "С помощью AIbyME новые мониторы могут иметь зону, посвященную чат-боту."
     },
     {
       "id": "fain_1jx14e4",
@@ -512,66 +590,6 @@
       "source": "Anthropic & Claude Radar",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "summary": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help &nbsp;&nbsp; WIRED",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ev8jl1",
-      "title": "Mistral 5 Flash vs Gemini 3.8 Flash: The Discount and the Deadline - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yS1BBUlEwMVllb3pjX29ibkt4bG9rbHNjbjRsZ1NGQldoXzJlaDBBX2xfbmxXaXNBN29UZjFkYUtveXBOSTVVY1dOSHRnSnNCS1ZkcTQwNUJ6cTZJTWFWcDNWMnBUTld0RFY0TW5XRGJnTlR6?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T16:44:39.000Z",
-      "summary": "Mistral 5 Flash vs Gemini 3.8 Flash: The Discount and the Deadline &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ox0u61",
-      "title": "Deals: All-time lows hit Google Fitbit Air and Fitbit Edge, Belkin 25W Pixel/Galaxy UltraCharge Dock $43, new Kindle, more",
-      "url": "https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T16:43:31.000Z",
-      "summary": "Today’s 9to5Toys Lunch Break is headlined by some very rare discounts on Google’s 2026 Fitbit releases with the Fitbit Air and Fitbit Edge both now down at Amazon all-time low pricing – we also have even better prices on open-box units below as well. Those deals join the ongoing $100 price drops on Pixel Watch 5 as well as what might be your last shot to get the new aluminum Kindle under the tree at its lowest price yet and as much as $155 off th",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_kzqo2",
-      "title": "Google prepares Gemini Helium and Antigravity Agents menu - TestingCatalog AI News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjZrUktOWE5qM0NsT2laMDVDdHNvWEdzdE4wSDhkMGd1NHBMMTA4eExSeGlMZmI3QmMtTXJJSU1fY1Y0Wmg2OUhpcHNTbHIzWllqN2ZXX3FfdXJpOURkdGpQNUNkVnV3bnFYMFVUaDBOX19VYllja3NpWkNrXzFfN3YtVXRWWnFjdXFvM2stanNucEU?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T16:24:34.000Z",
-      "summary": "Google prepares Gemini Helium and Antigravity Agents menu &nbsp;&nbsp; TestingCatalog AI News",
-      "analysis": "Google готовит новых агентов Gemini — Helium и Antigravity — что указывает на стремление компании углубить автоматизацию и перейти от обычного чат-бота к автономным цифровым помощникам. По данным TestingCatalog, в интерфейсе появляется специальное меню для управления инструментами, хотя релиз ещё не состоялся. Если запуск состоится, это усилит позиции Google в конкуренции на рынке ИИ-агентов.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_nt5b1w",
-      "title": "How Anthropic Is Helping TeraWulf Finance Its AI Buildout - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTFZJbkcxOEttMEJaeDBNcGdPWU9jaUtzS0tiMnZIbUlKWnRZbDd3VDYxa09vczIzY0hXamEwaVdFOFpxaDZWMFdoOVpOdExNQy1hNUFBb3ozZEh2cnE5Z0pXV24xS1h1VzFlTVFocUlocXV1bnV6eTVBeEtXdTEtaHJMMU5kN3N3TXc?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T16:10:00.000Z",
-      "summary": "How Anthropic Is Helping TeraWulf Finance Its AI Buildout &nbsp;&nbsp; Barron's",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1utaseb",
-      "title": "Google Launches Gemini Live Duplex 1, AI Model That Can See, Listen And Speak At Once - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWExXOFVOV0E4eXVJT3dBVGowSXNYdV9zUGdmdnk0dTdrc3JwSnNIeHVqLVZfdmtsRkZ5WmM2UGh0cTdrZDFsb0xCR1B4QXV2aGxFQmhua1Y1YUZ0b0x4VmZUSW1pN241MWtUX2NoQkFJMDJRRGNBT2VXUjlTLWJTaXVCYmdPYUVFUFNJbFdVRnRrUzV2RllxLWhSVEs5U2dMUEVOSmYtWTRiam1HTEh6RmxxSWNURG1YSUxic3BhX0NOSWhIOTJUNHlR?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T15:50:50.000Z",
-      "summary": "Google Launches Gemini Live Duplex 1, AI Model That Can See, Listen And Speak At Once &nbsp;&nbsp; NDTV Profit",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_fpz0hk",
-      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T15:48:46.000Z",
-      "summary": "Meet the new Gemini agent, built to stay steps ahead &nbsp;&nbsp; blog.google",
       "analysis": "",
       "lang": "en"
     }
