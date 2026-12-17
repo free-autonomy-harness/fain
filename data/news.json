@@ -1,13 +1,51 @@
 {
-  "updated_at": "2026-12-17T08:40:15.479Z",
+  "updated_at": "2026-12-17T10:26:40.347Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
+    "MIT Tech Review AI",
+    "OpenAI",
     "Simon Willison",
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_7uw7d5",
+      "title": "Gemini Titanium Launches: Google Units Supply Cyber Results, Exploit Score Covers 52 Test Cases - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXJNbmYxdDNJREc3aFNDWTNiano1ZE8xNkRaSlNTVnViT2pZZkpBRHd1WFNGZGFxMnZtM3E1cFV1alRoWG1qWTNRb1JGRXpLY0xiN3BNYTc4bXR6YTlyRG9QdEM2UElobGdiY0RkN1lBRHBqcTNSVTZnMTZYdjB4VnJMemlGSXV5cFJKUmJzMllNaWdKdlZ2UDVDTEo1VENwcGhjRWtBZkRXU21fVnFIcHBIQ1hzNm90dV9uejZZZldUX3Y3eTVBNVE1WGp1NnA4djB0aUdabmQ1cnlxNUxNcVB3?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T10:10:12.000Z",
+      "summary": "Gemini Titanium Launches: Google Units Supply Cyber Results, Exploit Score Covers 52 Test Cases &nbsp;&nbsp; Tech Times",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Запуск Gemini Titanium: подразделения Google поставляют киберрезультаты, Exploit Score охватывает 52 тестовых случая - Tech Times",
+      "summary_ru": "Запуск Gemini Titanium: подразделения Google поставляют киберрезультаты, Exploit Score охватывает 52 тестовых случая Tech Times"
+    },
+    {
+      "id": "fain_161n6sk",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "analysis": "2026 год стал переломным для искусственного интеллекта: технологии применяются для массовых кибератак, решения сложнейших математических задач и даже самоулучшения. Одновременно влияние сосредотачивается у небольшого числа стран и компаний, в то время как Китай быстро сокращает разрыв, усиливая геополитическую конкуренцию.",
+      "lang": "en",
+      "title_ru": "Эти 10 графиков показывают, что изменилось в ИИ в 2026 году",
+      "summary_ru": "Это был безумный год для ИИ. Технология используется для запуска масштабных кибератак по всему миру, решения некоторых из самых сложных задач математики, а также для самосовершенствования. В то же время бум в сфере ИИ продолжает концентрировать власть среди горстки стран и компаний, и Китай быстро догоняет…"
+    },
+    {
+      "id": "fain_1vnf3pf",
+      "title": "Google Launches Gemini Titanium, a Cybersecurity Model for Vetted Partners Only - Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnUtSmVicXY3ZDNLdnQ1SHN5LTBJcjNrYzZienNnbzF1MEtOc0pxYmk1alFlR2kyRmVPdzctRDBLLThVOW1ZTHFSSkxSYmJYUkhtRUxXb3E4c09HZ3VCbnBHVEhSSS1CSVJmZ1BNNHNtVGdjUGtpcE5ZeTVUbHFTRFNuaGJzWUtSRFcycUJYZEVtQnNJWG5RWGludW85QQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T09:03:00.000Z",
+      "summary": "Google Launches Gemini Titanium, a Cybersecurity Model for Vetted Partners Only &nbsp;&nbsp; Technology Org",
+      "analysis": "Google анонсировал Gemini Titanium — специализированную ИИ-модель для кибербезопасности, доступную только проверенным партнерам. Ограниченный доступ указывает на фокус компании на корпоративном сегменте и стремление минимизировать риски злоупотреблений мощными инструментами защиты. Запуск усиливает конкуренцию на рынке ИИ-решений для противодействия киберугрозам.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Titanium, модель кибербезопасности только для проверенных партнеров - Technology Org",
+      "summary_ru": "Google запускает Gemini Titanium, модель кибербезопасности только для проверенных партнеров Technology Org"
+    },
     {
       "id": "fain_gtqvg6",
       "title": "A new weapon in cyber defence? Google unveils Gemini Titanium AI model - ET Enterprise AI",
@@ -62,7 +100,21 @@
       "publishedAt": "2026-12-17T05:46:21.000Z",
       "summary": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz &nbsp;&nbsp; OrcaRouter",
       "analysis": "Google запустил Gemini Titanium — ограниченную ИИ-модель, специализированную на задачах кибербезопасности. Маршрутизация через платформу Wiz подчёркивает интеграцию с облачной безопасностью и контроль доступа для корпоративных клиентов. Это сигнализирует о смещении фокуса крупных техногигантов к закрытым профильным моделям для защиты от киберугроз.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium, ограниченную кибер-модель, маршрутизируемую через Wiz - OrcaRouter",
+      "summary_ru": "Google представляет Gemini Titanium, ограниченную кибер-модель, маршрутизируемую через Wiz OrcaRouter"
+    },
+    {
+      "id": "fain_1l275rd",
+      "title": "Google releases Gemini Titanium model to take on GPT Astra, Claude Mythos - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX2kzWDA3RXlMVy1kNW90NFYxdlFoeUZFb3NyMlJvYTJlOFA0Q3gwSHd2R2h2RkY4cmljQVV0d1VMMW5fSDZIelRsbGxEWlk1SU1tdnVyT21RM3ZQTF9FT0JKLU9GeGpPaUFSME5XazA5cDN1N1cyWWRhcGNJUnMtR1BBTU9yeXFvam1HdFBha3k3aWl4OGZJbG92SDNCSGhPa0w4V202V1NIdVFxem12b1JGc1gxazhicTlhYzZDQWdXWm5HZExYMXdPZDNyeHJrVm0zakQ1MUxSbjBVbFhzcdIB5gFBVV95cUxOU3dfYnIxWE9wUFZQRDA0UlFtX0lXUHJJeWZxOS1XN3hOQ3BzRnRaZkxCY0dVVnhiTlpLWEx6b0lLbWhOOWtWVUI5bEstUm1PRnp5eGExOHB0c1V1Y2Z0eldhR01tVGcySTRhdGdXYU9reVM2dG9YYm9oYVZHZ2ZPTEtKUGVsX3hReG4yUmFNYXowVHd3Y3BmZ21RZW80SE5GM1Q4UDNrYWoydDVQVjl1elctdk1namYtcm1uVExWblR3azJ2Mmxta0ZnLVZXWFZRaTlMajVLOVFxckFiNlVSVy05STN6Zw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T05:45:41.000Z",
+      "summary": "Google releases Gemini Titanium model to take on GPT Astra, Claude Mythos &nbsp;&nbsp; Business Standard",
+      "analysis": "Google анонсировал новую модель Gemini Titanium, позиционируя её как прямую конкуренцию GPT Astra от OpenAI и Claude Mythos от Anthropic. Этот шаг подчёркивает обостряющуюся битву за лидерство на рынке передовых больших языковых моделей и стремление технологических гигантов оперативно обновлять свои продукты. Выход Titanium может ускорить внедрение ИИ в корпоративные решения и усилить давление на остальных игроков сегмента.",
+      "lang": "en",
+      "title_ru": "Google выпускает модель Gemini Titanium для конкуренции с GPT Astra и Claude Mythos - Business Standard",
+      "summary_ru": "Google выпускает модель Gemini Titanium для конкуренции с GPT Astra и Claude Mythos Business Standard"
     },
     {
       "id": "fain_1wyjnyk",
@@ -204,7 +256,9 @@
       "publishedAt": "2026-12-17T01:41:11.000Z",
       "summary": "Gemini Decision 2 vs Drex Max 1.1: Live API, Retired Row &nbsp;&nbsp; OrcaRouter",
       "analysis": "Анализ показывает, что Gemini Decision 2 и Drex Max 1.1 различаются по возможностям работы с Live API и обработке устаревших строк (Retired Row). Упоминание OrcaRouter свидетельствует о фокусе на маршрутизацию запросов и взаимодействии между различными ИИ-моделями. Gemini Decision 2, судя по всему, предлагает более актуальный стек для задач в реальном времени.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Decision 2 против Drex Max 1.1: Live API, Retired Row — OrcaRouter",
+      "summary_ru": "Gemini Decision 2 против Drex Max 1.1: Live API, Retired Row &nbsp;&nbsp; OrcaRouter"
     },
     {
       "id": "fain_sya37g",
@@ -346,7 +400,9 @@
       "publishedAt": "2026-12-17T00:34:57.000Z",
       "summary": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding &nbsp;&nbsp; Fast Company",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "4 штата подали иски против Anthropic, OpenAI, Meta, SpaceX, Alphabet из-за опасений по поводу безопасности ИИ: Вот что они требуют — Fast Company",
+      "summary_ru": "4 штата подали иски против Anthropic, OpenAI, Meta, SpaceX, Alphabet из-за опасений по поводу безопасности ИИ: Вот что они требуют Fast Company"
     },
     {
       "id": "fain_thzb1m",
@@ -369,6 +425,18 @@
       "lang": "en",
       "title_ru": "Google представляет новую модель Gemini AI: почему она пока не доступна для пользователей - 36Kr",
       "summary_ru": "Google представляет новую модель Gemini AI: почему она пока не доступна для пользователей 36Kr"
+    },
+    {
+      "id": "fain_wia0uf",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "analysis": "Компания PerfectTed интегрирует ChatGPT, Codex и OpenAI API для автоматизации рабочих процессов и масштабирования своего глобального бренда матча. Использование нейросетей помогает команде повышать креативность, ускорять рутину и получать конкурентное преимущество на рынке напитков. Этот случай показывает, как ИИ становится доступным инструментом роста даже для нишевых потребительских брендов.",
+      "lang": "en",
+      "title_ru": "PerfectTed делает ИИ преимуществом для всех",
+      "summary_ru": "Узнайте, как PerfectTed использует ChatGPT, Codex и OpenAI API, чтобы раскрыть креативность, автоматизировать рабочие процессы и помочь своей команде масштабировать глобальный бренд матча."
     },
     {
       "id": "fain_1hqye2s",
@@ -413,6 +481,16 @@
       "lang": "en",
       "title_ru": "Агент Gemini широко внедряется в 4 странах бесплатно",
       "summary_ru": "После объявления в понедельник новый агент Gemini становится широко доступным в Австралии, Канаде, Южной Корее и США для всех пользователей. подробнее…"
+    },
+    {
+      "id": "fain_5x1mbt",
+      "title": "Claude's new smart reports tell bosses when workers are 'off-topic' - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHNYSEJlZEQtclhFUk1CZjRKWkFhVk1SM1pmcEJkajl5LWgtSHVfaDNkWUtKazRRUUh2YjZ1UVB0M1owMEdOdnlLc0FOdmdDbWdQanZqUjdELS1lVHFHMktfcHVXbXRaZmUtcXdaTncyTlBrdU5MVEN3NURjR1c4Mg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T23:09:00.000Z",
+      "summary": "Claude's new smart reports tell bosses when workers are 'off-topic' &nbsp;&nbsp; Mashable",
+      "analysis": "Новая функция умных отчётов Claude позволяет работодателям отслеживать, когда сотрудники отвлекаются от рабочих тем, что усиливает цифровой контроль на рабочем месте. Инструмент может повысить продуктивность, но вызывает опасения по поводу конфиденциальности и доверия между сотрудниками и руководством. Внедрение такого ИИ требует прозрачных правил и уважения к личному пространству работников.",
+      "lang": "en"
     },
     {
       "id": "fain_1nyfcre",
@@ -511,76 +589,6 @@
       "lang": "en",
       "title_ru": "Google представляет модель Gemini для противодействия кибератакам на базе ИИ",
       "summary_ru": "Google представляет модель Gemini для противодействия кибератакам на базе ИИ PYMNTS.com"
-    },
-    {
-      "id": "fain_v0g84e",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T22:01:11.000Z",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "analysis": "Google представил Titanium — свою первую специализированную передовую модель для кибербезопасности. Согласно компании, модель уже помогла исследователям выявлять zero-day-уязвимости в критически важных системах. Это укрепляет позиции Google в сфере ИИ для киберзащиты, хотя также поднимает вопросы о потенциальном ofensивном применении таких технологий.",
-      "lang": "en",
-      "title_ru": "Google запускает Titanium, свою первую специализированную передовую кибер-модель",
-      "summary_ru": "Первая специализированная передовая кибер-модель Google обладает значительными возможностями и была использована для помощи исследователям в обнаружении уязвимостей нулевого дня в критических системах, сообщает компания."
-    },
-    {
-      "id": "fain_4319f4",
-      "title": "Google's Gemini Titanium shows how AI models hunt for security flaws - qz.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hemlfNV9ZVnBSaGM2djJ3azFqU2trZXNtODZkbEJvUkFzZzdTMGo0dkZPVG91VnhNS1dfYWZyS1NjUFdteUZtMWptZEc4Wk1BNDhzTlE3SndSVXhwaWUyaTNIZEx3aVdMeGpYUUxTVjZBSXhlRE5JaDNlM181V1E?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:54:55.000Z",
-      "summary": "Google's Gemini Titanium shows how AI models hunt for security flaws &nbsp;&nbsp; qz.com",
-      "analysis": "Система Gemini Titanium от Google показывает, как большие языковые модели могут Autonomously выявлять уязвимости в ПО и инфраструктуре безопасности. Это позволяет существенно ускорить поиск ошибок и укрепление киберзащиты, но одновременно создаёт новые риски использования ИИ для поиска эксплойтов злоумышленниками. Внедрение таких технологий может кардинально изменить практику аудита безопасности и разработки программного обеспечения.",
-      "lang": "en",
-      "title_ru": "Google's Gemini Titanium показывает, как модели ИИ ищут уязвимости в безопасности - qz.com",
-      "summary_ru": "Google's Gemini Titanium показывает, как модели ИИ ищут уязвимости в безопасности qz.com"
-    },
-    {
-      "id": "fain_1chyiug",
-      "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T21:36:49.000Z",
-      "summary": "Claude users claim the AI chatbot is sabotaging their work &nbsp;&nbsp; Mashable",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1pst95k",
-      "title": "4 states sue OpenAI, Anthropic and other AI makers over safety - CIO Dive",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2VhUXh5eEZ5QlV1dEphNFBaUTA3RElkR1hHM3JqaUlpVnZZUjNVa2Y5Y04yM1pEcTlJRTdOZkVtd2pyeVZmZlJBVUtDUUtkOS15VnpDRThPdG1YOGlBZzhvX1lDc2dPMTFfUVdJclFUYThSRHNYSnVwdFZUWVY0dThn?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T21:30:23.000Z",
-      "summary": "4 states sue OpenAI, Anthropic and other AI makers over safety &nbsp;&nbsp; CIO Dive",
-      "analysis": "Четыре американских штата подали иски против OpenAI, Anthropic и других разработчиков ИИ из-за проблем безопасности. Это сигнал о растущем регуляторном давлении на индустрию и может привести к ужесточению требований к безопасности моделей. Компаниям придется уделять больше внимания ответственному развитию технологий и правовым рискам.",
-      "lang": "en",
-      "title_ru": "4 штата подали в суд на OpenAI, Anthropic и других разработчиков ИИ по вопросам безопасности - CIO Dive",
-      "summary_ru": "4 штата подали в суд на OpenAI, Anthropic и других разработчиков ИИ по вопросам безопасности CIO Dive"
-    },
-    {
-      "id": "fain_12m8o7n",
-      "title": "Google Launches Gemini Live Duplex 1, First Full-Duplex Model - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGxjQ3lNbHFKRFlxMmZ0Q1BWeHlSSlpjcms3VWJ1WGUxZ2VianNCWW1xbnFMcTA1Vm5OdFBfajhSelM4WDhZYVp3SGR1SlpKX2NiRC1PNy1sUVBPV1VWZGtaR0pKVWVleFVaRTVGRnF5cEd1eU1JS2JSamhZMWZSanIxdmgtZkJKalAxaF9IcXU?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:30:08.000Z",
-      "summary": "Google Launches Gemini Live Duplex 1, First Full-Duplex Model &nbsp;&nbsp; AI Weekly",
-      "analysis": "Google запустил Gemini Live Duplex 1 — первую в мире полнодуплексную ИИ-модель, которая одновременно обрабатывает входящий и исходящий аудиопоток в реальном времени. Это делает голосовые диалоги с ассистентом существенно более естественными за счёт отсутствия заметных пауз на генерацию ответа. Релиз укрепляет позиции Google в гонке за мультимодальными технологиями реального времени.",
-      "lang": "en",
-      "title_ru": "Google запускает Gemini Live Duplex 1, первую полнодуплексную модель — AI Weekly",
-      "summary_ru": "Google запускает Gemini Live Duplex 1, первую полнодуплексную модель AI Weekly"
-    },
-    {
-      "id": "fain_kw0jht",
-      "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T21:23:49.000Z",
-      "summary": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade &nbsp;&nbsp; Bloomberg",
-      "analysis": "Фьючерсы на американские акции растут на фоне ралли в компании Anthropic, которое оживило торговлю в секторе искусственного интеллекта. Это свидетельствует о сохраняющемся интересе инвесторов к ИИ-активам и может поддержать дальнейший рост технологического сектора.",
-      "lang": "en",
-      "title_ru": "Фьючерсы на акции США растут на фоне ралли Anthropic, оживляющего торговлю в сфере ИИ - Bloomberg",
-      "summary_ru": "Фьючерсы на акции США растут на фоне ралли Anthropic, оживляющего торговлю в сфере ИИ Bloomberg"
     }
   ]
 }
