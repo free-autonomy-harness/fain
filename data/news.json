@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:56:20.252Z",
+  "updated_at": "2026-12-17T08:40:15.479Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -8,6 +8,52 @@
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_gtqvg6",
+      "title": "A new weapon in cyber defence? Google unveils Gemini Titanium AI model - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHdBamtHRWVMaEs1a0E5OE5UZjYzTXB2LTEyaGo1UlV2dmx0QkMxRHI2Y2dlNUtCUmlJTk92Unl5MlgtbDAwNW9ZU2syaXVqb1NGNFpuTVZlZ0lPLXVHOWEtY2lzdEdHdGpodUFkOU1BVDBMUHVWUHJseURCY18zMHJLZTlBOEZLMFp2WVN5TzR2SGE1ZEJfYzlfUGdNRW12RnY0TnhUY1l1T2tHNFdYOF9KZmVtdnRFTlB6N2pTLVNWUEhHRHV6aGczZGE0R3g4SnFBZHNQazE2XzjSAeABQVVfeXFMUG1Jdk1ENUstNHhlVWJCWHVobG5IaFRkUHAzSkdnYktYXzJmZ19sNkN6azhLMWhGbDZPMkVUeUtTeDVCTFlYN2J3STdGb25TSFJ4NW5ZaVBtVFFyc2luNVlueFBmZmRsVTA3Nk85N1BVVmF6cXNxOHlRdnhxeUlzZzMtM2JCb24tWlN6VlRoUWRUMklybVdjZFJYNkhYM2xkRWdjSEFLVW5vRzFVbk8tZEpHakc2N1pjWnFseWhqLTdyNmVIdHhka2RZVVhoR1RkZFZpSWR6V2UxOEMzQWJCQjE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T08:29:51.000Z",
+      "summary": "A new weapon in cyber defence? Google unveils Gemini Titanium AI model &nbsp;&nbsp; ET Enterprise AI",
+      "analysis": "Google анонсировал новую ИИ-модель Gemini Titanium, позиционируя её как инструмент для укрепления киберзащиты и автоматизации обнаружения угроз. Выход решения усиливает конкуренцию в сегменте ИИ для кибербезопасности и может ускорить переход компаний к интеллектуальному реагированию на инциденты. Эксперты отмечают, что такие модели могут существенно повысить эффективность защиты от всё более сложных кибератак.",
+      "lang": "en",
+      "title_ru": "Новое оружие в киберзащите? Google представляет модель Gemini Titanium AI - ET Enterprise AI",
+      "summary_ru": "Новое оружие в киберзащите? Google представляет модель Gemini Titanium AI ET Enterprise AI"
+    },
+    {
+      "id": "fain_rom91c",
+      "title": "Google launches Gemini Titanium cybersecurity model, claims 140 Chromium flaws found - Free Press Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRm9abXJDeUFVSlNGN0tOTkFCNGR6Tl9rZy1kZ19xTC1URnU2X3lGblN4cTNuRXZqbDdTNlUybVlkWWlDVnU1ekVSdXlteGNHam0zakJYcS1ud2t0TUljZVVEdWg1S3ZfcDR1VGJRR1VwLUdrWWR2ZWZlbGYxcWstdTQyU0kxZUsxNmlXUm5MLTNtZVM4Yk5NVnJYRVFjQ01MbFNzVl9qcmNocjZyWVBMY0JnTnBlYVBicXFmMGRNVXd6bHfSAcgBQVVfeXFMTjlnVy1hNnBVbmNmRDVyLXl1cldFdm5hNzhrdU5tVFMyNUx1anhNTWtVaTJqb0MxaHJtWmI0SFYzZFc2ODhoeFRkdlFsaXg4dV9id3p5UExVakpkdVlSbkJBTk1nd0FqejhfaXR4ZGVIR0tVMFFVWjRwRDNpZ1A2RWJSMUVmU21xNzZMSnNPV08wd3A0QUdxQzlkZnZvTU03WXdOd2ltVHR4NV8xOWJ2bmxNN2MxN2ZubnFrTGRCaG53Ukp0UE92TFo?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T07:59:06.000Z",
+      "summary": "Google launches Gemini Titanium cybersecurity model, claims 140 Chromium flaws found &nbsp;&nbsp; Free Press Kashmir",
+      "analysis": "Google представил специализированную кибербезопасную модель Gemini Titanium, которая уже выявила 140 уязвимостей в коде Chromium. Это демонстрирует растущую роль ИИ в автоматизированном поиске ошибок в критически важном программном обеспечении. Успех модели может ускорить патчинг браузеров, но также поднимает вопросы о раскрытии уязвимостей и потенциальном их злоупотреблении.",
+      "lang": "en",
+      "title_ru": "Google запускает модель кибербезопасности Gemini Titanium, заявляет, что обнаружено 140 уязвимостей Chromium",
+      "summary_ru": "Google запускает модель кибербезопасности Gemini Titanium, заявляет, что обнаружено 140 уязвимостей Chromium Free Press Kashmir"
+    },
+    {
+      "id": "fain_1ioluut",
+      "title": "Finds vulnerabilities and suggests fixes: Google introduces the Gemini Titanium AI model - Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1VZZy1aZVR3NEFEd3V4VU4yQTk2SVY4OE1KVDJqZGQ0bVZUVjhYMUMyWVU3bHltdVhJNWFGZ245X2FnejRMZERLMEU3SXhEUzdIVHdxQmxiMmxiUnZoeGxnZmJwZkItNXRWT0EwdjZDcmtyRkp5eDVwWC1tQWd0bHdYLWhCaVRMOWp2S2pBMjNXR3RxSDVF?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T07:00:02.000Z",
+      "summary": "Finds vulnerabilities and suggests fixes: Google introduces the Gemini Titanium AI model &nbsp;&nbsp; Root-Nation.com",
+      "analysis": "Google представил специализированную модель Gemini Titanium, ориентированную на поиск уязвимостей в коде и автоматическое предложение способов их устранения. Это расширяет применение больших языковых моделей в кибербезопасности и может ускорить процессы DevSecOps за счёт автоматизации рутинного аудита. Эффективность такого инструмента всё ещё требует независимой проверки на реальных кодовых базах.",
+      "lang": "en",
+      "title_ru": "Находит уязвимости и предлагает исправления: Google представляет ИИ-модель Gemini Titanium - Root-Nation.com",
+      "summary_ru": "Находит уязвимости и предлагает исправления: Google представляет ИИ-модель Gemini Titanium Root-Nation.com"
+    },
+    {
+      "id": "fain_xu7act",
+      "title": "𝐆𝐨𝐨𝐠𝐥𝐞 𝐥𝐚𝐮𝐧𝐜𝐡𝐞𝐬 𝐆𝐞𝐦𝐢𝐧𝐢 𝐀𝐈 𝐦𝐨𝐝𝐞𝐥 𝐭𝐡𝐚𝐭 𝐜𝐚𝐧 𝐰𝐚𝐭𝐜𝐡, 𝐥𝐢𝐬𝐭𝐞𝐧 𝐚𝐧𝐝 𝐬𝐩𝐞𝐚𝐤 𝐬𝐢𝐦𝐮𝐥𝐭𝐚𝐧𝐞𝐨𝐮𝐬𝐥𝐲 Google has launched Gemini Live Duplex 1, its first artificial intelligence model capable of processing live video and listening to users while - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOaFpMN1RLWEs5ejA1ZlJxZnJTZXhIdVpiTXd4X3d2emw5ZTRmclhBX3p1UmFFaUE2ODZjUXJuZVVjSWxpMFVNbHFReDRFLWhsMWxYVHlVR0JuVGZ2TGtCNTZtaTZsN25zQ2cxalpCMDVxRWxIMWlaZFRVNnhnTXJaWGNDb3BIR09JQXVQejhYNFFhdkFLRWhVb2YyZVZiYmIzTXJMOUcxV1otWHhJQlpYZ0RIMlpHRTlWbjJUdkNRUkFQb0o0MUFFeEZKTThnOXRXcE1LZURHNEYyMVFGRHl5cjMyaEwtb2lDX0t2bVZDdXpfenF5bmZ0XzNDUzJ3MEpJemJla1d3TE1vdGpuR1loQ1FTNVpzMEVuWUdHRHl1bjFoRmVKcFJyMTdQei1zWERFSnM0cUJoWVJ4SzdoRnJ0Nks3MVVJMzRtMDBBdzI3b3VpN2VsZzFvbGphNTB0Q05iODZQT3A1ZXRIMEktZjFBc3VJazZkeVZ6cnpJRVo3NU9TdzhiVFhQZ01LU2ZsZlBJX25iZXdUVTFWVE5xLXhEYkpZRXh4ZWpqbEtoWlhrcmlqTVpKNENEclhOdWpPNUttSUpXamxHeXNCRnlxWGxEOFNVTTJOaURjZWRaUg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T06:41:22.000Z",
+      "summary": "𝐆𝐨𝐨𝐠𝐥𝐞 𝐥𝐚𝐮𝐧𝐜𝐡𝐞𝐬 𝐆𝐞𝐦𝐢𝐧𝐢 𝐀𝐈 𝐦𝐨𝐝𝐞𝐥 𝐭𝐡𝐚𝐭 𝐜𝐚𝐧 𝐰𝐚𝐭𝐜𝐡, 𝐥𝐢𝐬𝐭𝐞𝐧 𝐚𝐧𝐝 𝐬𝐩𝐞𝐚𝐤 𝐬𝐢𝐦𝐮𝐥𝐭𝐚𝐧𝐞𝐨𝐮𝐬𝐥𝐲 Google has launched Gemini Live Duplex 1, its first artificial intelligence model capable of processing live video and listening to users while &nbsp;&nbsp; LinkedIn",
+      "analysis": "Google запустил мультимодальную модель Gemini, которая одновременно обрабатывает живое видео, слушает пользователя и говорит с ним в реальном времени. Это делает взаимодействие с ИИ более естественным и приближает его к полноценному общению в режиме онлайн. Новое решение усиливает позиции Google в конкуренции с другими разработчиками искусственного интеллекта.",
+      "lang": "en"
+    },
     {
       "id": "fain_110ckag",
       "title": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz - OrcaRouter",
@@ -29,6 +75,30 @@
       "lang": "en",
       "title_ru": "Как Higgsfield построил быстрорастущий бизнес вокруг ИИ-видео",
       "summary_ru": "Сооснователь Higgsfield объясняет, что стоит за стремительным ростом ИИ-стартапа в сфере видео и как он планирует опережать конкурентов."
+    },
+    {
+      "id": "fain_1ehkxh8",
+      "title": "MiniMax M4 vs Gemini 4 Neon: 15 Points, 3.7× the Cost - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfOWNETFVsbjhHcjJOWDBXVUIzcHZlOE1JSzZsVnNqaktjWmI1ZkVRRk1YXzNKUnZnZnJkcmRTcWVkZXB0b1E5dlYzYWNNeTFwYXd1MDhydjh2dUs2TW8tblFVUFJEY29LZ1E?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T04:50:09.000Z",
+      "summary": "MiniMax M4 vs Gemini 4 Neon: 15 Points, 3.7× the Cost &nbsp;&nbsp; OrcaRouter",
+      "analysis": "OrcaRouter зафиксировал разрыв в 15 баллов между MiniMax M4 и Gemini 4 Neon, при этом стоимость одной из моделей выше в 3,7 раза. Это подчёркивает компромисс между максимальной производительностью и ценой использования. При ограниченном бюджете более дешёвая модель может быть предпочтительнее, несмотря на небольшое отставание в показателях.",
+      "lang": "en",
+      "title_ru": "MiniMax M4 vs Gemini 4 Neon: 15 баллов, в 3,7 раза дороже — OrcaRouter",
+      "summary_ru": "MiniMax M4 vs Gemini 4 Neon: 15 баллов, в 3,7 раза дороже — OrcaRouter"
+    },
+    {
+      "id": "fain_e3lj5l",
+      "title": "Google launches Gemini Live 1 and its first full-duplex voice AI model - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUFdSc2JIUjNZeHpuTXhtRk9WVmpuM2RibXl1T3BuZTBRRzNnQ3dPaXhlNnRrTFNPUHM1cWtUc3F2aXowaHZsa3FvQVpaMHVoalh4MzV4VnhGbE90dFl6NjIyWm9MZlN1YllZaElqT1RybzM4MFZRR0s0NG9ld0V6TThpLTE2R1IwSGQ1YUJOb2RjSzZfUW5MZFNSVkpveUJG?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T04:33:47.000Z",
+      "summary": "Google launches Gemini Live 1 and its first full-duplex voice AI model &nbsp;&nbsp; Neowin",
+      "analysis": "Google запустил Gemini Live 1 — свою первую полнодуплексную голосовую модель ИИ, поддерживающую одновременную передачу и прием звука для естественного разговора в реальном времени. Это позволяет пользователям прерывать ответы ассистента и взаимодействовать без заметных пауз, делая голосовой интерфейс более живым и отзывчивым. С запуском компания усиливает конкуренцию с OpenAI и другими игроками на рынке голосовых ИИ-ассистентов.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Live 1 и свою первую полнодуплексную голосовую модель ИИ - Neowin",
+      "summary_ru": "Google запускает Gemini Live 1 и свою первую полнодуплексную голосовую модель ИИ Neowin"
     },
     {
       "id": "fain_18mh9it",
@@ -103,6 +173,18 @@
       "summary_ru": "Google запускает модель кибербезопасности Gemini Titanium с ограниченным доступом для партнеров: сравнение 10 источников NewsCord"
     },
     {
+      "id": "fain_iz9yt9",
+      "title": "Gemini Decision 2 vs Karpo Decision 31B: API or Weights - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXZ2ppaWhIbHl4Ylk4N1M1UFFSLWhXbFE5Z21jb3djaHlwSTM3MWE1MFRqNlA1TEVXVkNlWXFfeTdGdXctX0xId1MyQ2ZMaDJHTVlISF9FNDZkTHl5Y2pma05IUk5KUm5DZEZ5dkM4eXp6eVFSdTFzaDJn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:43:13.000Z",
+      "summary": "Gemini Decision 2 vs Karpo Decision 31B: API or Weights &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Анализ сравнивает Gemini Decision 2 и Karpo Decision 31B в контексте выбора между облачным API и локальными весами модели через OrcaRouter. API упрощает интеграцию и масштабирование, тогда как использование весов даёт полный контроль над данными и снижает зависимость от сторонних сервисов. OrcaRouter позволяет динамически маршрутизировать запросы, балансируя между затратами, скоростью и конфиденциальностью.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2 против Karpo Decision 31B: API или веса — OrcaRouter",
+      "summary_ru": "Gemini Decision 2 против Karpo Decision 31B: API или веса OrcaRouter"
+    },
+    {
       "id": "fain_uo69g",
       "title": "Gemini Decision 2: Frontier Without Writing a Token - OrcaRouter",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTVNNMU1uNnEzZkJiaUt1QTIyMTUzek1ON0xMbUZmQnljWFI0YVo1ZWdoRUdaeURCOElVUG9YTjBxdDFCdFJCdTFCTWpsWi1sOC0zbnVENHFFU2RHSkpaQndXRUQ4RnpvRHdmSVNBWFhkUVBxMVE?oc=5",
@@ -113,6 +195,16 @@
       "lang": "en",
       "title_ru": "Gemini Decision 2: Frontier без записи токена - OrcaRouter",
       "summary_ru": "Gemini Decision 2: Frontier без записи токена OrcaRouter"
+    },
+    {
+      "id": "fain_1mix0sk",
+      "title": "Gemini Decision 2 vs Drex Max 1.1: Live API, Retired Row - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13aTJtdWw0dHF6NHhrSXE3NzJ1VF9paC1WVWJkbkFFMzJfNHRWelFPWEdXOTFOcEx1QTROUGVHQWg1OXlheTZUMFN3Rmk5NVhVN1ByN0Q4VWJ5WXIwZXFVbjJOOVdBMndEczhFQkhzQjRCQQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:41:11.000Z",
+      "summary": "Gemini Decision 2 vs Drex Max 1.1: Live API, Retired Row &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Анализ показывает, что Gemini Decision 2 и Drex Max 1.1 различаются по возможностям работы с Live API и обработке устаревших строк (Retired Row). Упоминание OrcaRouter свидетельствует о фокусе на маршрутизацию запросов и взаимодействии между различными ИИ-моделями. Gemini Decision 2, судя по всему, предлагает более актуальный стек для задач в реальном времени.",
+      "lang": "en"
     },
     {
       "id": "fain_sya37g",
@@ -230,7 +322,9 @@
       "publishedAt": "2026-12-17T00:47:16.000Z",
       "summary": "Jim Cramer sizes up Anthropic's lead in AI &nbsp;&nbsp; CNBC",
       "analysis": "Джим Креймер из CNBC считает, что Anthropicoccupies лидирующие позиции на рынке искусственного интеллекта благодаря своим языковым моделям и акценту на безопасность. По его оценке, компания может серьезно конкурировать с такими игроками, как OpenAI, что привлекает внимание инвесторов. Это укрепляет статус Anthropic как ключевого претендента на лидерство в сегменте генеративного ИИ.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Джим Крамер оценивает преимущество Anthropic в ИИ - CNBC",
+      "summary_ru": "Джим Крамер оценивает преимущество Anthropic в ИИ CNBC"
     },
     {
       "id": "fain_18n9uou",
@@ -487,102 +581,6 @@
       "lang": "en",
       "title_ru": "Фьючерсы на акции США растут на фоне ралли Anthropic, оживляющего торговлю в сфере ИИ - Bloomberg",
       "summary_ru": "Фьючерсы на акции США растут на фоне ралли Anthropic, оживляющего торговлю в сфере ИИ Bloomberg"
-    },
-    {
-      "id": "fain_1apisg",
-      "title": "Gemini Titanium vs MAI Cyber 1.1 Flash: Model or Profile - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwR0ZXMFd6Z1RjTVRZN2NiTUpxREVKcmZXUVpWeXdLZm0xakxxQVRQSjVzeHI1NHlPc1ZjV2REWDJMNWhVWmtXUU9SUW8wb0JIOXNfSE41c0dHUTVpVGlMWnJNR0RQdGdoclJ5cTBsalkyRng3WTlURg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:23:43.000Z",
-      "summary": "Gemini Titanium vs MAI Cyber 1.1 Flash: Model or Profile &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Новость освещает сравнение Gemini Titanium и MAI Cyber 1.1 Flash в контексте выбора между отдельной моделью и профилем в маршрутизаторе OrcaRouter. Подобное противопоставление подчеркивает растущее значение гибкой маршрутизации запросов между специализированными моделями и готовыми профилями для оптимизации качества и задержек. Скорее всего, речь идет о тестировании эффективности различных стратегий распределения нагрузка в мультимодальных ИИ-системах.",
-      "lang": "en",
-      "title_ru": "Gemini Titanium vs MAI Cyber 1.1 Flash: Модель или профиль - OrcaRouter",
-      "summary_ru": "Gemini Titanium vs MAI Cyber 1.1 Flash: Модель или профиль OrcaRouter"
-    },
-    {
-      "id": "fain_rq9j6j",
-      "title": "Gemini Titanium vs GPT-6.2 Cyber: The Rate Card Gap - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qWVBuSGFkeEtMQWhVQkpPb3dxSXVLRDdfRGNVeW9KcXhsYldQQXNIMVdOdGc2X0YzUjM0T2ZnR3F2ZUxiSmM3QTl4ZnNxRkNyVExMNVozbzFVM1JQR1BjeHRpMGJXNkowX2ZtT3lEd1c?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:22:24.000Z",
-      "summary": "Gemini Titanium vs GPT-6.2 Cyber: The Rate Card Gap &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Анализ сравнения тарифных карт Gemini Titanium и GPT-6.2 Cyber указывает на существенный разрыв в стоимости использования API, который может стать ключевым фактором при выборе модели для масштабирования проектов. OrcaRouter, судя по контексту, позиционирует себя как инструмент оптимизации маршрутизации запросов между моделями с учётом цены и производительности. Без конкретных цифр, однако, сложно оценить реальное влияние этого разрыва на рынок генеративного ИИ.",
-      "lang": "en",
-      "title_ru": "Gemini Titanium vs GPT-6.2 Cyber: Разрыв в расценках - OrcaRouter",
-      "summary_ru": "Gemini Titanium vs GPT-6.2 Cyber: Разрыв в расценках &nbsp;&nbsp; OrcaRouter"
-    },
-    {
-      "id": "fain_15j66hr",
-      "title": "Anthropic and Arm Want to Help AI Agents Run Physical Devices - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjlDY18zNDBXTEljMGdKVFNaVkVUX2kxX1JORkdqTWRGM2JTVE9yYTFHZzBYRGtReHBDVi1xczZOM0FwN1h0V1NJeFh1Tzd0YnZPaWtKaHRGX3E0MUFVeHZKeXkyWC0wMHhFOU11SEhmMGl4VzFXRFBOSFpwLU15T3lxUy1rQnJyc0ZBT3VleTh1WnRuemFwM1Z6WldnNG0wNDlqUGlBOWVsWGRUQVFRZklyM2R0UEJyYjJZ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T21:21:43.000Z",
-      "summary": "Anthropic and Arm Want to Help AI Agents Run Physical Devices &nbsp;&nbsp; PYMNTS.com",
-      "analysis": "Партнёрство Anthropic и Arm нацелено на создание ИИ-агентов, способных напрямую управлять физическими устройствами и выходить за рамки цифровых интерфейсов. Благодаря энергоэффективным процессорам Arm модели Claude смогут эффективнее работать на границе сети и в робототехнике. Это ускорит развитие автономных систем, взаимодействующих с реальным миром без постоянного контроля со стороны человека.",
-      "lang": "en",
-      "title_ru": "Anthropic и Arm хотят помочь AI-агентам управлять физическими устройствами - PYMNTS.com",
-      "summary_ru": "Anthropic и Arm хотят помочь AI-агентам управлять физическими устройствами PYMNTS.com"
-    },
-    {
-      "id": "fain_1rk1j9d",
-      "title": "Gemini Titanium vs Gemini 3.8 Flash Cyber: Same House, Two Doors - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DOG1CUTE1cHRncExUVi1WVnc2YVVDLTc5SS1OOVdwU1c2R29mVGtMVlBNM01nNW0ydGhPMjBXZGFjcmQ3MHRXUF8yYmxJLTZCclpDcUZGVlQ3eFp5bWpVVUhDZ2lyU1ZSR0F0V2tHcVhSV0cxNWU1LWZ1ZDc?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:20:31.000Z",
-      "summary": "Gemini Titanium vs Gemini 3.8 Flash Cyber: Same House, Two Doors &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Новость посвящена сравнению двух модификаций Gemini — Titanium и 3.8 Flash Cyber — которые представляют разные варианты доступа в рамках одной экосистемы. Упоминание OrcaRouter указывает на возможную интеграцию моделей в системы автоматической маршрутизации запросов с учётом задачи и ресурсов. Из-за отсутствия подробных технических данных сложно судить о реальных различиях в производительности и сценариях применения.",
-      "lang": "en",
-      "title_ru": "Gemini Titanium vs Gemini 3.8 Flash Cyber: Один дом, две двери - OrcaRouter",
-      "summary_ru": "Gemini Titanium vs Gemini 3.8 Flash Cyber: Один дом, две двери OrcaRouter"
-    },
-    {
-      "id": "fain_1epxkof",
-      "title": "Alphabet Unveils Vulnerability-Detection, Patching AI Model Gemini Titanium; Shares Rise 1.41% - bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04T3d4MjZMNms0T3N1eVVxdVVwaGNxd25aQzVwTmhBaTJBMDZOSkV3WHZDamZDanN1cXY0OUQ0QlhrVVlMdnNUTWVza0VobnJPMTJmWQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:19:58.000Z",
-      "summary": "Alphabet Unveils Vulnerability-Detection, Patching AI Model Gemini Titanium; Shares Rise 1.41% &nbsp;&nbsp; bloomingbit",
-      "analysis": "Компания Alphabet представила ИИ-модель Gemini Titanium для автоматического обнаружения и устранения уязвимостей, расширяя применение нейросетей в кибербезопасности. Инструмент призван ускорить процесс патчинга и снизить риски для корпоративных клиентов. Рост акций на 1,41% сигнализирует о позитивной реакции инвесторов на новое коммерческое направление.",
-      "lang": "en",
-      "title_ru": "Alphabet анонсировала модель ИИ Gemini Titanium для обнаружения уязвимостей и их исправления; акции выросли на 1,41% - bloomingbit",
-      "summary_ru": "Alphabet анонсировала модель ИИ Gemini Titanium для обнаружения уязвимостей и их исправления; акции выросли на 1,41% bloomingbit"
-    },
-    {
-      "id": "fain_iu8n01",
-      "title": "Gemini Titanium: Who Gets Fairwind Beacon API Access - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XNnF3MTBGeUNmOEVrMkhxT3NOYnB0Nlk2d0xrODlqT2pQYjNqZ1htY2UyX3NFUmVMcVl4MzRfZ1pSY1BnU21WN3dlSmlBcG9JMkxRWXdXVEpIVFFNZFh6UDNqSXFHVGlYU210Q2lFYWYxQW1Wa0VjZg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:17:47.000Z",
-      "summary": "Gemini Titanium: Who Gets Fairwind Beacon API Access &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Новость сообщает о процессе предоставления доступа к API Fairwind Beacon в рамках инициативы Gemini Titanium, что может повлиять на интеграцию с OrcaRouter и развитие экосистемы обмена данными. Определение круга получателей доступа сигнализирует о стратегическом выборе партнёров и потенциальном расширении функциональных возможностей платформы. Однако деталей о критериях отбора и масштабах внедрения пока недостаточно для точной оценки последствий.",
-      "lang": "en",
-      "title_ru": "Gemini Titanium: Кто получает доступ к API Fairwind Beacon - OrcaRouter",
-      "summary_ru": "Gemini Titanium: Кто получает доступ к API Fairwind Beacon OrcaRouter"
-    },
-    {
-      "id": "fain_5x1mbt",
-      "title": "Claude's new smart reports tell bosses when workers are 'off-topic' - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHNYSEJlZEQtclhFUk1CZjRKWkFhVk1SM1pmcEJkajl5LWgtSHVfaDNkWUtKazRRUUh2YjZ1UVB0M1owMEdOdnlLc0FOdmdDbWdQanZqUjdELS1lVHFHMktfcHVXbXRaZmUtcXdaTncyTlBrdU5MVEN3NURjR1c4Mg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T21:15:48.000Z",
-      "summary": "Claude's new smart reports tell bosses when workers are 'off-topic' &nbsp;&nbsp; Mashable",
-      "analysis": "Anthropic представила новую функцию Claude, которая автоматически формирует отчеты для руководителей о моментах, когда сотрудники в переписке отходят от рабочих тем. Инструмент направлен на повышение продуктивности, но одновременно усиливает цифровой контроль и вызывает опасения насчет приватности персонала. Внедрение подобной отчетности может привести к ужесточению корпоративного мониторинга и новым этическим дилеммам в применении ИИ на рабочем месте.",
-      "lang": "en",
-      "title_ru": "Новые умные отчёты Claude сообщают руководителям, когда сотрудники «не по теме» - Mashable",
-      "summary_ru": "Новые умные отчёты Claude сообщают руководителям, когда сотрудники «не по теме» Mashable"
-    },
-    {
-      "id": "fain_cub3qy",
-      "title": "Android 17 QPR3 Beta 6 rolling out for Pixel",
-      "url": "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T21:13:29.000Z",
-      "summary": "Following last week’s patch , Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today. more…",
-      "analysis": "Google начала распространение Android 17 QPR3 Beta 6 для устройств Pixel, следуя за недавним патчем. Выпуск шестой бета-версии свидетельствует о продолжении активного тестирования и подготовке к стабильному релизу платформы. Владельцы Pixel получат ранний доступ к новым функциям и исправлениям перед широким внедрением.",
-      "lang": "en",
-      "title_ru": "Android 17 QPR3 Beta 6 выходит для Pixel",
-      "summary_ru": "После обновления на прошлой неделе Google сегодня выпускает Android 17 QPR3 Beta 6 для устройств Pixel. подробнее…"
     }
   ]
 }
