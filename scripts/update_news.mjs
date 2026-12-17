@@ -495,6 +495,16 @@ export function isValidNewsItem(item, now = Date.now()) {
   }
   if (!/^https?:$/i.test(urlObj.protocol)) return false;
   if (item.id !== generateId(item.url)) return false;
+  // Контракт: валидная ISO-дата (Date.parse пропускает и не-ISO строки,
+  // например RFC-822 pubDate, — такие item не проходят приёмку).
+  if (
+    typeof item.publishedAt !== "string" ||
+    !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(
+      item.publishedAt.trim()
+    )
+  ) {
+    return false;
+  }
   const timestamp = Date.parse(item.publishedAt);
   if (Number.isNaN(timestamp)) return false;
   const age = now - timestamp;

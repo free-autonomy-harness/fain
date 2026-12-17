@@ -209,6 +209,11 @@ describe("filterRecentItems / isValidNewsItem", () => {
     assert.ok(!isValidNewsItem({ ...base, url: "not-a-url" }, now));
     assert.ok(!isValidNewsItem({ ...base, id: "" }, now));
     assert.ok(!isValidNewsItem({ ...base, id: "fain_otherhash" }, now)); // id не от normalized URL
+    // publishedAt — строго ISO-дата: Date.parse-able не-ISO строки не проходят
+    assert.ok(!isValidNewsItem({ ...base, publishedAt: "Mon, 07 Dec 2026 10:00:00 GMT" }, now));
+    assert.ok(!isValidNewsItem({ ...base, publishedAt: "12/07/2026" }, now));
+    assert.ok(!isValidNewsItem({ ...base, publishedAt: "" }, now));
+    assert.ok(isValidNewsItem({ ...base, publishedAt: "2026-12-07T00:00:00+02:00" }, now)); // ISO со смещением — валидна
     assert.ok(!isValidNewsItem(null, now));
     assert.ok(!isValidNewsItem({ id: generateId("https://example.com/1"), title: "T", url: "https://example.com/1", source: "S", summary: "s", publishedAt: 12345 }, now));
   });
