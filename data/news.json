@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-17T12:01:34.963Z",
+  "updated_at": "2026-12-17T13:11:36.500Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
+    "Ars Technica AI",
     "Gemini & Frontier Radar",
     "MIT Tech Review AI",
     "OpenAI",
@@ -10,6 +11,84 @@
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_132s4bl",
+      "title": "Gemini Live 1 vs LingSante Live: Callable vs Clinical - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yVmxYOGRPYXZJVFBOa1R1S0lzVWJJelZQSkZhd285ZFhYRzUyb3J1LVJPTnVSZkJqTHhXZXpLei0zOFc2d2k0T1NTS1VVaTQxX1NPMmJLTndRSUlFbmctSXNYTFlzTlRtM0NQVl9Saw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T12:51:45.000Z",
+      "summary": "Gemini Live 1 vs LingSante Live: Callable vs Clinical &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение Gemini Live 1 и LingSante Live выделяет разницу между универсальными вызываемыми агентами (Callable) и специализированными клиническими решениями (Clinical). OrcaRouter, судя по всему, позиционируется как инструмент маршрутизации между такими моделями в зависимости от сценария применения. Выбор между ними будет зависеть от требуемого уровня специализации и допустимого риска в медицинских или корпоративных сценариях.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1wm9n39",
+      "title": "Gemini Live 1 Hits GA: What Developers Actually Get - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SeFBzaWNSME80ODUtWFdNaENnWWpIMzVXWlk3dnpNUTVjTkZ5TGFaeTlEaWNOU182SUJHYWItdTRMb0tMM3MxZldETTZkbkYwd2s2MW90NGpXTmpyMXM1eXNGYmtjVi14YzRHdUxlN0s1Ums0a1JtZGJSWmJoWVk?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T12:50:52.000Z",
+      "summary": "Gemini Live 1 Hits GA: What Developers Actually Get &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Gemini Live 1 достиг статуса général доступности (GA), что делает платформу готовой к продакшен-внедрениям и массовому использованию разработчиками. Теперь можно создавать 저지неу latenсионные голосовые и мультимодальные приложения с гарантией стабильности и поддержки со стороны Google. Это расширяет возможности для интеграции в маршрутизаторы моделей, такие как OrcaRouter, и ускоряет запуск новых голосовых продуктов.",
+      "lang": "en",
+      "title_ru": "Gemini Live 1 достигает уровня GA: что на самом деле получают разработчики — OrcaRouter",
+      "summary_ru": "Gemini Live 1 достигает уровня GA: что на самом деле получают разработчики OrcaRouter"
+    },
+    {
+      "id": "fain_1c2m6v9",
+      "title": "Gemini Live 1 vs Magenta RealTime 3: Two Jobs, One Vendor - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQY0o2aXdWcTM0c09IelJpbkdEWTF2dHBkZXNBU2VjMC1kWEtMZ2VfWkJjMmJ0b3dnb01sSkhLV0YyOWp2YmVYTTd0RldibzI0Qkt0bnJhTDdWWkVtVkdyS240bmV1S2dHV215WU1RRWtqdjZn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T12:49:35.000Z",
+      "summary": "Gemini Live 1 vs Magenta RealTime 3: Two Jobs, One Vendor &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение Gemini Live 1 и Magenta RealTime 3 показывает, как один вендор реализует два различных сценария работы в реальном времени под разные бизнес-задачи. Это подчёркивает растущую сегментацию рынка речевых и мультимодальных ИИ-интерфейсов, где универсальность уступает узкоспециализированным решениям. Для компаний выбор будет зависеть от требуемой задержки, глубины интеграции и специфики взаимодействия с пользователем.",
+      "lang": "en",
+      "title_ru": "Gemini Live 1 vs Magenta RealTime 3: Две задачи, один поставщик — OrcaRouter",
+      "summary_ru": "Gemini Live 1 vs Magenta RealTime 3: Две задачи, один поставщик OrcaRouter"
+    },
+    {
+      "id": "fain_v8rpww",
+      "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations - Infosecurity Magazine",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDFqbzNfcldUSG52UzlfMkpJOGk3dzRtRkF3VmQwUkZ3N0tJanVrRDI0MEZQWEtiTUJmQmJJa0tMNm8zRjN4dlRhbXN5dVdlbWZtdFFjTTh4TGVKaDFmRThBMWZNM2VtNmFMb0VCcGVpMC1LRm43bkZseGYtNF85Qg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T12:30:00.000Z",
+      "summary": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations &nbsp;&nbsp; Infosecurity Magazine",
+      "analysis": "Google анонсировал специализированную ИИ-модель Gemini Titanium, предназначенную для расширенных операций в сфере кибербезопасности. Новое решение призвано автоматизировать выявление угроз и ускорить реагирование на инциденты в корпоративных сетях. Выход модели усиливает конкуренцию на рынке ИИ для защиты информации и подчеркивает растущую роль генеративного ИИ в средствах обеспечения безопасности.",
+      "lang": "en",
+      "title_ru": "Google представляет модель ИИ Gemini Titanium для расширенных операций в сфере кибербезопасности - Infosecurity Magazine",
+      "summary_ru": "Google представляет модель ИИ Gemini Titanium для расширенных операций в сфере кибербезопасности Infosecurity Magazine"
+    },
+    {
+      "id": "fain_14p909s",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-17T12:00:05.000Z",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "analysis": "В этом году открытые модели искусственного интеллекта получили широкое распространение, но эксперты предупреждают, что они не соответствуют классическим понятиям открытого исходного кода. Главное отличие заключается в ограниченной прозрачности обучающих данных и специфике лицензирования весов моделей. Это создаёт новые вызовы для разработчиков и пользователей, привыкших к традиционным принципам open source.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_6fwc6i",
+      "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
+      "url": "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "summary": "Good morning. Today I’m reading, and rereading, this gorgeous and hopeful XKCD comic about the internet’s ability to unite, isolate, and revive people. I’m also drowning in all the scathing Doomsday reviews (and happy, therefore, to have tickets for the better movie ). And, finally, I’m watching MKBHD’s Smartphone Awards 2026 and enjoying the foldable love that’s long overdue. more…",
+      "analysis": "Новый Shield TV 2 станет редким для NVIDIA продуктом, ориентированным на широких потребителей, а не на рынок ИИ и дата-центров. Устройство, вероятно, будет позиционироваться как медиа-приставка для потокового вещания и домашнего гейминга. Такой шаг может сигнализировать о возобновлении внимания компании к потребительскому сегменту.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_172yvu6",
+      "title": "FTC opens probe into safety of AI, including Anthropic and OpenAI - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNekhUaUxwdkZqR01YY01YYkpuMUVfckMyc1RKT2ZKVkVIR21CaGpTOHIyT2pYb3BlZzBVWFh0UGxGbEtDZlg1SVBOY3NjOGF1bVB5UF8wY2NiU0RSRFlNblVlSldNZjNiN3lHdHJ6X09aTm1qLTlkbWQtTjJmbFJmRkNNS2lGTkhYTHpIbm9peFlwLWJuMjlPQVZVTld3Z0nSAaQBQVVfeXFMTzR3RUtELUM4bGpzZ3RGaUJUQ0VFbHpsR0hwQnAzSFVaYlRndXdwanFxdWFCNUxpQTg1OFFmOFBJd05QUC02V1hGYUxpWlFmcUhGeUFPSHFKNXk2UVV4cTBCb01IQmRlN003bVlwaTZuTVJxNEhKZi1WczVhQWE0MWRaRnBFbXNTSHppUzNCbm51M20wVEU0SFdnZUFvamVkYUhlYXY?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T11:53:24.000Z",
+      "summary": "FTC opens probe into safety of AI, including Anthropic and OpenAI &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "analysis": "Федеральная торговая комиссия США (FTC) запустила расследование безопасности искусственного интеллекта, затрагивающее такие компании, как Anthropic и OpenAI. Это сигнализирует об ужесточении регуляторного надзора за развитием передовых ИИ-систем и потенциальными рисками для пользователей. Расследование может привести к новым требованиям к прозрачности и безопасности крупных языковых моделей.",
+      "lang": "en",
+      "title_ru": "FTC начала расследование в отношении безопасности ИИ, включая Anthropic и OpenAI — ABC News: свежие новости, последние новости и видео",
+      "summary_ru": "FTC начала расследование в отношении безопасности ИИ, включая Anthropic и OpenAI. ABC News: свежие новости, последние новости и видео"
+    },
     {
       "id": "fain_dou88r",
       "title": "Google unveils Gemini Titanium cybersecurity AI model - Türkiye Today",
@@ -78,7 +157,9 @@
       "publishedAt": "2026-12-17T09:30:49.000Z",
       "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight &nbsp;&nbsp; Reuters",
       "analysis": "Четыре американских штата подали иски против американских и китайских гигантов ИИ, требуя внедрения независимого надзора за безопасностью. Иск свидетельствует о растущем регуляторном давлении на разработчиков нейросетей на фоне опасений по поводу рисков для общества. Делопроизводство может стать прецедентом для ужесточения государственного контроля за ИИ и повлиять на глобальные стандарты безопасности.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Четыре штата США подали в суд на американских и китайских гигантов ИИ, требуя независимого надзора за безопасностью - Reuters",
+      "summary_ru": "Четыре штата США подали в суд на американских и китайских гигантов ИИ, требуя независимого надзора за безопасностью"
     },
     {
       "id": "fain_1vnf3pf",
@@ -209,6 +290,18 @@
       "lang": "en",
       "title_ru": "Anthropic приостанавливает сотрудничество с AI-стартапом Mercor в сфере данных после кибератаки, сообщает Forbes - Reuters",
       "summary_ru": "Anthropic приостанавливает сотрудничество с AI-стартапом Mercor в сфере данных после кибератаки, сообщает Forbes. Reuters"
+    },
+    {
+      "id": "fain_1gqfneu",
+      "title": "Gemini Decision 2 vs Laya: The Hidden Preprocessing Cost - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45ZnVSRU4xVVhBSTd0S09RYTZIX2d6Sk1jblRPOUxkVjN2SVFvbmhTc1M5U2dwcEZYWm9JOXdZTTVMNE4wOGpJYXlYV1lpSy11TVpib29zeDVoRkNJcVJ5VTRJVUc2M2M?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T03:47:05.000Z",
+      "summary": "Gemini Decision 2 vs Laya: The Hidden Preprocessing Cost &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение Gemini Decision 2 и Laya показывает, что скрытая стоимость предобработки данных может существенно влиять на общую эффективность системы. Для маршрутизаторов вроде OrcaRouter учет этих затрат становится критически важным при выборе базовой модели. Это подчеркивает необходимость комплексного анализа производительности, выходящего за рамки чистого времени инференса.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2 против Laya: Скрытые затраты на предобработку — OrcaRouter",
+      "summary_ru": "Gemini Decision 2 против Laya: Скрытые затраты на предобработку OrcaRouter"
     },
     {
       "id": "fain_1gbdrad",
@@ -509,92 +602,6 @@
       "lang": "en",
       "title_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди",
       "summary_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди blog.google"
-    },
-    {
-      "id": "fain_9lce2m",
-      "title": "Soniox Omnio vs Gemini 3.5 Transcribe: Talk Back vs Text - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wYXZTdmRQbnJVeDFLMnp5Z0JsUTcyM2U5QW1Tc21pZEE0djd0eWJFc1NVOUptYUJmeVVkWFR2SUdjRERZcHY0aGo0bE8zbGljZ2NmU2Q5dHUyYTBjV3Zrd3VDVTJyV0lvMl9iMWdRVjNCYkZCYlpJ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T23:34:25.000Z",
-      "summary": "Soniox Omnio vs Gemini 3.5 Transcribe: Talk Back vs Text &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Soniox Omnio против Gemini 3.5 Transcribe: Talk Back против Текста — OrcaRouter",
-      "summary_ru": "Soniox Omnio против Gemini 3.5 Transcribe: Talk Back против Текста — OrcaRouter"
-    },
-    {
-      "id": "fain_wq2op3",
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T23:23:50.000Z",
-      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "analysis": "Google запускает ИИ-агента Gemini в свободном доступе для пользователей Австралии, Канады, Южной Кореи и США, что говорит о стратегии быстрого массового охвата ключевых рынков. Бесплатное распространение поможет компании укрепить позиции на рынке ИИ-ассистентов и собрать данные для дальнейшего улучшения модели.",
-      "lang": "en",
-      "title_ru": "Агент Gemini широко внедряется в 4 странах бесплатно",
-      "summary_ru": "После объявления в понедельник новый агент Gemini становится широко доступным в Австралии, Канаде, Южной Корее и США для всех пользователей. подробнее…"
-    },
-    {
-      "id": "fain_5x1mbt",
-      "title": "Claude's new smart reports tell bosses when workers are 'off-topic' - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHNYSEJlZEQtclhFUk1CZjRKWkFhVk1SM1pmcEJkajl5LWgtSHVfaDNkWUtKazRRUUh2YjZ1UVB0M1owMEdOdnlLc0FOdmdDbWdQanZqUjdELS1lVHFHMktfcHVXbXRaZmUtcXdaTncyTlBrdU5MVEN3NURjR1c4Mg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T23:09:00.000Z",
-      "summary": "Claude's new smart reports tell bosses when workers are 'off-topic' &nbsp;&nbsp; Mashable",
-      "analysis": "Новая функция умных отчётов Claude позволяет работодателям отслеживать, когда сотрудники отвлекаются от рабочих тем, что усиливает цифровой контроль на рабочем месте. Инструмент может повысить продуктивность, но вызывает опасения по поводу конфиденциальности и доверия между сотрудниками и руководством. Внедрение такого ИИ требует прозрачных правил и уважения к личному пространству работников.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1nyfcre",
-      "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
-      "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T22:58:59.000Z",
-      "summary": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle. more…",
-      "analysis": "В бета-версии Android 17 QPR3 Beta 6 Google добавил переключатель конфиденциальности для функции Proactive Assistance. Новая настройка даёт пользователям больше контроля над использованием персональных данных системой активной помощи. Вместе с рядом исправлений это свидетельствует о завершающем этапе подготовки QPR3 к стабильному выпуску.",
-      "lang": "en",
-      "title_ru": "Android 17 QPR3 Beta добавляет переключатель конфиденциальности Proactive Assistance",
-      "summary_ru": "Google выпустила сегодня Android 17 QPR3 Beta 6 с рядом исправлений, одновременно представив новый переключатель конфиденциальности Proactive Assistance. Читать дальше…"
-    },
-    {
-      "id": "fain_19ic8fk",
-      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T22:58:44.000Z",
-      "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says &nbsp;&nbsp; Reuters",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1gnxbzk",
-      "title": "Where is Gemini 3.5 Pro? The case of the missing AI model. - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2aTNiejdCUW45NDE1Vmp5OWt2VHptYnA5dnlYUHdRczh4Y0lPLVBwV0tyeFhjOXlkN2FqTWFESzFnVVQ1aGVnRWFycDZDSy0xeVFRUURWRmtwZ3JqX0NDc09ZVHd0d1dxTmx6Zm1B?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T22:46:39.000Z",
-      "summary": "Where is Gemini 3.5 Pro? The case of the missing AI model. &nbsp;&nbsp; Mashable",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1xlsbzn",
-      "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T22:33:43.000Z",
-      "summary": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing &nbsp;&nbsp; Mashable",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_qgzn3k",
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - Texas Public Radio | TPR",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOXlHcjNHSjh0UERxbmJIeGg4SEJIS3IxWm5mUkp2Z2lWVEJZZmVDSkh3TlR1ZEVnTzlzeUZ3Qlhuc1dsVnhGYlNsZkFadEFiTVQ1aEZKcHIwV0F0NGpxcVgxQzdoV3EwV2hIaW5nZ2ZQY1JQdEY2cDdZb0QySU9HMkRGQXEyYUN5SHkwSGthcUNfaVdGcld3RUljSUUyZzhqbWZBN09vSXRxS1U1eTNxRy1KWGt6NzB1VzJ6eUNDRDJ5SjZnWmc?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T22:29:52.000Z",
-      "summary": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks &nbsp;&nbsp; Texas Public Radio | TPR",
-      "analysis": "",
-      "lang": "en"
     }
   ]
 }
