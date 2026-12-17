@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:06:37.003Z",
+  "updated_at": "2026-12-17T21:52:03.615Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -8,10 +8,119 @@
     "Google AI",
     "Hugging Face",
     "OpenAI",
+    "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1shl20y",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-17T21:45:45.000Z",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "analysis": "OpenAI отложила презентацию своей умной колонки, отменив планы на этот год. Компания, судя по всему, пересматривает стратегию и исследует потенциальное бизнес-применение устройства. Решение говорит об осторожном подходе к запуску нового аппаратного продукта на рынке.",
+      "lang": "en",
+      "title_ru": "OpenAI, по сообщениям, откладывает запуск умной колонки, пока обдумывает потенциальное использование в бизнесе",
+      "summary_ru": "OpenAI отменила планы представить устройство в этом году."
+    },
+    {
+      "id": "fain_1gpaul9",
+      "title": "Android 18 Beta 2 for Pixel rolling out",
+      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T21:19:33.000Z",
+      "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices. It comes just under two weeks after the initial release . more…",
+      "analysis": "Google начала распространение Android 18 Beta 2 для устройств Pixel, выпустив последнюю предварительную версию перед праздничными каникулами. Обновление вышло примерно через две недели после первой бета-версии, что свидетельствует о последовательной подготовке к стабильному релизу. Это дает разработчикам и пользователям возможность протестировать новые функции заранее.",
+      "lang": "en",
+      "title_ru": "Android 18 Beta 2 для Pixel начинает распространяться",
+      "summary_ru": "Google выпускает последний предварительный релиз перед праздниками с Android 18 Beta 2 для устройств Pixel. Он выходит менее чем через две недели после начального релиза."
+    },
+    {
+      "id": "fain_11sqoj3",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-17T21:14:21.000Z",
+      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the",
+      "analysis": "Плагин Datasette Paper, разработанный Алексом Гарсией, добавляет в Datasette возможность 공동ного редактирования markdown-документов в реальном времени. Пользователи могут не только писать тексты вместе, но и встраивать собственные виджеты Datasette напрямую в страницы. Это расширяет инструмент с платформы для работы с данными до полноценного коллаборативного пространства для документации и знаний.",
+      "lang": "en",
+      "title_ru": "Datasette Paper, совместные документы Markdown внутри Datasette (Datasette Advent Day 17)",
+      "summary_ru": "Datasette Paper, совместные документы Markdown внутри Datasette (Datasette Advent Day 17) Сегодняшнее видео Datasette Advent — первое от гостя-презентатора: постоянный соавтор Алекс Гарсия демонстрирует свой плагин для совместного редактирования документов для Datasette, Datasette Paper. Это действительно отличный плагин! Вы можете редактировать документы Markdown (с несколькими авторами, работающими одновременно), и вы также можете вставить пользовательские виджеты Datasette в"
+    },
+    {
+      "id": "fain_2an03x",
+      "title": "Anthropic co-founder says AI will ramp up in 2027: 'So get some sleep' - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSjVJSUYybWNzUGJidFFCbndZaFg1ZlBobUtlVGIydlZuX21XWXFwbE1feHo1TEJxZzJPRGtjNkNPSDBaem90Q0JBc0l0ZHVxTWFtcGJkYllfQ2ozeXNqR3lvUkpMZXd5TFNNQUlvZ2psZmVXRWRIdFUzdFRKcmNUaWFvbVpwZGNCMmttSUpKZkEwWHFzc0pkRmYxeTJNTDJXMERvOHZpblhubkFD?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T21:12:00.000Z",
+      "summary": "Anthropic co-founder says AI will ramp up in 2027: 'So get some sleep' &nbsp;&nbsp; USA Today",
+      "analysis": "Сооснователь Anthropic предсказывает значительное ускорение развития ИИ уже в 2027 году, что может привести к масштабным изменениям в технологиях и обществе. Призыв «поспите пока» указывает на то, что критический момент ещё не наступил, но подготовку к трансформации стоит начать уже сейчас. Это подчёркивает растущую уверенность разработчиков в близком прорыве возможностей искусственного интеллекта.",
+      "lang": "en",
+      "title_ru": "Сооснователь Anthropic говорит, что ИИ начнет набирать обороты в 2027 году: «Так что поспите» - USA Today",
+      "summary_ru": "Сооснователь Anthropic говорит, что ИИ начнет набирать обороты в 2027 году: «Так что поспите» USA Today"
+    },
+    {
+      "id": "fain_1dcivlt",
+      "title": "This $20 Nothing ANC earbuds deal is the perfect stocking-stuffer",
+      "url": "https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T21:02:09.000Z",
+      "summary": "Four different wireless earbuds from Nothing’s CMF brand are on sale, and they’re incredibly easy gift recommendations. more…",
+      "analysis": "Продажа беспроводных наушников с активным шумоподавлением от бренда CMF (Nothing) по цене $20 делает их доступным и привлекательным вариантом новогоднего подарка. Четыре модели в акции расширяют выбор для покупателей, а низкая стоимость с функциями ANC позиционирует устройства как идеальный недорогой сувенир. Это может укрепить позиции Nothing на рынке бюджетной аудиотехники в преддверии праздников.",
+      "lang": "en",
+      "title_ru": "Сделка на беспроводные наушники Nothing ANC за 20 долларов — идеальный рождественский сувенир",
+      "summary_ru": "Четыре разные модели беспроводных наушников от бренда CMF Nothing продаются со скидкой, и их очень легко рекомендовать в качестве подарков. подробнее…"
+    },
+    {
+      "id": "fain_1fnk2cn",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T20:58:38.000Z",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "analysis": "После инцидента с безопасностью клиенты Mercor приостановили проекты, что заставило главу стартапа дать комментарии по вопросам деятельности в Китае. Анонимный аккаунт, представлявшийся сотрудником конкурента и изначально выдвинувший обвинения, отозвал свои заявления. Ситуация подчеркивает репутационные риски для ИТ-стартапов и важность быстрой реакции на инциденты безопасности.",
+      "lang": "en",
+      "title_ru": "Mercor признал, что клиенты приостановили проекты после инцидента с безопасностью",
+      "summary_ru": "Генеральный директор Mercor прокомментировал обвинения, связанные с бизнесом стартапа в Китае, после того как анонимный аккаунт, утверждавший, что работает у конкурента, отозвал свои заявления."
+    },
+    {
+      "id": "fain_dthxgr",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T20:52:29.000Z",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "analysis": "Министр торговли США Ховард Лутник открыто поддержал главу Nvidia Дженсена Хуана, заявив, что не видит оснований считать деятельность компании угрозой национальной безопасности. Заявление прозвучало на фоне критики сенаторов и ужесточения экспортного контроля над чипами для искусственного интеллекта. Позиция ведомства подчеркивает напряжение в американской администрации между вопросами безопасности и интересами ведущих технологических компаний.",
+      "lang": "en",
+      "title_ru": "Латник встаёт на защиту главы Nvidia Дженсена Хуана",
+      "summary_ru": "«Вы понимаете, насколько это безумие», — сказал один сенатор министру торговли Говарду Латнику, после того как Латник заявил, что не знает способов, которыми Дженсен Хуан из Nvidia поставил под угрозу национальную безопасность."
+    },
+    {
+      "id": "fain_5e604e",
+      "title": "Koa Decisions vs Gemini Decision 2: 2 Points, 2x Speed - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zYkNCbkJwWXBMRXBEcFVYZU5yN0lVMVIteG44NWEyWUpCMzVLUmJraVJ6Z0tjWi1OUTlpX2FBc0xhTlAyOXZtdDB3MzlsNkduZm9zQWZaMkJ4LWJfNWtqZmN4Y2FjTy04OG9JdFlrTGpBYzQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T20:46:26.000Z",
+      "summary": "Koa Decisions vs Gemini Decision 2: 2 Points, 2x Speed &nbsp;&nbsp; OrcaRouter",
+      "analysis": "По данным OrcaRouter, Koa Decisions обходит Gemini Decision 2 по набранным баллам и работает в два раза быстрее. Это свидетельствует о более высокой эффективности Koa в задачах маршрутизации и принятия решений. Подобные результаты могут сделать его предпочтительным выбором для оптимизации LLM-инференса.",
+      "lang": "en",
+      "title_ru": "Koa Decisions против Gemini Decision 2: 2 балла, в 2 раза быстрее - OrcaRouter",
+      "summary_ru": "Koa Decisions против Gemini Decision 2: 2 балла, в 2 раза быстрее OrcaRouter"
+    },
+    {
+      "id": "fain_8rtnwz",
+      "title": "Google will soon let parents and schools block AI in search",
+      "url": "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T20:25:28.000Z",
+      "summary": "Google is rolling back previous restrictions as part of a $1 billion settlement with the FTC and adopting an optional Guided Learning AI mode instead. more…",
+      "analysis": "Google даст родителям и школам возможность блокировать ИИ в поиске, отменяя предыдущие ограничения в рамках $1-миллиардного урегулирования с FTC. Вместо обязательного внедрения компания предложит опциональный режим Guided Learning AI для образовательных целей. Решение направлено на усиление контроля над использованием нейросетей несовершеннолетними.",
+      "lang": "en",
+      "title_ru": "Google в ближайшее время позволит родителям и школам блокировать ИИ в поиске",
+      "summary_ru": "Google отменяет предыдущие ограничения в рамках мирового соглашения на 1 миллиард долларов с FTC и вместо этого внедряет опциональный режим Guided Learning AI mode. подробнее…"
+    },
     {
       "id": "fain_c58zj5",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -20,7 +129,9 @@
       "publishedAt": "2026-12-17T19:55:41.000Z",
       "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "analysis": "Предложение обязать производителей встраивать в чипы и GPU программную блокировку ужесточает экспортный контроль и направлено на предотвращение контрабанды передовых процессоров в Китай. При реализации технология позволит дистанционно «кирпичить» устройства, попавшие в запретные зоны, что усложнит обход санкций. Это может усилить технологическую изоляцию Китая и обострить торговые противоречия между странами.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Латтник заявил, что будет требовать использования технологий для «закирпичивания» чипов и графических процессоров, контрабандно ввезённых в Китай",
+      "summary_ru": "Латтник хочет потребовать от производителей чипов добавлять программное обеспечение в чипы, подлежащие экспортному контролю, которое сделает чипы непригодными к использованию, если они окажутся в запрещённых местах."
     },
     {
       "id": "fain_yych4j",
@@ -43,6 +154,16 @@
       "lang": "en",
       "title_ru": "Теперь можно ускорять или замедлять голос Gemini Live на Android и iOS",
       "summary_ru": "Обновления приложения Gemini продолжаются на этой неделе: Google добавил возможность ускорять голос Gemini Live на Android и iOS."
+    },
+    {
+      "id": "fain_tivbw3",
+      "title": "Google Introduces Gemini Titanium for Cybersecurity Testing - Security Today",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ29SN3F4VS1vWmRORElFY3ZHRnhvU2lUUE1lN25FdzR4T19UbHhFRndKbFVoRGJ6M1BTelMwVzFfZDBMSmYtYTZBZUNqeVd5ZVNXNEl4MkpDQUEtOC1hdUZLWkRPSE81bG1Fcjcwc0xRU29LUVE5U2NXUThMT0FVSldHTTZoT0xVZzE2ZldtZ3VoM3pvSWRJMWJGS3J5cTlYQnRkckVLVnVZLXVvNm5R?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T19:34:45.000Z",
+      "summary": "Google Introduces Gemini Titanium for Cybersecurity Testing &nbsp;&nbsp; Security Today",
+      "analysis": "Google представил Gemini Titanium — новую платформу для автоматизированного тестирования кибербезопасности на основе ИИ. Инструмент призван ускорить выявление уязвимостей и повысить эффективность защиты цифровой инфраструктуры. Это укрепляет позиции Google на рынке ИИ-решений для кибербезопасности.",
+      "lang": "en"
     },
     {
       "id": "fain_ivxdgv",
@@ -73,6 +194,26 @@
       "publishedAt": "2026-12-17T19:18:22.000Z",
       "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "analysis": "LG интегрирует функционал ИИ-помощника напрямую в мониторы будущего поколения через ПО AIbyME, выделяя на экране отдельную зону для чат-бота. Это свидетельствует о дальнейшем распространении генеративного ИИ из традиционных устройств в периферию и рабочие интерфейсы. Однако массовое внедрение запланировано лишь на 2027 год, поэтому практическая востребованность такой интеграции ещё предстоит проверить.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1jx14e4",
+      "title": "2027 AI Forecast: Incoming Challenges Predicted By Anthropic Co-Founder - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSC1vREU1X0tIdzhIUjhWZ1JlVHNOUWNVSk1iVlpoU2tvR3ZqMVQ3dEpXbFl2dkdjR095TXN4VVdoUmNwNFB5SF9aSEhhMTV0Vjgwa0RVdU9WTklYdFZCWEZHT2lUb0p1U25SRXRDdlV2SUo0MWs3ZHllWVdIMDhOTVJ0NmlzaExKcDVpendPSFJ6bHgyNWdCVg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T19:14:00.000Z",
+      "summary": "2027 AI Forecast: Incoming Challenges Predicted By Anthropic Co-Founder &nbsp;&nbsp; Newsweek",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_145odg8",
+      "title": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElyTm5qU3YxbUNhQzYxZDl3ZmNHckZ2VmdEbTY1TThNSjF4RjVtOS1MYnU3a3Z5bTQwdEpzQUlFRzZaSW5SQXZjUFFveW9WT21MSHFna2gxRkdzQVFZc0FLYk9EWUt4NVZ4VnBwRGdkeTNGWEczWXRuMzZmRGlULUVtSnpfazNUN0lMYkI2OTN3dFpNWUg4eVhVY1lkQXA2bWJYZkgxNWhyYjQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T19:05:41.000Z",
+      "summary": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot &nbsp;&nbsp; Engadget",
+      "analysis": "",
       "lang": "en"
     },
     {
@@ -120,6 +261,16 @@
       "summary_ru": "Новая бета-функция quick write в приложении Claude для рабочего стола позволяет диктовать текст через ИИ прямо в других приложениях на Windows, Mac и Linux, вместо копирования диктовок из приложения Claude. После включения quick write в настройках Claude вы можете нажать на текстовое поле в […]"
     },
     {
+      "id": "fain_1mag0rr",
+      "title": "You can use Claude to dictate text in other apps and websites now - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T18:12:25.000Z",
+      "summary": "You can use Claude to dictate text in other apps and websites now &nbsp;&nbsp; The Verge",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_dhh5oj",
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
@@ -154,6 +305,16 @@
       "lang": "en",
       "title_ru": "Claude теперь позволит запускать задачи и писать электронные письма голосом",
       "summary_ru": "Claude теперь также может переводить разговор с другим человеком в реальном времени"
+    },
+    {
+      "id": "fain_ewe3zs",
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T18:00:01.000Z",
+      "summary": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch &nbsp;&nbsp; CNBC",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_a7swjf",
@@ -413,164 +574,6 @@
       "summary": "Meet the new Gemini agent, built to stay steps ahead &nbsp;&nbsp; blog.google",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_1jch1cn",
-      "title": "Google Gemini Notebook Claims 93% Fewer AI Hallucinations - AI Magazine",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU1zOXg5Tlc3MHNJMFB2QnpoUDFldmpVTVU4UmJEM2NBdFFkTjRFLUhVeE5yUnlSSkxmZ0s0R0FKMGt2MHpPYzlMMndRcEhRWER1dkg5YUMwbllLc1cwTE44M3VHY3RtZUVvWUpsU3JsRVR3RHNPM0tNazBJUTZyQUJiT1BqWXdrNDMtV1FWQzN1d0JOSzAzd0tpT0ZhUXdVRHV6WnBkS0tUYzR3ZTVTcWdjdU9Zdw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T15:30:00.000Z",
-      "summary": "Google Gemini Notebook Claims 93% Fewer AI Hallucinations &nbsp;&nbsp; AI Magazine",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_alziom",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T15:21:16.000Z",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "analysis": "Закрытый доступ к чат-ботам передовых лабораторий препятствует независимой оценке их безопасности для психического здоровья пользователей. Исследователи в области ИИ предупреждают, что без открытого тестирования сложно выявить потенциальные риски и предложить эффективные меры защиты. Ситуация может задерживать формирование надёжных стандартов безопасности в отрасли.",
-      "lang": "en",
-      "title_ru": "Лаборатории Frontier не открывают чат-боты на базе AI для тестирования безопасности пользователей",
-      "summary_ru": "Исследователи в области безопасности AI говорят, что не могут определить, безопасны ли чат-боты для психического здоровья пользователей, без большего доступа со стороны лабораторий Frontier."
-    },
-    {
-      "id": "fain_41u1r0",
-      "title": "Which AI Stock Has the Most Upside in 2027: Anthropic vs. SpaceX - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUdLM29RVElYazRINEZ1M1F3bG9WWFVHY0x2ckNZWU1xMi1PSkgtbzFoQUFsb1Y4ZWYtZXhmc18xWUZWbjNxNHAzSFhLWG1Gc2JEVHNtdHdFVkx6NlcyZ0dNQkY1alJWUHA5cmNyN1R6ZDVSdmFLS0xyOU1odENSbzN5OC1uSFRyanZzS19vOEQwOTgwMzg0VGNtOUNGNnpNa3JrMW1MakY?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T15:15:02.000Z",
-      "summary": "Which AI Stock Has the Most Upside in 2027: Anthropic vs. SpaceX &nbsp;&nbsp; The Motley Fool",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_16niu1q",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-      "analysis": "Президент Signal Мередит Уиттакер предупреждает, что развитие искусственного интеллекта может поставить под угрозу конфиденциальность личных сообщений уже в ближайшие два года. По её мнению, ИИ может использоваться для массового анализа метаданных, обхода шифрования и тотальной слежки, что уничтожит приватность мессенджеров. Это ставит под вопрос будущее защищенной связи и требует срочных мер по защите шифрования от новых угроз.",
-      "lang": "en",
-      "title_ru": "Meredith Whittaker из Signal предупреждает, что ИИ может положить конец приватному обмену сообщениями в течение двух лет",
-      "summary_ru": "Сегодня я разговариваю с Мередит Уиттакер, президентом Signal Foundation, некоммерческой организации, которая курирует зашифрованный мессенджер Signal. Мередит также является соосновательницей и главным советником AI Now Institute, независимой исследовательской группы в области ИИ. И до недавнего времени её обширная работа в области ИИ и безопасного обмена сообщениями была относительно обособленной. Это tudo […]"
-    },
-    {
-      "id": "fain_g6a3hp",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "analysis": "Госсекретарь торговли США Говард Латник даёт показания в Сенатском банковском комитете по делу о задержке включения Megaspeed в чёрный список несмотря на призывы четырёх ведомств. Сенаторы требуют установить, кто и когда знал о рисках, что может выявить конфликты между коммерческими интересами и национальной безопасностью. Инцидент усиливает контроль за экспортом чипов Nvidia и может привести к ужесточению технологического регулирования.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1apxrsz",
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "analysis": "Анализ показывает, что кинорежиссеры, музыканты, дизайнеры и кураторы сформулировали основные требования к современным инструментам творчества. Google AI обобщил их опыт в четырех ключевых выводах за 2026 год, подчеркивая растущий спрос на гибкие и интуитивные решения. Это свидетельствует об углублении сотрудничества между людьми и ИИ в креативных индустриях.",
-      "lang": "en",
-      "title_ru": "Чему художники нас научили о креативных инструментах в 2026 году",
-      "summary_ru": "Кинематографисты, музыканты, дизайнеры и кураторы показали, чего они ожидают от креативных инструментов. Вот 4 главных вывода из 2026 года."
-    },
-    {
-      "id": "fain_1rbr6fd",
-      "title": "Review: Motorola MA2 updates the ‘go-to’ wireless Android Auto adapter, but is it enough?",
-      "url": "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "summary": "The concept of a wireless Android Auto adapter is pretty set in stone at this point, with plenty of options available in various form factors and price ranges. For the first couple of years, though, Motorola MA1 was the “go-to” because it was dead simple, backed by Google, and cheap enough to serve its purpose. But, over four years later, Motorola MA2 enters a market where I’m not sure even its well-appreciated updates get the job done anymore. m",
-      "analysis": "Рынок беспроводных адаптеров Android Auto уже насыщен множеством решений, поэтому обновлённый Motorola MA2 выходит в условиях жесткой конкуренции. Несмотря на улучшения, неясно, достаточно ли им, чтобы вернуть устройству статус «самого удачного варианта», который когда-то имел MA1. Адаптеру придется доказывать свою актуальность на фоне более новых и доступных альтернатив.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_10w8jwm",
-      "title": "Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon",
-      "url": "https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T13:45:55.000Z",
-      "summary": "The US Google Store has introduced last-minute deals on the Fitbit Edge and Fitbit Air that serve as their first-ever discounts. more…",
-      "analysis": "Первые скидки на Fitbit Air и Fitbit Edge в Google Store и Amazon указывают на активное продвижение wearable-устройств Google перед сезоном пиковой торговли. Вероятно, компания стремится очистить складские запасы или стимулировать спрос на фоне ожидаемых новинок. Для потребителей это возможность приобрести устройства Fitbit по сниженным ценам в рамках временных акций.",
-      "lang": "en",
-      "title_ru": "Fitbit Air и Fitbit Edge впервые получили скидки в Google Store и Amazon",
-      "summary_ru": "Американский Google Store запустил последние предложения по Fitbit Edge и Fitbit Air, ставшие первыми скидками в истории. Подробнее…"
-    },
-    {
-      "id": "fain_h87pmu",
-      "title": "No. 075: Google’s new voice model listens while it talks - Buttondown",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEE3dWg4d2FQQTUtUEpaRzlJaDc5R1I2WE9VdTd0bEhiQjJxS1pYQlhFSjR4cm5QeVpEcm01RE5ka3FJZ082R2lpZWJJMmU3TG5PaGZITWRhYnV4aVNDQXRaTlFzWjRQN3pJdkpUTV9SLXFMbjM5cWVWa0hPbnRUWmhYWE54dVpPSXRYMlJkTmk4UQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T13:31:59.000Z",
-      "summary": "No. 075: Google’s new voice model listens while it talks &nbsp;&nbsp; Buttondown",
-      "analysis": "Новая голосовая модель Google поддерживает одновременное прослушивание и речь (полнодуплекс), что делает диалог более естественным и позволяет пользователю перебивать ИИ в реальном времени. Это снижает задержки и приближает взаимодействие с голосовым помощником к живому общению. Инновация укрепляет позиции Google в развитии voice-AI и мультимодальных интерфейсов.",
-      "lang": "en",
-      "title_ru": "No. 075: Новая голосовая модель Google слушает, пока говорит — Buttondown",
-      "summary_ru": "No. 075: Новая голосовая модель Google слушает, пока говорит Buttondown"
-    },
-    {
-      "id": "fain_1ne6rmy",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-17T13:30:00.000Z",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
-      "analysis": "Крупные банки, включая Citibank, Bank of America и JPMorgan Chase, предупреждают клиентов, что не несут ответственности за действия ИИ-агентов с их деньгами. Это создаёт правовой вакуум, в котором неясно, кто несёт ответственность за автономные финансовые операции искусственного интеллекта. Пока институты перекладывают риски на пользователей, интеграция ИИ в личные финансы продолжает расти.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1jnlgxo",
-      "title": "Google Launches Gemini Titanium AI Model to Strengthen Cybersecurity - TechAfrica News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWFDSDJCaVMzVW9tcGlmSTRxNlRHT05kMkc3T2ZWbThILWVwTEU3azV5UHVCcGlzWVVzT2hEOFNMTjNXX0c4OGh6VS0yeUZpdlc3SjlNVlRtSW5zZHdja0hSWTdrX0FZM2RMZFViRnRzcThSLUNCdFdwLTdSMFFtQ3dYNmtDa1Q5THp2QWpiZllkVXFtdHdqTC1ZWGJmcjlROEhsXzdJN01oZjA?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T13:27:25.000Z",
-      "summary": "Google Launches Gemini Titanium AI Model to Strengthen Cybersecurity &nbsp;&nbsp; TechAfrica News",
-      "analysis": "Google представил новую модель искусственного интеллекта Gemini Titanium, нацеленную на укрепление кибербезопасности. Запуск демонстрирует стремление компании интегрировать передовые ИИ-технологии в защиту от цифровых угроз и укрепить позиции на рынке frontier-моделей. Это может ускорить развитие инструментов автоматического обнаружения и нейтрализации кибератак.",
-      "lang": "en",
-      "title_ru": "Google запускает модель Gemini Titanium AI для укрепления кибербезопасности - TechAfrica News",
-      "summary_ru": "Google запускает модель Gemini Titanium AI для укрепления кибербезопасности TechAfrica News"
-    },
-    {
-      "id": "fain_132s4bl",
-      "title": "Gemini Live 1 vs LingSante Live: Callable vs Clinical - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yVmxYOGRPYXZJVFBOa1R1S0lzVWJJelZQSkZhd285ZFhYRzUyb3J1LVJPTnVSZkJqTHhXZXpLei0zOFc2d2k0T1NTS1VVaTQxX1NPMmJLTndRSUlFbmctSXNYTFlzTlRtM0NQVl9Saw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T12:51:45.000Z",
-      "summary": "Gemini Live 1 vs LingSante Live: Callable vs Clinical &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Сравнение Gemini Live 1 и LingSante Live выделяет разницу между универсальными вызываемыми агентами (Callable) и специализированными клиническими решениями (Clinical). OrcaRouter, судя по всему, позиционируется как инструмент маршрутизации между такими моделями в зависимости от сценария применения. Выбор между ними будет зависеть от требуемого уровня специализации и допустимого риска в медицинских или корпоративных сценариях.",
-      "lang": "en",
-      "title_ru": "Gemini Live 1 против LingSante Live: Вызываемый против клинического — OrcaRouter",
-      "summary_ru": "Gemini Live 1 против LingSante Live: Вызываемый против клинического OrcaRouter"
-    },
-    {
-      "id": "fain_1wm9n39",
-      "title": "Gemini Live 1 Hits GA: What Developers Actually Get - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SeFBzaWNSME80ODUtWFdNaENnWWpIMzVXWlk3dnpNUTVjTkZ5TGFaeTlEaWNOU182SUJHYWItdTRMb0tMM3MxZldETTZkbkYwd2s2MW90NGpXTmpyMXM1eXNGYmtjVi14YzRHdUxlN0s1Ums0a1JtZGJSWmJoWVk?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T12:50:52.000Z",
-      "summary": "Gemini Live 1 Hits GA: What Developers Actually Get &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Gemini Live 1 достиг статуса général доступности (GA), что делает платформу готовой к продакшен-внедрениям и массовому использованию разработчиками. Теперь можно создавать 저지неу latenсионные голосовые и мультимодальные приложения с гарантией стабильности и поддержки со стороны Google. Это расширяет возможности для интеграции в маршрутизаторы моделей, такие как OrcaRouter, и ускоряет запуск новых голосовых продуктов.",
-      "lang": "en",
-      "title_ru": "Gemini Live 1 достигает уровня GA: что на самом деле получают разработчики — OrcaRouter",
-      "summary_ru": "Gemini Live 1 достигает уровня GA: что на самом деле получают разработчики OrcaRouter"
-    },
-    {
-      "id": "fain_1c2m6v9",
-      "title": "Gemini Live 1 vs Magenta RealTime 3: Two Jobs, One Vendor - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQY0o2aXdWcTM0c09IelJpbkdEWTF2dHBkZXNBU2VjMC1kWEtMZ2VfWkJjMmJ0b3dnb01sSkhLV0YyOWp2YmVYTTd0RldibzI0Qkt0bnJhTDdWWkVtVkdyS240bmV1S2dHV215WU1RRWtqdjZn?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T12:49:35.000Z",
-      "summary": "Gemini Live 1 vs Magenta RealTime 3: Two Jobs, One Vendor &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Сравнение Gemini Live 1 и Magenta RealTime 3 показывает, как один вендор реализует два различных сценария работы в реальном времени под разные бизнес-задачи. Это подчёркивает растущую сегментацию рынка речевых и мультимодальных ИИ-интерфейсов, где универсальность уступает узкоспециализированным решениям. Для компаний выбор будет зависеть от требуемой задержки, глубины интеграции и специфики взаимодействия с пользователем.",
-      "lang": "en",
-      "title_ru": "Gemini Live 1 vs Magenta RealTime 3: Две задачи, один поставщик — OrcaRouter",
-      "summary_ru": "Gemini Live 1 vs Magenta RealTime 3: Две задачи, один поставщик OrcaRouter"
     }
   ]
 }
