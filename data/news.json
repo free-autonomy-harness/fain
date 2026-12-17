@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:52:55.558Z",
+  "updated_at": "2026-12-17T00:08:36.350Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,18 @@
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_ycikbb",
+      "title": "Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnbk13YVJHc0lwZ25EQjdyakZxak5JY1pJUUR1clh1V0dYZWIwQ0xQZWp1el9FNFRVZjQxMGthemthV0dqRUlMOEJrOWZiTUpja0xF?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T00:02:30.000Z",
+      "summary": "Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now &nbsp;&nbsp; 36Kr",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Google представляет новую модель Gemini AI: почему она пока не доступна для пользователей - 36Kr",
+      "summary_ru": "Google представляет новую модель Gemini AI: почему она пока не доступна для пользователей 36Kr"
+    },
     {
       "id": "fain_fpz0hk",
       "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
@@ -245,7 +257,21 @@
       "publishedAt": "2026-12-16T21:13:15.000Z",
       "summary": "Hydra 1 Flash vs Gemini 3.8 Flash: Price Doubles Jan 1 &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Hydra 1 Flash vs Gemini 3.8 Flash: Цена удваивается с 1 января - OrcaRouter",
+      "summary_ru": "Hydra 1 Flash vs Gemini 3.8 Flash: Цена удваивается с 1 января &nbsp;&nbsp; OrcaRouter"
+    },
+    {
+      "id": "fain_1kfo482",
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T21:10:09.000Z",
+      "summary": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ &nbsp;&nbsp; The New York Times",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Штаты подают иски компаниям A.I. из-за «ультраопасной деятельности» — The New York Times",
+      "summary_ru": "Штаты подают иски компаниям A.I. из-за «ультраопасной деятельности» — The New York Times"
     },
     {
       "id": "fain_1urw1ln",
@@ -255,7 +281,9 @@
       "publishedAt": "2026-12-16T21:08:44.000Z",
       "summary": "Gemini Live Duplex 1 vs Sesame Preview: API vs App &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live Duplex 1 против Sesame Preview: API против приложения — OrcaRouter",
+      "summary_ru": "Gemini Live Duplex 1 против Sesame Preview: API против приложения OrcaRouter"
     },
     {
       "id": "fain_r9nu2t",
@@ -265,7 +293,9 @@
       "publishedAt": "2026-12-16T21:06:55.000Z",
       "summary": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Price vs Proof &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Цена против доказательств — OrcaRouter",
+      "summary_ru": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Цена против доказательств OrcaRouter"
     },
     {
       "id": "fain_zsfj1n",
@@ -275,7 +305,9 @@
       "publishedAt": "2026-12-16T21:05:51.000Z",
       "summary": "Gemini Live Duplex 1: Full-Duplex Voice, Priced Per Minute &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live Duplex 1: Голос в режиме Full-Duplex, тарификация по минутам - OrcaRouter",
+      "summary_ru": "Gemini Live Duplex 1: Голос в режиме Full-Duplex, тарификация по минутам OrcaRouter"
     },
     {
       "id": "fain_799ked",
@@ -285,7 +317,9 @@
       "publishedAt": "2026-12-16T21:04:52.000Z",
       "summary": "Gemini Live Duplex 1 vs Eleven Realtime Max: 90.9 vs 80 &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live Duplex 1 против Eleven Realtime Max: 90.9 против 80 - OrcaRouter",
+      "summary_ru": "Gemini Live Duplex 1 против Eleven Realtime Max: 90.9 против 80 OrcaRouter"
     },
     {
       "id": "fain_1cd9jak",
@@ -295,7 +329,9 @@
       "publishedAt": "2026-12-16T21:03:40.000Z",
       "summary": "Gemini Live Duplex 1 vs GPT Live 1.1: Vision vs Delegation &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live Duplex 1 против GPT Live 1.1: Видение против делегирования - OrcaRouter",
+      "summary_ru": "Gemini Live Duplex 1 против GPT Live 1.1: Видение против делегирования OrcaRouter"
     },
     {
       "id": "fain_fekvkm",
@@ -305,7 +341,9 @@
       "publishedAt": "2026-12-16T21:02:35.000Z",
       "summary": "Gemini Live Duplex 1 vs Fish Audio Live 3: Which Wins? &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live Duplex 1 против Fish Audio Live 3: Кто победит? - OrcaRouter",
+      "summary_ru": "Gemini Live Duplex 1 против Fish Audio Live 3: Кто победит? OrcaRouter"
     },
     {
       "id": "fain_17we8xo",
@@ -315,7 +353,9 @@
       "publishedAt": "2026-12-16T21:01:25.000Z",
       "summary": "Gemini Live Duplex 1 vs Gemini 4 Live: Which Gemini Voice? &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live Duplex 1 против Gemini 4 Live: Какой голос Gemini? — OrcaRouter",
+      "summary_ru": "Gemini Live Duplex 1 против Gemini 4 Live: Какой голос Gemini? — OrcaRouter"
     },
     {
       "id": "fain_1aas5zf",
@@ -344,6 +384,16 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-16T20:45:14.000Z",
       "summary": "Gemini Live 1 مقابل Qwen Audio 3.1 Live: نوعان من البث المباشر &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1vx5h6t",
+      "title": "Gemini Live 1 vs Qwen Audio 3.1 Live: twee soorten Live - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xXzBneFM4bXNTeVdMYWFtakh5R0Y2WUpQYUFmem1scTBaYnpsX1NyRDNlVE45QnNDd1NZUTVLMHFIeGNwd2UxbEpvY29jY054WG5KY1NsNnFXVFc4ekNab2ZWVXlhY3VGdUU3bmhZSVoyLURIblM0LTJn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T20:45:14.000Z",
+      "summary": "Gemini Live 1 vs Qwen Audio 3.1 Live: twee soorten Live &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
       "lang": "en"
     },
@@ -414,6 +464,16 @@
       "source": "Anthropic & Claude Radar",
       "publishedAt": "2026-12-16T20:39:26.000Z",
       "summary": "Claude users claim the AI chatbot is sabotaging their work &nbsp;&nbsp; Mashable",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1xlsbzn",
+      "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T20:38:27.000Z",
+      "summary": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing &nbsp;&nbsp; Mashable",
       "analysis": "",
       "lang": "en"
     },
@@ -506,50 +566,6 @@
       "summary": "The Google holiday deals continue with Pixel 11 Pro up to $520 off and Pixel Watch 5 $170 off , but we also have a fresh batch of Google Play deals to scope out today as well. Highlights include Buster: Carrot Town Chronicles, Seabeard, Frame Agent: Art History Game, Dungeon of the Endless: Apogee, Chloe Puzzle Game Pro, Rogue Gambit: Chess Roguelike, and more. You’ll also want to check out Google Pixel Buds Pro 2 back at Black Friday pricing and",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_1ntdksd",
-      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
-      "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T19:49:56.000Z",
-      "summary": "Muse has been a big hit for Meta, and the fuzzy little companion is now available on lots of different Ray-Ban and Oakley Meta glasses. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_imdgzs",
-      "title": "The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of",
-      "url": "https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T19:30:00.000Z",
-      "summary": "The “wild west” days of Wear OS are over, but that’s also led to fewer options on the market. With the death of OnePlus earlier this year also went one of the best Wear OS smartwatch lineups, and the Moto Watch Ultra mostly fills the gap. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_smprd5",
-      "title": "Google adds gemini-live-1 to Gemini API with thinking support, TestingCatalog reports - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDZC1WTlNhQXh2dE84cnhQYTNhTVJIQ0tKNERLRUV2ZGJTOTNzYVJ5eHNrbk4tclJnLWpWanY4S0dVeU9JUG4zQXN4Z1JRemJNS1JVNUdCeHR6U1M2X0w4RTVUd0pfdGRJT2ww?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T19:20:13.000Z",
-      "summary": "Google adds gemini-live-1 to Gemini API with thinking support, TestingCatalog reports &nbsp;&nbsp; Crypto Briefing",
-      "analysis": "Компания Google расширила Gemini API новой моделью gemini-live-1 с возможностями цепочки рассуждений (thinking), что позволит разработчикам создавать более сложных ИИ-агентов. По данным TestingCatalog, интеграция направлена на улучшение логики и аналитики в реальном времени. Это шаг к усилению конкурентных позиций Google в сегменте больших языковых моделей.",
-      "lang": "en",
-      "title_ru": "Google добавляет gemini-live-1 в Gemini API с поддержкой мышления, сообщает TestingCatalog - Crypto Briefing",
-      "summary_ru": "Google добавляет gemini-live-1 в Gemini API с поддержкой мышления, сообщает TestingCatalog Crypto Briefing"
-    },
-    {
-      "id": "fain_1h3sea",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T19:13:34.000Z",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "analysis": "Раунд финансирования в $1 млрд и оценка Cyera в $20 млрд показывают, что инвесторы всё активнее верят в сегмент безопасности ИИ-агентов. Платформа ориентирована на мониторинг и контроль поведения автономных агентов, что становится критически важным для компаний при их внедрении. Сделка подчёркивает растущую роль защиты агентов в корпоративной кибербезопасности.",
-      "lang": "en",
-      "title_ru": "Cyera, стартап в области кибербезопасности, сфокусированный на безопасности агентов, привлек $1 млрд",
-      "summary_ru": "Cyera, которая продает программную платформу, предназначенную для помощи компаниям отслеживать и одобрять поведение агентов, теперь оценивается в $20 млрд."
     }
   ]
 }
