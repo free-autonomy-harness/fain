@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:26:11.650Z",
+  "updated_at": "2026-12-17T05:56:20.252Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -8,6 +8,100 @@
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_110ckag",
+      "title": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk9XOURvbi1IbWNrSWtnU1ZZNU55bjRTOFRnWEN5ZTBNNjdOV3p3VnJQSzRwejJvYnQ2amluTUM4ZDBadTVocG5YX01kc3M4bXhWalhwWVgyVTFyMFFkLXZEYkxJc0lsYU5DQV9JNU9pUmpQT3pMYW9ZdnpXbXZhVUtiNDcweXV5amVBUmVyOEJhRkZiSXZtT0hFRDktd1pCNjI0?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T05:46:21.000Z",
+      "summary": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Google запустил Gemini Titanium — ограниченную ИИ-модель, специализированную на задачах кибербезопасности. Маршрутизация через платформу Wiz подчёркивает интеграцию с облачной безопасностью и контроль доступа для корпоративных клиентов. Это сигнализирует о смещении фокуса крупных техногигантов к закрытым профильным моделям для защиты от киберугроз.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1wyjnyk",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "analysis": "Стартап Higgsfield быстро набирает обороты на рынке генеративного ИИ-видео благодаря востребованному продуктовому подходу. Сооснователи компании делают ставку на удержание технологического превосходства над растущим числом конкурентов. Этот тренд подтверждает растущий интерес бизнеса и пользователей к инструментам создания контента с помощью нейросетей.",
+      "lang": "en",
+      "title_ru": "Как Higgsfield построил быстрорастущий бизнес вокруг ИИ-видео",
+      "summary_ru": "Сооснователь Higgsfield объясняет, что стоит за стремительным ростом ИИ-стартапа в сфере видео и как он планирует опережать конкурентов."
+    },
+    {
+      "id": "fain_18mh9it",
+      "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T04:18:08.000Z",
+      "summary": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports &nbsp;&nbsp; Reuters",
+      "analysis": "Анthropic приостановил сотрудничество со стартапом Mercor после кибератаки, что подчёркивает растущие риски безопасности в цепочках поставок данных для ИИ. Инцидент демонстрирует, как даже ведущие разработчики могут стать уязвимыми через внешних подрядчиков. Это может заставить компании ужесточить проверку поставщиков и усилить защиту конфиденциальной информации.",
+      "lang": "en",
+      "title_ru": "Anthropic приостанавливает сотрудничество с AI-стартапом Mercor в сфере данных после кибератаки, сообщает Forbes - Reuters",
+      "summary_ru": "Anthropic приостанавливает сотрудничество с AI-стартапом Mercor в сфере данных после кибератаки, сообщает Forbes. Reuters"
+    },
+    {
+      "id": "fain_1gbdrad",
+      "title": "Google unveils Gemini Titanium, a cyber AI model it won't sell openly - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDBueGlid1M4Z0dsLTdybkdLNlF2ZU1MRTJYMDlFSE9rbHh1N0hVTHZZQW9LX2J5bldrbXpMTzVRaTRoa21nOVYxa21vS0FqZWRfY0hpOFc1a19TYUVCWGkzTjVBNlk3aWN4V0NMV2djZXl5TTJWRGhTMDc5Q0NhblhaeENfdU9oYTRiTzh1cm0tMTJkRVM3Y3lLRU4ybXlFajJCSQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T03:26:12.000Z",
+      "summary": "Google unveils Gemini Titanium, a cyber AI model it won't sell openly &nbsp;&nbsp; Dealroom",
+      "analysis": "Google анонсировал Gemini Titanium — специализированную ИИ-модель для кибербезопасности, которую компания не планирует продавать в открытом доступе. Ограниченная доступность, вероятно, связана с потенциальными рисками двойного использования и стремлением сохранить конкурентное преимущество в критически важной сфере защиты данных. Это подтверждает растущую тенденцию крупных технологических компаний закрывать доступ к самым мощным ИИ-инструментам в целях безопасности.",
+      "lang": "en",
+      "title_ru": "Google анонсирует Gemini Titanium, модель ИИ для кибербезопасности, которую не будет продавать открыто — Dealroom",
+      "summary_ru": "Google анонсирует Gemini Titanium, модель ИИ для кибербезопасности, которую не будет продавать открыто."
+    },
+    {
+      "id": "fain_10716bf",
+      "title": "Google Debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXhhQjFKVUQ0dGtPcklQWndwLWV6TTRTVTFGbUU2X1lBU1NEd05yRzZTSE9iNC02T3JMUy1XYkdhTXZ5Y0N1UmQwX0F0VmFGc2h1UU1ia2ZMeWp6QTFObFAwU0FsSVFoTEIyMFBkZ2w2QjBjMEtTTG5tMzJ6aGVNSmdaeWt0ajA1S3Jjamo1M2YyZzBmV0xEd0ZyVHhsUjg3Q1JqR3lPMmxGUmMwNkt4ejdOZU56MzQ2U3M3SXk5NFljUWhqRjMw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T03:11:15.000Z",
+      "summary": "Google Debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz &nbsp;&nbsp; Security Boulevard",
+      "analysis": "Google анонсировал Gemini Titanium — закрытую ИИ-модель для кибербезопасности, которая будет распространяться через платформу Wiz. Упор на корпоративный сегмент и жёсткий контроль доступа свидетельствует о смещении фокуса компании к узкоспециализированным бизнес-решениям. Партнёрство с Wiz ускорит внедрение модели в облачные инфраструктуры, но сократит её доступность для широкого круга разработчиков.",
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium, ограниченную модель ИИ для кибербезопасности, распространяемую через Wiz - Security Boulevard",
+      "summary_ru": "Google представляет Gemini Titanium, ограниченную модель ИИ для кибербезопасности, распространяемую через Wiz Security Boulevard"
+    },
+    {
+      "id": "fain_24h84u",
+      "title": "Google unveils Gemini Titanium, a new AI model designed to find and fix cybersecurity threats - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMWwwWDgwYTJBby1pYUpzUXBIU2VBX2lPenZGOWFvamV3ZDVmaWVkTWxOeWlQM005UDhoNDR0ZEpzQWxlNDA2U2xhaHZXb1lDckw5WS1NcnB1ZGpiRlNmUUtidmRsb2tiZEZremNZcjRVRzYxSENESEQzV2FwSXh2S0YxRWY3U00yY2NRaGQxX1hRSHlxMjZlV3c5TkRpT013RG45YXlHcF9vZlV6TDJ4QlU4MzJ5amR6ZVdwYlRLN05GcGZyWXNMMUx4a9IB0gFBVV95cUxOTHdxNHVRbjd2cFZYbEg5cUZ2enNQM1JWLWRCYzhpUV95QmR6MXpzbGMwTE5XbmZhYmlJLVd4Y0VLUWV1amJCSEJtUkVoN0NKUUU3QkFuTFAxTVpySTdQa0pPeUlMQ3BuWW1ET29Bb181YWxKbVViZ3NoYmNsQ0ZRb29DeWlPSnlHLUgwNXZtR3J1OHJoaFZic1h2TFVoblNHcWVHNi1RU0p3am9VcGJKNFpVMjMxOEJVSzg0clptY1hxWjhnbFF3bjNLY1lPejVzcHc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T02:59:32.000Z",
+      "summary": "Google unveils Gemini Titanium, a new AI model designed to find and fix cybersecurity threats &nbsp;&nbsp; The Indian Express",
+      "analysis": "Google представил Gemini Titanium — новую ИИ-модель для поиска и устранения киберугроз, что сигнализирует о все большем привлечении генеративного ИИ к задачам информационной безопасности. Инструмент призван автоматизировать обнаружение уязвимостей и оперативное реагирование на атаки. Однако реальная эффективность модели ещё предстоит проверить в условиях реальных киберпроисшествий.",
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium, новую модель ИИ, предназначенную для обнаружения и устранения киберугроз",
+      "summary_ru": "Google представляет Gemini Titanium, новую модель ИИ, предназначенную для обнаружения и устранения киберугроз The Indian Express"
+    },
+    {
+      "id": "fain_656820",
+      "title": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4enJjLXRrdHBOZ204dmQ4dFJYLWE0MTFkTUpxN0trdURYSlZVNm5OV29Ed1Fwdm9KME9NTUZaNW50SGpRMXNQM3ZzZ3k5UzZ6QW9kU0UzS2FpcVhYeTd1Z1ZBdjVRbGhleWk4bkJNTDRyUUszZW5lV29B?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T02:40:42.000Z",
+      "summary": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked &nbsp;&nbsp; Forbes",
+      "analysis": "Компания Anthropic приостановила сотрудничество с Mercor после взлома одного из её подрядчиков по разметке данных, что подчёркивает растущие угрозы цепочкам поставок в обучении ИИ. Инцидент демонстрирует, что даже ведущие разработчики моделей зависят от безопасности сторонних компаний, обрабатывающих конфиденциальную информацию. Это может привести к ужесточению требований к подрядчикам и временному замедлению обучения новых версий Claude.",
+      "lang": "en",
+      "title_ru": "Anthropic также приостановила работу с Mercor после взлома Data Labeler — Forbes",
+      "summary_ru": "Anthropic также приостановила работу с Mercor после взлома Data Labeler — Forbes"
+    },
+    {
+      "id": "fain_odkczs",
+      "title": "Google Launches Gemini Titanium Cybersecurity Model With Restricted Partner Access: 10 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFFraFZUTHFTM21PeHhKa1lUbFdKb2NfZzAxcE5zbmVxcjY3UkNFS0wtdV9fWGczUEZuRFZ6aEVpN2dITWJfNzk5c3hMTW5Jc2dDLWc4cVd0aXpja3RVUU5wOHRsMjFEeC1MclNhSHVQYlczamVEMHdtdDZZdXhoWHdubEZ5dy1vZEYxYXZwTjdLNHhBaGl1MDZFU1FvWlJLR1d2dmZzZmczd1Fram5kZ0JXcTI0MTBVUkZna2luTFcxVTk4TVRsVkJxV3BpU29ESXBxeVRYd1hETGQ0Q1hRV3ZrLUViT3hRMmc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T02:20:27.000Z",
+      "summary": "Google Launches Gemini Titanium Cybersecurity Model With Restricted Partner Access: 10 outlets compared &nbsp;&nbsp; NewsCord",
+      "analysis": "Google анонсировал специализированную модель Gemini Titanium для кибербезопасности с ограниченным доступом только для партнеров. Запуск указывает на стратегию компании по контролю над распространением ИИ в секторе корпоративной защиты. Ожидается, что решение повысит эффективность обнаружения угроз, но останется недоступным для широкого круга пользователей.",
+      "lang": "en",
+      "title_ru": "Google запускает модель кибербезопасности Gemini Titanium с ограниченным доступом для партнеров: сравнение 10 источников - NewsCord",
+      "summary_ru": "Google запускает модель кибербезопасности Gemini Titanium с ограниченным доступом для партнеров: сравнение 10 источников NewsCord"
+    },
     {
       "id": "fain_uo69g",
       "title": "Gemini Decision 2: Frontier Without Writing a Token - OrcaRouter",
@@ -21,6 +115,18 @@
       "summary_ru": "Gemini Decision 2: Frontier без записи токена OrcaRouter"
     },
     {
+      "id": "fain_sya37g",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T01:19:32.000Z",
+      "summary": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI &nbsp;&nbsp; BBC",
+      "analysis": "Несколько американских штатов подали иски против OpenAI, Anthropic и Google, требуя приостановить развитие «сверхопасного» ИИ. Иск отражает растущее регуляторное давление на технологические гиганты на фоне опасений по поводу безопасности мощных систем искусственного интеллекта. В случае успеха истцов это может стать прецедентом для жесткого ограничения разработки передовых ИИ-моделей в США.",
+      "lang": "en",
+      "title_ru": "Штаты США подали в суд на OpenAI, Anthropic и Google, чтобы остановить «сверхопасный» ИИ — BBC",
+      "summary_ru": "Штаты США подали в суд на OpenAI, Anthropic и Google, чтобы остановить «сверхопасный» ИИ — BBC"
+    },
+    {
       "id": "fain_1tswbzx",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -31,6 +137,18 @@
       "lang": "en",
       "title_ru": "Meta’s Muse теперь может создавать изображения и видео, так что готовьтесь к праздничному ИИ-шлаку",
       "summary_ru": "Пользователи агента Meta's Muse теперь могут создавать изображения и видео и делиться ими в различных приложениях гиганта социальных сетей."
+    },
+    {
+      "id": "fain_r1x0yb",
+      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA - MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmFPaEhfUElPWkhKbFpNa0U0cUI0ZjI2T3hRazVtakhFcWtJRVhubW1TOWtXMHh6a0ZPcmNCdGRjMHQ1TDE3aVo1dTJpYnNJOVhLTmt3SjkyYm5OOFZmek5rb19ZVnRmVjJmX2R4dWRfNlZuTWNSVnpvVHJMRWY5b1FVaEprZDRSNm9Wd2RmNnZ6aXJoUWfSAZYBQVVfeXFMTVZhT2hIX1BJT1pISmxaTWtFNHFCNGYyNk94UWs1bWpIRXFrSUVYbm1tUzlrVzB4emtGT3JjQnRkYzB0NUwxN2laNXUyaWJzSTlYS05rd0o5MmJuTjhWZnpOa29fWVZ0ZlYyZl9keHVkXzZWbk1jUlZ6b1RyTEVmOW9RVWhKa2Q0UjZvVndkZjZ2emlyaFFn?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:08:19.000Z",
+      "summary": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA &nbsp;&nbsp; MarkTechPost",
+      "analysis": "Google анонсировал Gemini Decision 2 — новую мультимодальную модель, набравшую 79 баллов по бенчмарку AA. Высокий результат подтверждает прогресс в возможностях принятия решений и обработке различных типов данных. Релиз укрепляет позиции Google на рынке передовых ИИ-моделей.",
+      "lang": "en",
+      "title_ru": "Google выпустила Gemini Decision 2, мультимодальную модель с результатом 79 по AA — MarkTechPost",
+      "summary_ru": "Google выпустила Gemini Decision 2, мультимодальную модель с результатом 79 по AA MarkTechPost"
     },
     {
       "id": "fain_1aqk8fw",
@@ -125,6 +243,16 @@
       "lang": "en",
       "title_ru": "Google Gemini Titanium нашел 140 уязвимостей Chromium - shattered.io",
       "summary_ru": "Google Gemini Titanium нашел 140 уязвимостей Chromium shattered.io"
+    },
+    {
+      "id": "fain_ewxthb",
+      "title": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding - Fast Company",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGxRdzlsLVFnOVhSeXcxYVpabER1UFlkWUFRVG5oUjcwd19KUVpiOElmSTgyM0JnT2xUb0xfeEhMb29mUDJOeVhXWjBZbFNsOWRVVUUxOGwyWDlXUGlxdmxOeUdOWGpZWmVIV0MxQVVKV3A0WmIxaTNpUEtqYmQzdXlqMUFKT0VoaFJuSHBwcUEtbXlRZ2RUYU5NM2h2NXZ3c3pvd0Nqc0NhWmIzQjJtQlllWlZUNTNjM0JVZUtLclBmUW5KekFILUpXUFN5dw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T00:34:57.000Z",
+      "summary": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding &nbsp;&nbsp; Fast Company",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_thzb1m",
@@ -225,6 +353,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_1xlsbzn",
+      "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T22:33:43.000Z",
+      "summary": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing &nbsp;&nbsp; Mashable",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_qgzn3k",
       "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - Texas Public Radio | TPR",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOXlHcjNHSjh0UERxbmJIeGg4SEJIS3IxWm5mUkp2Z2lWVEJZZmVDSkh3TlR1ZEVnTzlzeUZ3Qlhuc1dsVnhGYlNsZkFadEFiTVQ1aEZKcHIwV0F0NGpxcVgxQzdoV3EwV2hIaW5nZ2ZQY1JQdEY2cDdZb0QySU9HMkRGQXEyYUN5SHkwSGthcUNfaVdGcld3RUljSUUyZzhqbWZBN09vSXRxS1U1eTNxRy1KWGt6NzB1VzJ6eUNDRDJ5SjZnWmc?oc=5",
@@ -303,6 +441,16 @@
       "lang": "en",
       "title_ru": "Google's Gemini Titanium показывает, как модели ИИ ищут уязвимости в безопасности - qz.com",
       "summary_ru": "Google's Gemini Titanium показывает, как модели ИИ ищут уязвимости в безопасности qz.com"
+    },
+    {
+      "id": "fain_1chyiug",
+      "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T21:36:49.000Z",
+      "summary": "Claude users claim the AI chatbot is sabotaging their work &nbsp;&nbsp; Mashable",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1pst95k",
@@ -435,154 +583,6 @@
       "lang": "en",
       "title_ru": "Android 17 QPR3 Beta 6 выходит для Pixel",
       "summary_ru": "После обновления на прошлой неделе Google сегодня выпускает Android 17 QPR3 Beta 6 для устройств Pixel. подробнее…"
-    },
-    {
-      "id": "fain_196q47g",
-      "title": "Hydra 1 Flash vs Gemini 3.8 Flash: Price Doubles Jan 1 - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZGFKN0xfUnQtR3AxV1RzRERHUG1qMWptUUw5OVJuRW1BT3dpZWhNdFg0ZVcwdjVLQ0J2QzRkTlROYVFVSHlkZVBDQnp5Tk9pcm9JQm10bFpPUkZ5dTRsN3hjZUNaY2RlQkFveUtSV2swUQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:13:15.000Z",
-      "summary": "Hydra 1 Flash vs Gemini 3.8 Flash: Price Doubles Jan 1 &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Hydra 1 Flash vs Gemini 3.8 Flash: Цена удваивается с 1 января - OrcaRouter",
-      "summary_ru": "Hydra 1 Flash vs Gemini 3.8 Flash: Цена удваивается с 1 января &nbsp;&nbsp; OrcaRouter"
-    },
-    {
-      "id": "fain_1kfo482",
-      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T21:10:09.000Z",
-      "summary": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ &nbsp;&nbsp; The New York Times",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Штаты подают иски компаниям A.I. из-за «ультраопасной деятельности» — The New York Times",
-      "summary_ru": "Штаты подают иски компаниям A.I. из-за «ультраопасной деятельности» — The New York Times"
-    },
-    {
-      "id": "fain_1urw1ln",
-      "title": "Gemini Live Duplex 1 vs Sesame Preview: API vs App - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtR1pUbXFveUh5TG5zcWNnVzktbmZnZlVuZWlHYjhhUnBWd3ZwWTdITUthb3k3bnAwQWxzd1JNLXR4TzNzTjNOdWFQX3E5MXR2RmNfMDZIQW8yY19JRks0X1ZtMGhBLVJvV0tydzQ1d3o5NWlvOWlvNg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:08:44.000Z",
-      "summary": "Gemini Live Duplex 1 vs Sesame Preview: API vs App &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini Live Duplex 1 против Sesame Preview: API против приложения — OrcaRouter",
-      "summary_ru": "Gemini Live Duplex 1 против Sesame Preview: API против приложения OrcaRouter"
-    },
-    {
-      "id": "fain_r9nu2t",
-      "title": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Price vs Proof - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TaFhYRzNrWEF5YW5qZmY3OXFobHFHdDEwbUVNVHN0NWtIRkEwVldETEFWQXM3OUc2eV9reHBuVDhOTWtURktmalJqaUJPXzdrSW1rTmZuOVc5WThad2swcGhUcF9vMXhRempTTDF2VTRhWnZ1RUN1djBlQUpuZTQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:06:55.000Z",
-      "summary": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Price vs Proof &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Цена против доказательств — OrcaRouter",
-      "summary_ru": "Gemini Live Duplex 1 vs Qwen Audio 3.1 Live: Цена против доказательств OrcaRouter"
-    },
-    {
-      "id": "fain_zsfj1n",
-      "title": "Gemini Live Duplex 1: Full-Duplex Voice, Priced Per Minute - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02Wmsyd0tWUWM3a0dqYzJrZGxoNmE0T1lMSjdhZ1lfN3V1bUduNG5nVEp4QTc0MzhTSkdmcjFGLXRJSXoxYTdiYzZ4ZTR2Z0F4OVlSNUhzdHNvVmpCaHEtSWhicG9DbV90YUE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:05:51.000Z",
-      "summary": "Gemini Live Duplex 1: Full-Duplex Voice, Priced Per Minute &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini Live Duplex 1: Голос в режиме Full-Duplex, тарификация по минутам - OrcaRouter",
-      "summary_ru": "Gemini Live Duplex 1: Голос в режиме Full-Duplex, тарификация по минутам OrcaRouter"
-    },
-    {
-      "id": "fain_799ked",
-      "title": "Gemini Live Duplex 1 vs Eleven Realtime Max: 90.9 vs 80 - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWHJKTERncF9zeDlRQk1wUmpzZm9KdnBSNzdYX0hqRmZKaVJKcHgzWGZpUDFTX0ZKVGI2cEZJMlVrVElRQUNJNWkwWWVjZF9PbnBWbkRlcnpTRF8yQ1RpUFdDZWpaYnZibGQwVmo5d3dEVlN5ZzBBLXA4ekNwcms?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:04:52.000Z",
-      "summary": "Gemini Live Duplex 1 vs Eleven Realtime Max: 90.9 vs 80 &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini Live Duplex 1 против Eleven Realtime Max: 90.9 против 80 - OrcaRouter",
-      "summary_ru": "Gemini Live Duplex 1 против Eleven Realtime Max: 90.9 против 80 OrcaRouter"
-    },
-    {
-      "id": "fain_1cd9jak",
-      "title": "Gemini Live Duplex 1 vs GPT Live 1.1: Vision vs Delegation - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wdlNpQ3gwLXE4OVJRTE1ZZ1lEQl9LLXJsLVVySGhMUG9RekM4U1EzX1BiNUoxYThxV1pLcHdJY2FXbFktM3pLZzFaUDVkWm5XdWdBcTRGWU9BakFzd3I3MWRTcXR4RDQwbFhxX1V6Q1U5VWJvNHc?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:03:40.000Z",
-      "summary": "Gemini Live Duplex 1 vs GPT Live 1.1: Vision vs Delegation &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini Live Duplex 1 против GPT Live 1.1: Видение против делегирования - OrcaRouter",
-      "summary_ru": "Gemini Live Duplex 1 против GPT Live 1.1: Видение против делегирования OrcaRouter"
-    },
-    {
-      "id": "fain_fekvkm",
-      "title": "Gemini Live Duplex 1 vs Fish Audio Live 3: Which Wins? - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qSGw2UjZXMndWQmdBbUc0emk5OVk1MlFfY1dpNnRFaUhoVHdaUVBadnFVNmVNZGxpcjJ0ck5jdlk2aUE2dWtRTW5ZMXZBOG52RHhpZkRWdDRZVWxVeDd6Zmx6VnlHSzFONU1LZnI0Y3VNVjYtaHZGd2RHWUg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:02:35.000Z",
-      "summary": "Gemini Live Duplex 1 vs Fish Audio Live 3: Which Wins? &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini Live Duplex 1 против Fish Audio Live 3: Кто победит? - OrcaRouter",
-      "summary_ru": "Gemini Live Duplex 1 против Fish Audio Live 3: Кто победит? OrcaRouter"
-    },
-    {
-      "id": "fain_17we8xo",
-      "title": "Gemini Live Duplex 1 vs Gemini 4 Live: Which Gemini Voice? - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ud0p1WnNyZFB0aV9YRENEWmp3cVhxYU1seUxJbTBNeFlKVWxGMVdJQ2UxeFBPb01CVFJnUzViMmVHRG5NMVFFS1NhMEh0QnVfMVFHN3QzRDhMT1c2Q1ViNW9BbGZtSXlpWEFuSGFxTXZJM1B4TVdN?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T21:01:25.000Z",
-      "summary": "Gemini Live Duplex 1 vs Gemini 4 Live: Which Gemini Voice? &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini Live Duplex 1 против Gemini 4 Live: Какой голос Gemini? — OrcaRouter",
-      "summary_ru": "Gemini Live Duplex 1 против Gemini 4 Live: Какой голос Gemini? — OrcaRouter"
-    },
-    {
-      "id": "fain_1aas5zf",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_8idb1l",
-      "title": "Gemini Live 1 vs Qwen Audio 3.1 Live: Two Kinds of Live - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FSERlSDVVTW5EVjRid0QzWEpxLXJWNGI3N29MXzVDMkxlUThIcTZzdm5yTjVQc1N4ZUpQV2tmTzl5VUhyQXJBZl96d1VRdTlueUZiU3BHZzJRWVpMQWVxNU12ajhQM0FBWGdWQklBZG5PN3hfNkE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:45:14.000Z",
-      "summary": "Gemini Live 1 vs Qwen Audio 3.1 Live: Two Kinds of Live &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_soydci",
-      "title": "Gemini Live 1 مقابل Qwen Audio 3.1 Live: نوعان من البث المباشر - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hMm5yYkZzQ3IzU2NiaV9sVTNVMjZZeXNwQkRwVTFGTzlHNEJtMkJXc0M4cmlNT1llZkJlcG52M1JrVUpkSFYzMFhGZUlEZWM2TTFwc3hWQkQ3X3pyWFVlMUNaN3hJYXNEMnlYLXFydUNfc1pWLVg3SkRn?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:45:14.000Z",
-      "summary": "Gemini Live 1 مقابل Qwen Audio 3.1 Live: نوعان من البث المباشر &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1vx5h6t",
-      "title": "Gemini Live 1 vs Qwen Audio 3.1 Live: twee soorten Live - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xXzBneFM4bXNTeVdMYWFtakh5R0Y2WUpQYUFmem1scTBaYnpsX1NyRDNlVE45QnNDd1NZUTVLMHFIeGNwd2UxbEpvY29jY054WG5KY1NsNnFXVFc4ekNab2ZWVXlhY3VGdUU3bmhZSVoyLURIblM0LTJn?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:45:14.000Z",
-      "summary": "Gemini Live 1 vs Qwen Audio 3.1 Live: twee soorten Live &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
     }
   ]
 }
