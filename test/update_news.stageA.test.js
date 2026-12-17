@@ -20,7 +20,7 @@ const NOW = new Date("2026-12-16T12:00:00Z").getTime();
 
 function item(overrides = {}) {
   return {
-    id: "fain_x",
+    id: generateId("https://example.com/item"),
     title: "Google Gemini Decision 2 launch details",
     url: "https://example.com/item",
     source: "A",
@@ -100,7 +100,7 @@ describe("Этап A — очистка перед записью и валид�
 
   it("isValidNewsItem отбрасывает пустой summary, невалидный URL, старые и будущие даты", () => {
     const base = {
-      id: "fain_1",
+      id: generateId("https://example.com/1"),
       title: "Google Gemini Decision 2 launch details",
       url: "https://example.com/1",
       source: "A",
@@ -114,6 +114,7 @@ describe("Этап A — очистка перед записью и валид�
     assert.ok(!isValidNewsItem({ ...base, publishedAt: new Date(NOW + 2 * 60 * 60 * 1000).toISOString() }, NOW));
     assert.ok(!isValidNewsItem({ ...base, publishedAt: new Date(NOW - 31 * 24 * 60 * 60 * 1000).toISOString() }, NOW));
     assert.ok(!isValidNewsItem({ ...base, id: "" }, NOW));
+    assert.ok(!isValidNewsItem({ ...base, id: "fain_otherhash" }, NOW)); // id не от normalized URL
   });
 
   it("buildItem без publishedAt не выдумывает now — валидация такой item отбросит", () => {

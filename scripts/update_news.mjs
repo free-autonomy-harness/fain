@@ -477,9 +477,10 @@ export async function translateNewsItems(items, options = {}) {
 // ---------- Чтение / слияние / запись ленты ----------
 
 // Валидация записи перед записью (отбрасывается item, не прогон):
-// id непустой; title/url/source — непустые строки; url — http(s) и парсится;
-// summary непустой; publishedAt — валидная ISO-дата, не старше 30 дней и не
-// больше now+1ч (будущее — DROP, не clamp).
+// id непустой и стабильный от normalized URL (fain_<fnv1a32> — по нему дедупит
+// Telegram, расхождение = битый id); title/url/source — непустые строки;
+// url — http(s) и парсится; summary непустой; publishedAt — валидная
+// ISO-дата, не старше 30 дней и не больше now+1ч (будущее — DROP, не clamp).
 export function isValidNewsItem(item, now = Date.now()) {
   if (!item || typeof item.id !== "string" || !item.id) return false;
   if (typeof item.title !== "string" || !item.title.trim()) return false;
@@ -493,6 +494,7 @@ export function isValidNewsItem(item, now = Date.now()) {
     return false;
   }
   if (!/^https?:$/i.test(urlObj.protocol)) return false;
+  if (item.id !== generateId(item.url)) return false;
   const timestamp = Date.parse(item.publishedAt);
   if (Number.isNaN(timestamp)) return false;
   const age = now - timestamp;
