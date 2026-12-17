@@ -1,14 +1,141 @@
 {
-  "updated_at": "2026-12-17T00:08:36.350Z",
+  "updated_at": "2026-12-17T02:26:11.650Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Gemini & Frontier Radar",
-    "Google DeepMind",
     "Simon Willison",
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_uo69g",
+      "title": "Gemini Decision 2: Frontier Without Writing a Token - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WTVNNMU1uNnEzZkJiaUt1QTIyMTUzek1ON0xMbUZmQnljWFI0YVo1ZWdoRUdaeURCOElVUG9YTjBxdDFCdFJCdTFCTWpsWi1sOC0zbnVENHFFU2RHSkpaQndXRUQ4RnpvRHdmSVNBWFhkUVBxMVE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:42:13.000Z",
+      "summary": "Gemini Decision 2: Frontier Without Writing a Token &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Новость освещает новый подход Gemini Decision 2 к работе с пограничными (frontier) моделями через систему OrcaRouter, позволяя обходить традиционную генерацию токенов. Предположительно, речь идёт об оптимизации принятия решений или инференса без прямой записи выводимых токенов, что может повысить скорость и эффективность. Однако в данном сообщении нет конкретных технических деталей, поэтому точная суть инновации требует уточнения.",
+      "lang": "en",
+      "title_ru": "Gemini Decision 2: Frontier без записи токена - OrcaRouter",
+      "summary_ru": "Gemini Decision 2: Frontier без записи токена OrcaRouter"
+    },
+    {
+      "id": "fain_1tswbzx",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "analysis": "Мета расширяет возможности агента Muse, добавляя генерацию изображений и видео с прямым распространением через все свои соцсети. Это может вызвать массовый наплыв низкокачественного ИИ-контента в лентах пользователей в преддверии праздников. Интеграция подобных инструментов напрямую в платформы усиливает конкуренцию за внимание, но рискует снизить ценность аутентичных публикаций.",
+      "lang": "en",
+      "title_ru": "Meta’s Muse теперь может создавать изображения и видео, так что готовьтесь к праздничному ИИ-шлаку",
+      "summary_ru": "Пользователи агента Meta's Muse теперь могут создавать изображения и видео и делиться ими в различных приложениях гиганта социальных сетей."
+    },
+    {
+      "id": "fain_1aqk8fw",
+      "title": "Gemini Live 1 vs Gemini 3.8 Live: 4x Price, 14-Point Index Gap - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02U2xnZ0didVRSaE1tYmtiOFNpbGNkNnZLMmRjU1pwYnRvRTFfbnBlV2tDM1pxOTJuUmwzeUlZa3RvQThsVjk2ekFyLWdBQ1l3U2pNM2dqcWV3Szg4OUZXZm9tRzdsTGdhRkZmZk9ya18?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:06:34.000Z",
+      "summary": "Gemini Live 1 vs Gemini 3.8 Live: 4x Price, 14-Point Index Gap &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Gemini Live 1 обходится в четыре раза дороже Gemini 3.8 Live, но опережает его на 14 баллов по индексу качества. Такой разрыв указывает на высокую цену за умеренный прирост производительности, что делает более дешёвую модель рациональным выбором для большинства задач. Итоговое решение зависит от того, насколько критична точность и каков доступный бюджет.",
+      "lang": "en",
+      "title_ru": "Gemini Live 1 против Gemini 3.8 Live: цена в 4 раза выше, разрыв индекса в 14 пунктов - OrcaRouter",
+      "summary_ru": "Gemini Live 1 против Gemini 3.8 Live: цена в 4 раза выше, разрыв индекса в 14 пунктов OrcaRouter"
+    },
+    {
+      "id": "fain_1lnqbfc",
+      "title": "Gemini Live 1 vs Sesame Preview: Two Free Voices, One API - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGNHExLWMtTTA1VVY4UjVQN1pLUjFyUm9EYWtZUHFBWVVmNFp2aGR5ODVaZjdyYTJGTnRVM0gxenVENTB1ZnJTY25UVVA3YTh1U2Q4ZFRIV3pSRE1uYmlzVHJaa28wZmt5YW1HQXh5UQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:05:45.000Z",
+      "summary": "Gemini Live 1 vs Sesame Preview: Two Free Voices, One API &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение Gemini Live 1 и Sesame Preview показывает, что голосовые ИИ-ассистенты становятся всё более доступными благодаря бесплатным моделям и унифицированному API через OrcaRouter. Это упрощает интеграцию голосового взаимодействия в приложения, но одновременно увеличивает зависимость разработчиков от сторонней инфраструктуры маршрутизации.",
+      "lang": "en",
+      "title_ru": "Gemini Live 1 против Sesame Preview: два бесплатных голоса, один API — OrcaRouter",
+      "summary_ru": "Gemini Live 1 против Sesame Preview: два бесплатных голоса, один API — OrcaRouter"
+    },
+    {
+      "id": "fain_1k5z3nm",
+      "title": "Gemini Live 1 vs GPT-Live-1: The June 2027 Deadline - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzT0RZSGZLU1JuRjBrRDk0YVkyeS1MVzBrTjNsR194MHJocjlNWDlLVFhhQXpGajhQWVhobW8tTFFfVXYyVm9tYWJmVVkzX0VxUGRvS25lQ0pjd25FMWs4MHM2OGNZQkJHLXc?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:04:38.000Z",
+      "summary": "Gemini Live 1 vs GPT-Live-1: The June 2027 Deadline &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Сравнение Gemini Live 1 и GPT-Live-1 с привязкой к июню 2027 года сигнализирует об обостренной конкуренции в сегменте мультимодальных ИИ в реальном времени. К дедлайну ожидается прорыв в скорости ответа и автономности агентов, что может перераспределить доли рынка корпоративных решений. Установленный срок служит стимулом для ускоренного внедрения и стандартизации live-моделей.",
+      "lang": "en",
+      "title_ru": "Gemini Live 1 против GPT-Live-1: Дедлайн июня 2027 года - OrcaRouter",
+      "summary_ru": "Gemini Live 1 против GPT-Live-1: Дедлайн июня 2027 года OrcaRouter"
+    },
+    {
+      "id": "fain_1xgkc8y",
+      "title": "Gemini Live 1 Goes Free in the Gemini App: Duplex 1 Stays API-Only - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Wc0NuQ2J3NUhodnJQLWU3VVMxellNRjFPQ0RSZlByTEZSYl9mQWQxdjhxdzNiN0pIbHF6WWJFR0xsZlpnUlpETzRDVEZQNWJzTHZFMW90QVhBa3QzdEpaZG9NMlJVcHBScUdRd2xRR0dGSjlreDNHR20yMVB6dw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:03:37.000Z",
+      "summary": "Gemini Live 1 Goes Free in the Gemini App: Duplex 1 Stays API-Only &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Google делает Gemini Live 1 бесплатным в приложении Gemini, открывая доступ к голосовому мультимодальному общению для широкой аудитории. Duplex 1 при этом остаётся исключительно API-решением для разработчиков и корпоративных клиентов. Это подчёркивает разделение стратегии компании между бесплатными потребительскими сервисами и платными B2B-продуктами.",
+      "lang": "en",
+      "title_ru": "Gemini Live 1 теперь бесплатно в приложении Gemini: Duplex 1 остаётся только через API — OrcaRouter",
+      "summary_ru": "Gemini Live 1 теперь бесплатно в приложении Gemini: Duplex 1 остаётся только через API. OrcaRouter"
+    },
+    {
+      "id": "fain_17yen1y",
+      "title": "Google Unveils Groundbreaking New Model Gemini Titanium: Next-Generation AI Innovation Launched - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RTk9FZ0NUNUhjY2FUV0k5SUpMR09NaFlMYVdscEJXeFhiNGk4dS03RjFSbHdGekxtZnZUZ0Zlb3lnRGQ0YXcycndQb3FuSDJ4OWdF?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T01:02:36.000Z",
+      "summary": "Google Unveils Groundbreaking New Model Gemini Titanium: Next-Generation AI Innovation Launched &nbsp;&nbsp; 36Kr",
+      "analysis": "Google представил новую модель Gemini Titanium, описав её как прорывное next-generation решение в области искусственного интеллекта. Анонс подтверждает намерение компании усилить позиции в гонке генеративного ИИ и расширить экосистему Gemini. Ожидается, что новинка повысит производительность и возможности как корпоративных, так и пользовательских сервисов Google.",
+      "lang": "en",
+      "title_ru": "Google представляет новую прорывную модель Gemini Titanium: запущена инновация в области ИИ следующего поколения - 36Kr",
+      "summary_ru": "Google представляет новую прорывную модель Gemini Titanium: запущена инновация в области ИИ следующего поколения 36Kr"
+    },
+    {
+      "id": "fain_q6hvrr",
+      "title": "Google unveils Gemini Titanium AI model for cybersecurity - Tech in Asia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzlfSTNYcDhUN3NqY2VidU1pNXpkTjJhR2I5eUdLSFRONXRnWGVfV0ZqckFLenpiaWxDSHlVRDdOOWUxS0RpcGJSRGF3MnEzZWxIT2hTQlNPRW1CX2hPWHlxTldUbnVUM2k3TmZNR1dPYndTbUxXM2dXc2FoOENtNmVXTEJ6MUZrd2RMYS1B?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T00:54:00.000Z",
+      "summary": "Google unveils Gemini Titanium AI model for cybersecurity &nbsp;&nbsp; Tech in Asia",
+      "analysis": "Google анонсировал специализированную ИИ-модель Gemini Titanium для кибербезопасности, усиливая автоматизацию обнаружения угроз и реагирования на инциденты. Новое решение расширяет экосистему Google Cloud в области корпоративной защиты и усиливает конкуренцию с другими разработчиками ИИ для SecOps. Внедрение таких моделей открывает возможности для ускоренного анализа атак, но требует строгого контроля за точностью и безопасностью самих алгоритмов.",
+      "lang": "en",
+      "title_ru": "Google представляет модель ИИ Gemini Titanium для кибербезопасности - Tech in Asia",
+      "summary_ru": "Google представляет модель ИИ Gemini Titanium для кибербезопасности Tech in Asia"
+    },
+    {
+      "id": "fain_11y4kiw",
+      "title": "Jim Cramer sizes up Anthropic's lead in AI - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEhBY1Z5aDZLMHloM3MtWE1TTFFBMWJ6VnBVRlBhOEw1VlJjOHpZMmNqLTJBX1BOdzBLYVNCMXFtSHdkaWZQMW4tU05QSC1JVnR4NlFPUW83dmFtWVRDQURmV1RVSWpndTloZFFpeGFEUnNqd0RMaS10OFQzTF9JSHEyMFFkM2s4VVZzQg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T00:47:16.000Z",
+      "summary": "Jim Cramer sizes up Anthropic's lead in AI &nbsp;&nbsp; CNBC",
+      "analysis": "Джим Креймер из CNBC считает, что Anthropicoccupies лидирующие позиции на рынке искусственного интеллекта благодаря своим языковым моделям и акценту на безопасность. По его оценке, компания может серьезно конкурировать с такими игроками, как OpenAI, что привлекает внимание инвесторов. Это укрепляет статус Anthropic как ключевого претендента на лидерство в сегменте генеративного ИИ.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_18n9uou",
+      "title": "Google’s Gemini Titanium Finds 140 Chromium Flaws - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWF9RYlpPTkhnb0ZWdlBzSlJKSkVkNUJLUXN0U2xXa3c3NUpOZnpMZTVIaUZoYnlUaU55d3FhV2lDVmpKZTVFTEViOE1jODlpS0dUd3RpX2JZcWZDUVFPVHFBWk1sNVNHQ2hUa1F2VjVmNFRfZThRanhaSjdiTkRYTmJJYjVZMFB4TnFMOF9kSUJsb1U?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T00:40:57.000Z",
+      "summary": "Google’s Gemini Titanium Finds 140 Chromium Flaws &nbsp;&nbsp; shattered.io",
+      "analysis": "ИИ Gemini Titanium от Google обнаружил 140 уязвимостей в Chromium, что демонстрирует высокую эффективность применения нейросетей для автоматического поиска ошибок в крупных программных проектах. Такой подход позволяет существенно ускорить исправление критических багов до их эксплуатации злоумышленниками и снизить нагрузку на человеческих исследователей безопасности. Однако массовые находки ИИ также усиливают давление на разработчиков браузеров, заставляя их постоянно ужесточать защиту и расширять программы по поиску уязвимостей.",
+      "lang": "en",
+      "title_ru": "Google Gemini Titanium нашел 140 уязвимостей Chromium - shattered.io",
+      "summary_ru": "Google Gemini Titanium нашел 140 уязвимостей Chromium shattered.io"
+    },
+    {
+      "id": "fain_thzb1m",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_ycikbb",
       "title": "Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now - 36Kr",
@@ -22,6 +149,16 @@
       "summary_ru": "Google представляет новую модель Gemini AI: почему она пока не доступна для пользователей 36Kr"
     },
     {
+      "id": "fain_1hqye2s",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-16T23:54:15.000Z",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_fpz0hk",
       "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
@@ -32,6 +169,16 @@
       "lang": "en",
       "title_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди",
       "summary_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди blog.google"
+    },
+    {
+      "id": "fain_9lce2m",
+      "title": "Soniox Omnio vs Gemini 3.5 Transcribe: Talk Back vs Text - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wYXZTdmRQbnJVeDFLMnp5Z0JsUTcyM2U5QW1Tc21pZEE0djd0eWJFc1NVOUptYUJmeVVkWFR2SUdjRERZcHY0aGo0bE8zbGljZ2NmU2Q5dHUyYTBjV3Zrd3VDVTJyV0lvMl9iMWdRVjNCYkZCYlpJ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T23:34:25.000Z",
+      "summary": "Soniox Omnio vs Gemini 3.5 Transcribe: Talk Back vs Text &nbsp;&nbsp; OrcaRouter",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_wq2op3",
@@ -58,6 +205,36 @@
       "summary_ru": "Google выпустила сегодня Android 17 QPR3 Beta 6 с рядом исправлений, одновременно представив новый переключатель конфиденциальности Proactive Assistance. Читать дальше…"
     },
     {
+      "id": "fain_19ic8fk",
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T22:58:44.000Z",
+      "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says &nbsp;&nbsp; Reuters",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1gnxbzk",
+      "title": "Where is Gemini 3.5 Pro? The case of the missing AI model. - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2aTNiejdCUW45NDE1Vmp5OWt2VHptYnA5dnlYUHdRczh4Y0lPLVBwV0tyeFhjOXlkN2FqTWFESzFnVVQ1aGVnRWFycDZDSy0xeVFRUURWRmtwZ3JqX0NDc09ZVHd0d1dxTmx6Zm1B?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-16T22:46:39.000Z",
+      "summary": "Where is Gemini 3.5 Pro? The case of the missing AI model. &nbsp;&nbsp; Mashable",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_qgzn3k",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - Texas Public Radio | TPR",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOXlHcjNHSjh0UERxbmJIeGg4SEJIS3IxWm5mUkp2Z2lWVEJZZmVDSkh3TlR1ZEVnTzlzeUZ3Qlhuc1dsVnhGYlNsZkFadEFiTVQ1aEZKcHIwV0F0NGpxcVgxQzdoV3EwV2hIaW5nZ2ZQY1JQdEY2cDdZb0QySU9HMkRGQXEyYUN5SHkwSGthcUNfaVdGcld3RUljSUUyZzhqbWZBN09vSXRxS1U1eTNxRy1KWGt6NzB1VzJ6eUNDRDJ5SjZnWmc?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T22:29:52.000Z",
+      "summary": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks &nbsp;&nbsp; Texas Public Radio | TPR",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_175lh14",
       "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models - SiliconANGLE",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
@@ -68,6 +245,16 @@
       "lang": "en",
       "title_ru": "Google запускает модель кибербезопасности Gemini Titanium и две новые голосовые модели Gemini Live - SiliconANGLE",
       "summary_ru": "Google запускает модель кибербезопасности Gemini Titanium и две новые голосовые модели Gemini Live SiliconANGLE"
+    },
+    {
+      "id": "fain_q098jj",
+      "title": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds - Semafor",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjZQX25fRUVNUmF1VDloeWR5d1BYdzNqU1pEZEppVGRkQ244R3VEQl85NnltTnl5a1JSVUx4RHNzazgyOFdZZ2hBS1lPVnRJbzV1S01pUlgwYkg5eHBQTGNGUHpXdFB2YndWcS1pUWlLWVhIaEtDcExYUGVxMVVqS1g3TGY0Nk5lLWttbHRmSnllZEZGLU1kb3hZS2cxelpTblJRb2M2cw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-16T22:23:00.000Z",
+      "summary": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds &nbsp;&nbsp; Semafor",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_h4zlk6",
@@ -394,176 +581,6 @@
       "source": "Gemini & Frontier Radar",
       "publishedAt": "2026-12-16T20:45:14.000Z",
       "summary": "Gemini Live 1 vs Qwen Audio 3.1 Live: twee soorten Live &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1bqcaan",
-      "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
-      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T20:43:51.000Z",
-      "summary": "After announcing Gemini 4 Live on December 2, Google is replacing it with a new audio model called Gemini Live 1. There’s also Gemini Live Duplex 1 today as Google’s “first full-duplex model that can see, listen, and talk at the same time.” more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1cpn0t1",
-      "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model - 9to5Google",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1a2lTR2g4YTAwTnQybkRxeHJNSlpzMTI2YVRhWllRNjBKTHBIeW5QXzBuclF6R1hMcWhVNkd4ZFhwbmVVUEttQmFyeERfYzQ3S3pFOXduZTNHd2R3TVExNEtqMmQ4UQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:43:00.000Z",
-      "summary": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model &nbsp;&nbsp; 9to5Google",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_w4m079",
-      "title": "Gemini Live 1 vs Eleven Realtime Max: A 10-Point Index Gap - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpTm94ZmU2dWVZcXhFYUtaTXR3V01pU2Y3Y2tjMV9FX0hBVzlabVZEdEFXWXFaRGFadWVYcE0yMFZxTlpKUDg4N2dxajhUYWVHRjRYR0tiSmdxdE1GRHFrdHFZMnhEbzFqaWFsNkNQaEdPYWxSenc?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:40:29.000Z",
-      "summary": "Gemini Live 1 vs Eleven Realtime Max: A 10-Point Index Gap &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1vbumdq",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T20:40:00.000Z",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_9ifnp9",
-      "title": "Gemini Live 1 and Duplex 1: Google's Big Voice Split - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aM1MtTW1RQ1VlUnVLSWJFYjYyeW5vRUVodVM5UWp0Yk4tNHY0dmNsTUlfREppWnhTM0NVZVNZWFNHeVgxcVJ1YTVvZ1E5NGFOTFliSFhsYmRkYW1Sa2dLNWdjSjZjVHU2MEpGbg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:39:36.000Z",
-      "summary": "Gemini Live 1 and Duplex 1: Google's Big Voice Split &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1d63mso",
-      "title": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T20:39:29.000Z",
-      "summary": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety &nbsp;&nbsp; Mashable",
-      "analysis": "Anthropic представила новую модель Claude Opus 5.5, сделав акцент на её показателях в бенчмарках, ценообразовании и безопасности. Выпуск подчёркивает стремление компании укрепить позиции на рынке передовых ИИ и предложить решение для корпоративных клиентов. Ключевыми факторами конкурентоспособности станут соотношение цены и качества以及 реальные показатели безопасности по сравнению с rivals.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1chyiug",
-      "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T20:39:26.000Z",
-      "summary": "Claude users claim the AI chatbot is sabotaging their work &nbsp;&nbsp; Mashable",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1xlsbzn",
-      "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:38:27.000Z",
-      "summary": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing &nbsp;&nbsp; Mashable",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_10qkro",
-      "title": "Gemini Live 1 vs Gemini 4 Live: Same Price, New Engine - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13Ymd2MGZnc3YyZi01MjFrOF9SMmZZTHZ1YjlsTEQxU2p4a0RpajJVakhHZkVjQjhIckJrYlFRX3dpNGdnMkFHYmE1T0QxUXdPb1NodURaVi14ZWVaY1RDa1daNl96ZEFENmZLZTJR?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:38:26.000Z",
-      "summary": "Gemini Live 1 vs Gemini 4 Live: Same Price, New Engine &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1ulzlp1",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T20:38:07.000Z",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_slc9ng",
-      "title": "Gemini Live 1 vs Fish Audio Live 3: Proof vs Claims - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qZzJLb1FmcU5ORXNxNmdoX0xqVFRvUGloeF9uckNXYUYtZHRFZzRmeGpjQWdlb1psU3dWdk9xWS1Xc1VTUk5fbUFGUHZaU094ZzFSb3pZTW91d3hfQmNXYkMzMzVaODZldGZlc2Q3RzlmRmM?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:36:59.000Z",
-      "summary": "Gemini Live 1 vs Fish Audio Live 3: Proof vs Claims &nbsp;&nbsp; OrcaRouter",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1426lzo",
-      "title": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely",
-      "url": "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T20:25:47.000Z",
-      "summary": "A new tag on AI-generated songs is starting to appear, marking the first time it’s been possible to identify them. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_f2ngda",
-      "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
-      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T20:12:00.000Z",
-      "summary": "The latest Google Home release notes ( December 16, 2026 ) are all about Gemini for Home, including a new concise response style. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_xm0bci",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:04:19.000Z",
-      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 &nbsp;&nbsp; blog.google",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1rhyvlz",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "summary": "",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_wypbmc",
-      "title": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks - Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdERYWTZtdFVmcGFBMEc2ZzhHRWp3MXFPeTFiUXBwaXYtRWdwZWdFZWdYTmYxb1dObThkd2toVDh2a1hmMUkzVmNSRXNUUlN5cG1PcGN3NHVWSTg2RDhQVDJfNzJvLS1pVllDVnZvZHJ2VGJrVjlkSzBpd1N6ZFp3aVRYSDh2SUJUN0p1QTI5OU9Qbnl5ZlFYQ3o3WnRuQU95azlWWXRQXzFtY1NXSjdld1kwZlo4WUFTS3B4ZXkyLWpOcEZmX1BxTEhzVDAzZFdSMGVvcmlaWTlQcnp4OXZZZjh4SGZGdi14ZkHSAe8BQVVfeXFMT29nSy1rdUtFZnhNaDZ5bU9iWk1RRmxva0JDclA5TjJraEtneWRQVmZuTXBHaThBU19xVmF4dl9nZ084RzVRc1NwZ29YelJQSHVRbWNvbHEwd1F1TDRBQ2JXajdvR2JWb2lrRjA2cmJ4dlBOMUlfZDNrY29DVnV1WGtNRXFuQzlwLWpHUEFVWGlWTW9fS05HTmNlQW9sUUp0WkY0VFV4TEYzZlN2Rm1YNTh2RWZQUW1hbHR2RWFzTGpISG1zS0tWVS1UOVJkN3ZOUDUxRGtsMkdXS3dCR0lLSG51VXktbGRUd2YwbTQzRk0?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T20:03:30.000Z",
-      "summary": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks &nbsp;&nbsp; Wccftech",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1qfjm1x",
-      "title": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more",
-      "url": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T19:52:50.000Z",
-      "summary": "The Google holiday deals continue with Pixel 11 Pro up to $520 off and Pixel Watch 5 $170 off , but we also have a fresh batch of Google Play deals to scope out today as well. Highlights include Buster: Carrot Town Chronicles, Seabeard, Frame Agent: Art History Game, Dungeon of the Endless: Apogee, Chloe Puzzle Game Pro, Rogue Gambit: Chess Roguelike, and more. You’ll also want to check out Google Pixel Buds Pro 2 back at Black Friday pricing and",
       "analysis": "",
       "lang": "en"
     }
