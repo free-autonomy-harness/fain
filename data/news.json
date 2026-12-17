@@ -1,16 +1,118 @@
 {
-  "updated_at": "2026-12-17T13:11:36.500Z",
+  "updated_at": "2026-12-17T15:22:12.839Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Gemini & Frontier Radar",
+    "Google AI",
     "MIT Tech Review AI",
-    "OpenAI",
-    "Simon Willison",
-    "TechCrunch AI"
+    "TechCrunch AI",
+    "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_alziom",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T15:21:16.000Z",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "analysis": "Закрытый доступ к чат-ботам передовых лабораторий препятствует независимой оценке их безопасности для психического здоровья пользователей. Исследователи в области ИИ предупреждают, что без открытого тестирования сложно выявить потенциальные риски и предложить эффективные меры защиты. Ситуация может задерживать формирование надёжных стандартов безопасности в отрасли.",
+      "lang": "en",
+      "title_ru": "Лаборатории Frontier не открывают чат-боты на базе AI для тестирования безопасности пользователей",
+      "summary_ru": "Исследователи в области безопасности AI говорят, что не могут определить, безопасны ли чат-боты для психического здоровья пользователей, без большего доступа со стороны лабораторий Frontier."
+    },
+    {
+      "id": "fain_16niu1q",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+      "analysis": "Президент Signal Мередит Уиттакер предупреждает, что развитие искусственного интеллекта может поставить под угрозу конфиденциальность личных сообщений уже в ближайшие два года. По её мнению, ИИ может использоваться для массового анализа метаданных, обхода шифрования и тотальной слежки, что уничтожит приватность мессенджеров. Это ставит под вопрос будущее защищенной связи и требует срочных мер по защите шифрования от новых угроз.",
+      "lang": "en",
+      "title_ru": "Meredith Whittaker из Signal предупреждает, что ИИ может положить конец приватному обмену сообщениями в течение двух лет",
+      "summary_ru": "Сегодня я разговариваю с Мередит Уиттакер, президентом Signal Foundation, некоммерческой организации, которая курирует зашифрованный мессенджер Signal. Мередит также является соосновательницей и главным советником AI Now Institute, независимой исследовательской группы в области ИИ. И до недавнего времени её обширная работа в области ИИ и безопасного обмена сообщениями была относительно обособленной. Это tudo […]"
+    },
+    {
+      "id": "fain_g6a3hp",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "analysis": "Госсекретарь торговли США Говард Латник даёт показания в Сенатском банковском комитете по делу о задержке включения Megaspeed в чёрный список несмотря на призывы четырёх ведомств. Сенаторы требуют установить, кто и когда знал о рисках, что может выявить конфликты между коммерческими интересами и национальной безопасностью. Инцидент усиливает контроль за экспортом чипов Nvidia и может привести к ужесточению технологического регулирования.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1apxrsz",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "analysis": "Анализ показывает, что кинорежиссеры, музыканты, дизайнеры и кураторы сформулировали основные требования к современным инструментам творчества. Google AI обобщил их опыт в четырех ключевых выводах за 2026 год, подчеркивая растущий спрос на гибкие и интуитивные решения. Это свидетельствует об углублении сотрудничества между людьми и ИИ в креативных индустриях.",
+      "lang": "en",
+      "title_ru": "Чему художники нас научили о креативных инструментах в 2026 году",
+      "summary_ru": "Кинематографисты, музыканты, дизайнеры и кураторы показали, чего они ожидают от креативных инструментов. Вот 4 главных вывода из 2026 года."
+    },
+    {
+      "id": "fain_1rbr6fd",
+      "title": "Review: Motorola MA2 updates the ‘go-to’ wireless Android Auto adapter, but is it enough?",
+      "url": "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "summary": "The concept of a wireless Android Auto adapter is pretty set in stone at this point, with plenty of options available in various form factors and price ranges. For the first couple of years, though, Motorola MA1 was the “go-to” because it was dead simple, backed by Google, and cheap enough to serve its purpose. But, over four years later, Motorola MA2 enters a market where I’m not sure even its well-appreciated updates get the job done anymore. m",
+      "analysis": "Рынок беспроводных адаптеров Android Auto уже насыщен множеством решений, поэтому обновлённый Motorola MA2 выходит в условиях жесткой конкуренции. Несмотря на улучшения, неясно, достаточно ли им, чтобы вернуть устройству статус «самого удачного варианта», который когда-то имел MA1. Адаптеру придется доказывать свою актуальность на фоне более новых и доступных альтернатив.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_10w8jwm",
+      "title": "Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon",
+      "url": "https://9to5google.com/2026/12/17/first-fitbit-air-edge-discounts/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T13:45:55.000Z",
+      "summary": "The US Google Store has introduced last-minute deals on the Fitbit Edge and Fitbit Air that serve as their first-ever discounts. more…",
+      "analysis": "Первые скидки на Fitbit Air и Fitbit Edge в Google Store и Amazon указывают на активное продвижение wearable-устройств Google перед сезоном пиковой торговли. Вероятно, компания стремится очистить складские запасы или стимулировать спрос на фоне ожидаемых новинок. Для потребителей это возможность приобрести устройства Fitbit по сниженным ценам в рамках временных акций.",
+      "lang": "en",
+      "title_ru": "Fitbit Air и Fitbit Edge впервые получили скидки в Google Store и Amazon",
+      "summary_ru": "Американский Google Store запустил последние предложения по Fitbit Edge и Fitbit Air, ставшие первыми скидками в истории. Подробнее…"
+    },
+    {
+      "id": "fain_h87pmu",
+      "title": "No. 075: Google’s new voice model listens while it talks - Buttondown",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEE3dWg4d2FQQTUtUEpaRzlJaDc5R1I2WE9VdTd0bEhiQjJxS1pYQlhFSjR4cm5QeVpEcm01RE5ka3FJZ082R2lpZWJJMmU3TG5PaGZITWRhYnV4aVNDQXRaTlFzWjRQN3pJdkpUTV9SLXFMbjM5cWVWa0hPbnRUWmhYWE54dVpPSXRYMlJkTmk4UQ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T13:31:59.000Z",
+      "summary": "No. 075: Google’s new voice model listens while it talks &nbsp;&nbsp; Buttondown",
+      "analysis": "Новая голосовая модель Google поддерживает одновременное прослушивание и речь (полнодуплекс), что делает диалог более естественным и позволяет пользователю перебивать ИИ в реальном времени. Это снижает задержки и приближает взаимодействие с голосовым помощником к живому общению. Инновация укрепляет позиции Google в развитии voice-AI и мультимодальных интерфейсов.",
+      "lang": "en",
+      "title_ru": "No. 075: Новая голосовая модель Google слушает, пока говорит — Buttondown",
+      "summary_ru": "No. 075: Новая голосовая модель Google слушает, пока говорит Buttondown"
+    },
+    {
+      "id": "fain_1ne6rmy",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-17T13:30:00.000Z",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+      "analysis": "Крупные банки, включая Citibank, Bank of America и JPMorgan Chase, предупреждают клиентов, что не несут ответственности за действия ИИ-агентов с их деньгами. Это создаёт правовой вакуум, в котором неясно, кто несёт ответственность за автономные финансовые операции искусственного интеллекта. Пока институты перекладывают риски на пользователей, интеграция ИИ в личные финансы продолжает расти.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1jnlgxo",
+      "title": "Google Launches Gemini Titanium AI Model to Strengthen Cybersecurity - TechAfrica News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWFDSDJCaVMzVW9tcGlmSTRxNlRHT05kMkc3T2ZWbThILWVwTEU3azV5UHVCcGlzWVVzT2hEOFNMTjNXX0c4OGh6VS0yeUZpdlc3SjlNVlRtSW5zZHdja0hSWTdrX0FZM2RMZFViRnRzcThSLUNCdFdwLTdSMFFtQ3dYNmtDa1Q5THp2QWpiZllkVXFtdHdqTC1ZWGJmcjlROEhsXzdJN01oZjA?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T13:27:25.000Z",
+      "summary": "Google Launches Gemini Titanium AI Model to Strengthen Cybersecurity &nbsp;&nbsp; TechAfrica News",
+      "analysis": "Google представил новую модель искусственного интеллекта Gemini Titanium, нацеленную на укрепление кибербезопасности. Запуск демонстрирует стремление компании интегрировать передовые ИИ-технологии в защиту от цифровых угроз и укрепить позиции на рынке frontier-моделей. Это может ускорить развитие инструментов автоматического обнаружения и нейтрализации кибератак.",
+      "lang": "en",
+      "title_ru": "Google запускает модель Gemini Titanium AI для укрепления кибербезопасности - TechAfrica News",
+      "summary_ru": "Google запускает модель Gemini Titanium AI для укрепления кибербезопасности TechAfrica News"
+    },
     {
       "id": "fain_132s4bl",
       "title": "Gemini Live 1 vs LingSante Live: Callable vs Clinical - OrcaRouter",
@@ -19,7 +121,9 @@
       "publishedAt": "2026-12-17T12:51:45.000Z",
       "summary": "Gemini Live 1 vs LingSante Live: Callable vs Clinical &nbsp;&nbsp; OrcaRouter",
       "analysis": "Сравнение Gemini Live 1 и LingSante Live выделяет разницу между универсальными вызываемыми агентами (Callable) и специализированными клиническими решениями (Clinical). OrcaRouter, судя по всему, позиционируется как инструмент маршрутизации между такими моделями в зависимости от сценария применения. Выбор между ними будет зависеть от требуемого уровня специализации и допустимого риска в медицинских или корпоративных сценариях.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Gemini Live 1 против LingSante Live: Вызываемый против клинического — OrcaRouter",
+      "summary_ru": "Gemini Live 1 против LingSante Live: Вызываемый против клинического OrcaRouter"
     },
     {
       "id": "fain_1wm9n39",
@@ -56,6 +160,16 @@
       "lang": "en",
       "title_ru": "Google представляет модель ИИ Gemini Titanium для расширенных операций в сфере кибербезопасности - Infosecurity Magazine",
       "summary_ru": "Google представляет модель ИИ Gemini Titanium для расширенных операций в сфере кибербезопасности Infosecurity Magazine"
+    },
+    {
+      "id": "fain_gk0xuu",
+      "title": "Google unveils Gemini Titanium, its new AI cybersecurity model - YourStory.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVW1HVXZmRFpBeE1XMGgySHJqdVRPcXVOQnU5S0R2LXV5TWhwenpWZXROSHNxYU9rNFdZUkxIYnRyTURIN2lxUHF5VTZmOC1fZTl4M1ZtODg4NHlvUXNqSUZ3M2lsYVQ4ZVlUOUR1N1BaMExYQWZBU1ZVdXlWLXNvTjB4X2tvNFNLRzFTVGhTRHY4a1NuaFZZ?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T12:20:09.000Z",
+      "summary": "Google unveils Gemini Titanium, its new AI cybersecurity model &nbsp;&nbsp; YourStory.com",
+      "analysis": "Google представил Gemini Titanium — новую ИИ-модель для кибербезопасности, расширяя экосистему Gemini в сферу защиты от цифровых угроз. Инструмент призван автоматизировать обнаружение и нейтрализацию кибератак, усиливая позиции Google на рынке корпоративной безопасности. Реальная эффективность решения будет зависеть от качества интеграции и результатов в боевых условиях.",
+      "lang": "en"
     },
     {
       "id": "fain_14p909s",
@@ -138,6 +252,16 @@
       "summary_ru": "Запуск Gemini Titanium: подразделения Google поставляют киберрезультаты, Exploit Score охватывает 52 тестовых случая Tech Times"
     },
     {
+      "id": "fain_smln2s",
+      "title": "Google Gemini offers critical infrastructure organisations first access to new Titanium cybersecurity model - Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEdESjNUanp1aDdZSkg2cFdfclkwUTZxU2lMS2xWOFlHZ18zLS1VRF84N2Q1RkdQeU9UM2tUcGd1Q0FwUUNLc2xMRmdELVl1bHNGZzlUeUFXY3NJLXhRcnlpMXM4b1Q5QmIzZVQzdVBjQUQ5WF9KQmNOd29TS3FGOGFwbkRDYWJUemVtRmlfWWpka1N2Y2NRODZfZVBTaDkzbWE3WjM0bk5DR3BUNGFZOUJYdXpSSlZUT2xfRUNfT3VoaE1sYlpuOTE1SUd6XzlrdjNYNHBfODQxNHFWNms5d08tZEE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T09:57:27.000Z",
+      "summary": "Google Gemini offers critical infrastructure organisations first access to new Titanium cybersecurity model &nbsp;&nbsp; Telecompaper",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_161n6sk",
       "title": "These 10 charts show what changed in AI in 2026",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -208,6 +332,16 @@
       "lang": "en",
       "title_ru": "Находит уязвимости и предлагает исправления: Google представляет ИИ-модель Gemini Titanium - Root-Nation.com",
       "summary_ru": "Находит уязвимости и предлагает исправления: Google представляет ИИ-модель Gemini Titanium Root-Nation.com"
+    },
+    {
+      "id": "fain_10v9yne",
+      "title": "Gemini Titanium: Google Launches First Dedicated Frontier Cyber AI Model - CXOToday.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcm5UQVRjMmFFSFZQSEkySnE1XzdOZHRaZ2lnNGVzTThSS1lyaU83a29ocFlPYUtwVFN6UE44Z3ViYnJFYUhGeVBLUW1BNmlScVVIcEhzYWdFZlZobzJoTnRjQllwSHctVDFSSFNoNFMza3M5cmRZUDlldHV6Yl82V3RzWHZOVm9pWDVkSUJnd05LYmV1SjFFNHR5SGNydjM3T1l2YlVlcXpac00?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T06:42:12.000Z",
+      "summary": "Gemini Titanium: Google Launches First Dedicated Frontier Cyber AI Model &nbsp;&nbsp; CXOToday.com",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_xu7act",
@@ -458,150 +592,6 @@
       "lang": "en",
       "title_ru": "Gemini Live 1 против Sesame Preview: два бесплатных голоса, один API — OrcaRouter",
       "summary_ru": "Gemini Live 1 против Sesame Preview: два бесплатных голоса, один API — OrcaRouter"
-    },
-    {
-      "id": "fain_1k5z3nm",
-      "title": "Gemini Live 1 vs GPT-Live-1: The June 2027 Deadline - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzT0RZSGZLU1JuRjBrRDk0YVkyeS1MVzBrTjNsR194MHJocjlNWDlLVFhhQXpGajhQWVhobW8tTFFfVXYyVm9tYWJmVVkzX0VxUGRvS25lQ0pjd25FMWs4MHM2OGNZQkJHLXc?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T01:04:38.000Z",
-      "summary": "Gemini Live 1 vs GPT-Live-1: The June 2027 Deadline &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Сравнение Gemini Live 1 и GPT-Live-1 с привязкой к июню 2027 года сигнализирует об обостренной конкуренции в сегменте мультимодальных ИИ в реальном времени. К дедлайну ожидается прорыв в скорости ответа и автономности агентов, что может перераспределить доли рынка корпоративных решений. Установленный срок служит стимулом для ускоренного внедрения и стандартизации live-моделей.",
-      "lang": "en",
-      "title_ru": "Gemini Live 1 против GPT-Live-1: Дедлайн июня 2027 года - OrcaRouter",
-      "summary_ru": "Gemini Live 1 против GPT-Live-1: Дедлайн июня 2027 года OrcaRouter"
-    },
-    {
-      "id": "fain_1xgkc8y",
-      "title": "Gemini Live 1 Goes Free in the Gemini App: Duplex 1 Stays API-Only - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Wc0NuQ2J3NUhodnJQLWU3VVMxellNRjFPQ0RSZlByTEZSYl9mQWQxdjhxdzNiN0pIbHF6WWJFR0xsZlpnUlpETzRDVEZQNWJzTHZFMW90QVhBa3QzdEpaZG9NMlJVcHBScUdRd2xRR0dGSjlreDNHR20yMVB6dw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T01:03:37.000Z",
-      "summary": "Gemini Live 1 Goes Free in the Gemini App: Duplex 1 Stays API-Only &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Google делает Gemini Live 1 бесплатным в приложении Gemini, открывая доступ к голосовому мультимодальному общению для широкой аудитории. Duplex 1 при этом остаётся исключительно API-решением для разработчиков и корпоративных клиентов. Это подчёркивает разделение стратегии компании между бесплатными потребительскими сервисами и платными B2B-продуктами.",
-      "lang": "en",
-      "title_ru": "Gemini Live 1 теперь бесплатно в приложении Gemini: Duplex 1 остаётся только через API — OrcaRouter",
-      "summary_ru": "Gemini Live 1 теперь бесплатно в приложении Gemini: Duplex 1 остаётся только через API. OrcaRouter"
-    },
-    {
-      "id": "fain_17yen1y",
-      "title": "Google Unveils Groundbreaking New Model Gemini Titanium: Next-Generation AI Innovation Launched - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RTk9FZ0NUNUhjY2FUV0k5SUpMR09NaFlMYVdscEJXeFhiNGk4dS03RjFSbHdGekxtZnZUZ0Zlb3lnRGQ0YXcycndQb3FuSDJ4OWdF?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T01:02:36.000Z",
-      "summary": "Google Unveils Groundbreaking New Model Gemini Titanium: Next-Generation AI Innovation Launched &nbsp;&nbsp; 36Kr",
-      "analysis": "Google представил новую модель Gemini Titanium, описав её как прорывное next-generation решение в области искусственного интеллекта. Анонс подтверждает намерение компании усилить позиции в гонке генеративного ИИ и расширить экосистему Gemini. Ожидается, что новинка повысит производительность и возможности как корпоративных, так и пользовательских сервисов Google.",
-      "lang": "en",
-      "title_ru": "Google представляет новую прорывную модель Gemini Titanium: запущена инновация в области ИИ следующего поколения - 36Kr",
-      "summary_ru": "Google представляет новую прорывную модель Gemini Titanium: запущена инновация в области ИИ следующего поколения 36Kr"
-    },
-    {
-      "id": "fain_q6hvrr",
-      "title": "Google unveils Gemini Titanium AI model for cybersecurity - Tech in Asia",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzlfSTNYcDhUN3NqY2VidU1pNXpkTjJhR2I5eUdLSFRONXRnWGVfV0ZqckFLenpiaWxDSHlVRDdOOWUxS0RpcGJSRGF3MnEzZWxIT2hTQlNPRW1CX2hPWHlxTldUbnVUM2k3TmZNR1dPYndTbUxXM2dXc2FoOENtNmVXTEJ6MUZrd2RMYS1B?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T00:54:00.000Z",
-      "summary": "Google unveils Gemini Titanium AI model for cybersecurity &nbsp;&nbsp; Tech in Asia",
-      "analysis": "Google анонсировал специализированную ИИ-модель Gemini Titanium для кибербезопасности, усиливая автоматизацию обнаружения угроз и реагирования на инциденты. Новое решение расширяет экосистему Google Cloud в области корпоративной защиты и усиливает конкуренцию с другими разработчиками ИИ для SecOps. Внедрение таких моделей открывает возможности для ускоренного анализа атак, но требует строгого контроля за точностью и безопасностью самих алгоритмов.",
-      "lang": "en",
-      "title_ru": "Google представляет модель ИИ Gemini Titanium для кибербезопасности - Tech in Asia",
-      "summary_ru": "Google представляет модель ИИ Gemini Titanium для кибербезопасности Tech in Asia"
-    },
-    {
-      "id": "fain_11y4kiw",
-      "title": "Jim Cramer sizes up Anthropic's lead in AI - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEhBY1Z5aDZLMHloM3MtWE1TTFFBMWJ6VnBVRlBhOEw1VlJjOHpZMmNqLTJBX1BOdzBLYVNCMXFtSHdkaWZQMW4tU05QSC1JVnR4NlFPUW83dmFtWVRDQURmV1RVSWpndTloZFFpeGFEUnNqd0RMaS10OFQzTF9JSHEyMFFkM2s4VVZzQg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T00:47:16.000Z",
-      "summary": "Jim Cramer sizes up Anthropic's lead in AI &nbsp;&nbsp; CNBC",
-      "analysis": "Джим Креймер из CNBC считает, что Anthropicoccupies лидирующие позиции на рынке искусственного интеллекта благодаря своим языковым моделям и акценту на безопасность. По его оценке, компания может серьезно конкурировать с такими игроками, как OpenAI, что привлекает внимание инвесторов. Это укрепляет статус Anthropic как ключевого претендента на лидерство в сегменте генеративного ИИ.",
-      "lang": "en",
-      "title_ru": "Джим Крамер оценивает преимущество Anthropic в ИИ - CNBC",
-      "summary_ru": "Джим Крамер оценивает преимущество Anthropic в ИИ CNBC"
-    },
-    {
-      "id": "fain_18n9uou",
-      "title": "Google’s Gemini Titanium Finds 140 Chromium Flaws - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWF9RYlpPTkhnb0ZWdlBzSlJKSkVkNUJLUXN0U2xXa3c3NUpOZnpMZTVIaUZoYnlUaU55d3FhV2lDVmpKZTVFTEViOE1jODlpS0dUd3RpX2JZcWZDUVFPVHFBWk1sNVNHQ2hUa1F2VjVmNFRfZThRanhaSjdiTkRYTmJJYjVZMFB4TnFMOF9kSUJsb1U?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T00:40:57.000Z",
-      "summary": "Google’s Gemini Titanium Finds 140 Chromium Flaws &nbsp;&nbsp; shattered.io",
-      "analysis": "ИИ Gemini Titanium от Google обнаружил 140 уязвимостей в Chromium, что демонстрирует высокую эффективность применения нейросетей для автоматического поиска ошибок в крупных программных проектах. Такой подход позволяет существенно ускорить исправление критических багов до их эксплуатации злоумышленниками и снизить нагрузку на человеческих исследователей безопасности. Однако массовые находки ИИ также усиливают давление на разработчиков браузеров, заставляя их постоянно ужесточать защиту и расширять программы по поиску уязвимостей.",
-      "lang": "en",
-      "title_ru": "Google Gemini Titanium нашел 140 уязвимостей Chromium - shattered.io",
-      "summary_ru": "Google Gemini Titanium нашел 140 уязвимостей Chromium shattered.io"
-    },
-    {
-      "id": "fain_ewxthb",
-      "title": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding - Fast Company",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGxRdzlsLVFnOVhSeXcxYVpabER1UFlkWUFRVG5oUjcwd19KUVpiOElmSTgyM0JnT2xUb0xfeEhMb29mUDJOeVhXWjBZbFNsOWRVVUUxOGwyWDlXUGlxdmxOeUdOWGpZWmVIV0MxQVVKV3A0WmIxaTNpUEtqYmQzdXlqMUFKT0VoaFJuSHBwcUEtbXlRZ2RUYU5NM2h2NXZ3c3pvd0Nqc0NhWmIzQjJtQlllWlZUNTNjM0JVZUtLclBmUW5KekFILUpXUFN5dw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T00:34:57.000Z",
-      "summary": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here's what they're demanding &nbsp;&nbsp; Fast Company",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "4 штата подали иски против Anthropic, OpenAI, Meta, SpaceX, Alphabet из-за опасений по поводу безопасности ИИ: Вот что они требуют — Fast Company",
-      "summary_ru": "4 штата подали иски против Anthropic, OpenAI, Meta, SpaceX, Alphabet из-за опасений по поводу безопасности ИИ: Вот что они требуют Fast Company"
-    },
-    {
-      "id": "fain_thzb1m",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Бывшие исследователи AI утверждают, что OpenAI и Anthropic нарушили стандарты безопасности, чтобы остаться конкурентоспособными",
-      "summary_ru": "Показания под присягой от бывших исследователей OpenAI и Anthropic вызывают вопросы о том, подрывают ли коммерческое давление, финансовые стимулы сотрудников и жесткая конкуренцию способность компаний контролировать собственные практики безопасности AI."
-    },
-    {
-      "id": "fain_ycikbb",
-      "title": "Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnbk13YVJHc0lwZ25EQjdyakZxak5JY1pJUUR1clh1V0dYZWIwQ0xQZWp1el9FNFRVZjQxMGthemthV0dqRUlMOEJrOWZiTUpja0xF?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T00:02:30.000Z",
-      "summary": "Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now &nbsp;&nbsp; 36Kr",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Google представляет новую модель Gemini AI: почему она пока не доступна для пользователей - 36Kr",
-      "summary_ru": "Google представляет новую модель Gemini AI: почему она пока не доступна для пользователей 36Kr"
-    },
-    {
-      "id": "fain_wia0uf",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "analysis": "Компания PerfectTed интегрирует ChatGPT, Codex и OpenAI API для автоматизации рабочих процессов и масштабирования своего глобального бренда матча. Использование нейросетей помогает команде повышать креативность, ускорять рутину и получать конкурентное преимущество на рынке напитков. Этот случай показывает, как ИИ становится доступным инструментом роста даже для нишевых потребительских брендов.",
-      "lang": "en",
-      "title_ru": "PerfectTed делает ИИ преимуществом для всех",
-      "summary_ru": "Узнайте, как PerfectTed использует ChatGPT, Codex и OpenAI API, чтобы раскрыть креативность, автоматизировать рабочие процессы и помочь своей команде масштабировать глобальный бренд матча."
-    },
-    {
-      "id": "fain_1hqye2s",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-16T23:54:15.000Z",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Datasette Enrichments (Datasette Advent День 16)",
-      "summary_ru": "Datasette Enrichments (Datasette Advent День 16) Datasette Enrichments предоставляет способ применять преобразования к строкам таблицы по одной, например для геокодирования или извлечения данных с помощью регулярных выражений. Последний релиз добавляет поддержку Datasette Agent, так что ваш агент теперь может предлагать и настраивать обогащения для запуска с вашими данными. Теги: youtube , datasette , enrichments , datasette-agent"
-    },
-    {
-      "id": "fain_fpz0hk",
-      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T23:50:37.000Z",
-      "summary": "Meet the new Gemini agent, built to stay steps ahead &nbsp;&nbsp; blog.google",
-      "analysis": "Google анонсировал нового агента на базе Gemini, рассчитанного на proactive-взаимодействие и опережение запросов пользователя. Это указывает на переход от реактивных чат-ботов к автономным ИИ-агентам, способным самому планировать и выполнять задачи. Решение усиливает конкуренцию на рынке и расширяет сценарии автоматизации для бизнеса и повседневной жизни.",
-      "lang": "en",
-      "title_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди",
-      "summary_ru": "Познакомьтесь с новым агентом Gemini, созданным, чтобы оставаться на шаг впереди blog.google"
     }
   ]
 }
