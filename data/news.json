@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:26:40.347Z",
+  "updated_at": "2026-12-17T12:01:34.963Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,6 +10,42 @@
     "TechCrunch AI"
   ],
   "items": [
+    {
+      "id": "fain_dou88r",
+      "title": "Google unveils Gemini Titanium cybersecurity AI model - Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3BBNXllUkRTaXZKTXo3eFFvN1ZTX2oxZHN6VHVmaFRrTXBEMElkWU94NG02YlpFSzcxMVpoeUZBeFVRekhpbVI4RmF1cFFwUDJKRzc4bndLZU4ydnNuOG5pX1ZhWmIyam5hV3dWR2dRWXV5dGRKVmRDTXQxRjJqaUZTRFF5OFVBTC1rNk5kSHZGZlR6QndxdEZBT1M3Zk1O?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T11:09:16.000Z",
+      "summary": "Google unveils Gemini Titanium cybersecurity AI model &nbsp;&nbsp; Türkiye Today",
+      "analysis": "Google представил специализированную ИИ-модель Gemini Titanium для кибербезопасности, подтвердив тренд на интеграцию больших языковых моделей в системы защиты. Разработка, скорее всего, ориентирована на автоматическое обнаружение угроз, анализ уязвимостей и быстрое реагирование на инциденты. Массовое внедрение таких решений может усилить противостояние защитников и атакующих, которые тоже будут использовать искусственный интеллект.",
+      "lang": "en",
+      "title_ru": "Google представляет модель ИИ Gemini Titanium для кибербезопасности - Türkiye Today",
+      "summary_ru": "Google представляет модель ИИ Gemini Titanium для кибербезопасности - Türkiye Today"
+    },
+    {
+      "id": "fain_8q1bm7",
+      "title": "Google Launches Gemini Titanium AI Model for Cybersecurity - ForkLog",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0ZOa0tFajd4bEhYdGN6UW05WWZKU1FiSTBhRU5XeWFKNmRDZTQ1V29sY1lINmNRMkc0UExzZXB1Z2JxUl90cDBWNVNMOEpjZHVFY2N3MHE2T1ZMSGNKRU1Zbi1LYjB1RjNCeWMyc2dBN1M5eTdFMk9hZzFIMkRiZHdBYUVWM3JObFE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T10:42:49.000Z",
+      "summary": "Google Launches Gemini Titanium AI Model for Cybersecurity &nbsp;&nbsp; ForkLog",
+      "analysis": "Google представил специализированную версию модели Gemini — Titanium, ориентированную на задачи кибербезопасности. Инструмент предназначен для обнаружения угроз, анализа инцидентов и автоматизации защиты корпоративных систем. Запуск подчеркивает стратегию компании по интеграции ИИ в решения для обеспечения безопасности бизнеса.",
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Titanium AI Model для кибербезопасности - ForkLog",
+      "summary_ru": "Google запускает Gemini Titanium AI Model для кибербезопасности ForkLog"
+    },
+    {
+      "id": "fain_1cxsm0y",
+      "title": "Nothing Ear (3a) are insanely good earbuds at just $69.99 right now",
+      "url": "https://9to5google.com/2026/12/17/nothing-ear-3a-are-insanely-good-earbuds-at-just-69-99-right-now/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T10:27:43.000Z",
+      "summary": "While prices elsewhere are sky-high and rising, the good news is that you can get an incredible pair of earbuds in a striking color for under $70 with this Nothing Ear (3a) deal. more…",
+      "analysis": "Nothing Ear (3a) доказывают, что качественные беспроводные наушники можно купить дешевле 70 долларов даже на фоне растущих цен на рынке. Модель сочетает хорошее звучание и выразительный дизайн, что делает её привлекательной альтернативой более дорогим аналогам. Согласно 9to5Google, предложение подчеркивает растущую конкуренцию в бюджетном сегменте TWS-наушников.",
+      "lang": "en",
+      "title_ru": "Nothing Ear (3a) — безумно хорошие наушники всего за 69,99 долларов прямо сейчас",
+      "summary_ru": "Хотя цены в других местах заоблачные и растут, хорошая новость в том, что вы можете получить невероятную пару наушников в эффектном цвете менее чем за 70 долларов по этой сделке с Nothing Ear (3a). подробнее…"
+    },
     {
       "id": "fain_7uw7d5",
       "title": "Gemini Titanium Launches: Google Units Supply Cyber Results, Exploit Score Covers 52 Test Cases - Tech Times",
@@ -33,6 +69,16 @@
       "lang": "en",
       "title_ru": "Эти 10 графиков показывают, что изменилось в ИИ в 2026 году",
       "summary_ru": "Это был безумный год для ИИ. Технология используется для запуска масштабных кибератак по всему миру, решения некоторых из самых сложных задач математики, а также для самосовершенствования. В то же время бум в сфере ИИ продолжает концентрировать власть среди горстки стран и компаний, и Китай быстро догоняет…"
+    },
+    {
+      "id": "fain_qum2qp",
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T09:30:49.000Z",
+      "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight &nbsp;&nbsp; Reuters",
+      "analysis": "Четыре американских штата подали иски против американских и китайских гигантов ИИ, требуя внедрения независимого надзора за безопасностью. Иск свидетельствует о растущем регуляторном давлении на разработчиков нейросетей на фоне опасений по поводу рисков для общества. Делопроизводство может стать прецедентом для ужесточения государственного контроля за ИИ и повлиять на глобальные стандарты безопасности.",
+      "lang": "en"
     },
     {
       "id": "fain_1vnf3pf",
@@ -412,7 +458,9 @@
       "publishedAt": "2026-12-17T00:21:58.000Z",
       "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Бывшие исследователи AI утверждают, что OpenAI и Anthropic нарушили стандарты безопасности, чтобы остаться конкурентоспособными",
+      "summary_ru": "Показания под присягой от бывших исследователей OpenAI и Anthropic вызывают вопросы о том, подрывают ли коммерческое давление, финансовые стимулы сотрудников и жесткая конкуренцию способность компаний контролировать собственные практики безопасности AI."
     },
     {
       "id": "fain_ycikbb",
@@ -446,7 +494,9 @@
       "publishedAt": "2026-12-16T23:54:15.000Z",
       "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Datasette Enrichments (Datasette Advent День 16)",
+      "summary_ru": "Datasette Enrichments (Datasette Advent День 16) Datasette Enrichments предоставляет способ применять преобразования к строкам таблицы по одной, например для геокодирования или извлечения данных с помощью регулярных выражений. Последний релиз добавляет поддержку Datasette Agent, так что ваш агент теперь может предлагать и настраивать обогащения для запуска с вашими данными. Теги: youtube , datasette , enrichments , datasette-agent"
     },
     {
       "id": "fain_fpz0hk",
@@ -468,7 +518,9 @@
       "publishedAt": "2026-12-16T23:34:25.000Z",
       "summary": "Soniox Omnio vs Gemini 3.5 Transcribe: Talk Back vs Text &nbsp;&nbsp; OrcaRouter",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Soniox Omnio против Gemini 3.5 Transcribe: Talk Back против Текста — OrcaRouter",
+      "summary_ru": "Soniox Omnio против Gemini 3.5 Transcribe: Talk Back против Текста — OrcaRouter"
     },
     {
       "id": "fain_wq2op3",
@@ -543,52 +595,6 @@
       "summary": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks &nbsp;&nbsp; Texas Public Radio | TPR",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_175lh14",
-      "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T22:29:00.000Z",
-      "summary": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models &nbsp;&nbsp; SiliconANGLE",
-      "analysis": "Google запускает специализированную модель Gemini Titanium для кибербезопасности, углубляя интеграцию ИИ в корпоративную защиту и обнаружение угроз. Пара новых голосовых моделей Gemini Live расширяет возможности интерактивного общения с искусственным интеллектом. Вместе эти анонсы подчеркивают стратегию перехода от универсальных моделей к узкоспециализированным решениям для бизнеса и разработчиков.",
-      "lang": "en",
-      "title_ru": "Google запускает модель кибербезопасности Gemini Titanium и две новые голосовые модели Gemini Live - SiliconANGLE",
-      "summary_ru": "Google запускает модель кибербезопасности Gemini Titanium и две новые голосовые модели Gemini Live SiliconANGLE"
-    },
-    {
-      "id": "fain_q098jj",
-      "title": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds - Semafor",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjZQX25fRUVNUmF1VDloeWR5d1BYdzNqU1pEZEppVGRkQ244R3VEQl85NnltTnl5a1JSVUx4RHNzazgyOFdZZ2hBS1lPVnRJbzV1S01pUlgwYkg5eHBQTGNGUHpXdFB2YndWcS1pUWlLWVhIaEtDcExYUGVxMVVqS1g3TGY0Nk5lLWttbHRmSnllZEZGLU1kb3hZS2cxelpTblJRb2M2cw?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-16T22:23:00.000Z",
-      "summary": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds &nbsp;&nbsp; Semafor",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_h4zlk6",
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-16T22:17:40.000Z",
-      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "analysis": "Новый комикс xkcd №3338 «Internet Friends» представляет собой объёмную работу, заслуживающую внимательного изучения. Судя по тегам, произведение затрагивает историю интернета и влияние генеративного ИИ/LLM на способы онлайн-общения и формирование виртуальной дружбы.",
-      "lang": "en",
-      "title_ru": "xkcd 3338: Интернет-друзья",
-      "summary_ru": "xkcd 3338: Интернет-друзья. Сегодняшняя xkcd прекрасна, и с ней стоит провести некоторое время (она длинная). Через Lobste.rs Теги: internet-history, xkcd, ai, generative-ai, llms"
-    },
-    {
-      "id": "fain_15pkdny",
-      "title": "Google Debuts Gemini Model to Counter AI-Powered Cyberattacks - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3hsSjZZdFFSbll6QzFxQlY3c21uN1FIRkZPQlBoUFRXN190MjUxUzFQaDZLNWNSeUdfb2ZTYllyZDQybVA1bEI2dXV1bzlqYUEycVZWblF6eV9vOFliMUlGX0lpaFJZYUpQU01weFBnVThncGNkejZvazlVM2tLWWlQM2ZZLTY5Rkw5ZzdCN1AteU1zeFEyWnJmOFg3dE9DWndiRHpjdllvVlRiTGYyZkJ5VVBnc2JLYUt3?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-16T22:01:44.000Z",
-      "summary": "Google Debuts Gemini Model to Counter AI-Powered Cyberattacks &nbsp;&nbsp; PYMNTS.com",
-      "analysis": "Google представил новую модель Gemini, нацеленную на защиту от кибератак, которые проводятся с использованием искусственного интеллекта. Это подчеркивает растущую роль ИИ как в угрозах, так и в механизмах их отражения. Компания позиционирует технологию как инструмент активного противостояния новым цифровым рискам.",
-      "lang": "en",
-      "title_ru": "Google представляет модель Gemini для противодействия кибератакам на базе ИИ",
-      "summary_ru": "Google представляет модель Gemini для противодействия кибератакам на базе ИИ PYMNTS.com"
     }
   ]
 }
