@@ -10,6 +10,7 @@ import {
   isSimilarTitle,
   isSummaryCloseToTitle,
   prepareText,
+  isValidIsoDate,
   isValidNewsItem,
   mergeNewsItems,
   computeSources
@@ -115,6 +116,14 @@ describe("Этап A — очистка перед записью и валид�
     assert.ok(!isValidNewsItem({ ...base, publishedAt: new Date(NOW - 31 * 24 * 60 * 60 * 1000).toISOString() }, NOW));
     assert.ok(!isValidNewsItem({ ...base, id: "" }, NOW));
     assert.ok(!isValidNewsItem({ ...base, id: "fain_otherhash" }, NOW)); // id не от normalized URL
+    // Календарно невозможные даты не проходят даже при успешном Date.parse.
+    assert.ok(!isValidIsoDate("2026-02-30T00:00:00Z"));
+    assert.ok(!isValidIsoDate("2026-13-01T00:00:00Z"));
+    assert.ok(!isValidIsoDate("2026-12-16T24:00:00Z"));
+    assert.ok(!isValidNewsItem({ ...base, publishedAt: "2026-02-30T00:00:00Z" }, NOW));
+    // Строка только из HTML-сущности не является непустым summary/title.
+    assert.ok(!isValidNewsItem({ ...base, summary: "&nbsp;" }, NOW));
+    assert.ok(!isValidNewsItem({ ...base, title: "&nbsp;" }, NOW));
   });
 
   it("buildItem без publishedAt не выдумывает now — валидация такой item отбросит", () => {

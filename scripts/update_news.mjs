@@ -476,6 +476,33 @@ export async function translateNewsItems(items, options = {}) {
 
 // ---------- Чтение / слияние / запись ленты ----------
 
+// Строгая проверка ISO-даты: не только формат и Date.parse, но и реальность
+// календарной даты. Иначе Date.parse нормализует, например, 2026-02-30.
+export function isValidIsoDate(value) {
+  if (typeof value !== "string") return false;
+  const match = value
+    .trim()
+    .match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d+)?(?:Z|([+-])(\d{2}):(\d{2}))$/);
+  if (!match) return false;
+
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const hour = Number(match[4]);
+  const minute = Number(match[5]);
+  const second = Number(match[6]);
+  if (month < 1 || month > 12 || hour > 23 || minute > 59 || second > 59) {
+    return false;
+  }
+  const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
+  const daysInMonth = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  if (day < 1 || day > daysInMonth[month - 1]) return false;
+  if (match[7]) {
+    if (Number(match[8]) > 23 || Number(match[9]) > 59) return false;
+  }
+  return !Number.isNaN(Date.parse(value.trim()));
+}
+
 // Валидация записи перед записью (отбрасывается item, не прогон):
 // id непустой и стабильный от normalized URL (fain_<fnv1a32> — по нему дедупит
 // Telegram, расхождение = битый id); title/url/source — непустые строки;
@@ -483,10 +510,10 @@ export async function translateNewsItems(items, options = {}) {
 // ISO-дата, не старше 30 дней и не больше now+1ч (будущее — DROP, не clamp).
 export function isValidNewsItem(item, now = Date.now()) {
   if (!item || typeof item.id !== "string" || !item.id) return false;
-  if (typeof item.title !== "string" || !item.title.trim()) return false;
+  if (typeof item.title !== "string" || !prepareText(item.title)) return false;
   if (typeof item.url !== "string" || !item.url.trim()) return false;
   if (typeof item.source !== "string" || !item.source.trim()) return false;
-  if (typeof item.summary !== "string" || !item.summary.trim()) return false;
+  if (typeof item.summary !== "string" || !prepareText(item.summary)) return false;
   let urlObj;
   try {
     urlObj = new URL(item.url);
@@ -495,18 +522,8 @@ export function isValidNewsItem(item, now = Date.now()) {
   }
   if (!/^https?:$/i.test(urlObj.protocol)) return false;
   if (item.id !== generateId(item.url)) return false;
-  // Контракт: валидная ISO-дата (Date.parse пропускает и не-ISO строки,
-  // например RFC-822 pubDate, — такие item не проходят приёмку).
-  if (
-    typeof item.publishedAt !== "string" ||
-    !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(
-      item.publishedAt.trim()
-    )
-  ) {
-    return false;
-  }
+  if (!isValidIsoDate(item.publishedAt)) return false;
   const timestamp = Date.parse(item.publishedAt);
-  if (Number.isNaN(timestamp)) return false;
   const age = now - timestamp;
   return age >= -ONE_HOUR_MS && age <= THIRTY_DAYS_MS;
 }
