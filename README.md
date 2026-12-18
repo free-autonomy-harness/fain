@@ -78,7 +78,7 @@ tokenize: `stripPublisherSuffix` → нижний регистр → HTML-сущ
 **Отчёт прогона** — одна строка в stdout в формате JSON:
 `{candidates, kept, droppedUrlDup, droppedTitleDup, droppedSummaryEqTitle, droppedInvalid, sourcesFailed}`.
 
-Семантика счётчиков: `candidates` — число записей, распарсенных из всех RSS-источников до билда и валидации; `kept` — сколько item реально записано в `data/news.json` (после лимита 50 и послепереводочной чистки); `droppedUrlDup` / `droppedTitleDup` / `droppedSummaryEqTitle` / `droppedInvalid` — сколько кандидатов отброшено на соответствующем шаге приёмки (в `mergeNewsItems` счётчик `kept` считается до лимита 50); `sourcesFailed` — число источников, чья загрузка или парсинг не удались.
+Семантика счётчиков: `candidates` — число записей, распарсенных из всех RSS-источников до билда и валидации; `kept` — сколько item реально записано в `data/news.json` (после лимита 50 и послепереводочной чистки); `droppedUrlDup` / `droppedTitleDup` / `droppedSummaryEqTitle` / `droppedInvalid` — сколько кандидатов отброшено на соответствующем шаге приёмки (в `droppedInvalid` входят и записи, не собранные из RSS, например с пустым после очистки заголовком; в `mergeNewsItems` счётчик `kept` считается до лимита 50); `sourcesFailed` — число источников, чья загрузка или парсинг не удались.
 
 LLM-отбор, LLM-редактор, теги и перевод — отдельные Этапы B и C после слияния этого этапа; здесь они не выполняются.
 

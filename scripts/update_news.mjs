@@ -600,7 +600,10 @@ export function mergeNewsItems(existing, incoming, now = Date.now()) {
     stats.kept++;
   };
 
-  for (const item of Array.isArray(existing) ? existing : []) accept(item);
+  const stored = [...(Array.isArray(existing) ? existing : [])].sort(
+    (a, b) => (Date.parse(b?.publishedAt) || 0) - (Date.parse(a?.publishedAt) || 0)
+  );
+  for (const item of stored) accept(item);
 
   const batch = [...(Array.isArray(incoming) ? incoming : [])].sort(
     (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || 0
@@ -654,12 +657,19 @@ async function main() {
   }
 
   const candidates = rawItems.length;
-  const built = rawItems.map(item => buildItem(item, item.source)).filter(Boolean);
+  const built = [];
+  let buildFailures = 0;
+  for (const raw of rawItems) {
+    const builtItem = buildItem(raw, raw.source);
+    if (builtItem) built.push(builtItem);
+    else buildFailures++;
+  }
   await enhanceWithNvidia(built);
 
   const merged = mergeNewsItems(news.items, built, now);
   let items = merged.items;
   const stats = merged.stats;
+  stats.droppedInvalid += buildFailures;
 
   await translateNewsItems(items);
 
