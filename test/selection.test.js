@@ -89,7 +89,7 @@ describe("sortCandidatesForSelection", () => {
 });
 
 describe("isRadarSource", () => {
-  it("распознаёт два 이름 из RSS_SOURCES и суффикс /Radar\\s*$/i", () => {
+  it("распознаёт два имени из RSS_SOURCES и суффикс /Radar\\s*$/i", () => {
     assert.ok(isRadarSource("Anthropic & Claude Radar"));
     assert.ok(isRadarSource("Gemini & Frontier Radar"));
     assert.ok(isRadarSource("The Verge AI Radar"));
