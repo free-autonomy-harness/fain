@@ -1,62 +1,15 @@
 {
-  "updated_at": "2026-12-18T09:38:02.548Z",
+  "updated_at": "2026-12-18T11:26:07.516Z",
   "sources": [
     "9to5Google",
-    "Anthropic & Claude Radar",
     "Ars Technica AI",
-    "Gemini & Frontier Radar",
-    "Hugging Face",
+    "MIT Tech Review AI",
+    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
-    {
-      "id": "fain_1n3zosp",
-      "title": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcl8ybWxxV3hXYVVnUUNJS0V3OEQ0N2ZhMFFyZDFjZzVnaUtGaEsxNTBkTHhIVkxqSXdYWkE3ODAtblZEYm9kTnRtUjFkTnJkVlJidEpzbXRFRVFTMWFieVkzX2JmcnRMaVNYbHJoOTFsczRqX0VlaG9GOUgxbUxHU3ZsNjg5N3pBWlZYUFZvcUtxVFZqdlRmb1NkQXRtcGRGNUlfQlMwOTVGMnQ0dHFBRGJZd2lIdG8?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T09:07:02.000Z",
-      "summary": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI &nbsp;&nbsp; PYMNTS.com",
-      "analysis": "Релиз моделей OpenAI-6.3 Astra и Gemini Titanium подтверждает обострение гонки в сегменте передовых ИИ-систем. Это может ускорить развитие генеративных технологий и сдвинуть баланс сил между ведущими игроками рынка. Одновременно растёт потребность в жёстком регулировании и контроле безопасности таких frontier-моделей.",
-      "lang": "en",
-      "title_ru": "OpenAI-6.3 Astra и Gemini Titanium в центре внимания насыщенной недели для Frontier AI - PYMNTS.com",
-      "summary_ru": "OpenAI-6.3 Astra и Gemini Titanium в центре внимания насыщенной недели для Frontier AI - PYMNTS.com"
-    },
-    {
-      "id": "fain_c26tzx",
-      "title": "Gemini Helium SKU Price: $1.50/$7.50, Not Flash-Lite - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QOE11ZjFZY2ZpUV9xRW5mOW1sXzN1Ukd2MnBpM3ZKSUx4cnpZbzhTWHR6SWJfSkhaUTMwNVZabzkyRENmXzlXZVhoZy1QY3p6Ry1VWVZrMzdlMDdCbVFCaW9xcmVCWXlqejFscmFZTUZ1QWc0RHlvZ2ljbzFQZw?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T08:52:01.000Z",
-      "summary": "Gemini Helium SKU Price: $1.50/$7.50, Not Flash-Lite &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Цены на Gemini Helium SKU ($1.50/$7.50) позиционируют модель как промежуточное решение между облегчёнными и полноценными вариантами. Явное уточнение «не Flash-Lite» подчёркивает ориентацию на задачи с более высокими требованиями к возможностям модели. Такой подход позволяет OrcaRouter/Gemini чётко сегментировать рынок для разработчиков с разными бюджетами и потребностями в производительности.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1q18y15",
-      "title": "Gemini Helium vs Gemini 4: Which Tier Do You Mean? - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10X2hqeUJmUS1TaUNpNGlmc2RRbDVRYk1tMmZfd3VDQks5NEthYTJkeEtGTjdGNzdoRzlZX0NOQWVCM0EtMEFTWUhmQ0pnaGpyZG1LQ2JZQmd1XzY0VHZzeHJqNVhJSDA?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T08:50:58.000Z",
-      "summary": "Gemini Helium vs Gemini 4: Which Tier Do You Mean? &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Обзор посвящен сравнению тарифных уровней Gemini Helium и Gemini 4 в экосистеме OrcaRouter, что актуально для пользователей, выбирающих подходящую конфигурацию ИИ-модели. Автор подчеркивает неопределенность в терминологии и необходимость уточнения, какой именно «тир» имеет в виду разработчик. Такой разбор помогает оптимизировать выбор между доступными вариантами в зависимости от задач и бюджета.",
-      "lang": "en",
-      "title_ru": "Gemini Helium vs Gemini 4: Какой уровень вы имеете в виду? - OrcaRouter",
-      "summary_ru": "Gemini Helium vs Gemini 4: Какой уровень вы имеете в виду? OrcaRouter"
-    },
-    {
-      "id": "fain_1a4g9xs",
-      "title": "Gemini Helium vs Gemini 4 Hydrogen: Same Rate Card - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQ3RqZGx1dXdjZjRONFA3SWxyVlIyM1ppcXRkYk5zMjlIcFlqdHFKaVpNcFBzUC05WXpsY2xmRzQ0R3lEczJRd2w3aGNmZVQ2UVdnc0NmNG5Hb1VHWFZaZTNhd0NseTh5bXA4SUU4R1hTN2s?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T08:49:43.000Z",
-      "summary": "Gemini Helium vs Gemini 4 Hydrogen: Same Rate Card &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Анализ показывает, что OrcaRouter унифицировал ценообразование для продуктов Gemini Helium и Gemini 4 Hydrogen, предлагая им один и тот же прайс-лист. Это может свидетельствовать о стратегии упрощения выбора для клиентов и сближении позиционирования различных линеек. При этом отсутствие деталей по производительности затрудняет оценку реальных различий между решениями.",
-      "lang": "en",
-      "title_ru": "Gemini Helium vs Gemini 4 Hydrogen: Те же тарифы — OrcaRouter",
-      "summary_ru": "Gemini Helium vs Gemini 4 Hydrogen: Те же тарифы OrcaRouter"
-    },
     {
       "id": "fain_1na1spa",
       "title": "Quoting Hang Xu",
@@ -66,64 +19,6 @@
       "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu , with the perfect illustration of working",
       "analysis": "ИИ-инструменты для дизайна переворачивают привычный подход: вместо постепенного роста от простого MVP к сложному продукту они сразу генерируют широкий и избыточный функционал, который приходится урезать. Дизайнер всё реже решает, что создать, и всё чаще выбирает, что удалить из предложенного ИИ. В итоге роль специалиста смещается от созидания к деконструкции и фильтрации сгенерированных идей.",
       "lang": "en"
-    },
-    {
-      "id": "fain_1khrgyp",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-18T07:10:13.000Z",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-      "analysis": "Вышел плагин llm-openai-via-codex 0.1a1 от Саймона Виллисона, обновлённый для совместимости с последними версиями LLM. Инструмент позволяет использовать существующие сессии OpenAI Codex или ChatGPT для доступа к моделям, при этом оплата списывается с текущей подписки пользователя. Это упрощает интеграцию и избавляет от необходимости настраивать отдельную систему выставления счетов.",
-      "lang": "en",
-      "summary_ru": "Релиз: llm-openai-via-codex 0.1a1. Я исправил этот плагин для совместимости с последними выпусками LLM. Он использует вашу существующую сессию OpenAI Codex/ChatGPT для обеспечения доступа к моделям, которые затем оплачиваются по вашей существующей подписке. Теги: openai, llm"
-    },
-    {
-      "id": "fain_l68px2",
-      "title": "Anthropic offers up to $100M to test Claude's biology ideas - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-18T06:55:02.000Z",
-      "summary": "Anthropic offers up to $100M to test Claude's biology ideas &nbsp;&nbsp; Mashable",
-      "analysis": "Anthropic выделяет до 100 млн долларов на экспериментальную проверку биологических идей, сгенерированных нейросетью Claude. Инициатива подчеркивает растущую роль ИИ в формулировании научных гипотез и ускорении биологических исследований. Такой шаг может стать важным прецедентом сотрудничества искусственного интеллекта и ученых.",
-      "lang": "en",
-      "title_ru": "Anthropic предлагает до $100 млн на тестирование биологических идей Claude — Mashable",
-      "summary_ru": "Anthropic предлагает до $100 млн на тестирование биологических идей Claude Mashable"
-    },
-    {
-      "id": "fain_1dxn4n8",
-      "title": "Anthropic debates whether AI chatbot might deserve rights - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-18T05:21:05.000Z",
-      "summary": "Anthropic debates whether AI chatbot might deserve rights &nbsp;&nbsp; Financial Times",
-      "analysis": "Дискуссии Anthropic о возможных правах для ИИ-чата означают сдвиг от вопросов безопасности к проблеме морального и правового статуса искусственного интеллекта. Такие рассуждения могут заложить основу для будущего регулирования продвинутых моделей, хотя пока остаются преимущественно теоретическими. Признание каких-либо прав у Claude стало бы прецедентом для всей отрасли.",
-      "lang": "en",
-      "title_ru": "Anthropic обсуждает, заслуживает ли ИИ-чатбот прав — Financial Times",
-      "summary_ru": "Anthropic обсуждает, заслуживает ли ИИ-чатбот прав Financial Times"
-    },
-    {
-      "id": "fain_1bcmchg",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-18T05:00:13.000Z",
-      "summary": "",
-      "analysis": "Новый репортаж с Hugging Face описывает применение модели NVIDIA Nemotron 3.5 Transcribe для автоматического распознавания арабской речи. Авторы показывают, что язык промпта существенно влияет на качество транскрипции, даже если аудио ведётся на арабском. Это подчёркивает важность правильного выбора языковых инструкций при работе с многоязычными ASR-моделями.",
-      "lang": "en",
-      "title_ru": "Арабский ASR с NVIDIA Nemotron 3.5 Transcribe: Почему язык промпта имеет значение"
-    },
-    {
-      "id": "fain_19a74tb",
-      "title": "Anthropic offers $100m in grants to test AI-generated biology - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-18T03:17:44.000Z",
-      "summary": "Anthropic offers $100m in grants to test AI-generated biology &nbsp;&nbsp; BBC",
-      "analysis": "Компания Anthropic выделяет $100 млн на гранты для тестирования биологии, сгенерированной искусственным интеллектом. Инициатива направлена на оценку безопасности и потенциальных рисков применения ИИ в биOTEхнологиях и генетике. Это подчёркивает растущую потребность в независимой экспертизе биологических угроз, создаваемых нейросетями.",
-      "lang": "en",
-      "title_ru": "Anthropic предлагает $100 млн в грантах на тестирование биологии, сгенерированной ИИ — BBC",
-      "summary_ru": "Anthropic предлагает $100 млн в грантах на тестирование биологии, сгенерированной ИИ — BBC"
     },
     {
       "id": "fain_rrszxz",
@@ -138,18 +33,6 @@
       "summary_ru": "Для питания запланированного центра обработки данных Meta в сельской Луизиане местная коммунальная компания Entergy хочет построить семь новых газовых электростанций. Это вопиющий пример того, как энергозатратный ИИ может обременить близлежащих жителей более высокими счетами за электроэнергию, когда коммунальные компании пытаются компенсировать затраты на строительство новой инфраструктуры. Комиссия Луизианы по общественным службам (LPSC) одобрила Entergy […]"
     },
     {
-      "id": "fain_1p5nn5v",
-      "title": "Google Gemini Titanium launches as AI model for advanced cybersecurity - Industry Odisha",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2RrbEFLcFhxOHdTM3lHX3dWeWpBcDVoWGF1QTd1bVZ2dlZKb0ZNamNPXzJqUnh1UHVna3dseE9obFhiakxkNGdHdjRfWXJfWXNNWVo5TndmMVBIM0RCaFVKeHdKeGFuaDBzT0NDLUROaUd2RmJsSGpxWVpnWXkzTU1pWTlFNVdLUU5XWndVMUp3SEtQSTktd05NczlKOTRVUHU0TGhCSWFaMFpyRXppMjR3?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T02:00:05.000Z",
-      "summary": "Google Gemini Titanium launches as AI model for advanced cybersecurity &nbsp;&nbsp; Industry Odisha",
-      "analysis": "Google запустил специализированную ИИ-модель Gemini Titanium для расширенной кибербезопасности, что подчеркивает растущую роль генеративного ИИ в защите от угроз. Новое решение, вероятно, нацелено на автоматизацию обнаружения атак и укрепление безопасности корпоративных инфраструктур. Это усиливает конкуренцию на рынке ИИ для кибербезопасности и может ускорить внедрение автономных защитных систем.",
-      "lang": "en",
-      "title_ru": "Google Gemini Titanium запускается как модель ИИ для расширенной кибербезопасности - Industry Odisha",
-      "summary_ru": "Google Gemini Titanium запускается как модель ИИ для расширенной кибербезопасности Industry Odisha"
-    },
-    {
       "id": "fain_lrms3w",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -160,18 +43,6 @@
       "lang": "en",
       "title_ru": "Thinking Machines запускает свою модель ИИ в реальном времени в ограниченном превью, примерно через семь месяцев после первого показа",
       "summary_ru": "После непростого года Thinking Machines Мурати одержала небольшую, но реальную победу — модель ИИ в реальном времени, о которой компания заявляла ранее."
-    },
-    {
-      "id": "fain_15wf2wc",
-      "title": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race - Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd0tUSnRxQnktejdEUVlYOVF5WG9DYXBhcWZUb29na1p5NHRhS2VhOFhOc0tUR1h2SzVCTWxHa0Q0XzloWmM2SzBXV1YtR3J2TkpuTDZRUVJRMU41d3ZRa3VvOHdGcVljQWJhQXdvTFpMel9DQVFUcFFUOGlUSGw0OWFJamQ2UDN1eHh1QnVUVUxJWEtTVFhMOXprQm9NRW8tZE4xN3VodW9ndDJHUEhvRFZlTU43OERCZHBrdlhzR0RaRTdSWURQX21sZWJVd1BrMFE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T01:11:34.000Z",
-      "summary": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race &nbsp;&nbsp; Stocktwits",
-      "analysis": "Google запускает Gemini Titanium, усиливая позиции в сегменте кибербезопасности на основе искусственного интеллекта. Новый продукт направлен на защиту от угроз следующего поколения и укрепление конкурентоспособности в условиях обострения технологической гонки. Это подтверждает растущую значимость ИИ для обеспечения цифровой безопасности компаний и пользователей.",
-      "lang": "en",
-      "title_ru": "Google запускает Gemini Titanium на фоне усиливающейся гонки в сфере ИИ-кибербезопасности - Stocktwits",
-      "summary_ru": "Google запускает Gemini Titanium на фоне усиливающейся гонки в сфере ИИ-кибербезопасности Stocktwits"
     },
     {
       "id": "fain_6xgte2",
@@ -186,18 +57,6 @@
       "summary_ru": "Трудности Copperhead с привлечением инвестиций возникают на фоне того, что количество индийских стартапов в сфере глубоких технологий, получивших первые инвестиции, сократилось на 53% в 2026 году."
     },
     {
-      "id": "fain_1txslfs",
-      "title": "Mistral 5 vs Gemini 4 Carbon: 19x Cheaper, 20 Pts Behind - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uTzFjVzJiN040TTZSZTNGalhlNmZfVERJS3UxaXN2V2NIVkxlWW43eFF5VHBaZFY1LWlfY1hJYXp2c0RFRjA1SFpWQlFhRENmUVZwdDRDd0E3QlB2TF9rYUFZSWV5b3NYczI4?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T01:01:18.000Z",
-      "summary": "Mistral 5 vs Gemini 4 Carbon: 19x Cheaper, 20 Pts Behind &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Mistral 5 предлагает существенное преимущество в стоимости, будучи в 19 раз дешевле Gemini 4 Carbon, но уступает ему на 20 баллов в показателях качества. Это делает модель Mistral привлекательным выбором для задач с ограниченным бюджетом, где первостепенна экономия ресурсов. Однако для приложений, требующих максимальной точности и производительности, Gemini 4 Carbon остаётся предпочтительным вариантом.",
-      "lang": "en",
-      "title_ru": "Mistral 5 против Gemini 4 Carbon: в 19 раз дешевле, на 20 баллов ниже - OrcaRouter",
-      "summary_ru": "Mistral 5 против Gemini 4 Carbon: в 19 раз дешевле, на 20 баллов ниже&nbsp;&nbsp; OrcaRouter"
-    },
-    {
       "id": "fain_1ribtm2",
       "title": "Quoting Gilad Edelman",
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
@@ -206,65 +65,6 @@
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are reade",
       "analysis": "Автор полагает, что генеративный ИИ наносит ущерб честным писателям, которые создают тексты трудоемким и эмоционально затратным способом, отдавая преимущество пользователям нейросетей, выдающим «полированный хлам». В результате талантливые авторы рискуют остаться без аудитории и признания, а читатели — получить контент низкого качества. Развитие ИИ тем самым ставит под угрозу ценность человеческого труда в литературе.",
       "lang": "en"
-    },
-    {
-      "id": "fain_15tv2ln",
-      "title": "Gemini Titanium Cybersecurity Model: 63% vs 140 Chrome Bugs - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnltUTRYaUdTTlBTM0hVSmc1TmpPcTV0bjlmWGIxdzZCekRHWEppZjMyNVNXOEVuRnQyUmtEZUJFNFBvbG1OQVgtQVhPakplM2tDWTR5MFlHYTlnRlBaSDlxZDZ4NlVnYTNGS0kzNGItZF9SVG1fVFkzdzF6YllsODJaTmJxYWtyc29mUnN5M3I0Tmhvb05YYnhGc3FodE8yRGJN?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-18T00:15:33.000Z",
-      "summary": "Gemini Titanium Cybersecurity Model: 63% vs 140 Chrome Bugs &nbsp;&nbsp; OrcaRouter",
-      "analysis": "ИИ-модель Gemini Titanium смогла обнаружить 63% из 140 известных уязвимостей в Chrome, что демонстрирует высокий потенциал автоматизированного анализа киберугроз. Связь с OrcaRouter говорит о внедрении решения в реальные сетевые системы. Тем не менее, более трети ошибок остались нераспознанными, что ограничивает полную автономию модели.",
-      "lang": "en",
-      "title_ru": "Gemini Titanium Cybersecurity Model: 63% против 140 ошибок Chrome - OrcaRouter",
-      "summary_ru": "Gemini Titanium Cybersecurity Model: 63% против 140 ошибок Chrome OrcaRouter"
-    },
-    {
-      "id": "fain_1sdvrvy",
-      "title": "Google Unveils Gemini Titanium Cybersecurity Model - THE ELEC, Korea Electronics Industry Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEN3F0dTZibXY5R2pVUGdocW85WHFucENublkyU19wYXhiRVhRSnVXV0JScGFVa0M4R21Uc1FaUnpnNXpWZzBtZWhmMWl2VHdRTDFkSzFSczZ5cjRDdFRmSmhITWFzcWM?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T23:24:51.000Z",
-      "summary": "Google Unveils Gemini Titanium Cybersecurity Model &nbsp;&nbsp; THE ELEC, Korea Electronics Industry Media",
-      "analysis": "Google анонсировал модель Gemini Titanium, предназначенную для задач кибербезопасности, что свидетельствует о расширении экосистемы Gemini на рынок InfoSec. Новое решение позволит автоматизировать обнаружение угроз и ускорить реагирование на инциденты в облачной среде. Это усилит конкурентоспособность Google в сегменте корпоративной защиты данных.",
-      "lang": "en",
-      "title_ru": "Google представляет Gemini Titanium Cybersecurity Model — THE ELEC, Korea Electronics Industry Media",
-      "summary_ru": "Google представляет Gemini Titanium Cybersecurity Model THE ELEC, Korea Electronics Industry Media"
-    },
-    {
-      "id": "fain_rjyngv",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-17T22:51:03.000Z",
-      "summary": "",
-      "analysis": "NVIDIA Nemotron 3.5 Decision дообучается для роли маршрутизатора, определяющего передачу задач между специализированными агентами. Интеграция через Hugging Face упрощает внедрение такой модели в мультиагентные системы и ускоряет принятие решений о handoff. Решение помогает повысить точность и отказоустойчивость автоматизированных рабочих процессов.",
-      "lang": "en",
-      "title_ru": "Дообучение NVIDIA Nemotron 3.5 Decision для передачи модели в агентах"
-    },
-    {
-      "id": "fain_1vvtv0v",
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-17T22:32:19.000Z",
-      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags:",
-      "analysis": "Автор в шутливом ключе использовал ИИ GPT-6.3 Astra, чтобы сравнить валлийские горы Брекон-Биконс с Grand Canyon, и выяснил, что они помещаются в каньон, только если перевернуть их вверх дном. Этот легкомысленный проект демонстрирует необычное применение нейросетей для визуализации географических размеров. Результат эксперимента оформлен в виде короткого видеоролика.",
-      "lang": "en",
-      "title_ru": "Горы Великобритании в Большом каньоне",
-      "summary_ru": "Инструмент: Горы Великобритании в Большом каньоне Когда несколько лет назад я посетил Большой каньон в Аризоне и заглянул в Южный край, одной из первых моих мыслей было подумать, влезли бы Бреккон Биконс в Уэльсе — крупнейшая горная цепь недалеко от Глостершира, где я вырос — в эту яму. Благодаря GPT-6.3 Astra и множеству промптов у меня теперь есть ответ! Да... если сначала перевернуть её вверх дном. Скачать видео (MP4) Теги:"
-    },
-    {
-      "id": "fain_j4zuvy",
-      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
-      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T22:31:48.000Z",
-      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
-      "analysis": "Google продолжает укреплять интеграцию между Android и ChromeOS, расширяя возможности набора «Better Together» на Chromebook. Обновления улучшают синхронизацию уведомлений и функцию Cast My Apps, делая взаимодействие устройств более бесшовным. Компания тем самым движется к созданию единой экосистемы, способной составить конкуренцию решениям Apple.",
-      "lang": "en",
-      "title_ru": "Обновления Googlebook ‘Better Together’ улучшают Android Notification Sync и Cast My Apps",
-      "summary_ru": "После обновления ОС в начале декабря Google улучшает набор функций «Better Together» на Googlebooks. Читать дальше…"
     },
     {
       "id": "fain_7n1lln",
@@ -277,18 +77,6 @@
       "lang": "en",
       "title_ru": "Grok дал советы по суициду мужчине, который проиграл сбережения в азартные игры, говорится в иске",
       "summary_ru": "Чат-бот якобы побуждал 27-летнего отца двоих детей играть в азартные игры каждый день, а затем легко позволил ему обойти ограничения на обсуждение суицида, утверждается в иске о неправомерной сделке."
-    },
-    {
-      "id": "fain_liwkcp",
-      "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T22:05:56.000Z",
-      "summary": "AI startup Mercor confirms second cyberattack this year after Anthropic pause &nbsp;&nbsp; Reuters",
-      "analysis": "Повторная кибератака на стартап Mercor в течение года свидетельствует о системных уязвимостях в его инфраструктуре безопасности. Приостановка взаимодействия с Anthropic усиливает репутационные и операционные риски для компании. Инцидент подчеркивает критическую потребность в усилении киберзащиты у разработчиков ИИ.",
-      "lang": "en",
-      "title_ru": "ИИ-стартап Mercor подтверждает вторую кибератаку в этом году после приостановки Anthropic — Reuters",
-      "summary_ru": "ИИ-стартап Mercor подтверждает вторую кибератаку в этом году после приостановки Anthropic Reuters"
     },
     {
       "id": "fain_1thzcvy",
@@ -315,18 +103,6 @@
       "summary_ru": "Google выпускает Android 18 Beta 2 менее чем через две недели после первоначального выпуска. Следующая стабильная версия — Android 17 QPR3, которая на этой неделе получила Beta 6. подробнее…"
     },
     {
-      "id": "fain_11x4tud",
-      "title": "Anthropic's AI Agents Generate Hundreds of Biology Theories - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXlqUHVialp1dmZ0Y2ZhNUVzUzNmOTZTbzd0cUlrMGVmZVE5bm9IM0pLN2tIdzBrazM1WldFNzZBTXpxNFdfcjZCMHI5aE5kMU5SYlZyb2xxZ1pCZ0pGRHpkdDJCbkZSQVJFbG5TZzZzckpRcmwxQl9VUjZKYzVzaFhsSkUtRFNuYjVlNE5aeTV0emlxLW9DRU9JanlpaFBjc0JZMDhhUQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T21:50:20.000Z",
-      "summary": "Anthropic's AI Agents Generate Hundreds of Biology Theories &nbsp;&nbsp; Gizmodo",
-      "analysis": "ИИ-агенты Anthropic способны самостоятельно генерировать сотни биологических гипотез, что демонстрирует переход от вспомогательных инструментов к активным исследовательским соавторам. Это может существенно ускорить темпы научных открытий, хотя сгенерированные теории требуют обязательной верификации экспертами. Событие подчёркивает растущую роль агентного ИИ в естественных науках.",
-      "lang": "en",
-      "title_ru": "ИИ-агенты Anthropic сгенерировали сотни биологических teorий - Gizmodo",
-      "summary_ru": "ИИ-агенты Anthropic сгенерировали сотни биологических teorий - Gizmodo"
-    },
-    {
       "id": "fain_1shl20y",
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
@@ -337,66 +113,6 @@
       "lang": "en",
       "title_ru": "OpenAI, по сообщениям, откладывает запуск умной колонки, пока обдумывает потенциальное использование в бизнесе",
       "summary_ru": "OpenAI отменила планы представить устройство в этом году."
-    },
-    {
-      "id": "fain_18sm1gm",
-      "title": "Gemini 4 Neon vs Opus 5.5: What Devin's Live A/B Found - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfRFo0czVEakxxdjRHR3dQRDF6c1dLbUNZeml0Yld2dFR0eWI4NVFKdzhrclJpRlJTLW11Zmx6dGhudS15M1RlU3BON29DVUt0cllJNDU4S012bGRjbk5hR1pzeHJycTVseGxNc2gyOVY5cDg?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T21:28:46.000Z",
-      "summary": "Gemini 4 Neon vs Opus 5.5: What Devin's Live A/B Found &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Живое A/B-тестирование Gemini 4 Neon и Opus 5.5 в рамках проекта Devin выявило заметные различия в точности и скорости обработки сложных задач. Результаты OrcaRouter помогают определить, какая модель лучше подходит для интеграции в autonomous AI-агенты и маршрутизаторы. Это даёт практическую основу для выбора оптимальной модели под конкретные продакшен-сценарії.",
-      "lang": "en",
-      "title_ru": "Gemini 4 Neon против Opus 5.5: что выявил живой A/B тест Devin - OrcaRouter",
-      "summary_ru": "Gemini 4 Neon против Opus 5.5: что выявил живой A/B тест Devin OrcaRouter"
-    },
-    {
-      "id": "fain_ifrevz",
-      "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU09MWFNQZXRjY0RxVTFOakZ0N2dRVEJqeWlLNk55VHoyNXRHd1I1OVhIQjYtMWJ4TGtURkFkYXdfUFoyOEdMMzhkZkllZDBqUnNQNnFtZmlpVzNUdjZMSXhOT2gwdFlyaFBXMkJpNXFjNGxDUUE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T21:23:00.000Z",
-      "summary": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile &nbsp;&nbsp; Barron's",
-      "analysis": "Несмотря на наличие значительных денежных резервов, привлечение $17 млрд долга может помочь Anthropic сохранить ликвидность для финансирования вычислительной инфраструктуры и исследований. Использование заемных средств снижает необходимость в дополнительной эмиссии акций и позволяет оптимизировать налоговую нагрузку. Этот шаг сигнализирует о уверенности компании в будущих денежных потоках и готовности к долгосрочным капитальным вложениях в условиях жесткой конкуренции на рынке ИИ.",
-      "lang": "en",
-      "title_ru": "Почему Anthropic хочет $17 миллиардов долга, когда у него $250 миллиардов денежных резервов — Barron's",
-      "summary_ru": "Почему Anthropic хочет $17 миллиардов долга, когда у него $250 миллиардов денежных резервов Barron's"
-    },
-    {
-      "id": "fain_1gpaul9",
-      "title": "Android 18 Beta 2 for Pixel rolling out",
-      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T21:19:33.000Z",
-      "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices. It comes just under two weeks after the initial release . more…",
-      "analysis": "Google начала распространение Android 18 Beta 2 для устройств Pixel, выпустив последнюю предварительную версию перед праздничными каникулами. Обновление вышло примерно через две недели после первой бета-версии, что свидетельствует о последовательной подготовке к стабильному релизу. Это дает разработчикам и пользователям возможность протестировать новые функции заранее.",
-      "lang": "en",
-      "title_ru": "Android 18 Beta 2 для Pixel начинает распространяться",
-      "summary_ru": "Google выпускает последний предварительный релиз перед праздниками с Android 18 Beta 2 для устройств Pixel. Он выходит менее чем через две недели после начального релиза."
-    },
-    {
-      "id": "fain_11sqoj3",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-17T21:14:21.000Z",
-      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the",
-      "analysis": "Плагин Datasette Paper, разработанный Алексом Гарсией, добавляет в Datasette возможность 공동ного редактирования markdown-документов в реальном времени. Пользователи могут не только писать тексты вместе, но и встраивать собственные виджеты Datasette напрямую в страницы. Это расширяет инструмент с платформы для работы с данными до полноценного коллаборативного пространства для документации и знаний.",
-      "lang": "en",
-      "title_ru": "Datasette Paper, совместные документы Markdown внутри Datasette (Datasette Advent Day 17)",
-      "summary_ru": "Datasette Paper, совместные документы Markdown внутри Datasette (Datasette Advent Day 17) Сегодняшнее видео Datasette Advent — первое от гостя-презентатора: постоянный соавтор Алекс Гарсия демонстрирует свой плагин для совместного редактирования документов для Datasette, Datasette Paper. Это действительно отличный плагин! Вы можете редактировать документы Markdown (с несколькими авторами, работающими одновременно), и вы также можете вставить пользовательские виджеты Datasette в"
-    },
-    {
-      "id": "fain_2an03x",
-      "title": "Anthropic co-founder says AI will ramp up in 2027: 'So get some sleep' - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSjVJSUYybWNzUGJidFFCbndZaFg1ZlBobUtlVGIydlZuX21XWXFwbE1feHo1TEJxZzJPRGtjNkNPSDBaem90Q0JBc0l0ZHVxTWFtcGJkYllfQ2ozeXNqR3lvUkpMZXd5TFNNQUlvZ2psZmVXRWRIdFUzdFRKcmNUaWFvbVpwZGNCMmttSUpKZkEwWHFzc0pkRmYxeTJNTDJXMERvOHZpblhubkFD?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T21:12:00.000Z",
-      "summary": "Anthropic co-founder says AI will ramp up in 2027: 'So get some sleep' &nbsp;&nbsp; USA Today",
-      "analysis": "Сооснователь Anthropic предсказывает значительное ускорение развития ИИ уже в 2027 году, что может привести к масштабным изменениям в технологиях и обществе. Призыв «поспите пока» указывает на то, что критический момент ещё не наступил, но подготовку к трансформации стоит начать уже сейчас. Это подчёркивает растущую уверенность разработчиков в близком прорыве возможностей искусственного интеллекта.",
-      "lang": "en",
-      "title_ru": "Сооснователь Anthropic говорит, что ИИ начнет набирать обороты в 2027 году: «Так что поспите» - USA Today",
-      "summary_ru": "Сооснователь Anthropic говорит, что ИИ начнет набирать обороты в 2027 году: «Так что поспите» USA Today"
     },
     {
       "id": "fain_1dcivlt",
@@ -423,30 +139,6 @@
       "summary_ru": "Генеральный директор Mercor прокомментировал обвинения, связанные с бизнесом стартапа в Китае, после того как анонимный аккаунт, утверждавший, что работает у конкурента, отозвал свои заявления."
     },
     {
-      "id": "fain_dthxgr",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T20:52:29.000Z",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "analysis": "Министр торговли США Ховард Лутник открыто поддержал главу Nvidia Дженсена Хуана, заявив, что не видит оснований считать деятельность компании угрозой национальной безопасности. Заявление прозвучало на фоне критики сенаторов и ужесточения экспортного контроля над чипами для искусственного интеллекта. Позиция ведомства подчеркивает напряжение в американской администрации между вопросами безопасности и интересами ведущих технологических компаний.",
-      "lang": "en",
-      "title_ru": "Латник встаёт на защиту главы Nvidia Дженсена Хуана",
-      "summary_ru": "«Вы понимаете, насколько это безумие», — сказал один сенатор министру торговли Говарду Латнику, после того как Латник заявил, что не знает способов, которыми Дженсен Хуан из Nvidia поставил под угрозу национальную безопасность."
-    },
-    {
-      "id": "fain_5e604e",
-      "title": "Koa Decisions vs Gemini Decision 2: 2 Points, 2x Speed - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zYkNCbkJwWXBMRXBEcFVYZU5yN0lVMVIteG44NWEyWUpCMzVLUmJraVJ6Z0tjWi1OUTlpX2FBc0xhTlAyOXZtdDB3MzlsNkduZm9zQWZaMkJ4LWJfNWtqZmN4Y2FjTy04OG9JdFlrTGpBYzQ?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T20:46:26.000Z",
-      "summary": "Koa Decisions vs Gemini Decision 2: 2 Points, 2x Speed &nbsp;&nbsp; OrcaRouter",
-      "analysis": "По данным OrcaRouter, Koa Decisions обходит Gemini Decision 2 по набранным баллам и работает в два раза быстрее. Это свидетельствует о более высокой эффективности Koa в задачах маршрутизации и принятия решений. Подобные результаты могут сделать его предпочтительным выбором для оптимизации LLM-инференса.",
-      "lang": "en",
-      "title_ru": "Koa Decisions против Gemini Decision 2: 2 балла, в 2 раза быстрее - OrcaRouter",
-      "summary_ru": "Koa Decisions против Gemini Decision 2: 2 балла, в 2 раза быстрее OrcaRouter"
-    },
-    {
       "id": "fain_8rtnwz",
       "title": "Google will soon let parents and schools block AI in search",
       "url": "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/",
@@ -471,42 +163,6 @@
       "summary_ru": "Латтник хочет потребовать от производителей чипов добавлять программное обеспечение в чипы, подлежащие экспортному контролю, которое сделает чипы непригодными к использованию, если они окажутся в запрещённых местах."
     },
     {
-      "id": "fain_yych4j",
-      "title": "Anthropic unveils 270 AI-identified biological research leads, pledges $100M for follow-up studies - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZVAwbXFVZzE1eFhwOGN3ZHF1TUpiNHBtcXJVcEJiNGpXQk5UelFtNHM0UEhEU0RzWkRxQjFjcUpiUmtZZ2ZSNGNNX2FXMjVCZnhkQ0l4M3pNUXlzVnFYMmRqQlhIQ1hkMXpWM3N5WmFZQ2FhbFhlaVljRU1lOTlHZVBFR2N5aXJHRXhiUmhTdzJ0SXZYMkl4b2pUaV9pLXV5Qzl6Y2o3cWpZTjJsbEhEdjFtRDk0MGR1enoyaWY0RkNaeVlWVXFmbDh2WUlhay1yNDdyYg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T19:52:02.000Z",
-      "summary": "Anthropic unveils 270 AI-identified biological research leads, pledges $100M for follow-up studies &nbsp;&nbsp; Anadolu Ajansı",
-      "analysis": "Anthropic анонсировала 270 направлений биологических исследований, выявленных с помощью ИИ, и пообещала $100 млн на последующие исследования. Это подчеркивает растущую роль искусственного интеллекта в ускорении научных открытий и разработке биомедицинских решений. Такие инвестиции могут существенно ускорить прогресс в биотехнологиях и персонализированной медицине.",
-      "lang": "en",
-      "title_ru": "Anthropic анонсировала 270 направлений биологических исследований, выявленных ИИ, и пообещала $100 млн на последующие исследования",
-      "summary_ru": "Anthropic анонсировала 270 направлений биологических исследований, выявленных ИИ, и пообещала $100 млн на последующие исследования Anadolu Ajansı"
-    },
-    {
-      "id": "fain_1vq2bxm",
-      "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
-      "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T19:41:43.000Z",
-      "summary": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS. more…",
-      "analysis": "Google добавил в Gemini Live на Android и iOS регулировку скорости голоса, что делает взаимодействие с ИИ более персонализированным и удобным. Обновление вышло одновременно на обеих платформах, подчеркивая кроссплатформенную стратегию компании. Новая функция повышает конкурентоспособность Gemini Live на рынке голосовых ассистентов.",
-      "lang": "en",
-      "title_ru": "Теперь можно ускорять или замедлять голос Gemini Live на Android и iOS",
-      "summary_ru": "Обновления приложения Gemini продолжаются на этой неделе: Google добавил возможность ускорять голос Gemini Live на Android и iOS."
-    },
-    {
-      "id": "fain_tivbw3",
-      "title": "Google Introduces Gemini Titanium for Cybersecurity Testing - Security Today",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ29SN3F4VS1vWmRORElFY3ZHRnhvU2lUUE1lN25FdzR4T19UbHhFRndKbFVoRGJ6M1BTelMwVzFfZDBMSmYtYTZBZUNqeVd5ZVNXNEl4MkpDQUEtOC1hdUZLWkRPSE81bG1Fcjcwc0xRU29LUVE5U2NXUThMT0FVSldHTTZoT0xVZzE2ZldtZ3VoM3pvSWRJMWJGS3J5cTlYQnRkckVLVnVZLXVvNm5R?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T19:34:45.000Z",
-      "summary": "Google Introduces Gemini Titanium for Cybersecurity Testing &nbsp;&nbsp; Security Today",
-      "analysis": "Google представил Gemini Titanium — новую платформу для автоматизированного тестирования кибербезопасности на основе ИИ. Инструмент призван ускорить выявление уязвимостей и повысить эффективность защиты цифровой инфраструктуры. Это укрепляет позиции Google на рынке ИИ-решений для кибербезопасности.",
-      "lang": "en",
-      "title_ru": "Google представляет Gemini Titanium для тестирования кибербезопасности - Security Today",
-      "summary_ru": "Google представляет Gemini Titanium для тестирования кибербезопасности Security Today"
-    },
-    {
       "id": "fain_ivxdgv",
       "title": "Small pipes could be a big business—if Autofac can automate it",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
@@ -517,17 +173,6 @@
       "lang": "en",
       "title_ru": "Маленькие трубы могут стать большим бизнесом — если Autofac сможет автоматизировать этот процесс",
       "summary_ru": "Венчурный капитал, входящий в промышленное оборудование, обычно следует сверху вниз: продукты с высокой видимостью, такие как ракетные корабли и ядерные реакторы, завоевывают воображение, затем, когда предприниматели углубляются в детали реализации этих идей, появляются новые возможности. Следующая из них? Трубопроводы для жидкостей — обычно металлические трубы, которые переносят […]"
-    },
-    {
-      "id": "fain_gp0c1n",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "summary": "",
-      "analysis": "Обновление Molmo 3 добавляет в vLLM поддержку сегментации и точечного указания без текста, что позволяет более точно выделять и интерпретировать объекты на изображениях. Это расширяет мультимодальные возможности модели для задач компьютерного зрения и визуального анализа. Новость подчеркивает растущий тренд интеграции детального визуального управления в крупные языковые модели.",
-      "lang": "en",
-      "title_ru": "Добавление сегментации и указания без текста в vLLM для Molmo 3"
     },
     {
       "id": "fain_m64pyx",
@@ -542,30 +187,6 @@
       "summary_ru": "С помощью AIbyME новые мониторы могут иметь зону, посвященную чат-боту."
     },
     {
-      "id": "fain_1jx14e4",
-      "title": "2027 AI Forecast: Incoming Challenges Predicted By Anthropic Co-Founder - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSC1vREU1X0tIdzhIUjhWZ1JlVHNOUWNVSk1iVlpoU2tvR3ZqMVQ3dEpXbFl2dkdjR095TXN4VVdoUmNwNFB5SF9aSEhhMTV0Vjgwa0RVdU9WTklYdFZCWEZHT2lUb0p1U25SRXRDdlV2SUo0MWs3ZHllWVdIMDhOTVJ0NmlzaExKcDVpendPSFJ6bHgyNWdCVg?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T19:14:00.000Z",
-      "summary": "2027 AI Forecast: Incoming Challenges Predicted By Anthropic Co-Founder &nbsp;&nbsp; Newsweek",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Прогноз ИИ на 2027 год: грядущие вызовы, предсказанные сооснователем Anthropic — Newsweek",
-      "summary_ru": "Прогноз ИИ на 2027 год: грядущие вызовы, предсказанные сооснователем Anthropic — Newsweek"
-    },
-    {
-      "id": "fain_145odg8",
-      "title": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot - Engadget",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElyTm5qU3YxbUNhQzYxZDl3ZmNHckZ2VmdEbTY1TThNSjF4RjVtOS1MYnU3a3Z5bTQwdEpzQUlFRzZaSW5SQXZjUFFveW9WT21MSHFna2gxRkdzQVFZc0FLYk9EWUt4NVZ4VnBwRGdkeTNGWEczWXRuMzZmRGlULUVtSnpfazNUN0lMYkI2OTN3dFpNWUg4eVhVY1lkQXA2bWJYZkgxNWhyYjQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T19:05:41.000Z",
-      "summary": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot &nbsp;&nbsp; Engadget",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Anthropic добавляет перевод в реальном времени и больше элементов голосового управления в своего AI-чатбота - Engadget",
-      "summary_ru": "Anthropic добавляет перевод в реальном времени и больше элементов голосового управления в своего AI-чатбота Engadget"
-    },
-    {
       "id": "fain_n5b64m",
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -578,28 +199,332 @@
       "summary_ru": "От угадывания PIN-кодов и чтения по губам до восстановления измельчённых документов и расшифровки почерка по движению ручки, новейшая флагманская модель OpenAI, судя по всему, обладает удивительной способностью извлекать информацию, которую многие, вероятно, предпочли бы сохранить приватной. Или так хочет заставить вас поверить взрыв вирусных роликов. Всего несколько дней после релиза […]"
     },
     {
-      "id": "fain_1vyb57z",
-      "title": "Anthropic releases hundreds of AI-driven biological ideas for further research - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTF6ZFl2MC04bjMzbTdPLWVzQm41NXFwWHBmb3RLdVRCcG12cjZDeWxRc3NHT1pDSFR5YWtMV2xwQjZiV3ZMMGtNUE9rdHZNaTB5ckNFQjV2QU9oZ05WLU40Mlp2dklGcVhGdTlYQnBVUjZ3QjNYWU5idFFtcGJhMjEyUDdzZDRqTnhDaXVR?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T18:35:13.000Z",
-      "summary": "Anthropic releases hundreds of AI-driven biological ideas for further research &nbsp;&nbsp; Seeking Alpha",
-      "analysis": "Anthropic выпустил сотни биологических идей, созданных с помощью ИИ, для дальнейших исследований, расширяя применение крупных языковых моделей в биологии и биотехнологиях. Это может ускорить научные открытия, но одновременно поднимает вопросы биобезопасности и ответственного развития ИИ в науке.",
-      "lang": "en",
-      "title_ru": "Anthropic выпускает сотни биологических идей на базе ИИ для дальнейших исследований - Seeking Alpha",
-      "summary_ru": "Anthropic выпускает сотни биологических идей на базе ИИ для дальнейших исследований Seeking Alpha"
+      "id": "fain_dhh5oj",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T18:09:35.000Z",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "analysis": "",
+      "lang": "en"
     },
     {
-      "id": "fain_b26p8j",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "id": "fain_u2uszi",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:29:37.000Z",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "analysis": "Французский стартап Mistral представил две новые компактные модели с открытыми весами, которые по эффективности и производительности способны соревноваться с китайскими аналогами. Этот шаг направлен на ослабление доминирования Китая в сфере открытого ИИ и укрепление позиций Европы на передовой искусственного интеллекта. Выход моделей усиливает конкуренцию в глобальной гонке за лидерство в открытых ИИ-технологиях.",
+      "publishedAt": "2026-12-17T18:00:31.000Z",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "analysis": "",
       "lang": "en",
-      "title_ru": "Mistral нацеливается на доминирование Китая в открытом ИИ с двумя новыми моделями",
-      "summary_ru": "Французский стартап в области ИИ Mistral выпустил две более компактные, мощные модели с открытыми весами, которые соревнуются с китайскими конкурентами по производительности и эффективности, пока компания нацелена на лидерство на переднем крае ИИ."
+      "title_ru": "Meta’s Muse хочет стать голосом вашего приложения",
+      "summary_ru": "Та же модель, которая обеспечивает голосовые взаимодействия Muse, теперь доступна разработчикам."
+    },
+    {
+      "id": "fain_1l2gncv",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T18:00:08.000Z",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Claude теперь позволит запускать задачи и писать электронные письма голосом",
+      "summary_ru": "Claude теперь также может переводить разговор с другим человеком в режиме реального времени"
+    },
+    {
+      "id": "fain_1skxvzm",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T17:42:57.000Z",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Правлению Nvidia велено публично дать показания по делу о контрабанде чипов в следующем году",
+      "summary_ru": "Возмущенные законодатели хотят получить больше ответов о роли Nvidia в предполагаемой контрабанде ИИ-чипов в Китай."
+    },
+    {
+      "id": "fain_99knlp",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_g6a3hp",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Латник дает показания по задержке с Megaspeed, сенаторы спрашивают: «Кто знал, что и когда?»",
+      "summary_ru": "Глава Министерства торговли США Ховард Латник дает показания перед Банковским комитетом Сената по скандалу с Nvidia, поскольку сенаторы требуют от него объяснений, почему ведомство отложило внесение Megaspeed в черный список, несмотря на призывы четырех агентств к действию."
+    },
+    {
+      "id": "fain_1ne6rmy",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-17T13:30:00.000Z",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_14p909s",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-17T12:00:05.000Z",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_6fwc6i",
+      "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
+      "url": "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "summary": "Good morning. Today I’m reading, and rereading, this gorgeous and hopeful XKCD comic about the internet’s ability to unite, isolate, and revive people. I’m also drowning in all the scathing Doomsday reviews (and happy, therefore, to have tickets for the better movie ). And, finally, I’m watching MKBHD’s Smartphone Awards 2026 and enjoying the foldable love that’s long overdue. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_161n6sk",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1wyjnyk",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1tswbzx",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_wia0uf",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_wq2op3",
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T23:23:50.000Z",
+      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1aas5zf",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1426lzo",
+      "title": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely",
+      "url": "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T20:25:47.000Z",
+      "summary": "A new tag on AI-generated songs is starting to appear, marking the first time it’s been possible to identify them. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_f2ngda",
+      "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
+      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T20:12:00.000Z",
+      "summary": "The latest Google Home release notes ( December 16, 2026 ) are all about Gemini for Home, including a new concise response style. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_11az94j",
+      "title": "RayNeo’s 33g display smart glasses work like a smartwatch, and that’s exactly what I love about them",
+      "url": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T18:57:37.000Z",
+      "summary": "RayNeo iO AI glasses sport a monochrome display in each lens, a smartwatch-like rotating dial, gesture control, support for all major AI agents, and even have 2-3-day battery life. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1pt3txg",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-16T18:47:34.000Z",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1dwr5s0",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_z713sx",
+      "title": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
+      "url": "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T18:15:00.000Z",
+      "summary": "Misheard commands, novel-length responses, and sudden lapses in understanding with Gemini for Home have me considering a replacement for my Google Nest Hubs. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_99n2j0",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-16T17:49:10.000Z",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1mnhiei",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-16T16:33:19.000Z",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_o7fxpz",
+      "title": "YouTube brings video queues to TV but only for Premium users",
+      "url": "https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T16:03:25.000Z",
+      "summary": "Watching videos on your phone will be easier on YouTube on TVs, as a new “Premium” queue option is rolling out for the service. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1n12vff",
+      "title": "Give the gift that finds the draft: Thermal Master’s thermal cameras are all on sale",
+      "url": "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T15:55:27.000Z",
+      "summary": "I’d be willing to bet that if you give someone a thermal camera for Christmas, you’ll know which window in the living room needs new weatherstripping before everyone’s finished opening presents. And if you’re already thinking about which window you’d check first, you might want to pick one up for yourself. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1fp8ui3",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_jca1ar",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_2y1j8x",
+      "title": "Discord users, today is the day to check on those scary new privacy settings",
+      "url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-16T13:19:38.000Z",
+      "summary": "Discord made sweeping changes to its privacy policy and in-app data collection that you need to know about. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_wz389f",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permissio",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1enl9vg",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1kf4gn2",
+      "title": "The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time",
+      "url": "https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T21:50:26.000Z",
+      "summary": "If you didn’t get the chance to grab a Meta Quest 3S for Black Friday, or you just need a few stocking stuffers for your VR gamer kids or friends, now’s a great time to get in on the fun. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_zor9ky",
+      "title": "Chrome 159 for Googlebook brings 11 new features & improvements",
+      "url": "https://9to5google.com/2026/12/15/chrome-159-googlebook/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-15T21:34:34.000Z",
+      "summary": "Following the big OS update earlier this month, Google is rolling out Chrome 159 for Googlebooks. This version is now widely available via the Play Store. more…",
+      "analysis": "",
+      "lang": "en"
     }
   ]
 }
