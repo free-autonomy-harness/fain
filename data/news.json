@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:50:01.524Z",
+  "updated_at": "2026-12-18T00:27:33.894Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -7,12 +7,54 @@
     "Gemini & Frontier Radar",
     "Google AI",
     "Hugging Face",
-    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_15tv2ln",
+      "title": "Gemini Titanium Cybersecurity Model: 63% vs 140 Chrome Bugs - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnltUTRYaUdTTlBTM0hVSmc1TmpPcTV0bjlmWGIxdzZCekRHWEppZjMyNVNXOEVuRnQyUmtEZUJFNFBvbG1OQVgtQVhPakplM2tDWTR5MFlHYTlnRlBaSDlxZDZ4NlVnYTNGS0kzNGItZF9SVG1fVFkzdzF6YllsODJaTmJxYWtyc29mUnN5M3I0Tmhvb05YYnhGc3FodE8yRGJN?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T00:15:33.000Z",
+      "summary": "Gemini Titanium Cybersecurity Model: 63% vs 140 Chrome Bugs &nbsp;&nbsp; OrcaRouter",
+      "analysis": "ИИ-модель Gemini Titanium смогла обнаружить 63% из 140 известных уязвимостей в Chrome, что демонстрирует высокий потенциал автоматизированного анализа киберугроз. Связь с OrcaRouter говорит о внедрении решения в реальные сетевые системы. Тем не менее, более трети ошибок остались нераспознанными, что ограничивает полную автономию модели.",
+      "lang": "en",
+      "title_ru": "Gemini Titanium Cybersecurity Model: 63% против 140 ошибок Chrome - OrcaRouter",
+      "summary_ru": "Gemini Titanium Cybersecurity Model: 63% против 140 ошибок Chrome OrcaRouter"
+    },
+    {
+      "id": "fain_1sdvrvy",
+      "title": "Google Unveils Gemini Titanium Cybersecurity Model - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEN3F0dTZibXY5R2pVUGdocW85WHFucENublkyU19wYXhiRVhRSnVXV0JScGFVa0M4R21Uc1FaUnpnNXpWZzBtZWhmMWl2VHdRTDFkSzFSczZ5cjRDdFRmSmhITWFzcWM?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T23:24:51.000Z",
+      "summary": "Google Unveils Gemini Titanium Cybersecurity Model &nbsp;&nbsp; THE ELEC, Korea Electronics Industry Media",
+      "analysis": "Google анонсировал модель Gemini Titanium, предназначенную для задач кибербезопасности, что свидетельствует о расширении экосистемы Gemini на рынок InfoSec. Новое решение позволит автоматизировать обнаружение угроз и ускорить реагирование на инциденты в облачной среде. Это усилит конкурентоспособность Google в сегменте корпоративной защиты данных.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_rjyngv",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T22:51:03.000Z",
+      "summary": "",
+      "analysis": "NVIDIA Nemotron 3.5 Decision дообучается для роли маршрутизатора, определяющего передачу задач между специализированными агентами. Интеграция через Hugging Face упрощает внедрение такой модели в мультиагентные системы и ускоряет принятие решений о handoff. Решение помогает повысить точность и отказоустойчивость автоматизированных рабочих процессов.",
+      "lang": "en",
+      "title_ru": "Дообучение NVIDIA Nemotron 3.5 Decision для передачи модели в агентах"
+    },
+    {
+      "id": "fain_1vvtv0v",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-17T22:32:19.000Z",
+      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags:",
+      "analysis": "Автор в шутливом ключе использовал ИИ GPT-6.3 Astra, чтобы сравнить валлийские горы Брекон-Биконс с Grand Canyon, и выяснил, что они помещаются в каньон, только если перевернуть их вверх дном. Этот легкомысленный проект демонстрирует необычное применение нейросетей для визуализации географических размеров. Результат эксперимента оформлен в виде короткого видеоролика.",
+      "lang": "en"
+    },
     {
       "id": "fain_j4zuvy",
       "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
@@ -282,7 +324,9 @@
       "publishedAt": "2026-12-17T19:14:00.000Z",
       "summary": "2027 AI Forecast: Incoming Challenges Predicted By Anthropic Co-Founder &nbsp;&nbsp; Newsweek",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Прогноз ИИ на 2027 год: грядущие вызовы, предсказанные сооснователем Anthropic — Newsweek",
+      "summary_ru": "Прогноз ИИ на 2027 год: грядущие вызовы, предсказанные сооснователем Anthropic — Newsweek"
     },
     {
       "id": "fain_145odg8",
@@ -292,7 +336,9 @@
       "publishedAt": "2026-12-17T19:05:41.000Z",
       "summary": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot &nbsp;&nbsp; Engadget",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Anthropic добавляет перевод в реальном времени и больше элементов голосового управления в своего AI-чатбота - Engadget",
+      "summary_ru": "Anthropic добавляет перевод в реальном времени и больше элементов голосового управления в своего AI-чатбота Engadget"
     },
     {
       "id": "fain_n5b64m",
@@ -302,7 +348,9 @@
       "publishedAt": "2026-12-17T18:53:08.000Z",
       "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
       "analysis": "Всплеск вирусных роликов показывает, что новая флагманская модель OpenAI может извлекать чувствительные данные — угадывать PIN-коды, читать по губам и восстанавливать сведения из уничтоженных документов. Это вызывает серьёзные опасения относительно превращения ИИ в инструмент несанкционированного наблюдения и угрозы личной приватности. Случай подчёркивает срочную необходимость введения этических ограничений и технических барьеров при внедрении таких систем.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Люди становятся вирусными, превращая GPT-6.3 Astra в машину слежки",
+      "summary_ru": "От угадывания PIN-кодов и чтения по губам до восстановления измельчённых документов и расшифровки почерка по движению ручки, новейшая флагманская модель OpenAI, судя по всему, обладает удивительной способностью извлекать информацию, которую многие, вероятно, предпочли бы сохранить приватной. Или так хочет заставить вас поверить взрыв вирусных роликов. Всего несколько дней после релиза […]"
     },
     {
       "id": "fain_1vyb57z",
@@ -312,7 +360,9 @@
       "publishedAt": "2026-12-17T18:35:13.000Z",
       "summary": "Anthropic releases hundreds of AI-driven biological ideas for further research &nbsp;&nbsp; Seeking Alpha",
       "analysis": "Anthropic выпустил сотни биологических идей, созданных с помощью ИИ, для дальнейших исследований, расширяя применение крупных языковых моделей в биологии и биотехнологиях. Это может ускорить научные открытия, но одновременно поднимает вопросы биобезопасности и ответственного развития ИИ в науке.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Anthropic выпускает сотни биологических идей на базе ИИ для дальнейших исследований - Seeking Alpha",
+      "summary_ru": "Anthropic выпускает сотни биологических идей на базе ИИ для дальнейших исследований Seeking Alpha"
     },
     {
       "id": "fain_b26p8j",
@@ -346,7 +396,9 @@
       "publishedAt": "2026-12-17T18:12:25.000Z",
       "summary": "You can use Claude to dictate text in other apps and websites now &nbsp;&nbsp; The Verge",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Теперь вы можете использовать Claude для диктовки текста в других приложениях и на веб-сайтах — The Verge",
+      "summary_ru": "Теперь вы можете использовать Claude для диктовки текста в других приложениях и на веб-сайтах The Verge"
     },
     {
       "id": "fain_dhh5oj",
@@ -383,6 +435,16 @@
       "lang": "en",
       "title_ru": "Claude теперь позволит запускать задачи и писать электронные письма голосом",
       "summary_ru": "Claude теперь также может переводить разговор с другим человеком в реальном времени"
+    },
+    {
+      "id": "fain_6xvjqv",
+      "title": "Claude will now let you trigger tasks and write emails by voice - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhnRWxvZXFBMkdKeXpZLW1Sc1ZTZlc2cnkzb05PeTV5dWVwSFFaRTF2dzZsVTZ6eTNRN3Z3RGZjak9TWTdaMUlmWnU4dy1MYUtRTUpCYlBHSWlibDhDLUYyWkhiVWZFUU94RW5rcU1uWTdHdDg4Q2tua0VvTnp1MllyczhJWWM2dUxtOUlST05tcjJtRHZXWExmaWZ1M2s?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T18:00:08.000Z",
+      "summary": "Claude will now let you trigger tasks and write emails by voice &nbsp;&nbsp; TechCrunch",
+      "analysis": "Anthropic расширяет возможности Claude, добавляя голосовое управление для выполнения задач и написания электронных писем. Это шаг к более естественному взаимодействию с ИИ и позиционирует Claude как конкурента классическим голосовым ассистентам. Новая функция может ускорить рабочие процессы, но поднимает вопросы о точности распознавания речи и конфиденциальности данных.",
+      "lang": "en"
     },
     {
       "id": "fain_ewe3zs",
@@ -428,6 +490,16 @@
       "lang": "en",
       "title_ru": "Правлению Nvidia предписано дать публичные показания о контрабанде чипов в следующем году",
       "summary_ru": "Раздраженные законодатели хотят получить больше ответов о роли Nvidia в предполагаемой контрабанде ИИ-чипов в Китай."
+    },
+    {
+      "id": "fain_fjuc6b",
+      "title": "Anthropic Launches Claude Conjectures with Grants for Lab Testing - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT19NVFdFZC1Wd2pVVUNDR0I3bjZNSWdXVU1wX0lFaV9EclVnTi1Lcm5FTC1Hb0prU0ZrajcyLUo5SDZWUHQ0UkdSNl8yNWFvZ3haMXF0Vkp1UTkyaS1JTmV1NlcxRm5zUXZUMW4yR3QtZmtqbUpTeXBHdkdidDFsbGJZTzdVRmtLY3hLNG1BNEE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T17:37:21.000Z",
+      "summary": "Anthropic Launches Claude Conjectures with Grants for Lab Testing &nbsp;&nbsp; Unite.AI",
+      "analysis": "Anthropic запустила программу Claude Conjectures, выделяя гранты на лабораторное тестирование своих моделей. Инициатива направлена на поддержку независимых исследований безопасности и возможностей ИИ. Это укрепляет позиции компании в области ответственного разработки передовых языковых моделей.",
+      "lang": "en"
     },
     {
       "id": "fain_9h7kmx",
@@ -524,74 +596,6 @@
       "lang": "en",
       "title_ru": "AI-агенты Anthropic совершают десятки тысяч возможных прорывов в биологии — Fortune",
       "summary_ru": "AI-агенты Anthropic совершают десятки тысяч возможных прорывов в биологии &nbsp;&nbsp; Fortune"
-    },
-    {
-      "id": "fain_z91i9z",
-      "title": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFFTbVBVRHJ0bUFJRGpMX3pWa0NRaWZiLUIwM2dUSElEeG1sS09Hd01Db1lRU3F1Qk1QaHlYNklMZC0wTVFrZDFydlBnZFVmTW5oWC1wOERvcHhxcXpFb1F6Y2VoSllJZTNBSHkzMi1Rdkh5cmJsTDJYaVVfaC1EOXEtX081X2s5S3dETFFfZ19Fc1huckw2WXJFWTBWNTlaVE9tNnQybEM1Z3JCdEFQSVZDdG9yWmlac2lwcTQzcWJaYUZ1QlF1WXl3?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work &nbsp;&nbsp; SiliconANGLE",
-      "analysis": "Углубление интеграции Box с Claude от Anthropic расширяет возможности ИИ-агентов по автономной обработке корпоративного контента и данным. Это позволит автоматизировать более сложные многшаговые бизнес-процессы, снижая нагрузку на сотрудников. Тем самым Box укрепляет свои позиции на рынке интеллектуального управления контентом.",
-      "lang": "en",
-      "title_ru": "Box укрепляет интеграцию с Anthropic's Claude, чтобы AI-агенты могли справляться с более сложной работой - SiliconANGLE",
-      "summary_ru": "Box укрепляет интеграцию с Anthropic's Claude, чтобы AI-агенты могли справляться с более сложной работой SiliconANGLE"
-    },
-    {
-      "id": "fain_99knlp",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "analysis": "Pocket демонстрирует быстрый рост: выручка удвоилась до 200 млн долларов в годовых темпах, а продаж устройств достигла 600 тыс. единиц. Компания смещает акцент на ПО (30–40% выручки) и готовит запуск ИИ-агента для автоматизации работы, что может ускорить дальнейшее масштабирование бизнеса.",
-      "lang": "en",
-      "title_ru": "Pocket сообщает о продаже 600 тыс. устройств, готовясь запустить агента для автоматизации работы",
-      "summary_ru": "Сейчас у Pocket годовая выручка по текущим темпам составляет $200 млн против $100 млн ранее в этом году, а на программное обеспечение приходится 30%–40% выручки."
-    },
-    {
-      "id": "fain_1q5dj5d",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "analysis": "Отчёт OpenAI подводит итоги роли ChatGPT в выборах 2026 года, когда нейросеть помогала избирателям находить достоверную информацию. В документе освещаются меры по предотвращению злонамеренного использования ИИ и защите избирательных систем. Компания подчёркивает важность баланса между доступностью информации и безопасностью демократических процессов.",
-      "lang": "en",
-      "title_ru": "Глобальный отчет после выборов",
-      "summary_ru": "OpenAI анализирует, как ChatGPT помог избирателям находить достоверную информацию в 2026 году. Отчет охватывает усилия по ограничению неправомерного использования ИИ и защите избирательных систем."
-    },
-    {
-      "id": "fain_r4t82h",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "analysis": "Google AI представил EmbeddingGemma — специализированную модель для биомедицинских эмбеддингов. Она обеспечивает приватный мультимодальный поиск и классификацию по текстам, изображениям и single-cell-данным. Это упрощает создание защищённых решений для медицинских исследований и диагностики.",
-      "lang": "en",
-      "title_ru": "Представляем EmbeddingGemma для биомедицины",
-      "summary_ru": "Создавайте приватный мультимодальный поиск и классификацию по тексту, изображениям и одноклеточным данным с помощью EmbeddingGemma для биомедицины."
-    },
-    {
-      "id": "fain_wag48d",
-      "title": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas - Endpoints News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjh0WjBwMENxS2Z0SUtFTHFwMkRLTmhXbjZhZ1dGd01sdHEzc0tkWTR5Und2djB3N214RnRzVXNtS0h0cTRfZUJJeXk5SWJFY1ZzT2ljTXg3TlpJR3F6NE05Tk4zNGJVTDBwVjFUejhROFpaaW5IU1NzbUxIVURIUmlQOFNHeWpDcDFSVVJlM2xXR3hvLU53cUV1MA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas &nbsp;&nbsp; Endpoints News",
-      "analysis": "Компания Anthropic запустила открытый каталог Claude Conjectures, включающий сотни научных идей, сгенерированных искусственным интеллектом. Инициатива демонстрирует растущую роль нейросетей в формулировании исследовательских гипотез и ускорении научных открытий. Открытый доступ к каталогу позволит ученым по всему миру проверять и развивать предложения Claude.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_6e97lg",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help - WIRED",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGJGeWM4Q0U5eEJ3ZEtqODg2bEhfSVgzQmFnNms4dDA4ZmhqYm5tY3hHZnV3ajY3TmhGcjJOYTlJU2JtYU1zZldqb2JlZUF4Z2drTE55ak0yN0RWREM3MkswOXQ2RHFXWjllLVFaRmtTMk56bk8tYklZdDlydGI4WkJSdW9iaEk1c0RRMUNFMA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help &nbsp;&nbsp; WIRED",
-      "analysis": "",
-      "lang": "en"
     }
   ]
 }
