@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:26:07.516Z",
+  "updated_at": "2026-12-18T13:04:52.264Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -10,6 +10,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_10ddd9l",
+      "title": "Pixel 11a may have just been leaked by an Australian electronics store",
+      "url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-18T12:49:19.000Z",
+      "summary": "The phone looks visually similar to the Pixel 10a, but it features a processor upgrade and a surprising change to the camera ring. more…",
+      "analysis": "Появились первые сведения о Google Pixel 11a, внешне напоминающего Pixel 10a. Основные новшества — обновлённый процессор и изменённое кольцо камеры. Это свидетельствует об эволюционном развитии бюджетной линейки Google без кардинальных переработок дизайна.",
+      "lang": "en",
+      "title_ru": "Pixel 11a, возможно, только что утекла из австралийского магазина электроники",
+      "summary_ru": "Телефон визуально похож на Pixel 10a, но имеет обновление процессора и неожиданное изменение кольца камеры."
+    },
     {
       "id": "fain_1na1spa",
       "title": "Quoting Hang Xu",
@@ -255,6 +267,16 @@
       "lang": "en"
     },
     {
+      "id": "fain_16niu1q",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_g6a3hp",
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
@@ -274,7 +296,9 @@
       "publishedAt": "2026-12-17T13:30:00.000Z",
       "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Кто несет ответственность за то, что ИИ-агент делает с вашими деньгами? Никто не уверен",
+      "summary_ru": "За последние несколько месяцев финансовые учреждения, включая Citibank, Bank of America и JPMorgan Chase, предупредили своих клиентов: если вы предоставите ИИ-агенту доступ к своему счету, не к нам с жалобами. По мере того как пользователи начинают предоставлять агентам доступ почти ко всему в своей жизни, учреждения добавляют в свои политики разделы, специально […]"
     },
     {
       "id": "fain_14p909s",
@@ -284,7 +308,9 @@
       "publishedAt": "2026-12-17T12:00:05.000Z",
       "summary": "Experts explain why open models don’t work quite like open source software.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "В этом году открытые модели переживали свой момент расцвета: вот что о них нужно знать",
+      "summary_ru": "Эксперты объясняют, почему открытые модели работают не совсем так, как программное обеспечение с открытым исходным кодом."
     },
     {
       "id": "fain_6fwc6i",
@@ -513,16 +539,6 @@
       "source": "9to5Google",
       "publishedAt": "2026-12-15T21:50:26.000Z",
       "summary": "If you didn’t get the chance to grab a Meta Quest 3S for Black Friday, or you just need a few stocking stuffers for your VR gamer kids or friends, now’s a great time to get in on the fun. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_zor9ky",
-      "title": "Chrome 159 for Googlebook brings 11 new features & improvements",
-      "url": "https://9to5google.com/2026/12/15/chrome-159-googlebook/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T21:34:34.000Z",
-      "summary": "Following the big OS update earlier this month, Google is rolling out Chrome 159 for Googlebooks. This version is now widely available via the Play Store. more…",
       "analysis": "",
       "lang": "en"
     }
