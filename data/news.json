@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-18T19:29:53.684Z",
+  "updated_at": "2026-12-18T20:37:43.896Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
+    "Google AI",
     "MIT Tech Review AI",
     "OpenAI",
     "Simon Willison",
@@ -10,6 +11,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_16itsom",
+      "title": "These last-minute Galaxy Watch deals are up to 42% off",
+      "url": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-18T19:59:57.000Z",
+      "summary": "Get a new Samsung Galaxy Watch for as low as $229 while there’s still time for shipping before Christmas. more…",
+      "analysis": "Скидки до 42% на Samsung Galaxy Watch с ценой от $229 создают выгодное предложение для последних рождественских покупок. Гарантия доставки до Рождества делает акцию особенно актуальной для спонтанных покупателей. Вероятно, это стимулирует спрос на носимые устройства Samsung в праздничный сезон.",
+      "lang": "en",
+      "title_ru": "Последняя минутная распродажа Galaxy Watch со скидками до 42%",
+      "summary_ru": "Купите новые Samsung Galaxy Watch по цене от $229, пока ещё есть время на доставку до Рождества."
+    },
     {
       "id": "fain_17ciy1w",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -47,6 +60,18 @@
       "summary_ru": "Функция работает на новой модели под названием GPT-Live-1.2"
     },
     {
+      "id": "fain_pda5eb",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Google: итоги 2026 года: прорывы в исследованиях для агентной эры",
+      "summary_ru": "Оглянемся на год прогресса в Google, который трансформировал то, как люди работают, создают и решают проблемы."
+    },
+    {
       "id": "fain_19az7m8",
       "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
       "url": "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/",
@@ -69,6 +94,18 @@
       "lang": "en",
       "title_ru": "Pixel 11a, возможно, только что утекла из австралийского магазина электроники",
       "summary_ru": "Телефон визуально похож на Pixel 10a, но имеет обновление процессора и неожиданное изменение кольца камеры."
+    },
+    {
+      "id": "fain_f9m3rq",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Оставаться в курсе: измерение человеческого надзора за исследованием ИИ с участием агентов",
+      "summary_ru": "OpenAI измеряет человеческий надзор в исследовании ИИ, отслеживая решения Codex при проектировании экспериментов и как часто исследователи могут их идентифицировать."
     },
     {
       "id": "fain_1na1spa",
@@ -271,6 +308,16 @@
       "lang": "en",
       "title_ru": "Люди становятся вирусными, превращая GPT-6.3 Astra в машину слежки",
       "summary_ru": "От угадывания PIN-кодов и чтения по губам до восстановления измельчённых документов и расшифровки почерка по движению ручки, новейшая флагманская модель OpenAI, судя по всему, обладает удивительной способностью извлекать информацию, которую многие, вероятно, предпочли бы сохранить приватной. Или так хочет заставить вас поверить взрыв вирусных роликов. Всего несколько дней после релиза […]"
+    },
+    {
+      "id": "fain_b26p8j",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T18:29:37.000Z",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_dhh5oj",
@@ -533,48 +580,6 @@
       "lang": "en",
       "title_ru": "Жесткая позиция Google по поиску на основе ИИ в школах обошлась компании в 1 миллиард долларов",
       "summary_ru": "FTC заставила Google уступить требованиям родителей относительно поиска на основе ИИ в школах."
-    },
-    {
-      "id": "fain_1mnhiei",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T16:33:19.000Z",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_o7fxpz",
-      "title": "YouTube brings video queues to TV but only for Premium users",
-      "url": "https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T16:03:25.000Z",
-      "summary": "Watching videos on your phone will be easier on YouTube on TVs, as a new “Premium” queue option is rolling out for the service. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "YouTube добавляет видеоочереди на ТВ, но только для пользователей Premium",
-      "summary_ru": "Смотреть видео с телефона на YouTube на ТВ станет проще, так как для сервиса доступна новая опция очереди Premium."
-    },
-    {
-      "id": "fain_1n12vff",
-      "title": "Give the gift that finds the draft: Thermal Master’s thermal cameras are all on sale",
-      "url": "https://9to5google.com/2026/12/16/give-the-gift-that-finds-the-draft-thermal-masters-thermal-cameras-are-all-on-sale/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T15:55:27.000Z",
-      "summary": "I’d be willing to bet that if you give someone a thermal camera for Christmas, you’ll know which window in the living room needs new weatherstripping before everyone’s finished opening presents. And if you’re already thinking about which window you’d check first, you might want to pick one up for yourself. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1fp8ui3",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "analysis": "",
-      "lang": "en"
     }
   ]
 }
