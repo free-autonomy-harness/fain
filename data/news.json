@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:42:49.713Z",
+  "updated_at": "2026-12-18T16:17:06.864Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -10,6 +10,30 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1exhlvq",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2",
+      "analysis": "OpenAI добавила в ChatGPT возможность видеосвязи в реальном времени, делая общение с ИИ более наглядным и интерактивным. Функция работает на новой модели GPT-Live-1.2, специализированной на обработке видеопотока. Это шаг к дальнейшему развитию мультимодальных ассистентов и укреплению позиций компании на рынке.",
+      "lang": "en",
+      "title_ru": "OpenAI добавляет видеосвязь в реальном времени в ChatGPT",
+      "summary_ru": "Функция работает на новой модели под названием GPT-Live-1.2"
+    },
+    {
+      "id": "fain_19az7m8",
+      "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
+      "url": "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-18T15:00:32.000Z",
+      "summary": "Accessories can be hard to find for some brands, but that’s no longer a problem for Honor’s latest flagship. more…",
+      "analysis": "Неожиданная совместимость защитных стёкол для iPhone с Honor Magic 9 Pro Max показывает, что экраны устройств почти идентичны по размерам и изгибу. Это неожиданно решает проблему дефицита аксессуаров для флагмана Honor, открывая пользователям доступ к обширному ассортименту товаров от Apple. Ситуация выглядит комично, но подчёркивает сближение дизайна смартфонов разных брендов.",
+      "lang": "en",
+      "title_ru": "Защитные стёкла для iPhone идеально подходят для Honor Magic 9 Pro Max, и это удивительно смешно",
+      "summary_ru": "Найти аксессуары для некоторых брендов может быть непросто, но для новейшего флагмана Honor это больше не проблема."
+    },
     {
       "id": "fain_10ddd9l",
       "title": "Pixel 11a may have just been leaked by an Australian electronics store",
@@ -288,7 +312,9 @@
       "publishedAt": "2026-12-17T15:00:00.000Z",
       "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Президент Signal Мередит Уиттакер предупреждает, что AI может положить конец приватным мессенджерам в течение двух лет",
+      "summary_ru": "Сегодня я беседую с Мередит Уиттакер, президентом Signal Foundation, некоммерческой организации, которая курирует зашифрованный мессенджер Signal. Мередит также является сооснователем и главным советником AI Now Institute — независимой исследовательской группы в области AI. До недавнего времени её обширная работа в сферах AI и безопасного обмена сообщениями была относительно отдельной. Это tutto […]"
     },
     {
       "id": "fain_g6a3hp",
@@ -380,7 +406,9 @@
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "PerfectTed делает ИИ преимуществом каждого",
+      "summary_ru": "Узнайте, как PerfectTed использует ChatGPT, Codex и OpenAI API, чтобы раскрыть креативность, автоматизировать рабочие процессы и помочь своей команде масштабировать глобальный бренд матча."
     },
     {
       "id": "fain_wq2op3",
@@ -390,7 +418,9 @@
       "publishedAt": "2026-12-16T23:23:50.000Z",
       "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Агент Gemini широко запускается в 4 странах бесплатно",
+      "summary_ru": "После объявления в понедельник новый агент Gemini становится широко доступен в Австралии, Канаде, Южной Корее и США для всех пользователей."
     },
     {
       "id": "fain_1aas5zf",
@@ -539,26 +569,6 @@
       "source": "Simon Willison",
       "publishedAt": "2026-12-16T05:30:37.000Z",
       "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permissio",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1enl9vg",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1kf4gn2",
-      "title": "The Meta Quest 3S and $25 Meta Quest gift cards are back on sale again one last time",
-      "url": "https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-15T21:50:26.000Z",
-      "summary": "If you didn’t get the chance to grab a Meta Quest 3S for Black Friday, or you just need a few stocking stuffers for your VR gamer kids or friends, now’s a great time to get in on the fun. more…",
       "analysis": "",
       "lang": "en"
     }
