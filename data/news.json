@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:11:03.961Z",
+  "updated_at": "2026-12-18T02:22:29.440Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -11,6 +11,28 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_rrszxz",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "analysis": "Строительство огромного центра обработки данных Meta в сельской Луизиане заставило местную компанию Entergy запросить одобрение семи новых газовых электростанций, что становится первым серьезным испытанием для нового разрешительного закона Конгресса. Эксперты предупреждают, что энергозатратные ИИ-проекты могут обременить ближайших жителей более высокими счетами за электроэнергию из-за расходов на новую инфраструктуру. Случай иллюстрирует растущее напряжение между развитием искусственного интеллекта и интересами местных сообществ.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1p5nn5v",
+      "title": "Google Gemini Titanium launches as AI model for advanced cybersecurity - Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2RrbEFLcFhxOHdTM3lHX3dWeWpBcDVoWGF1QTd1bVZ2dlZKb0ZNamNPXzJqUnh1UHVna3dseE9obFhiakxkNGdHdjRfWXJfWXNNWVo5TndmMVBIM0RCaFVKeHdKeGFuaDBzT0NDLUROaUd2RmJsSGpxWVpnWXkzTU1pWTlFNVdLUU5XWndVMUp3SEtQSTktd05NczlKOTRVUHU0TGhCSWFaMFpyRXppMjR3?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T02:00:05.000Z",
+      "summary": "Google Gemini Titanium launches as AI model for advanced cybersecurity &nbsp;&nbsp; Industry Odisha",
+      "analysis": "Google запустил специализированную ИИ-модель Gemini Titanium для расширенной кибербезопасности, что подчеркивает растущую роль генеративного ИИ в защите от угроз. Новое решение, вероятно, нацелено на автоматизацию обнаружения атак и укрепление безопасности корпоративных инфраструктур. Это усиливает конкуренцию на рынке ИИ для кибербезопасности и может ускорить внедрение автономных защитных систем.",
+      "lang": "en",
+      "title_ru": "Google Gemini Titanium запускается как модель ИИ для расширенной кибербезопасности - Industry Odisha",
+      "summary_ru": "Google Gemini Titanium запускается как модель ИИ для расширенной кибербезопасности Industry Odisha"
+    },
     {
       "id": "fain_lrms3w",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -564,43 +586,21 @@
       "publishedAt": "2026-12-17T17:37:21.000Z",
       "summary": "Anthropic Launches Claude Conjectures with Grants for Lab Testing &nbsp;&nbsp; Unite.AI",
       "analysis": "Anthropic запустила программу Claude Conjectures, выделяя гранты на лабораторное тестирование своих моделей. Инициатива направлена на поддержку независимых исследований безопасности и возможностей ИИ. Это укрепляет позиции компании в области ответственного разработки передовых языковых моделей.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_9h7kmx",
-      "title": "Mistral 5.0 Flash vs Gemini 4 Carbon: 48x Cost Gap - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zc01Va040TEl2dlVpUk5ibmtnSzBVa0ZHS1hlMzZHSk0tRjVDWC1KdUwwMkNsSEFRa01QQW1EMjFHdUZwNkNFVXRVT0NUOWQxM1J5dEdUMmJhbWJsd1U5WktWTklwUXMteTJLOFhmNW5MVmR2WVE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T17:23:24.000Z",
-      "summary": "Mistral 5.0 Flash vs Gemini 4 Carbon: 48x Cost Gap &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Согласно данным OrcaRouter, стоимость Mistral 5.0 Flash и Gemini 4 Carbon различается в 48 раз, что резко меняет расстановку сил на рынке LLM. Такой разрыв делает цену ключевым критерием при выборе модели для маршрутизации и масштабирования ИИ-сервисов. Компании всё чаще будут ориентироваться на соотношение цены и качества, а не только на гипотетическое превосходство флагманских моделей.",
       "lang": "en",
-      "title_ru": "Mistral 5.0 Flash против Gemini 4 Carbon: разрыв в затратах в 48 раз - OrcaRouter",
-      "summary_ru": "Mistral 5.0 Flash против Gemini 4 Carbon: разрыв в затратах в 48 раз OrcaRouter"
+      "title_ru": "Anthropic запускает Claude Conjectures с грантами на лабораторное тестирование - Unite.AI",
+      "summary_ru": "Anthropic запускает Claude Conjectures с грантами на лабораторное тестирование - Unite.AI"
     },
     {
-      "id": "fain_1p5p7kf",
-      "title": "Anthropic reveals trove of biological targets identified by AI - Axios",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHNxbFdnOHJXMGxtSkRubWlZSzBtZF9ucmpBbWJrZ3AwMGVQakRTSkF5aTdRalc0ZFJWNzlwYmQ0aFlVZDBFWTk2cmtZenE4U1FqR3ZNYlM0YXVIYmxXdXRka2w3SG9iN1puTTNicW5zZ0M1eDBRX0VaMHBhSS0zQ2F6STFZRDlIa1IzRzQ5NA?oc=5",
+      "id": "fain_1uiz0m0",
+      "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
       "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:19:10.000Z",
-      "summary": "Anthropic reveals trove of biological targets identified by AI &nbsp;&nbsp; Axios",
-      "analysis": "Anthropic сообщила о большом наборе биологических целей, идентифицированных с помощью ИИ, что значительно ускоряет поиск и разработку новых лекарственных средств. Это подтверждает растущую роль искусственного интеллекта в биомедицинских исследованиях и персонализированной терапии. Параллельно активизируются дискуссии о биобезопасности и необходимости ответственного применения таких мощных технологий.",
+      "publishedAt": "2026-12-17T17:33:48.000Z",
+      "summary": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. &nbsp;&nbsp; The New York Times",
+      "analysis": "Anthropic выпустил большой набор биологических гипотез, созданных ИИ, что демонстрирует растущую роль нейросетей в генерации научных идей. Это может ускорить постановку экспериментов и открытие новых закономерностей, хотя все предположения всё ещё требуют экспериментальной верификации. Сообщение подчёркивает потенциал моделей Claude в качестве инструментов поддержки исследователей.",
       "lang": "en",
-      "title_ru": "Anthropic раскрыла кладезь биологических целей, выявленных с помощью AI — Axios",
-      "summary_ru": "Anthropic раскрыла кладезь биологических целей, выявленных с помощью AI Axios"
-    },
-    {
-      "id": "fain_12ktmfa",
-      "title": "NemoChonk vs Gemini 4 Carbon: Open Weights vs Lead - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IRGFxT2lwRHlKNERGV3V3M2NiQzZJUjYzQkFWRzE1TmZDd2ZCWVNJTUNrYzRkbjF1YWY5ajN2TWVyRXU2Z2NxWHBic2taLWFwaHMzMWNlYXB4ZDZ6TzF4ZEpoQ013RmMwZVpB?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T17:17:37.000Z",
-      "summary": "NemoChonk vs Gemini 4 Carbon: Open Weights vs Lead &nbsp;&nbsp; OrcaRouter",
-      "analysis": "Новость освещает сравнение модели с открытыми весами NemoChonk и лидирующей проприетарной моделью Gemini 4 Carbon с использованием системы маршрутизации OrcaRouter. Это подчёркивает сокращение разрыва между открытыми и коммерческими решениями в области качества генерации. Гибкая маршрутизация позволяет выбирать оптимальную модель в зависимости от задачи, балансируя открытость, стоимость и производительность.",
-      "lang": "en",
-      "title_ru": "NemoChonk против Gemini 4 Carbon: Открытые веса против лидера — OrcaRouter",
-      "summary_ru": "NemoChonk против Gemini 4 Carbon: Открытые веса против лидера OrcaRouter"
+      "title_ru": "Anthropic опубликовал сокровищницу гипотез в биологии, сгенерированных A.I. - The New York Times",
+      "summary_ru": "Anthropic опубликовал сокровищницу гипотез в биологии, сгенерированных A.I. The New York Times"
     }
   ]
 }
