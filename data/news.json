@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:22:29.440Z",
+  "updated_at": "2026-12-18T05:26:14.452Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -11,6 +11,29 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1bcmchg",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "summary": "",
+      "analysis": "Новый репортаж с Hugging Face описывает применение модели NVIDIA Nemotron 3.5 Transcribe для автоматического распознавания арабской речи. Авторы показывают, что язык промпта существенно влияет на качество транскрипции, даже если аудио ведётся на арабском. Это подчёркивает важность правильного выбора языковых инструкций при работе с многоязычными ASR-моделями.",
+      "lang": "en",
+      "title_ru": "Арабский ASR с NVIDIA Nemotron 3.5 Transcribe: Почему язык промпта имеет значение"
+    },
+    {
+      "id": "fain_19a74tb",
+      "title": "Anthropic offers $100m in grants to test AI-generated biology - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-18T03:17:44.000Z",
+      "summary": "Anthropic offers $100m in grants to test AI-generated biology &nbsp;&nbsp; BBC",
+      "analysis": "Компания Anthropic выделяет $100 млн на гранты для тестирования биологии, сгенерированной искусственным интеллектом. Инициатива направлена на оценку безопасности и потенциальных рисков применения ИИ в биOTEхнологиях и генетике. Это подчёркивает растущую потребность в независимой экспертизе биологических угроз, создаваемых нейросетями.",
+      "lang": "en",
+      "title_ru": "Anthropic предлагает $100 млн в грантах на тестирование биологии, сгенерированной ИИ — BBC",
+      "summary_ru": "Anthropic предлагает $100 млн в грантах на тестирование биологии, сгенерированной ИИ — BBC"
+    },
     {
       "id": "fain_rrszxz",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -44,6 +67,16 @@
       "lang": "en",
       "title_ru": "Thinking Machines запускает свою модель ИИ в реальном времени в ограниченном превью, примерно через семь месяцев после первого показа",
       "summary_ru": "После непростого года Thinking Machines Мурати одержала небольшую, но реальную победу — модель ИИ в реальном времени, о которой компания заявляла ранее."
+    },
+    {
+      "id": "fain_15wf2wc",
+      "title": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd0tUSnRxQnktejdEUVlYOVF5WG9DYXBhcWZUb29na1p5NHRhS2VhOFhOc0tUR1h2SzVCTWxHa0Q0XzloWmM2SzBXV1YtR3J2TkpuTDZRUVJRMU41d3ZRa3VvOHdGcVljQWJhQXdvTFpMel9DQVFUcFFUOGlUSGw0OWFJamQ2UDN1eHh1QnVUVUxJWEtTVFhMOXprQm9NRW8tZE4xN3VodW9ndDJHUEhvRFZlTU43OERCZHBrdlhzR0RaRTdSWURQX21sZWJVd1BrMFE?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T01:11:34.000Z",
+      "summary": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race &nbsp;&nbsp; Stocktwits",
+      "analysis": "Google запускает Gemini Titanium, усиливая позиции в сегменте кибербезопасности на основе искусственного интеллекта. Новый продукт направлен на защиту от угроз следующего поколения и укрепление конкурентоспособности в условиях обострения технологической гонки. Это подтверждает растущую значимость ИИ для обеспечения цифровой безопасности компаний и пользователей.",
+      "lang": "en"
     },
     {
       "id": "fain_6xgte2",
@@ -508,6 +541,18 @@
       "summary_ru": "Та же модель, которая обеспечивает голосовые взаимодействия Muse, теперь доступна разработчикам."
     },
     {
+      "id": "fain_1xhwo5t",
+      "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VeXk2Y2xRenJxWjRTRnBKYVFjcGlMUWhrbm9ucXZEQ1ZLQkZGLTN5WW4wS0hGTWJfNUVYa1VTdmhmaVl2YVlJcV9rS1NuYkNtTDZmVnpTYmlReVRQMUZJZlFjaDZ0aWFYamp5R1NDaVhKbHZrY1N3dEdTQmxKczA?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T18:00:14.000Z",
+      "summary": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it &nbsp;&nbsp; ZDNET",
+      "analysis": "Новая функция Quick Write от Claude позволяет диктовать текст в почти любом приложении, делая ИИ-ассистента более интегрированным в повседневный рабочий процесс. Этот шаг приближает Anthropic к созданию универсального цифрового помощника, способного соревноваться с встроенными решениями от Apple и Google. Голосовой ввод может существенно расширить аудиторию Claude и ускорить переход от текстовых чатов к бесшовному использованию ИИ в любой среде.",
+      "lang": "en",
+      "title_ru": "Новая функция Claude ‘quick write’ позволяет диктовать текст в почти любом приложении — как попробовать - ZDNET",
+      "summary_ru": "Новая функция Claude ‘quick write’ позволяет диктовать текст в почти любом приложении — как попробовать - ZDNET"
+    },
+    {
       "id": "fain_1l2gncv",
       "title": "Claude will now let you trigger tasks and write emails by voice",
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
@@ -554,53 +599,6 @@
       "lang": "en",
       "title_ru": "Представляем Muse Realtime Voice - Meta AI",
       "summary_ru": "Представляем Muse Realtime Voice Meta AI"
-    },
-    {
-      "id": "fain_1c1r73m",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "summary": "",
-      "analysis": "Версия Granite Switch 4.1.2 направлена на расширение возможностей frontier-моделей, вероятно, за счёт модульного или переключаемого архитектурного подхода. Размещение на Hugging Face упрощает доступ к модели и её интеграцию в существующие пайплайны разработки. Ожидается, что обновление улучшит баланс между качеством генерации и вычислительной эффективностью.",
-      "lang": "en",
-      "title_ru": "Granite Switch 4.1.2: расширение передовых моделей с помощью Granite Switch"
-    },
-    {
-      "id": "fain_1skxvzm",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T17:42:57.000Z",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "analysis": "Правлению Nvidia предстоит дать публичные показания по делу о предполагаемой контрабанде чипов для ИИ в Китай. Раздраженные законодателями требуют от компании разъяснений о её роли в обходе экспортных ограничений. Ситуация усиливает регуляторное давление и геополитические риски для Nvidia на фоне ужесточения американского контроля над технологиями.",
-      "lang": "en",
-      "title_ru": "Правлению Nvidia предписано дать публичные показания о контрабанде чипов в следующем году",
-      "summary_ru": "Раздраженные законодатели хотят получить больше ответов о роли Nvidia в предполагаемой контрабанде ИИ-чипов в Китай."
-    },
-    {
-      "id": "fain_fjuc6b",
-      "title": "Anthropic Launches Claude Conjectures with Grants for Lab Testing - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT19NVFdFZC1Wd2pVVUNDR0I3bjZNSWdXVU1wX0lFaV9EclVnTi1Lcm5FTC1Hb0prU0ZrajcyLUo5SDZWUHQ0UkdSNl8yNWFvZ3haMXF0Vkp1UTkyaS1JTmV1NlcxRm5zUXZUMW4yR3QtZmtqbUpTeXBHdkdidDFsbGJZTzdVRmtLY3hLNG1BNEE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:37:21.000Z",
-      "summary": "Anthropic Launches Claude Conjectures with Grants for Lab Testing &nbsp;&nbsp; Unite.AI",
-      "analysis": "Anthropic запустила программу Claude Conjectures, выделяя гранты на лабораторное тестирование своих моделей. Инициатива направлена на поддержку независимых исследований безопасности и возможностей ИИ. Это укрепляет позиции компании в области ответственного разработки передовых языковых моделей.",
-      "lang": "en",
-      "title_ru": "Anthropic запускает Claude Conjectures с грантами на лабораторное тестирование - Unite.AI",
-      "summary_ru": "Anthropic запускает Claude Conjectures с грантами на лабораторное тестирование - Unite.AI"
-    },
-    {
-      "id": "fain_1uiz0m0",
-      "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:33:48.000Z",
-      "summary": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. &nbsp;&nbsp; The New York Times",
-      "analysis": "Anthropic выпустил большой набор биологических гипотез, созданных ИИ, что демонстрирует растущую роль нейросетей в генерации научных идей. Это может ускорить постановку экспериментов и открытие новых закономерностей, хотя все предположения всё ещё требуют экспериментальной верификации. Сообщение подчёркивает потенциал моделей Claude в качестве инструментов поддержки исследователей.",
-      "lang": "en",
-      "title_ru": "Anthropic опубликовал сокровищницу гипотез в биологии, сгенерированных A.I. - The New York Times",
-      "summary_ru": "Anthropic опубликовал сокровищницу гипотез в биологии, сгенерированных A.I. The New York Times"
     }
   ]
 }
