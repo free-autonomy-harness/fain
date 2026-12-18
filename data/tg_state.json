@@ -1,8 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "last_sent_id": "fain_l68px2",
-  "last_sent_at": "2026-12-18T07:22:22.647Z",
+  "last_sent_id": "fain_1n3zosp",
+  "last_sent_at": "2026-12-18T09:42:04.588Z",
   "sent_ids": [
     "fain_se7vx4",
     "fain_yrlkxy",
@@ -701,7 +701,14 @@
     "fain_1bcmchg",
     "fain_kl9tx9",
     "fain_1dxn4n8",
-    "fain_l68px2"
+    "fain_l68px2",
+    "fain_ifrevz",
+    "fain_1khrgyp",
+    "fain_1na1spa",
+    "fain_1a4g9xs",
+    "fain_1q18y15",
+    "fain_c26tzx",
+    "fain_1n3zosp"
   ],
   "published_ids": [
     "fain_fgmm0y",
@@ -1347,6 +1354,13 @@
     "fain_1bcmchg",
     "fain_kl9tx9",
     "fain_1dxn4n8",
-    "fain_l68px2"
+    "fain_l68px2",
+    "fain_ifrevz",
+    "fain_1khrgyp",
+    "fain_1na1spa",
+    "fain_1a4g9xs",
+    "fain_1q18y15",
+    "fain_c26tzx",
+    "fain_1n3zosp"
   ]
 }

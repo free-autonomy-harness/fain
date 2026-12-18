@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:19:03.092Z",
+  "updated_at": "2026-12-18T09:38:02.548Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -11,6 +11,73 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1n3zosp",
+      "title": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcl8ybWxxV3hXYVVnUUNJS0V3OEQ0N2ZhMFFyZDFjZzVnaUtGaEsxNTBkTHhIVkxqSXdYWkE3ODAtblZEYm9kTnRtUjFkTnJkVlJidEpzbXRFRVFTMWFieVkzX2JmcnRMaVNYbHJoOTFsczRqX0VlaG9GOUgxbUxHU3ZsNjg5N3pBWlZYUFZvcUtxVFZqdlRmb1NkQXRtcGRGNUlfQlMwOTVGMnQ0dHFBRGJZd2lIdG8?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T09:07:02.000Z",
+      "summary": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI &nbsp;&nbsp; PYMNTS.com",
+      "analysis": "Релиз моделей OpenAI-6.3 Astra и Gemini Titanium подтверждает обострение гонки в сегменте передовых ИИ-систем. Это может ускорить развитие генеративных технологий и сдвинуть баланс сил между ведущими игроками рынка. Одновременно растёт потребность в жёстком регулировании и контроле безопасности таких frontier-моделей.",
+      "lang": "en",
+      "title_ru": "OpenAI-6.3 Astra и Gemini Titanium в центре внимания насыщенной недели для Frontier AI - PYMNTS.com",
+      "summary_ru": "OpenAI-6.3 Astra и Gemini Titanium в центре внимания насыщенной недели для Frontier AI - PYMNTS.com"
+    },
+    {
+      "id": "fain_c26tzx",
+      "title": "Gemini Helium SKU Price: $1.50/$7.50, Not Flash-Lite - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QOE11ZjFZY2ZpUV9xRW5mOW1sXzN1Ukd2MnBpM3ZKSUx4cnpZbzhTWHR6SWJfSkhaUTMwNVZabzkyRENmXzlXZVhoZy1QY3p6Ry1VWVZrMzdlMDdCbVFCaW9xcmVCWXlqejFscmFZTUZ1QWc0RHlvZ2ljbzFQZw?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T08:52:01.000Z",
+      "summary": "Gemini Helium SKU Price: $1.50/$7.50, Not Flash-Lite &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Цены на Gemini Helium SKU ($1.50/$7.50) позиционируют модель как промежуточное решение между облегчёнными и полноценными вариантами. Явное уточнение «не Flash-Lite» подчёркивает ориентацию на задачи с более высокими требованиями к возможностям модели. Такой подход позволяет OrcaRouter/Gemini чётко сегментировать рынок для разработчиков с разными бюджетами и потребностями в производительности.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1q18y15",
+      "title": "Gemini Helium vs Gemini 4: Which Tier Do You Mean? - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10X2hqeUJmUS1TaUNpNGlmc2RRbDVRYk1tMmZfd3VDQks5NEthYTJkeEtGTjdGNzdoRzlZX0NOQWVCM0EtMEFTWUhmQ0pnaGpyZG1LQ2JZQmd1XzY0VHZzeHJqNVhJSDA?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T08:50:58.000Z",
+      "summary": "Gemini Helium vs Gemini 4: Which Tier Do You Mean? &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Обзор посвящен сравнению тарифных уровней Gemini Helium и Gemini 4 в экосистеме OrcaRouter, что актуально для пользователей, выбирающих подходящую конфигурацию ИИ-модели. Автор подчеркивает неопределенность в терминологии и необходимость уточнения, какой именно «тир» имеет в виду разработчик. Такой разбор помогает оптимизировать выбор между доступными вариантами в зависимости от задач и бюджета.",
+      "lang": "en",
+      "title_ru": "Gemini Helium vs Gemini 4: Какой уровень вы имеете в виду? - OrcaRouter",
+      "summary_ru": "Gemini Helium vs Gemini 4: Какой уровень вы имеете в виду? OrcaRouter"
+    },
+    {
+      "id": "fain_1a4g9xs",
+      "title": "Gemini Helium vs Gemini 4 Hydrogen: Same Rate Card - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQ3RqZGx1dXdjZjRONFA3SWxyVlIyM1ppcXRkYk5zMjlIcFlqdHFKaVpNcFBzUC05WXpsY2xmRzQ0R3lEczJRd2w3aGNmZVQ2UVdnc0NmNG5Hb1VHWFZaZTNhd0NseTh5bXA4SUU4R1hTN2s?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T08:49:43.000Z",
+      "summary": "Gemini Helium vs Gemini 4 Hydrogen: Same Rate Card &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Анализ показывает, что OrcaRouter унифицировал ценообразование для продуктов Gemini Helium и Gemini 4 Hydrogen, предлагая им один и тот же прайс-лист. Это может свидетельствовать о стратегии упрощения выбора для клиентов и сближении позиционирования различных линеек. При этом отсутствие деталей по производительности затрудняет оценку реальных различий между решениями.",
+      "lang": "en",
+      "title_ru": "Gemini Helium vs Gemini 4 Hydrogen: Те же тарифы — OrcaRouter",
+      "summary_ru": "Gemini Helium vs Gemini 4 Hydrogen: Те же тарифы OrcaRouter"
+    },
+    {
+      "id": "fain_1na1spa",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-18T08:03:51.000Z",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu , with the perfect illustration of working",
+      "analysis": "ИИ-инструменты для дизайна переворачивают привычный подход: вместо постепенного роста от простого MVP к сложному продукту они сразу генерируют широкий и избыточный функционал, который приходится урезать. Дизайнер всё реже решает, что создать, и всё чаще выбирает, что удалить из предложенного ИИ. В итоге роль специалиста смещается от созидания к деконструкции и фильтрации сгенерированных идей.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1khrgyp",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "analysis": "Вышел плагин llm-openai-via-codex 0.1a1 от Саймона Виллисона, обновлённый для совместимости с последними версиями LLM. Инструмент позволяет использовать существующие сессии OpenAI Codex или ChatGPT для доступа к моделям, при этом оплата списывается с текущей подписки пользователя. Это упрощает интеграцию и избавляет от необходимости настраивать отдельную систему выставления счетов.",
+      "lang": "en",
+      "summary_ru": "Релиз: llm-openai-via-codex 0.1a1. Я исправил этот плагин для совместимости с последними выпусками LLM. Он использует вашу существующую сессию OpenAI Codex/ChatGPT для обеспечения доступа к моделям, которые затем оплачиваются по вашей существующей подписке. Теги: openai, llm"
+    },
     {
       "id": "fain_l68px2",
       "title": "Anthropic offers up to $100M to test Claude's biology ideas - Mashable",
@@ -102,7 +169,9 @@
       "publishedAt": "2026-12-18T01:11:34.000Z",
       "summary": "Google Rolls Out Gemini Titanium Amid Intensifying AI Cybersecurity Race &nbsp;&nbsp; Stocktwits",
       "analysis": "Google запускает Gemini Titanium, усиливая позиции в сегменте кибербезопасности на основе искусственного интеллекта. Новый продукт направлен на защиту от угроз следующего поколения и укрепление конкурентоспособности в условиях обострения технологической гонки. Это подтверждает растущую значимость ИИ для обеспечения цифровой безопасности компаний и пользователей.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google запускает Gemini Titanium на фоне усиливающейся гонки в сфере ИИ-кибербезопасности - Stocktwits",
+      "summary_ru": "Google запускает Gemini Titanium на фоне усиливающейся гонки в сфере ИИ-кибербезопасности Stocktwits"
     },
     {
       "id": "fain_6xgte2",
@@ -229,7 +298,9 @@
       "publishedAt": "2026-12-17T21:56:23.000Z",
       "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
       "analysis": "Сенаторы США от обеих партий раскритиковали министра торговли Ховарда Лутника за неэффективный контроль за контрабандой чипов Nvidia в Китай и попытку переложить вину. Его оправдание перед конгрессменами вызвало скептицизм и вопросы о компетентности чиновника. Ситуация усиливает давление на ужесточение экспортного контроля над передовыми ИИ-технологиями.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Конгресс нашел человека, на которого они злее, чем на Дженсена Хуана",
+      "summary_ru": "Министр торговли Говард Лютник столкнулся со скептичным и часто откровенно презрительным двухпартийным_panel сенаторов с зарядом \"LFG\". Но в течение трех часов его попытка перенаправить обвинения в предполагаемой контрабанде передовых чипов Nvidia в Китай в основном не удалась. Сенаторы от обеих партий усомнились в его способности занимать этот пост, […]"
     },
     {
       "id": "fain_g0pfkx",
@@ -278,6 +349,18 @@
       "lang": "en",
       "title_ru": "Gemini 4 Neon против Opus 5.5: что выявил живой A/B тест Devin - OrcaRouter",
       "summary_ru": "Gemini 4 Neon против Opus 5.5: что выявил живой A/B тест Devin OrcaRouter"
+    },
+    {
+      "id": "fain_ifrevz",
+      "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU09MWFNQZXRjY0RxVTFOakZ0N2dRVEJqeWlLNk55VHoyNXRHd1I1OVhIQjYtMWJ4TGtURkFkYXdfUFoyOEdMMzhkZkllZDBqUnNQNnFtZmlpVzNUdjZMSXhOT2gwdFlyaFBXMkJpNXFjNGxDUUE?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T21:23:00.000Z",
+      "summary": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile &nbsp;&nbsp; Barron's",
+      "analysis": "Несмотря на наличие значительных денежных резервов, привлечение $17 млрд долга может помочь Anthropic сохранить ликвидность для финансирования вычислительной инфраструктуры и исследований. Использование заемных средств снижает необходимость в дополнительной эмиссии акций и позволяет оптимизировать налоговую нагрузку. Этот шаг сигнализирует о уверенности компании в будущих денежных потоках и готовности к долгосрочным капитальным вложениях в условиях жесткой конкуренции на рынке ИИ.",
+      "lang": "en",
+      "title_ru": "Почему Anthropic хочет $17 миллиардов долга, когда у него $250 миллиардов денежных резервов — Barron's",
+      "summary_ru": "Почему Anthropic хочет $17 миллиардов долга, когда у него $250 миллиардов денежных резервов Barron's"
     },
     {
       "id": "fain_1gpaul9",
@@ -517,90 +600,6 @@
       "lang": "en",
       "title_ru": "Mistral нацеливается на доминирование Китая в открытом ИИ с двумя новыми моделями",
       "summary_ru": "Французский стартап в области ИИ Mistral выпустил две более компактные, мощные модели с открытыми весами, которые соревнуются с китайскими конкурентами по производительности и эффективности, пока компания нацелена на лидерство на переднем крае ИИ."
-    },
-    {
-      "id": "fain_kl9tx9",
-      "title": "Anthropic Launches Claude Quick Write and Live Translation in Beta - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGVlNG91d1pqNkNVbHgwQkxSLXlGVEE4OHJaWDEzZDRQSEk5V3JHZlJPYlRKWFFIYXV6NVdHWDR5V0dySllYd0xuYXZvVExrcWtnQkxQUTZEby1mM2h6NHVCOHhwNmZoLUV3bE1vTFdyUURwTHVTdlFXZTN3bnE1amFtMTkyS0k5TkRPOWZCMndIQQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T18:23:03.000Z",
-      "summary": "Anthropic Launches Claude Quick Write and Live Translation in Beta &nbsp;&nbsp; Unite.AI",
-      "analysis": "Anthropic запускает в бета-тестировании функции Claude Quick Write и Live Translation, направленные на ускорение создания текстов и перевод в реальном времени. Это расширяет экосистему Claude и укрепляет позиции компании на рынке генеративного ИИ. Новые инструменты могут повысить продуктивность пользователей и ускорить внедрение ИИ в рутинные рабочие задачи.",
-      "lang": "en",
-      "title_ru": "Anthropic запускает Claude Quick Write и Live Translation в бета-версии - Unite.AI",
-      "summary_ru": "Anthropic запускает Claude Quick Write и Live Translation в бета-версии Unite.AI"
-    },
-    {
-      "id": "fain_mg9bel",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-17T18:12:25.000Z",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-      "analysis": "Новая функция Quick Write в десктопном приложении Claude позволяет диктовать текст напрямую в любые сторонние приложения и веб-сайты под Windows, Mac и Linux, минуя необходимость копирования из самого чат-бота. Это делает взаимодействие с ИИ более бесшовным и существенно ускоряет ввод текста в рабочих процессах. Таким образом, Anthropic расширяет экосистему Claude из отдельного интерфейса в системный уровень ввода.",
-      "lang": "en",
-      "title_ru": "Теперь вы можете использовать Claude для диктовки текста в других приложениях и на веб-сайтах",
-      "summary_ru": "Новая бета-функция quick write в приложении Claude для рабочего стола позволяет диктовать текст через ИИ прямо в других приложениях на Windows, Mac и Linux, вместо копирования диктовок из приложения Claude. После включения quick write в настройках Claude вы можете нажать на текстовое поле в […]"
-    },
-    {
-      "id": "fain_1mag0rr",
-      "title": "You can use Claude to dictate text in other apps and websites now - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T18:12:25.000Z",
-      "summary": "You can use Claude to dictate text in other apps and websites now &nbsp;&nbsp; The Verge",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Теперь вы можете использовать Claude для диктовки текста в других приложениях и на веб-сайтах — The Verge",
-      "summary_ru": "Теперь вы можете использовать Claude для диктовки текста в других приложениях и на веб-сайтах The Verge"
-    },
-    {
-      "id": "fain_dhh5oj",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:09:35.000Z",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "analysis": "Lovable выходит за рамки веб-разработки, позволяя пользователям создавать, тестировать и публиковать нативные приложения для iOS и Android с помощью ИИ. Это существенно снижает порог входа в мобильную разработку и ускоряет вывод продуктов в App Store и Google Play. Такое расширение укрепляет позиции платформы в сегменте no-code/low-code решений.",
-      "lang": "en",
-      "title_ru": "Lovable теперь позволяет vibe-кодить нативные приложения для iOS и Android",
-      "summary_ru": "Конструктор приложений на базе ИИ расширяет возможности за пределы веб-приложений, помогая пользователям создавать, тестировать и публиковать нативные мобильные приложения в магазинах приложений Apple и Google."
-    },
-    {
-      "id": "fain_u2uszi",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:00:31.000Z",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "analysis": "Мета открыла доступ к голосовой модели Muse для внешних разработчиков, позволяя интегрировать её в собственные приложения без обучения с нуля. Это расширяет возможности создания голосовых интерфейсов и укрепляет позиции компании на рынке Voice AI. Решение направлено на привлечение сторонних сервисов в экосистему Meta.",
-      "lang": "en",
-      "title_ru": "Meta’s Muse хочет стать голосом вашего приложения",
-      "summary_ru": "Та же модель, которая обеспечивает голосовые взаимодействия Muse, теперь доступна разработчикам."
-    },
-    {
-      "id": "fain_1xhwo5t",
-      "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it - ZDNET",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VeXk2Y2xRenJxWjRTRnBKYVFjcGlMUWhrbm9ucXZEQ1ZLQkZGLTN5WW4wS0hGTWJfNUVYa1VTdmhmaVl2YVlJcV9rS1NuYkNtTDZmVnpTYmlReVRQMUZJZlFjaDZ0aWFYamp5R1NDaVhKbHZrY1N3dEdTQmxKczA?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T18:00:14.000Z",
-      "summary": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it &nbsp;&nbsp; ZDNET",
-      "analysis": "Новая функция Quick Write от Claude позволяет диктовать текст в почти любом приложении, делая ИИ-ассистента более интегрированным в повседневный рабочий процесс. Этот шаг приближает Anthropic к созданию универсального цифрового помощника, способного соревноваться с встроенными решениями от Apple и Google. Голосовой ввод может существенно расширить аудиторию Claude и ускорить переход от текстовых чатов к бесшовному использованию ИИ в любой среде.",
-      "lang": "en",
-      "title_ru": "Новая функция Claude ‘quick write’ позволяет диктовать текст в почти любом приложении — как попробовать - ZDNET",
-      "summary_ru": "Новая функция Claude ‘quick write’ позволяет диктовать текст в почти любом приложении — как попробовать - ZDNET"
-    },
-    {
-      "id": "fain_1l2gncv",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T18:00:08.000Z",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "analysis": "Компания Anthropic расширяет голосовые возможности Claude, добавляя управление задачами, создание писем и живой перевод разговоров. Это делает Claude более универсальным помощником для повседневной продуктивности и межкультурной коммуникации. Обновление усиливает позиции Claude в сегменте голосовых ИИ-интерфейсов.",
-      "lang": "en",
-      "title_ru": "Claude теперь позволит запускать задачи и писать электронные письма голосом",
-      "summary_ru": "Claude теперь также может переводить разговор с другим человеком в реальном времени"
     }
   ]
 }
