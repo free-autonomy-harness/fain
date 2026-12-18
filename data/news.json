@@ -1,17 +1,62 @@
 {
-  "updated_at": "2026-12-18T00:27:33.894Z",
+  "updated_at": "2026-12-18T02:11:03.961Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Gemini & Frontier Radar",
-    "Google AI",
     "Hugging Face",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_lrms3w",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "analysis": "Компания Thinking Machines Мира Мурати запустила в ограниченном предварительном просмотре модель ИИ в режиме реального времени, примерно через семь месяцев после первого анонса. Для стартапа это небольшой, но значимый успех после сложного года, который подтверждает его способность доводить продукты до релиза. Выход модели может помочь компании закрепиться на высококонкурентном рынке генеративного ИИ.",
+      "lang": "en",
+      "title_ru": "Thinking Machines запускает свою модель ИИ в реальном времени в ограниченном превью, примерно через семь месяцев после первого показа",
+      "summary_ru": "После непростого года Thinking Machines Мурати одержала небольшую, но реальную победу — модель ИИ в реальном времени, о которой компания заявляла ранее."
+    },
+    {
+      "id": "fain_6xgte2",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "analysis": "Число индийских deep tech-стартапов, привлекающих первую инвестицию, в 2026 году снизилось на 53%, что иллюстрирует разрыв между технологическими амбициями страны и осторожностью местных венчурных инвесторов. Сложности с привлечением средств, с которыми сталкиваются такие компании, как Copperhead, показывают, что инвесторы не готовы брать на себя высокие риски, характерные для глубоких технологий. Это может замедлить развитие инновационной экосистемы Индии, если государственная поддержка не компенсирует дефицит частного капитала.",
+      "lang": "en",
+      "title_ru": "Амбиции Индии в сфере глубоких технологий сталкиваются с риск-аппетитом её венчурных инвесторов",
+      "summary_ru": "Трудности Copperhead с привлечением инвестиций возникают на фоне того, что количество индийских стартапов в сфере глубоких технологий, получивших первые инвестиции, сократилось на 53% в 2026 году."
+    },
+    {
+      "id": "fain_1txslfs",
+      "title": "Mistral 5 vs Gemini 4 Carbon: 19x Cheaper, 20 Pts Behind - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uTzFjVzJiN040TTZSZTNGalhlNmZfVERJS3UxaXN2V2NIVkxlWW43eFF5VHBaZFY1LWlfY1hJYXp2c0RFRjA1SFpWQlFhRENmUVZwdDRDd0E3QlB2TF9rYUFZSWV5b3NYczI4?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-18T01:01:18.000Z",
+      "summary": "Mistral 5 vs Gemini 4 Carbon: 19x Cheaper, 20 Pts Behind &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Mistral 5 предлагает существенное преимущество в стоимости, будучи в 19 раз дешевле Gemini 4 Carbon, но уступает ему на 20 баллов в показателях качества. Это делает модель Mistral привлекательным выбором для задач с ограниченным бюджетом, где первостепенна экономия ресурсов. Однако для приложений, требующих максимальной точности и производительности, Gemini 4 Carbon остаётся предпочтительным вариантом.",
+      "lang": "en",
+      "title_ru": "Mistral 5 против Gemini 4 Carbon: в 19 раз дешевле, на 20 баллов ниже - OrcaRouter",
+      "summary_ru": "Mistral 5 против Gemini 4 Carbon: в 19 раз дешевле, на 20 баллов ниже&nbsp;&nbsp; OrcaRouter"
+    },
+    {
+      "id": "fain_1ribtm2",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are reade",
+      "analysis": "Автор полагает, что генеративный ИИ наносит ущерб честным писателям, которые создают тексты трудоемким и эмоционально затратным способом, отдавая преимущество пользователям нейросетей, выдающим «полированный хлам». В результате талантливые авторы рискуют остаться без аудитории и признания, а читатели — получить контент низкого качества. Развитие ИИ тем самым ставит под угрозу ценность человеческого труда в литературе.",
+      "lang": "en"
+    },
     {
       "id": "fain_15tv2ln",
       "title": "Gemini Titanium Cybersecurity Model: 63% vs 140 Chrome Bugs - OrcaRouter",
@@ -32,7 +77,9 @@
       "publishedAt": "2026-12-17T23:24:51.000Z",
       "summary": "Google Unveils Gemini Titanium Cybersecurity Model &nbsp;&nbsp; THE ELEC, Korea Electronics Industry Media",
       "analysis": "Google анонсировал модель Gemini Titanium, предназначенную для задач кибербезопасности, что свидетельствует о расширении экосистемы Gemini на рынок InfoSec. Новое решение позволит автоматизировать обнаружение угроз и ускорить реагирование на инциденты в облачной среде. Это усилит конкурентоспособность Google в сегменте корпоративной защиты данных.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google представляет Gemini Titanium Cybersecurity Model — THE ELEC, Korea Electronics Industry Media",
+      "summary_ru": "Google представляет Gemini Titanium Cybersecurity Model THE ELEC, Korea Electronics Industry Media"
     },
     {
       "id": "fain_rjyngv",
@@ -53,7 +100,9 @@
       "publishedAt": "2026-12-17T22:32:19.000Z",
       "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags:",
       "analysis": "Автор в шутливом ключе использовал ИИ GPT-6.3 Astra, чтобы сравнить валлийские горы Брекон-Биконс с Grand Canyon, и выяснил, что они помещаются в каньон, только если перевернуть их вверх дном. Этот легкомысленный проект демонстрирует необычное применение нейросетей для визуализации географических размеров. Результат эксперимента оформлен в виде короткого видеоролика.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Горы Великобритании в Большом каньоне",
+      "summary_ru": "Инструмент: Горы Великобритании в Большом каньоне Когда несколько лет назад я посетил Большой каньон в Аризоне и заглянул в Южный край, одной из первых моих мыслей было подумать, влезли бы Бреккон Биконс в Уэльсе — крупнейшая горная цепь недалеко от Глостершира, где я вырос — в эту яму. Благодаря GPT-6.3 Astra и множеству промптов у меня теперь есть ответ! Да... если сначала перевернуть её вверх дном. Скачать видео (MP4) Теги:"
     },
     {
       "id": "fain_j4zuvy",
@@ -136,6 +185,18 @@
       "lang": "en",
       "title_ru": "OpenAI, по сообщениям, откладывает запуск умной колонки, пока обдумывает потенциальное использование в бизнесе",
       "summary_ru": "OpenAI отменила планы представить устройство в этом году."
+    },
+    {
+      "id": "fain_18sm1gm",
+      "title": "Gemini 4 Neon vs Opus 5.5: What Devin's Live A/B Found - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfRFo0czVEakxxdjRHR3dQRDF6c1dLbUNZeml0Yld2dFR0eWI4NVFKdzhrclJpRlJTLW11Zmx6dGhudS15M1RlU3BON29DVUt0cllJNDU4S012bGRjbk5hR1pzeHJycTVseGxNc2gyOVY5cDg?oc=5",
+      "source": "Gemini & Frontier Radar",
+      "publishedAt": "2026-12-17T21:28:46.000Z",
+      "summary": "Gemini 4 Neon vs Opus 5.5: What Devin's Live A/B Found &nbsp;&nbsp; OrcaRouter",
+      "analysis": "Живое A/B-тестирование Gemini 4 Neon и Opus 5.5 в рамках проекта Devin выявило заметные различия в точности и скорости обработки сложных задач. Результаты OrcaRouter помогают определить, какая модель лучше подходит для интеграции в autonomous AI-агенты и маршрутизаторы. Это даёт практическую основу для выбора оптимальной модели под конкретные продакшен-сценарії.",
+      "lang": "en",
+      "title_ru": "Gemini 4 Neon против Opus 5.5: что выявил живой A/B тест Devin - OrcaRouter",
+      "summary_ru": "Gemini 4 Neon против Opus 5.5: что выявил живой A/B тест Devin OrcaRouter"
     },
     {
       "id": "fain_1gpaul9",
@@ -444,7 +505,9 @@
       "publishedAt": "2026-12-17T18:00:08.000Z",
       "summary": "Claude will now let you trigger tasks and write emails by voice &nbsp;&nbsp; TechCrunch",
       "analysis": "Anthropic расширяет возможности Claude, добавляя голосовое управление для выполнения задач и написания электронных писем. Это шаг к более естественному взаимодействию с ИИ и позиционирует Claude как конкурента классическим голосовым ассистентам. Новая функция может ускорить рабочие процессы, но поднимает вопросы о точности распознавания речи и конфиденциальности данных.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Claude теперь позволит вам запускать задачи и писать электронные письма голосом",
+      "summary_ru": "Claude теперь позволит вам запускать задачи и писать электронные письма голосом"
     },
     {
       "id": "fain_ewe3zs",
@@ -454,7 +517,9 @@
       "publishedAt": "2026-12-17T18:00:01.000Z",
       "summary": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch &nbsp;&nbsp; CNBC",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Anthropic объявляет о новых голосовых функциях через несколько дней после резонансного запуска Skydive от OpenAI — CNBC",
+      "summary_ru": "Anthropic объявляет о новых голосовых функциях через несколько дней после резонансного запуска Skydive от OpenAI — CNBC"
     },
     {
       "id": "fain_a7swjf",
@@ -536,66 +601,6 @@
       "lang": "en",
       "title_ru": "NemoChonk против Gemini 4 Carbon: Открытые веса против лидера — OrcaRouter",
       "summary_ru": "NemoChonk против Gemini 4 Carbon: Открытые веса против лидера OrcaRouter"
-    },
-    {
-      "id": "fain_4trgm7",
-      "title": "Introducing Claude Conjectures - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:02:10.000Z",
-      "summary": "Introducing Claude Conjectures &nbsp;&nbsp; Anthropic",
-      "analysis": "Anthropic анонсировала Claude Conjectures, что, судя по названию, связано с развитием способностей Claude к формулированию и проверке гипотез. Инициатива, вероятно, улучшит качество рассуждений модели в сложных аналитических и исследовательских задачах. Этот шаг подтверждает стремление компании усилить позиции Claude на рынке больших языковых моделей.",
-      "lang": "en",
-      "title_ru": "Представляем Claude Conjectures - Anthropic",
-      "summary_ru": "Представляем Claude Conjectures — Anthropic"
-    },
-    {
-      "id": "fain_1uiz0m0",
-      "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:00:07.000Z",
-      "summary": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. &nbsp;&nbsp; The New York Times",
-      "analysis": "Компания Anthropic выпустила обширную подборку биологических гипотез, созданных искусственным интеллектом, что свидетельствует об всё большем участии нейросетей в научных исследованиях. Такие гипотезы могут ускорить поиск новых направлений для экспериментов, но требуют обязательной эмпирической проверки. Шаг подчёркивает потенциал моделей Claude в автоматизации этапов формирования научных идей.",
-      "lang": "en",
-      "title_ru": "Anthropic опубликовала набор гипотез по биологии, сгенерированных искусственным интеллектом - The New York Times",
-      "summary_ru": "Anthropic опубликовала набор гипотез по биологии, сгенерированных искусственным интеллектом The New York Times"
-    },
-    {
-      "id": "fain_1p5nn5v",
-      "title": "Google Gemini Titanium launches as AI model for advanced cybersecurity - Industry Odisha",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2RrbEFLcFhxOHdTM3lHX3dWeWpBcDVoWGF1QTd1bVZ2dlZKb0ZNamNPXzJqUnh1UHVna3dseE9obFhiakxkNGdHdjRfWXJfWXNNWVo5TndmMVBIM0RCaFVKeHdKeGFuaDBzT0NDLUROaUd2RmJsSGpxWVpnWXkzTU1pWTlFNVdLUU5XWndVMUp3SEtQSTktd05NczlKOTRVUHU0TGhCSWFaMFpyRXppMjR3?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T17:00:05.000Z",
-      "summary": "Google Gemini Titanium launches as AI model for advanced cybersecurity &nbsp;&nbsp; Industry Odisha",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Google Gemini Titanium запускается как ИИ-модель для передовой кибербезопасности - Industry Odisha",
-      "summary_ru": "Google Gemini Titanium запускается как ИИ-модель для передовой кибербезопасности Industry Odisha"
-    },
-    {
-      "id": "fain_umlxhz",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "analysis": "Новое приложение Google Finance для iOS позволяет отслеживать инвестиционные портфели в режиме реального времени и получать мгновенную аналитику на базе искусственного интеллекта. Запуск на платформе Apple расширяет аудиторию сервиса и усиливает конкуренцию на рынке мобильных финансовых инструментов.",
-      "lang": "en",
-      "title_ru": "Попробуйте новое приложение Google Finance на iOS для получения рыночных данных в реальном времени и мгновенных инсайтов.",
-      "summary_ru": "Новое приложение Google Finance теперь доступно на iOS. Отслеживайте инвестиционные портфели с данными в реальном времени и получайте мгновенные инсайты на базе ИИ. Скачайте приложение уже сегодня."
-    },
-    {
-      "id": "fain_1j8vs8o",
-      "title": "Anthropic's AI agents make tens of thousands of possible breakthroughs in biology - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemdRaGplTUFPU1B5eFktY3hDSUdZNmlFbmE0SmhtdmFWbGstMFBlV0k4MVFhSzlnM1lTencxX2psM2trM1ZiRUZ0TWFRSXl3UFBETmU3c3BzRzlfd0tLSGd1VXp5eTlqYThIT0xaSmQ4cGl4YmtmWmh1LWxJbmdSbXNkZkYyblFBZnhnb2dQUm1yZkhGeDRNeURhdDFwXzVfLUtxVkpybDYwZy1sNEE?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Anthropic's AI agents make tens of thousands of possible breakthroughs in biology &nbsp;&nbsp; Fortune",
-      "analysis": "ИИ-агенты Anthropic предлагают десятки тысяч потенциальных прорывов в биологии, что подчёркивает растущее влияние искусственного интеллекта на ускорение научных открытий. Такие достижения могут существенно сократить сроки разработки лекарств и изучения клеточных процессов. При этом результаты требуют тщательной экспериментальной верификации перед практическим применением.",
-      "lang": "en",
-      "title_ru": "AI-агенты Anthropic совершают десятки тысяч возможных прорывов в биологии — Fortune",
-      "summary_ru": "AI-агенты Anthropic совершают десятки тысяч возможных прорывов в биологии &nbsp;&nbsp; Fortune"
     }
   ]
 }
