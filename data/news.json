@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:26:14.452Z",
+  "updated_at": "2026-12-18T07:19:03.092Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -11,6 +11,30 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_l68px2",
+      "title": "Anthropic offers up to $100M to test Claude's biology ideas - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-18T06:55:02.000Z",
+      "summary": "Anthropic offers up to $100M to test Claude's biology ideas &nbsp;&nbsp; Mashable",
+      "analysis": "Anthropic выделяет до 100 млн долларов на экспериментальную проверку биологических идей, сгенерированных нейросетью Claude. Инициатива подчеркивает растущую роль ИИ в формулировании научных гипотез и ускорении биологических исследований. Такой шаг может стать важным прецедентом сотрудничества искусственного интеллекта и ученых.",
+      "lang": "en",
+      "title_ru": "Anthropic предлагает до $100 млн на тестирование биологических идей Claude — Mashable",
+      "summary_ru": "Anthropic предлагает до $100 млн на тестирование биологических идей Claude Mashable"
+    },
+    {
+      "id": "fain_1dxn4n8",
+      "title": "Anthropic debates whether AI chatbot might deserve rights - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-18T05:21:05.000Z",
+      "summary": "Anthropic debates whether AI chatbot might deserve rights &nbsp;&nbsp; Financial Times",
+      "analysis": "Дискуссии Anthropic о возможных правах для ИИ-чата означают сдвиг от вопросов безопасности к проблеме морального и правового статуса искусственного интеллекта. Такие рассуждения могут заложить основу для будущего регулирования продвинутых моделей, хотя пока остаются преимущественно теоретическими. Признание каких-либо прав у Claude стало бы прецедентом для всей отрасли.",
+      "lang": "en",
+      "title_ru": "Anthropic обсуждает, заслуживает ли ИИ-чатбот прав — Financial Times",
+      "summary_ru": "Anthropic обсуждает, заслуживает ли ИИ-чатбот прав Financial Times"
+    },
     {
       "id": "fain_1bcmchg",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -42,7 +66,9 @@
       "publishedAt": "2026-12-18T02:01:55.000Z",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
       "analysis": "Строительство огромного центра обработки данных Meta в сельской Луизиане заставило местную компанию Entergy запросить одобрение семи новых газовых электростанций, что становится первым серьезным испытанием для нового разрешительного закона Конгресса. Эксперты предупреждают, что энергозатратные ИИ-проекты могут обременить ближайших жителей более высокими счетами за электроэнергию из-за расходов на новую инфраструктуру. Случай иллюстрирует растущее напряжение между развитием искусственного интеллекта и интересами местных сообществ.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Массивный центр обработки данных Meta для ИИ ставит под испытание новый закон Конгресса о выдаче разрешений",
+      "summary_ru": "Для питания запланированного центра обработки данных Meta в сельской Луизиане местная коммунальная компания Entergy хочет построить семь новых газовых электростанций. Это вопиющий пример того, как энергозатратный ИИ может обременить близлежащих жителей более высокими счетами за электроэнергию, когда коммунальные компании пытаются компенсировать затраты на строительство новой инфраструктуры. Комиссия Луизианы по общественным службам (LPSC) одобрила Entergy […]"
     },
     {
       "id": "fain_1p5nn5v",
@@ -493,6 +519,18 @@
       "summary_ru": "Французский стартап в области ИИ Mistral выпустил две более компактные, мощные модели с открытыми весами, которые соревнуются с китайскими конкурентами по производительности и эффективности, пока компания нацелена на лидерство на переднем крае ИИ."
     },
     {
+      "id": "fain_kl9tx9",
+      "title": "Anthropic Launches Claude Quick Write and Live Translation in Beta - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGVlNG91d1pqNkNVbHgwQkxSLXlGVEE4OHJaWDEzZDRQSEk5V3JHZlJPYlRKWFFIYXV6NVdHWDR5V0dySllYd0xuYXZvVExrcWtnQkxQUTZEby1mM2h6NHVCOHhwNmZoLUV3bE1vTFdyUURwTHVTdlFXZTN3bnE1amFtMTkyS0k5TkRPOWZCMndIQQ?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-17T18:23:03.000Z",
+      "summary": "Anthropic Launches Claude Quick Write and Live Translation in Beta &nbsp;&nbsp; Unite.AI",
+      "analysis": "Anthropic запускает в бета-тестировании функции Claude Quick Write и Live Translation, направленные на ускорение создания текстов и перевод в реальном времени. Это расширяет экосистему Claude и укрепляет позиции компании на рынке генеративного ИИ. Новые инструменты могут повысить продуктивность пользователей и ускорить внедрение ИИ в рутинные рабочие задачи.",
+      "lang": "en",
+      "title_ru": "Anthropic запускает Claude Quick Write и Live Translation в бета-версии - Unite.AI",
+      "summary_ru": "Anthropic запускает Claude Quick Write и Live Translation в бета-версии Unite.AI"
+    },
+    {
       "id": "fain_mg9bel",
       "title": "You can use Claude to dictate text in other apps and websites now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
@@ -563,42 +601,6 @@
       "lang": "en",
       "title_ru": "Claude теперь позволит запускать задачи и писать электронные письма голосом",
       "summary_ru": "Claude теперь также может переводить разговор с другим человеком в реальном времени"
-    },
-    {
-      "id": "fain_6xvjqv",
-      "title": "Claude will now let you trigger tasks and write emails by voice - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhnRWxvZXFBMkdKeXpZLW1Sc1ZTZlc2cnkzb05PeTV5dWVwSFFaRTF2dzZsVTZ6eTNRN3Z3RGZjak9TWTdaMUlmWnU4dy1MYUtRTUpCYlBHSWlibDhDLUYyWkhiVWZFUU94RW5rcU1uWTdHdDg4Q2tua0VvTnp1MllyczhJWWM2dUxtOUlST05tcjJtRHZXWExmaWZ1M2s?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T18:00:08.000Z",
-      "summary": "Claude will now let you trigger tasks and write emails by voice &nbsp;&nbsp; TechCrunch",
-      "analysis": "Anthropic расширяет возможности Claude, добавляя голосовое управление для выполнения задач и написания электронных писем. Это шаг к более естественному взаимодействию с ИИ и позиционирует Claude как конкурента классическим голосовым ассистентам. Новая функция может ускорить рабочие процессы, но поднимает вопросы о точности распознавания речи и конфиденциальности данных.",
-      "lang": "en",
-      "title_ru": "Claude теперь позволит вам запускать задачи и писать электронные письма голосом",
-      "summary_ru": "Claude теперь позволит вам запускать задачи и писать электронные письма голосом"
-    },
-    {
-      "id": "fain_ewe3zs",
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-17T18:00:01.000Z",
-      "summary": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch &nbsp;&nbsp; CNBC",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Anthropic объявляет о новых голосовых функциях через несколько дней после резонансного запуска Skydive от OpenAI — CNBC",
-      "summary_ru": "Anthropic объявляет о новых голосовых функциях через несколько дней после резонансного запуска Skydive от OpenAI — CNBC"
-    },
-    {
-      "id": "fain_a7swjf",
-      "title": "Introducing Muse Realtime Voice - Meta AI",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IT3JMZlVyNVZNS2FZYXNWbXpPWGpvS1J3cmtibXR1dW51VDZaLV9UNDJ0bE5mRmVmSWtWUEZuVmZzcXgwVmlodEpLdS1RbElFVlR4a3JCT2ltMDlTNEE?oc=5",
-      "source": "Gemini & Frontier Radar",
-      "publishedAt": "2026-12-17T17:57:33.000Z",
-      "summary": "Introducing Muse Realtime Voice &nbsp;&nbsp; Meta AI",
-      "analysis": "Meta AI анонсировала Muse Realtime Voice — новую систему для общения с искусственным интеллектом в режиме реального времени через голос. Релиз усиливает позиции компании на рынке мультимодальных ассистентов и усиливает конкуренцию с решениями вроде Realtime API от OpenAI. Ожидается, что технология ускорит внедрение голосовых интерфейсов в потребительских и корпоративных продуктах Meta.",
-      "lang": "en",
-      "title_ru": "Представляем Muse Realtime Voice - Meta AI",
-      "summary_ru": "Представляем Muse Realtime Voice Meta AI"
     }
   ]
 }
