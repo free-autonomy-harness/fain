@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:04:52.264Z",
+  "updated_at": "2026-12-18T14:42:49.713Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -76,6 +76,16 @@
       "publishedAt": "2026-12-18T00:27:27.000Z",
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are reade",
       "analysis": "Автор полагает, что генеративный ИИ наносит ущерб честным писателям, которые создают тексты трудоемким и эмоционально затратным способом, отдавая преимущество пользователям нейросетей, выдающим «полированный хлам». В результате талантливые авторы рискуют остаться без аудитории и признания, а читатели — получить контент низкого качества. Развитие ИИ тем самым ставит под угрозу ценность человеческого труда в литературе.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_j4zuvy",
+      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T22:31:48.000Z",
+      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+      "analysis": "",
       "lang": "en"
     },
     {
@@ -218,7 +228,9 @@
       "publishedAt": "2026-12-17T18:09:35.000Z",
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Lovable теперь позволяет vibe-code нативные приложения iOS и Android",
+      "summary_ru": "AI-конструктор приложений расширяется за пределы веб-приложений, помогая пользователям создавать, тестировать и отправлять нативные мобильные приложения в магазины приложений Apple и Google"
     },
     {
       "id": "fain_u2uszi",
@@ -264,7 +276,9 @@
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Pocket заявляет о продаже 600 тысяч устройств, готовясь запустить агента для автоматизации работы",
+      "summary_ru": "Pocket имеет текущую годовую выручку по темпу запуска в размере 200 миллионов долларов, по сравнению с 100 миллионами ранее в этом году, и программное обеспечение составляет от 30% до 40% его выручки."
     },
     {
       "id": "fain_16niu1q",
@@ -330,7 +344,9 @@
       "publishedAt": "2026-12-17T09:40:09.000Z",
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Эти 10 диаграмм показывают, что изменилось в ИИ в 2026 году",
+      "summary_ru": "Это был безумный год для ИИ. Технология используется для запуска масштабных кибератак по всему миру, решения одних из самых сложных задач математики и даже самосовершенствования. В то же время бума в сфере ИИ продолжает концентрировать власть среди горстки стран и компаний, при этом Китай быстро догоняет…"
     },
     {
       "id": "fain_1wyjnyk",
@@ -340,7 +356,9 @@
       "publishedAt": "2026-12-17T04:53:24.000Z",
       "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Как Higgsfield создал быстрорастущий бизнес вокруг ИИ-видео",
+      "summary_ru": "Сооснователь Higgsfield объясняет, что стимулирует быстрый рост стартапа в области ИИ-видео и как он намерен опережать конкурентов."
     },
     {
       "id": "fain_1tswbzx",
@@ -350,7 +368,9 @@
       "publishedAt": "2026-12-17T01:09:22.000Z",
       "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Meta’s Muse теперь может создавать изображения и видео, так что приготовьтесь к праздничному AI-шлаку",
+      "summary_ru": "Пользователи агента Meta's Muse теперь могут генерировать изображения и видео и делиться ими в различных приложениях гиганта социальных сетей."
     },
     {
       "id": "fain_wia0uf",
