@@ -68,6 +68,13 @@ export function showEmptyFeedStatus() {
   }
 }
 
+export function showNoResultsStatus() {
+  const feedEl = document.getElementById("news-feed");
+  if (!feedEl) return;
+  const dict = t();
+  feedEl.innerHTML = `<div class="status-line">${dict.noResults}</div>`;
+}
+
 export function updateFooterTimestamp(isoDate) {
   const el = document.getElementById("updated-date");
   if (!el || !isoDate) return;

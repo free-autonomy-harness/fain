@@ -84,6 +84,8 @@ export const I18N = {
     syncing: "синхронизация потока...",
     allRead: "все новости прочитаны",
     emptyFeed: "нет свежих новостей",
+    searchPlaceholder: "Поиск по новостям…",
+    noResults: "Ничего не найдено",
     updated: "обновлено:",
     time: {
       justNow: "только что",
@@ -142,6 +144,8 @@ export const I18N = {
     syncing: "synchronizing feed...",
     allRead: "all news read",
     emptyFeed: "no recent news",
+    searchPlaceholder: "Search news…",
+    noResults: "Nothing found",
     updated: "updated:",
     time: {
       justNow: "just now",
@@ -200,6 +204,8 @@ export const I18N = {
     syncing: "正在同步资讯流...",
     allRead: "所有资讯已读",
     emptyFeed: "暂无最新资讯",
+    searchPlaceholder: "搜索资讯…",
+    noResults: "未找到结果",
     updated: "更新于:",
     time: {
       justNow: "刚刚",
@@ -371,6 +377,22 @@ export async function fetchAndSyncNews(cachedItems, readMap, now = Date.now(), p
   } catch {}
 
   return { updatedItems, lastUpdated };
+}
+
+// Поиск по ленте: подстрока без учёта регистра в заголовке и описании.
+// Пустой (или состоящий из пробелов) запрос возвращает ленту без изменений.
+export function filterNewsItems(items, query) {
+  if (!Array.isArray(items)) return [];
+
+  const normalizedQuery = typeof query === "string" ? query.trim().toLowerCase() : "";
+  if (normalizedQuery === "") return items;
+
+  return items.filter(item => {
+    if (!item) return false;
+    const title = typeof item.title === "string" ? item.title.toLowerCase() : "";
+    const summary = typeof item.summary === "string" ? item.summary.toLowerCase() : "";
+    return title.includes(normalizedQuery) || summary.includes(normalizedQuery);
+  });
 }
 
 export function markNewsIdAsRead(id) {

@@ -415,6 +415,37 @@ html, body {
   border-bottom-color: var(--text-main);
 }
 
+/* Поиск по ленте */
+.news-search {
+  margin-bottom: 22px;
+}
+
+.news-search-input {
+  width: 100%;
+  background-color: var(--analysis-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  outline: none;
+  appearance: none;
+  transition: border-color 0.15s ease;
+}
+
+.news-search-input:focus {
+  border-color: var(--text-dim);
+}
+
+.news-search-input::placeholder {
+  color: var(--text-dim);
+}
+
+.news-search-input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+
 .status-line {
   text-align: center;
   color: var(--text-dim);

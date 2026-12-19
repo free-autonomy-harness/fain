@@ -1,12 +1,17 @@
 import { applyUserPreferences, initAsciiSineWaves, initTopPanel } from "./ui.js";
-import { getLocalCacheState, fetchAndSyncNews, t } from "./data.js";
-import { renderFeed, showEmptyFeedStatus, updateFooterTimestamp } from "./feed.js";
+import { getLocalCacheState, fetchAndSyncNews, filterNewsItems, t } from "./data.js";
+import { renderFeed, showEmptyFeedStatus, showNoResultsStatus, updateFooterTimestamp } from "./feed.js";
+
+// Текущее состояние ленты и активный поисковый запрос
+let feedItems = [];
+let activeSearchQuery = "";
 
 document.addEventListener("DOMContentLoaded", () => {
   applyUserPreferences();
   applyStaticTranslations();
   initTopPanel();
   initAsciiSineWaves();
+  initNewsSearch();
   initNewsFeed();
 });
 
@@ -29,6 +34,47 @@ function applyStaticTranslations() {
   if (updatedLabel) {
     updatedLabel.textContent = dict.updated;
   }
+
+  const searchInput = document.getElementById("news-search");
+  if (searchInput) {
+    searchInput.placeholder = dict.searchPlaceholder;
+    searchInput.setAttribute("aria-label", dict.searchPlaceholder);
+  }
+}
+
+// Поиск по ленте: фильтрация в реальном времени по подстроке в заголовке и описании
+function initNewsSearch() {
+  const searchInput = document.getElementById("news-search");
+  if (!searchInput) return;
+
+  // «input» — ввод с клавиатуры, «search» — нативный крестик поля type="search"
+  const onSearchInput = () => applyNewsSearch(searchInput.value);
+  searchInput.addEventListener("input", onSearchInput);
+  searchInput.addEventListener("search", onSearchInput);
+}
+
+// Очистка поля возвращает ленту; запрос переживает синхронизацию (applyActiveSearch ниже)
+function applyNewsSearch(rawQuery) {
+  activeSearchQuery = typeof rawQuery === "string" ? rawQuery : "";
+
+  if (feedItems.length === 0) return; // лента ещё не отрисована — рендерит initNewsFeed
+
+  // readMap перечитываем при каждом поиске: прочитанное не должно «возвращаться»
+  const { readMap } = getLocalCacheState(Date.now());
+  const query = activeSearchQuery.trim();
+
+  if (query === "") {
+    renderFeed(feedItems, readMap);
+    return;
+  }
+
+  // Совпадения только среди прочитанных — видимый результат пуст, показываем «Ничего не найдено»
+  const visibleMatches = filterNewsItems(feedItems, query).filter(item => !readMap[item.id]);
+  if (visibleMatches.length > 0) {
+    renderFeed(visibleMatches, readMap);
+  } else {
+    showNoResultsStatus();
+  }
 }
 
 async function initNewsFeed() {
@@ -39,7 +85,8 @@ async function initNewsFeed() {
 
   // Мгновенно показываем закэшированные непрочитанные новости
   if (cachedItems.length > 0) {
-    renderFeed(cachedItems, readMap);
+    feedItems = cachedItems;
+    renderFeedWithSearch(cachedItems, readMap);
     updateFooterTimestamp(lastUpdated);
     renderedFromCache = true;
   }
@@ -52,7 +99,8 @@ async function initNewsFeed() {
       now
     );
     if (updatedItems.length > 0) {
-      renderFeed(updatedItems, readMap);
+      feedItems = updatedItems;
+      renderFeedWithSearch(updatedItems, readMap);
       updateFooterTimestamp(newTimestamp);
     } else if (!renderedFromCache) {
       // Пустой JSON — честный empty-state, а не «все новости прочитаны»
@@ -66,4 +114,13 @@ async function initNewsFeed() {
   if (!renderedFromCache) {
     showEmptyFeedStatus();
   }
+}
+
+// Рендер ленты с учётом активного запроса: запрос мог быть введён до завершения синхронизации
+function renderFeedWithSearch(items, readMap) {
+  if (activeSearchQuery.trim() !== "") {
+    applyNewsSearch(activeSearchQuery);
+    return;
+  }
+  renderFeed(items, readMap);
 }
