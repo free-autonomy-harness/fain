@@ -19,6 +19,34 @@ export function getCacheKey(base, lang) {
   return `${base}_${lang}`;
 }
 
+// Значение select'а фильтра источников, соответствующее «все источники»
+export const ALL_SOURCES_VALUE = "all";
+
+// Список источников из данных news.json: union поля sources и источников
+// items, отсортированный так же, как в scripts/update_news.mjs ([].sort()).
+export function collectSources(newsData) {
+  const names = new Set();
+  if (newsData && Array.isArray(newsData.sources)) {
+    for (const name of newsData.sources) {
+      if (typeof name === "string" && name.trim() !== "") names.add(name);
+    }
+  }
+  const items = newsData && Array.isArray(newsData.items) ? newsData.items : [];
+  for (const item of items) {
+    if (item && typeof item.source === "string" && item.source.trim() !== "") {
+      names.add(item.source);
+    }
+  }
+  return [...names].sort();
+}
+
+// Новости только выбранного источника; ALL_SOURCES_VALUE возвращает всю ленту
+export function filterBySource(items, source) {
+  const list = Array.isArray(items) ? items : [];
+  if (!source || source === ALL_SOURCES_VALUE) return list;
+  return list.filter(item => item && item.source === source);
+}
+
 export function normalizePreferences(preferences = {}, fallbackLang = "ru") {
   const lang = SUPPORTED_LANGUAGES.includes(preferences.lang)
     ? preferences.lang
@@ -84,6 +112,9 @@ export const I18N = {
     syncing: "синхронизация потока...",
     allRead: "все новости прочитаны",
     emptyFeed: "нет свежих новостей",
+    emptySource: "в этом источнике нет новостей",
+    allSources: "все источники",
+    sourceFilterAria: "фильтр ленты по источнику",
     updated: "обновлено:",
     time: {
       justNow: "только что",
@@ -142,6 +173,9 @@ export const I18N = {
     syncing: "synchronizing feed...",
     allRead: "all news read",
     emptyFeed: "no recent news",
+    emptySource: "no news from this source",
+    allSources: "all sources",
+    sourceFilterAria: "filter feed by source",
     updated: "updated:",
     time: {
       justNow: "just now",
@@ -200,6 +234,9 @@ export const I18N = {
     syncing: "正在同步资讯流...",
     allRead: "所有资讯已读",
     emptyFeed: "暂无最新资讯",
+    emptySource: "该来源暂无资讯",
+    allSources: "全部来源",
+    sourceFilterAria: "按来源筛选资讯流",
     updated: "更新于:",
     time: {
       justNow: "刚刚",
@@ -370,7 +407,13 @@ export async function fetchAndSyncNews(cachedItems, readMap, now = Date.now(), p
     }
   } catch {}
 
-  return { updatedItems, lastUpdated };
+  // sources — union поля sources news.json и источников объединённых items:
+  // фильтр ленты строится из данных, без хардкода.
+  return {
+    updatedItems,
+    lastUpdated,
+    sources: collectSources({ sources: remoteData.sources, items: updatedItems })
+  };
 }
 
 export function markNewsIdAsRead(id) {
