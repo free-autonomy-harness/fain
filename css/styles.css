@@ -289,6 +289,20 @@ html, body {
   user-select: none;
 }
 
+/* Фильтр ленты по источнику (тулбар над лентой) */
+.source-filter-toolbar {
+  margin: 0 0 6px;
+}
+
+.source-filter-toolbar[hidden] {
+  display: none;
+}
+
+.source-filter {
+  width: 100%;
+  font-size: 0.84rem;
+}
+
 /* Карточка новости */
 .news-item {
   padding: 18px 0 20px;
