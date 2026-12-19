@@ -381,10 +381,12 @@ html, body {
   color: var(--text-hover);
 }
 
-/* Нижняя строка со ссылкой на источник справа */
+/* Нижняя строка: кнопка копирования ссылки и ссылка на источник справа */
 .news-meta {
   display: flex;
   justify-content: flex-end;
+  align-items: baseline;
+  gap: 14px;
   margin-top: 10px;
 }
 
@@ -399,6 +401,49 @@ html, body {
 .news-source:hover {
   color: var(--text-main);
   text-decoration: underline;
+}
+
+/* Кнопка копирования ссылки новости (в стиле ссылки «источник») */
+.news-copy-link {
+  font: inherit;
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  background: none;
+  border: none;
+  padding: 0;
+  letter-spacing: 0.05em;
+  text-transform: lowercase;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.news-copy-link:hover {
+  color: var(--text-main);
+}
+
+.news-copy-link:focus-visible {
+  outline: 1px dashed var(--text-muted);
+  outline-offset: 2px;
+}
+
+.news-copy-link.copied {
+  color: var(--text-main);
+}
+
+.news-copy-link.error {
+  color: var(--text-muted);
+}
+
+/* Временный off-screen helper для fallback-копирования через execCommand */
+.copy-helper {
+  position: fixed;
+  top: -9999px;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: none;
+  opacity: 0;
 }
 
 /* Терминальная анимация удаления прочитанной новости */
