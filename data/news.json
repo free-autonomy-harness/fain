@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:03:57.574Z",
+  "updated_at": "2026-12-19T00:32:50.932Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -11,6 +11,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_12fr53x",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "analysis": "Мартин Касадо из Andreessen Horowitz считает, что угроза кибербезопасности в связи с развитием ИИ не стоит среди его главных опасений. Несмотря на наличие других рисков, он не верит в сценарий «кибер-апокалипсиса» и призывает не преувеличивать угрозы в этой сфере.",
+      "lang": "en",
+      "title_ru": "a16z звезда Мартин Касадо о том, почему не стоит бояться апокалипсиса в сфере безопасности ИИ",
+      "summary_ru": "Инвестор в сферу ИИ из Andreessen Horowitz Мартин Касадо говорит, что из всего, что беспокоит его в ИИ (а у него есть свой список), кибербезопасность его не пугает."
+    },
     {
       "id": "fain_1hzbc03",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -210,6 +222,30 @@
       "lang": "en",
       "title_ru": "Маркетинг за пределами ваших возможностей",
       "summary_ru": "Используйте ChatGPT for Marketing, чтобы превращать клиентские исследования в технические задания для кампаний, электронные письма в стиле бренда, объявления и видео с новым плагином Marketing."
+    },
+    {
+      "id": "fain_lgu4hy",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Как небольшая фирма по управлению состояниями задействует ChatGPT, Codex, и dots",
+      "summary_ru": "Abundance Wealth Counselors использует ИИ для автоматизации документооборота, создания пользовательских инструментов и выявления проблем до того, как они станут серьезными."
+    },
+    {
+      "id": "fain_3sz7mo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Qodo проверяет код в 1,5 раза быстрее, используя на 50% меньше токенов",
+      "summary_ru": "GPT-5.6 ускоряет проверку кода и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю выводов об ошибках, на которые реагируют пользователи, на 20%."
     },
     {
       "id": "fain_7n1lln",
@@ -558,42 +594,6 @@
       "lang": "en",
       "title_ru": "YouTube Music наконец позволяет идентифицировать музыку, сгенерированную ИИ, но мы действительно хотим удалить её полностью",
       "summary_ru": "Новый тег на песни, сгенерированные ИИ, начинает появляться, что в первый раз позволяет идентифицировать их. подробнее…"
-    },
-    {
-      "id": "fain_f2ngda",
-      "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
-      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T20:12:00.000Z",
-      "summary": "The latest Google Home release notes ( December 16, 2026 ) are all about Gemini for Home, including a new concise response style. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Gemini for Home добавляет краткие ответы, больше визуальных ответов Nest Hub и Santa",
-      "summary_ru": "Последние заметки о выпуске Google Home (16 декабря 2026 года) посвящены Gemini for Home, включая новый стиль кратких ответов. подробнее…"
-    },
-    {
-      "id": "fain_11az94j",
-      "title": "RayNeo’s 33g display smart glasses work like a smartwatch, and that’s exactly what I love about them",
-      "url": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T18:57:37.000Z",
-      "summary": "RayNeo iO AI glasses sport a monochrome display in each lens, a smartwatch-like rotating dial, gesture control, support for all major AI agents, and even have 2-3-day battery life. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Умные очки RayNeo с дисплеем весом 33 г работают как смарт-часы, и именно это мне в них нравится",
-      "summary_ru": "Очки RayNeo iO AI имеют монохромный дисплей в каждой линзе, вращающееся кольцо в стиле смарт-часов, управление жестами, поддержку всех ведущих агентов ИИ и даже время работы от аккумулятора 2–3 дня. Подробнее…"
-    },
-    {
-      "id": "fain_1pt3txg",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-16T18:47:34.000Z",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Россия заманила иностранцев воевать в Украине, используя инструменты ИИ из Силиконовой Долины",
-      "summary_ru": "Американские технологические компании обнаружили, что российские рекрутеры используют их инструменты ИИ и социальных сетей."
     }
   ]
 }
