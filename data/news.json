@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:22:47.596Z",
+  "updated_at": "2026-12-19T23:25:15.363Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -12,6 +12,18 @@
   ],
   "items": [
     {
+      "id": "fain_1evw1q5",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard",
+      "analysis": "Анализ выявилsharp разрыв в отношении к ИИ между специалистами, активно использующими его в работе (кодинг, обработка данных), и представителями гуманитарных и социальных наук. Первые считают ИИ трансформационной технологией, в то время как вторые склонны воспринимать его как переоцененный инструмент, порождающий нарушения авторских прав и посредственные студенческие работы. Таким образом, оценка потенциала ИИ во многом зависит от предметной области и опыта прямого взаимодействия с системами.",
+      "lang": "en",
+      "title_ru": "Цитата Максиеца Цегловского",
+      "summary_ru": "Существовал резкий раскол между участниками, которые использовали ИИ-ассистенты для кодирования в своей работе, и теми, кто взаимодействовал с ними только в тексте. Любой, кто писал код или обрабатывал данные с помощью ИИ, был полностью убежден, что ИИ — трансформационная технология, в то время как участники из гуманитарных и социальных наук больше склонны были отвергать ИИ как переоцененный движок для превращения массовых нарушений авторских прав в плохие студенческие сочинения. Это было сложно"
+    },
+    {
       "id": "fain_1ousaa6",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -19,7 +31,9 @@
       "publishedAt": "2026-12-19T20:43:28.000Z",
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
       "analysis": "Поспешное внедрение системы SMART в управление воздушным движением вызвало недопонимание и недовольство среди диспетчеров FAA. Это подчёркивает риски ускоренной интеграции ИИ в критически важную инфраструктуру без достаточного обучения и тестирования. Подобная ситуация может угрожать безопасности полётов и требовать пересмотра сроков 도입 новых технологий.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Разоблачитель из FAA говорит, что внедрение ИИ оставляет диспетчеров воздушного движения сбитыми с толку и разочарованными",
+      "summary_ru": "Диспетчер воздушного движения из Federal Aviation Administration сказал, что «поспешная интеграция» инструмента на основе ИИ под названием SMART system оставила его коллег сбитыми с толку и разочарованными."
     },
     {
       "id": "fain_ol253h",
@@ -584,18 +598,6 @@
       "lang": "en",
       "title_ru": "Как Higgsfield создал быстрорастущий бизнес вокруг ИИ-видео",
       "summary_ru": "Сооснователь Higgsfield объясняет, что стимулирует быстрый рост стартапа в области ИИ-видео и как он намерен опережать конкурентов."
-    },
-    {
-      "id": "fain_1tswbzx",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Meta’s Muse теперь может создавать изображения и видео, так что приготовьтесь к праздничному AI-шлаку",
-      "summary_ru": "Пользователи агента Meta's Muse теперь могут генерировать изображения и видео и делиться ими в различных приложениях гиганта социальных сетей."
     }
   ]
 }
