@@ -399,7 +399,8 @@ export function buildTranslationPrompt(title, summary) {
 }
 
 // Принимаем только ответ-JSON со строковыми полями; иначе null — item
-// останется с оригинальным текстом (fail-soft).
+// останется с оригинальным текстом и будет отброшен языковым гейтом ниже
+// (fail-closed, регресс #85).
 export function parseTranslationResponse(raw) {
   if (typeof raw !== "string") return null;
   const start = raw.indexOf("{");
@@ -446,7 +447,8 @@ export function needsTranslation(item) {
 }
 
 // Не более MAX_TRANSLATION_CALLS вызовов за прогон, самыми свежими
-// непереведёнными item. Ошибка/таймаут NVIDIA — item остаётся с оригиналом.
+// непереведёнными item. Ошибка/таймаут NVIDIA — item остаётся с оригиналом
+// и не публикуется (языковой fail-closed гейт ниже).
 export async function translateNewsItems(items, options = {}) {
   const apiKey = String(options.apiKey ?? process.env.NVIDIA_API_KEY ?? "").trim();
   if (!apiKey) return Array.isArray(items) ? items : [];
@@ -472,6 +474,92 @@ export async function translateNewsItems(items, options = {}) {
     applyTranslation(item, parseTranslationResponse(raw));
   }
   return items;
+}
+
+// ---------- Языковой контроль (fail-closed, регресс #85) ----------
+
+// Канон #85/#372: карточка и 🤖-summary показываются только на русском.
+// Непереведённый item не публикуется (fail-closed), причина попадает в отчёт
+// прогона. Латиница внутри русского текста допустима (названия продуктов и
+// компаний), любой третий алфавит («도입», «경쟁ников», греческий и т.п.) — нет.
+
+// Минимальная доля кириллицы среди букв, ниже которой текст не считается русским.
+export const RUSSIAN_MIN_RATIO = 0.3;
+
+// true, если в тексте есть буквы вне кириллицы и латиницы.
+export function hasForeignScript(text) {
+  if (!text) return false;
+  const withoutCyrillicAndLatin = String(text).replace(/[a-zA-Zа-яёА-ЯЁ]/g, "");
+  return /\p{L}/u.test(withoutCyrillicAndLatin);
+}
+
+// Русский текст: непустой, с кириллицей, без чужого письма; кириллица — не
+// меньшинство среди букв (заголовки типа «GPT-6, Claude и Gemini: сравнение»
+// проходят, английский оригинал и мусор с 도입 — нет).
+export function isRussianText(text, minRatio = RUSSIAN_MIN_RATIO) {
+  const str = String(text || "");
+  if (!str.trim()) return false;
+  if (hasForeignScript(str)) return false;
+  const cyrillic = (str.match(/[а-яёА-ЯЁ]/g) || []).length;
+  if (cyrillic === 0) return false;
+  const latin = (str.match(/[a-zA-Z]/g) || []).length;
+  return cyrillic / (cyrillic + latin) >= minRatio;
+}
+
+// Основной показываемый текст карточки: _ru-перевод, если непустой, иначе оригинал.
+export function primaryTitle(item) {
+  if (!item) return "";
+  const ru = typeof item.title_ru === "string" ? item.title_ru.trim() : "";
+  return ru || String(item.title || "").trim();
+}
+
+export function primarySummary(item) {
+  if (!item) return "";
+  const ru = typeof item.summary_ru === "string" ? item.summary_ru.trim() : "";
+  return ru || String(item.summary || "").trim();
+}
+
+// Причины, по которым item не пройдёт языковой контроль (пустой массив — ок).
+export function itemLanguageIssues(item) {
+  const issues = [];
+  if (!item || typeof item !== "object") return issues;
+  const title = primaryTitle(item);
+  if (title && !isRussianText(title)) issues.push("title_not_russian");
+  const summary = primarySummary(item);
+  if (summary && !isRussianText(summary)) issues.push("summary_not_russian");
+  const analysis = typeof item.analysis === "string" ? item.analysis.trim() : "";
+  if (analysis && !isRussianText(analysis)) issues.push("analysis_not_russian");
+  return issues;
+}
+
+// Гейт перед записью: item с нерусским заголовком или описанием не публикуется
+// (fail-closed — перевод догонит в следующем прогоне, item придёт из RSS снова);
+// нерусский analysis стирается — карточка покажет «Анализ недоступен», а
+// следующий прогон сгенерирует его заново. Мутирует item (стирает analysis).
+export function enforceRussianOnly(items) {
+  const kept = [];
+  const drops = [];
+  const analysisResets = [];
+  const reasonCounts = {};
+  for (const item of Array.isArray(items) ? items : []) {
+    if (!item || typeof item !== "object") continue;
+    const issues = itemLanguageIssues(item);
+    const textIssues = issues.filter(reason => reason !== "analysis_not_russian");
+    if (textIssues.length > 0) {
+      for (const reason of textIssues) {
+        reasonCounts[reason] = (reasonCounts[reason] || 0) + 1;
+      }
+      drops.push({ id: String(item.id || ""), reasons: textIssues });
+      continue;
+    }
+    if (issues.includes("analysis_not_russian")) {
+      item.analysis = "";
+      analysisResets.push(String(item.id || ""));
+      reasonCounts.analysis_not_russian = (reasonCounts.analysis_not_russian || 0) + 1;
+    }
+    kept.push(item);
+  }
+  return { items: kept, drops, analysisResets, reasonCounts };
 }
 
 // ---------- Чтение / слияние / запись ленты ----------
@@ -664,7 +752,6 @@ async function main() {
     if (builtItem) built.push(builtItem);
     else buildFailures++;
   }
-  await enhanceWithNvidia(built);
 
   const merged = mergeNewsItems(news.items, built, now);
   let items = merged.items;
@@ -689,6 +776,31 @@ async function main() {
   }
   items = afterTranslation;
 
+  // Языковой контроль до ИИ-этапа: непереведённое не публикуется (fail-closed),
+  // а нерусский analysis стирается и заполняется заново ниже — бюджет анализа
+  // тратится только на публикуемые item.
+  const languageGate = enforceRussianOnly(items);
+  items = languageGate.items;
+  const droppedLanguage = languageGate.drops.length;
+
+  // ИИ-анализ после слияния: заполняет и свежие, и хранимые item с пустым
+  // analysis (в том числе стёртые языковой чисткой) — не более 10 самых
+  // свежих за прогон; уже заполненный analysis не перезаписывается.
+  await enhanceWithNvidia(items);
+
+  // Повторная чистка после генерации: модель могла ответить не по-русски —
+  // такой analysis не попадает в ленту, следующий прогон сгенерирует заново.
+  const analysisGate = enforceRussianOnly(items);
+  items = analysisGate.items;
+  const analysisReset = languageGate.analysisResets.length + analysisGate.analysisResets.length;
+
+  for (const drop of [...languageGate.drops, ...analysisGate.drops]) {
+    console.warn(`update_news: fail-closed ${drop.id}: ${drop.reasons.join(", ")}`);
+  }
+  for (const id of [...languageGate.analysisResets, ...analysisGate.analysisResets]) {
+    console.warn(`update_news: analysis стёрт (не русский): ${id}`);
+  }
+
   const sources = computeSources(items);
 
   const output = {
@@ -708,6 +820,10 @@ async function main() {
       droppedTitleDup: stats.droppedTitleDup,
       droppedSummaryEqTitle: stats.droppedSummaryEqTitle,
       droppedInvalid: stats.droppedInvalid,
+      droppedLanguage,
+      analysisReset,
+      languageDrops: [...languageGate.drops, ...analysisGate.drops].slice(0, 10),
+      analysisResets: [...languageGate.analysisResets, ...analysisGate.analysisResets].slice(0, 10),
       sourcesFailed
     })
   );

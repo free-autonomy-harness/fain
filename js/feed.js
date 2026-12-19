@@ -1,4 +1,4 @@
-import { markNewsIdAsRead, t } from "./data.js";
+import { isRussianAnalysis, isRussianCard, markNewsIdAsRead, t } from "./data.js";
 
 const BUCKET_KEYS = ["today", "yesterday", "week", "month"];
 
@@ -32,12 +32,19 @@ export function renderFeed(allItems, readMap) {
   };
 
   for (const item of unreadItems) {
+    // Fail-closed (#85): карточка без русского заголовка/описания не показывается
+    // вместо английского оригинала — причина скрытия в консоли.
+    if (!isRussianCard(item)) {
+      console.warn(`fain: карточка ${item.id} скрыта — нет русского заголовка/описания`);
+      continue;
+    }
     const bucket = getTimeBucketKey(item.publishedAt);
     grouped[bucket].push(item);
   }
 
   feedEl.innerHTML = "";
 
+  let renderedCount = 0;
   for (const key of BUCKET_KEYS) {
     const itemsInBucket = grouped[key];
     if (!itemsInBucket || itemsInBucket.length === 0) continue;
@@ -54,9 +61,16 @@ export function renderFeed(allItems, readMap) {
     for (const item of itemsInBucket) {
       const isOpen = openAnalysisIds.has(item.id);
       groupSection.appendChild(createNewsCard(item, dict, isOpen));
+      renderedCount += 1;
     }
 
     feedEl.appendChild(groupSection);
+  }
+
+  // Все карточки скрыты языковым гейтом — показываем пустое состояние,
+  // а не белый экран.
+  if (renderedCount === 0) {
+    feedEl.innerHTML = `<div class="status-line">${dict.emptyFeed}</div>`;
   }
 }
 
@@ -171,7 +185,10 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   analysisLabel.textContent = dict.aiAnalysis;
 
   const analysisText = document.createElement("p");
-  analysisText.textContent = item.analysis || dict.analysisUnavailable;
+  // Fail-closed (#85): 🤖-summary только на русском, иноязычные токены не показываем.
+  analysisText.textContent = isRussianAnalysis(item.analysis)
+    ? item.analysis || dict.analysisUnavailable
+    : dict.analysisUnavailable;
 
   analysisBox.appendChild(analysisLabel);
   analysisBox.appendChild(analysisText);

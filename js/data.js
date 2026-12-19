@@ -72,6 +72,61 @@ export function migrateCacheIfNeeded() {
   } catch {}
 }
 
+// ---------- Языковой контроль карточек (fail-closed, регресс #85) ----------
+
+// Канон #85/#372: карточка и 🤖-summary показываются только на русском.
+// Логика зеркалит scripts/update_news.mjs (общего модуля нет: scripts/ тянет
+// node:-модули и в браузер не попадает). Клиент не доверяет данным и скрывает
+// непереведённую карточку вместо показа английского оригинала.
+
+const RUSSIAN_MIN_RATIO = 0.3;
+
+// Буквы вне кириллицы и латиницы («도입» и любой третий алфавит).
+export function hasForeignScript(text) {
+  if (!text) return false;
+  const withoutCyrillicAndLatin = String(text).replace(/[a-zA-Zа-яёА-ЯЁ]/g, "");
+  return /\p{L}/u.test(withoutCyrillicAndLatin);
+}
+
+// Русский = непустой, с кириллицей, без чужого письма; латиница-названия
+// продуктов допустимы, но кириллица не должна быть меньшинством.
+export function isRussianText(text, minRatio = RUSSIAN_MIN_RATIO) {
+  const str = String(text || "");
+  if (!str.trim()) return false;
+  if (hasForeignScript(str)) return false;
+  const cyrillic = (str.match(/[а-яёА-ЯЁ]/g) || []).length;
+  if (cyrillic === 0) return false;
+  const latin = (str.match(/[a-zA-Z]/g) || []).length;
+  return cyrillic / (cyrillic + latin) >= minRatio;
+}
+
+// Основной показываемый текст карточки: _ru-перевод, если непустой, иначе оригинал.
+export function primaryTitle(item) {
+  if (!item) return "";
+  const ru = typeof item.title_ru === "string" ? item.title_ru.trim() : "";
+  return ru || String(item.title || "").trim();
+}
+
+export function primarySummary(item) {
+  if (!item) return "";
+  const ru = typeof item.summary_ru === "string" ? item.summary_ru.trim() : "";
+  return ru || String(item.summary || "").trim();
+}
+
+// Карточку можно показывать: русский заголовок и (если есть) русское описание.
+export function isRussianCard(item) {
+  if (!item) return false;
+  if (!isRussianText(primaryTitle(item))) return false;
+  const summary = primarySummary(item);
+  return !summary || isRussianText(summary);
+}
+
+// 🤖-summary безопасен: пустой (покажем «Анализ недоступен») или русский.
+export function isRussianAnalysis(analysis) {
+  const text = typeof analysis === "string" ? analysis.trim() : "";
+  return !text || isRussianText(text);
+}
+
 const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 
 export const I18N = {
