@@ -1,0 +1,40 @@
+npm notice run harness-fain@1.0.0 test
+npm notice run node --test test/
+▶ normalizePreferences — язык/тема/ASCII/CSS
+  ✔ валидные значения проходят, невалидные — фолбэки (1.577124ms)
+✔ normalizePreferences — язык/тема/ASCII/CSS (2.337424ms)
+▶ normalizeAccordionState — секции аккордеона
+  ✔ не-массив — дефолт [interface], дубли и чужые id убираются (0.222974ms)
+✔ normalizeAccordionState — секции аккордеона (0.330536ms)
+▶ updateAccordionState — открытие/закрытие секций
+  ✔ добавляет, убирает, не ломает текущее состояние и игнорирует чужой id (0.192428ms)
+✔ updateAccordionState — открытие/закрытие секций (0.323394ms)
+▶ parseFeedXml — RSS 2.0
+  ✔ парсит item с title/link/pubDate/description (2.202631ms)
+  ✔ парсит Atom entry с link rel=alternate (0.436524ms)
+  ✔ CDATA и HTML-теги в description очищаются (0.238337ms)
+  ✔ игнорирует старше 30 дней и будущие даты (0.888873ms)
+✔ parseFeedXml — RSS 2.0 (4.917401ms)
+▶ normalizeUrl / generateId
+  ✔ канонизирует URL (схема, слэши, регистр) (0.266699ms)
+  ✔ генерирует стабильный идентификатор по URL (0.261231ms)
+✔ normalizeUrl / generateId (0.774441ms)
+▶ mergeNewsItems
+  ✔ дедуплицирует по канонической ссылке, хранит старые item, TTL 30 дней, сортировка desc (0.493139ms)
+  ✔ не теряет старые item без совпадений во входящих (0.177947ms)
+✔ mergeNewsItems (0.924005ms)
+▶ filterRecentItems / isValidNewsItem
+  ✔ фильтрует невалидные и старые item (0.840119ms)
+  ✔ isValidNewsItem проверяет обязательные поля (0.217896ms)
+✔ filterRecentItems / isValidNewsItem (1.290014ms)
+▶ extractTag / extractLink / cleanText
+  ✔ извлекает теги и ссылки, чистит HTML и сущности (0.16031ms)
+✔ extractTag / extractLink / cleanText (0.255213ms)
+ℹ tests 14
+ℹ suites 8
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 72.405907

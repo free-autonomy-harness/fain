@@ -1,0 +1,2 @@
+npm notice run harness-fain@1.0.0 typecheck
+npm notice run node --check js/data.js && node --check js/feed.js && node --check js/main.js && node --check js/settings.js && node --check js/ui.js && node --check scripts/update_news.mjs
