@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:30:59.503Z",
+  "updated_at": "2026-12-19T14:03:55.518Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -11,6 +11,30 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1b2pz6z",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "analysis": "Искусственный интеллект пока не способен создать настолько масштабное и детализированное культурное явление, как GTA VI. Успех игры доказывает, что ключевую роль в таких проектах играют люди с их тщательно проработанными идеями и вниманием к деталям. ИИ может стать полезным инструментом разработчиков, но полноценно заменить человеческих создателей в индустрии игр он не может.",
+      "lang": "en",
+      "title_ru": "Конечно, AI не может создать GTA VI",
+      "summary_ru": "Самое большое и влиятельное культурное явление этого года примечательно прежде всего тем, что оно создано людьми. Grand Theft Auto VI, который имел крупнейший запуск любой видеоигры в истории в США, — огромное техническое достижение, но также оно наполнено тщательно проработанными деталями, которые […]"
+    },
+    {
+      "id": "fain_1i5z03v",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "analysis": "Этот выпуск рассылки Installer от The Verge представляет собой развлекательный обзор любимых вещей и трендов 2026 года. В тексте упоминаются ИИ-компьютеры и Мира Мурати, подчёркивая интерес редакции к искусственному интеллекту и технологической культуре. Материал сочетает личные рекомендации с элементами поп-культуры и адресован постоянным читателям издания.",
+      "lang": "en",
+      "title_ru": "Наши любимые вещи Installer в 2026 году",
+      "summary_ru": "Привет, друзья! Добро пожаловать в Installer № 156, ваш гид по лучшему и самому «Verge-ному» контенту в мире. (Если вы здесь впервые, добро пожаловать, согрейтесь, а также можете прочитать все старые выпуски на главной странице Installer.) На этой неделе я читал о Мира Мурати и компьютерах с ИИ и профессиональных метателях камней, смотрел Gary […]"
+    },
     {
       "id": "fain_12fr53x",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -572,30 +596,6 @@
       "lang": "en",
       "title_ru": "Агент Gemini широко запускается в 4 странах бесплатно",
       "summary_ru": "После объявления в понедельник новый агент Gemini становится широко доступен в Австралии, Канаде, Южной Корее и США для всех пользователей."
-    },
-    {
-      "id": "fain_1aas5zf",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Генеральные прокуроры штатов заявляют, что им не нужны новые законы, чтобы сдерживать передовой ИИ",
-      "summary_ru": "Четыре генеральных прокурора штатов ссылаются на давно действующие законы о халатности, создании общественного неудобства и другие нормы, чтобы остановить потенциально опасную разработку передовых ИИ, вместо того чтобы ждать, пока законодатели примут новые законы о безопасности."
-    },
-    {
-      "id": "fain_1426lzo",
-      "title": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely",
-      "url": "https://9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T20:25:47.000Z",
-      "summary": "A new tag on AI-generated songs is starting to appear, marking the first time it’s been possible to identify them. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "YouTube Music наконец позволяет идентифицировать музыку, сгенерированную ИИ, но мы действительно хотим удалить её полностью",
-      "summary_ru": "Новый тег на песни, сгенерированные ИИ, начинает появляться, что в первый раз позволяет идентифицировать их. подробнее…"
     }
   ]
 }
