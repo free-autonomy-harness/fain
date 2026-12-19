@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:27:10.646Z",
+  "updated_at": "2026-12-19T21:19:44.085Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -11,6 +11,26 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1ousaa6",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "analysis": "Поспешное внедрение системы SMART в управление воздушным движением вызвало недопонимание и недовольство среди диспетчеров FAA. Это подчёркивает риски ускоренной интеграции ИИ в критически важную инфраструктуру без достаточного обучения и тестирования. Подобная ситуация может угрожать безопасности полётов и требовать пересмотра сроков 도입 новых технологий.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_ol253h",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "analysis": "Anthropic признала, что её решение ограничить исследования в области ИИ может быть непопулярным, что указывает на осознанный компромисс между безопасностью и коммерческими интересами. С одной стороны, компания может стремиться предотвратить риски развития передовых моделей, с другой — такие шаги могут ослабить 경쟁ников и укрепить собственные позиции на рынке.",
+      "lang": "en"
+    },
     {
       "id": "fain_1b2pz6z",
       "title": "Of course AI can’t make GTA VI",
@@ -574,30 +594,6 @@
       "lang": "en",
       "title_ru": "Meta’s Muse теперь может создавать изображения и видео, так что приготовьтесь к праздничному AI-шлаку",
       "summary_ru": "Пользователи агента Meta's Muse теперь могут генерировать изображения и видео и делиться ими в различных приложениях гиганта социальных сетей."
-    },
-    {
-      "id": "fain_wia0uf",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "PerfectTed делает ИИ преимуществом каждого",
-      "summary_ru": "Узнайте, как PerfectTed использует ChatGPT, Codex и OpenAI API, чтобы раскрыть креативность, автоматизировать рабочие процессы и помочь своей команде масштабировать глобальный бренд матча."
-    },
-    {
-      "id": "fain_wq2op3",
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-16T23:23:50.000Z",
-      "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Агент Gemini широко запускается в 4 странах бесплатно",
-      "summary_ru": "После объявления в понедельник новый агент Gemini становится широко доступен в Австралии, Канаде, Южной Корее и США для всех пользователей."
     }
   ]
 }
