@@ -1,16 +1,39 @@
 {
-  "updated_at": "2026-12-20T20:27:45.121Z",
+  "updated_at": "2026-12-20T22:03:02.805Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
     "Google AI",
-    "MIT Tech Review AI",
     "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_pmzoyy",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "analysis": "Режиссёр «Дюны» заявил, что фильм создавался без участия искусственного интеллекта, подчёркивая приоритет человеческого творчества. Он считает, что проблема возникает тогда, когда ИИ начинает заменять человеческий креатив вместо того, чтобы помогать ему.",
+      "lang": "en",
+      "title_ru": "Режиссер Dune говорит, что «в фильме нет ИИ»",
+      "summary_ru": "«Если это заменяет человеческое творчество, тогда это проблема.»"
+    },
+    {
+      "id": "fain_1nwmd2t",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "summary": "The House could take up the bill on Monday.",
+      "analysis": "Сенат США одобрил новые ограничения на экспорт чипов, что может ужесточить контроль над поставками передовых полупроводников. Если Палата представителей поддержит законопроект в понедельник, вступят в силу более жесткие правила для технологических компаний. Это усилит геополитическую конкуренцию и может повлиять на глобальные цепочки поставок полупроводников.",
+      "lang": "en",
+      "title_ru": "Сенат США принял новые правила контроля экспорта чипов",
+      "summary_ru": "Палата представителей может рассмотреть законопроект в понедельник."
+    },
     {
       "id": "fain_1gmxlvm",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -324,6 +347,16 @@
       "summary_ru": "GPT-5.6 ускоряет проверку кода и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю выводов об ошибках, на которые реагируют пользователи, на 20%."
     },
     {
+      "id": "fain_j4zuvy",
+      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T22:31:48.000Z",
+      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_7n1lln",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -574,30 +607,6 @@
       "lang": "en",
       "title_ru": "В этом году открытые модели переживали свой момент расцвета: вот что о них нужно знать",
       "summary_ru": "Эксперты объясняют, почему открытые модели работают не совсем так, как программное обеспечение с открытым исходным кодом."
-    },
-    {
-      "id": "fain_6fwc6i",
-      "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
-      "url": "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "summary": "Good morning. Today I’m reading, and rereading, this gorgeous and hopeful XKCD comic about the internet’s ability to unite, isolate, and revive people. I’m also drowning in all the scathing Doomsday reviews (and happy, therefore, to have tickets for the better movie ). And, finally, I’m watching MKBHD’s Smartphone Awards 2026 and enjoying the foldable love that’s long overdue. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "NVIDIA Shield TV 2 по слухам — редкий продукт для людей, а не для центров обработки данных",
-      "summary_ru": "Доброе утро. Сегодня я читаю, и перечитываю, этот прекрасный и полный надежды комикс XKCD о способности интернета объединять, изолировать и оживлять людей. Я также тону во всех разгромных рецензиях на Doomsday (и поэтому рад, что у меня есть билеты на лучший фильм). И, наконец, я смотрю MKBHD Smartphone Awards 2026 и наслаждаюсь долгожданной любовью к складным смартфонам. more…"
-    },
-    {
-      "id": "fain_161n6sk",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-17T09:40:09.000Z",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Эти 10 диаграмм показывают, что изменилось в ИИ в 2026 году",
-      "summary_ru": "Это был безумный год для ИИ. Технология используется для запуска масштабных кибератак по всему миру, решения одних из самых сложных задач математики и даже самосовершенствования. В то же время бума в сфере ИИ продолжает концентрировать власть среди горстки стран и компаний, при этом Китай быстро догоняет…"
     }
   ]
 }
