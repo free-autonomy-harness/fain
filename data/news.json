@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:03:02.805Z",
+  "updated_at": "2026-12-20T22:27:03.874Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -345,16 +345,6 @@
       "lang": "en",
       "title_ru": "Qodo проверяет код в 1,5 раза быстрее, используя на 50% меньше токенов",
       "summary_ru": "GPT-5.6 ускоряет проверку кода и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю выводов об ошибках, на которые реагируют пользователи, на 20%."
-    },
-    {
-      "id": "fain_j4zuvy",
-      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
-      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T22:31:48.000Z",
-      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_7n1lln",
