@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:07:47.443Z",
+  "updated_at": "2026-12-20T12:52:42.228Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -11,6 +11,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1gmxlvm",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "analysis": "OpenAI заявила о решении одной из задач тысячелетия, что представляет собой потенциальный прорыв в применении искусственного интеллекта к сложнейшим математическим проблемам. Если результат подтвердится независимыми экспертами, это радикально изменит подход к доказательству теорем и поставит перед сообществом задачу интеграции ИИ в научную практику. Пока же ключевым остается верификация утверждения, поскольку математическое сообщество требует строгой проверки подобных заявлений.",
+      "lang": "en",
+      "title_ru": "OpenAI утверждает, что решила еще одну престижную задачу тысячелетия по математике",
+      "summary_ru": "OpenAI заявляет, что решила одну из самых коварных открытых задач математики, преодолев вызов, который десятилетиями ускользал от некоторых из лучших математиков мира. Если это подтвердится, это пополнит растущий ряд прорывных достижений ИИ, которые быстро перевернули эту область и заставили математиков lutaть, чтобы не отставать. В неформальном […]"
+    },
     {
       "id": "fain_1evw1q5",
       "title": "Quoting Maciej Cegłowski",
@@ -312,16 +324,6 @@
       "summary_ru": "GPT-5.6 ускоряет проверку кода и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю выводов об ошибках, на которые реагируют пользователи, на 20%."
     },
     {
-      "id": "fain_j4zuvy",
-      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
-      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T22:31:48.000Z",
-      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_7n1lln",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -596,18 +598,6 @@
       "lang": "en",
       "title_ru": "Эти 10 диаграмм показывают, что изменилось в ИИ в 2026 году",
       "summary_ru": "Это был безумный год для ИИ. Технология используется для запуска масштабных кибератак по всему миру, решения одних из самых сложных задач математики и даже самосовершенствования. В то же время бума в сфере ИИ продолжает концентрировать власть среди горстки стран и компаний, при этом Китай быстро догоняет…"
-    },
-    {
-      "id": "fain_1wyjnyk",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Как Higgsfield создал быстрорастущий бизнес вокруг ИИ-видео",
-      "summary_ru": "Сооснователь Higgsfield объясняет, что стимулирует быстрый рост стартапа в области ИИ-видео и как он намерен опережать конкурентов."
     }
   ]
 }
