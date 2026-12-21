@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:59:03.080Z",
+  "updated_at": "2026-12-21T13:08:27.314Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -10,6 +10,38 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_17fx9n9",
+      "title": "YouTube TV message warns that Multiview support is ending on more devices",
+      "url": "https://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-21T12:15:00.000Z",
+      "summary": "YouTube TV’s Multiview feature is one of its biggest selling points, but you might not be able to use it on some devices going forward, as YouTube TV appears to be preparing to cut off more legacy devices. more…",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "YouTube TV предупреждает, что поддержка Multiview завершается на всё большем количестве устройств",
+      "summary_ru": "Функция Multiview в YouTube TV — один из основных преимуществ сервиса, но в будущем вы, возможно, не сможете использовать её на некоторых устройствах, поскольку YouTube TV, по-видимому, готовится прекратить поддержку всё большего количества устаревших устройств. подробнее…"
+    },
+    {
+      "id": "fain_1gftxsp",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-21T12:00:51.000Z",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "analysis": "Местное сопротивление строительству центров обработки данных в США создаёт существенные барьеры для масштабирования ИИ-инфраструктуры к 2027 году. Компаниям придётся искать альтернативные площадки, инвестировать в энергоэффективность или переносить вычисления в более лояльные регионы. Это может трансформировать географию развития искусственного интеллекта и ускорить переход к менее ресурсоёмким решениям.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1kkhzyf",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+      "analysis": "Анализ показывает, что дискуссии об ИИ часто становятся зеркалом собственных амбиций и страхов людей, а не объективной оценки технологий. Видения лидеров отрасли — от автоматизации личной жизни Цукерберга до «божественной машины» Альтмана и Амодеи — отражают желание власти, контроля и исключительности. В результате развитие ИИ определяется не столько его реальными возможностями, сколько проекциями человеческого эго.",
+      "lang": "en"
+    },
     {
       "id": "fain_1vreidt",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -371,6 +403,16 @@
       "summary_ru": "GPT-5.6 ускоряет проверку кода и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю выводов об ошибках, на которые реагируют пользователи, на 20%."
     },
     {
+      "id": "fain_j4zuvy",
+      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T22:31:48.000Z",
+      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_7n1lln",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -561,42 +603,6 @@
       "lang": "en",
       "title_ru": "Правлению Nvidia велено публично дать показания по делу о контрабанде чипов в следующем году",
       "summary_ru": "Возмущенные законодатели хотят получить больше ответов о роли Nvidia в предполагаемой контрабанде ИИ-чипов в Китай."
-    },
-    {
-      "id": "fain_99knlp",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Pocket заявляет о продаже 600 тысяч устройств, готовясь запустить агента для автоматизации работы",
-      "summary_ru": "Pocket имеет текущую годовую выручку по темпу запуска в размере 200 миллионов долларов, по сравнению с 100 миллионами ранее в этом году, и программное обеспечение составляет от 30% до 40% его выручки."
-    },
-    {
-      "id": "fain_16niu1q",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Президент Signal Мередит Уиттакер предупреждает, что AI может положить конец приватным мессенджерам в течение двух лет",
-      "summary_ru": "Сегодня я беседую с Мередит Уиттакер, президентом Signal Foundation, некоммерческой организации, которая курирует зашифрованный мессенджер Signal. Мередит также является сооснователем и главным советником AI Now Institute — независимой исследовательской группы в области AI. До недавнего времени её обширная работа в сферах AI и безопасного обмена сообщениями была относительно отдельной. Это tutto […]"
-    },
-    {
-      "id": "fain_g6a3hp",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Латник дает показания по задержке с Megaspeed, сенаторы спрашивают: «Кто знал, что и когда?»",
-      "summary_ru": "Глава Министерства торговли США Ховард Латник дает показания перед Банковским комитетом Сената по скандалу с Nvidia, поскольку сенаторы требуют от него объяснений, почему ведомство отложило внесение Megaspeed в черный список, несмотря на призывы четырех агентств к действию."
     }
   ]
 }
