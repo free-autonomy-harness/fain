@@ -1,15 +1,92 @@
 {
-  "updated_at": "2026-12-21T19:01:34.158Z",
+  "updated_at": "2026-12-21T21:52:59.082Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
     "Google AI",
+    "MIT Tech Review AI",
     "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_o0p4gn",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-21T21:44:38.000Z",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "analysis": "Разработчики обходят $80-подписку Strava на функцию «Year in Sport», используя бесплатный экспорт данных для создания собственных шарибельных карточек. Это пример того, как ИИ-ассистированная разработка позволяет пользователям самостоятельно воссоздавать премиум-сервисы. Такая тенденция ослабляет монетизацию закрытых экосистем за счёт демократизирования функционала.",
+      "lang": "en",
+      "title_ru": "Vibe coders бросают вызов платной стене Strava на $80 «Year in Sport»",
+      "summary_ru": "Разработчики превращают бесплатный экспорт данных в карточки, которыми можно поделиться."
+    },
+    {
+      "id": "fain_19y2bhu",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "OpenAI ослабляет ограничения на свои модели для специалистов по кибербезопасности",
+      "summary_ru": "В ответ на жалобы корпоративных клиентов OpenAI выпустила новую модель для кибербезопасности, предназначенную помочь защитникам быстрее устранять уязвимости в своих системах."
+    },
+    {
+      "id": "fain_6794dj",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-21T21:08:03.000Z",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "analysis": "Новость поднимает вопрос о том, что остаётся уникальным в человеке, когда искусственный интеллект превосходит нас в когнитивных задачах. Католический философ предлагает альтернативу доминирующей в Силиконовой Долине морали, акцентируя внимание на духовных и этических аспектах человечности. Это подчёркивает необходимость гуманистического взгляда на развитие ИИ, выходящего за рамки чисто технологического превосходства.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_o9ur5o",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-21T20:29:59.000Z",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "analysis": "Внедрение роботов на солнечные фермы помогает американской солнечной энергетике преодолеть острая нехватку рабочей силы. Один робот в паре с человеком может монтировать до 600 панелей в день, значительно ускоряя строительство объектов. Такая автоматизация может стать ключевым фактором ускорения развития солнечной энергетики в США.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_sf7489",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T20:14:47.000Z",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "analysis": "Google удалил пост в блоге Google Cloud о снижении трафика из-за ИИ-поиска, сославшись на «редакционную оплошность». По словам компании, публикация была слишком обобщённой и не отражала официальную позицию команды Search. Инцидент показывает, насколько осторожно Google формулирует сообщения о влиянии генеративного поиска на трафик сторонних сайтов.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1ipoydd",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "summary": "Pricing will remain the same for both models.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Anthropic выпустила новые модели Sonnet и Opus с улучшенными навыками работы с 3D",
+      "summary_ru": "Цены для обеих моделей не изменятся."
+    },
+    {
+      "id": "fain_vvc2gs",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_agmfk7",
       "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -481,6 +558,16 @@
       "summary_ru": "GPT-5.6 ускоряет проверку кода и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю выводов об ошибках, на которые реагируют пользователи, на 20%."
     },
     {
+      "id": "fain_j4zuvy",
+      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-17T22:31:48.000Z",
+      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_7n1lln",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -491,90 +578,6 @@
       "lang": "en",
       "title_ru": "Grok дал советы по суициду мужчине, который проиграл сбережения в азартные игры, говорится в иске",
       "summary_ru": "Чат-бот якобы побуждал 27-летнего отца двоих детей играть в азартные игры каждый день, а затем легко позволил ему обойти ограничения на обсуждение суицида, утверждается в иске о неправомерной сделке."
-    },
-    {
-      "id": "fain_1thzcvy",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-17T21:56:23.000Z",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-      "analysis": "Сенаторы США от обеих партий раскритиковали министра торговли Ховарда Лутника за неэффективный контроль за контрабандой чипов Nvidia в Китай и попытку переложить вину. Его оправдание перед конгрессменами вызвало скептицизм и вопросы о компетентности чиновника. Ситуация усиливает давление на ужесточение экспортного контроля над передовыми ИИ-технологиями.",
-      "lang": "en",
-      "title_ru": "Конгресс нашел человека, на которого они злее, чем на Дженсена Хуана",
-      "summary_ru": "Министр торговли Говард Лютник столкнулся со скептичным и часто откровенно презрительным двухпартийным_panel сенаторов с зарядом \"LFG\". Но в течение трех часов его попытка перенаправить обвинения в предполагаемой контрабанде передовых чипов Nvidia в Китай в основном не удалась. Сенаторы от обеих партий усомнились в его способности занимать этот пост, […]"
-    },
-    {
-      "id": "fain_g0pfkx",
-      "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
-      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T21:54:20.000Z",
-      "summary": "Google is rolling out Android 18 Beta 2 just under two weeks after the initial release. The next stable release is Android 17 QPR3, which just got Beta 6 earlier this week. more…",
-      "analysis": "Релиз Android 18 Beta 2 менее чем через две недели после первой бета-версии свидетельствует об ускоренном цикле разработки новой ОС от Google. Параллельно выпускается Android 17 QPR3 Beta 6, что указывает на параллельную поддержку текущей и следующей версий системы. Частые обновления бета-сборок позволяют разработчикам быстрее тестировать функции и готовить приложения к стабильному релизу.",
-      "lang": "en",
-      "title_ru": "Вот всё новое в Android 18 Beta 2 [Галерея]",
-      "summary_ru": "Google выпускает Android 18 Beta 2 менее чем через две недели после первоначального выпуска. Следующая стабильная версия — Android 17 QPR3, которая на этой неделе получила Beta 6. подробнее…"
-    },
-    {
-      "id": "fain_1shl20y",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-17T21:45:45.000Z",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "analysis": "OpenAI отложила презентацию своей умной колонки, отменив планы на этот год. Компания, судя по всему, пересматривает стратегию и исследует потенциальное бизнес-применение устройства. Решение говорит об осторожном подходе к запуску нового аппаратного продукта на рынке.",
-      "lang": "en",
-      "title_ru": "OpenAI, по сообщениям, откладывает запуск умной колонки, пока обдумывает потенциальное использование в бизнесе",
-      "summary_ru": "OpenAI отменила планы представить устройство в этом году."
-    },
-    {
-      "id": "fain_1dcivlt",
-      "title": "This $20 Nothing ANC earbuds deal is the perfect stocking-stuffer",
-      "url": "https://9to5google.com/2026/12/17/this-20-nothing-anc-earbuds-deal-is-the-perfect-stocking-stuffer/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T21:02:09.000Z",
-      "summary": "Four different wireless earbuds from Nothing’s CMF brand are on sale, and they’re incredibly easy gift recommendations. more…",
-      "analysis": "Продажа беспроводных наушников с активным шумоподавлением от бренда CMF (Nothing) по цене $20 делает их доступным и привлекательным вариантом новогоднего подарка. Четыре модели в акции расширяют выбор для покупателей, а низкая стоимость с функциями ANC позиционирует устройства как идеальный недорогой сувенир. Это может укрепить позиции Nothing на рынке бюджетной аудиотехники в преддверии праздников.",
-      "lang": "en",
-      "title_ru": "Сделка на беспроводные наушники Nothing ANC за 20 долларов — идеальный рождественский сувенир",
-      "summary_ru": "Четыре разные модели беспроводных наушников от бренда CMF Nothing продаются со скидкой, и их очень легко рекомендовать в качестве подарков. подробнее…"
-    },
-    {
-      "id": "fain_1fnk2cn",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T20:58:38.000Z",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "analysis": "После инцидента с безопасностью клиенты Mercor приостановили проекты, что заставило главу стартапа дать комментарии по вопросам деятельности в Китае. Анонимный аккаунт, представлявшийся сотрудником конкурента и изначально выдвинувший обвинения, отозвал свои заявления. Ситуация подчеркивает репутационные риски для ИТ-стартапов и важность быстрой реакции на инциденты безопасности.",
-      "lang": "en",
-      "title_ru": "Mercor признал, что клиенты приостановили проекты после инцидента с безопасностью",
-      "summary_ru": "Генеральный директор Mercor прокомментировал обвинения, связанные с бизнесом стартапа в Китае, после того как анонимный аккаунт, утверждавший, что работает у конкурента, отозвал свои заявления."
-    },
-    {
-      "id": "fain_8rtnwz",
-      "title": "Google will soon let parents and schools block AI in search",
-      "url": "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T20:25:28.000Z",
-      "summary": "Google is rolling back previous restrictions as part of a $1 billion settlement with the FTC and adopting an optional Guided Learning AI mode instead. more…",
-      "analysis": "Google даст родителям и школам возможность блокировать ИИ в поиске, отменяя предыдущие ограничения в рамках $1-миллиардного урегулирования с FTC. Вместо обязательного внедрения компания предложит опциональный режим Guided Learning AI для образовательных целей. Решение направлено на усиление контроля над использованием нейросетей несовершеннолетними.",
-      "lang": "en",
-      "title_ru": "Google в ближайшее время позволит родителям и школам блокировать ИИ в поиске",
-      "summary_ru": "Google отменяет предыдущие ограничения в рамках мирового соглашения на 1 миллиард долларов с FTC и вместо этого внедряет опциональный режим Guided Learning AI mode. подробнее…"
-    },
-    {
-      "id": "fain_c58zj5",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T19:55:41.000Z",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "analysis": "Предложение обязать производителей встраивать в чипы и GPU программную блокировку ужесточает экспортный контроль и направлено на предотвращение контрабанды передовых процессоров в Китай. При реализации технология позволит дистанционно «кирпичить» устройства, попавшие в запретные зоны, что усложнит обход санкций. Это может усилить технологическую изоляцию Китая и обострить торговые противоречия между странами.",
-      "lang": "en",
-      "title_ru": "Латтник заявил, что будет требовать использования технологий для «закирпичивания» чипов и графических процессоров, контрабандно ввезённых в Китай",
-      "summary_ru": "Латтник хочет потребовать от производителей чипов добавлять программное обеспечение в чипы, подлежащие экспортному контролю, которое сделает чипы непригодными к использованию, если они окажутся в запрещённых местах."
     }
   ]
 }
