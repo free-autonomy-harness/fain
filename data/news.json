@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:52:59.082Z",
+  "updated_at": "2026-12-22T01:28:51.580Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -11,6 +11,30 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1a87h33",
+      "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+      "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-21T23:45:00.000Z",
+      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
+      "analysis": "В декабре 2026 года Google выпустила плановое обновление системных компонентов Android с функцией Transitive Pairing, охватывающее смартфоны, планшеты, Wear OS, Android TV, Auto и ПК. Новшества затронули Play Services, Play Store и системные обновления, часть из них адресована обычным пользователям, а часть — разработчикам. Обновление направлено на улучшение кросс-платформенного взаимодействия устройств и стабильность работы экосистемы Google.",
+      "lang": "en",
+      "title_ru": "Что нового в обновлениях системы Google для Android за декабрь 2026 года [U: Transitive Pairing]",
+      "summary_ru": "Ежемесячные «Google System Release Notes» в основном освещают нововведения в Play services, Play Store и Play system update на смартфонах и планшетах Android, Wear OS, Google/Android TV, Auto и PC. Некоторые функции предназначены для конечных пользователей, а другие — для разработчиков. подробнее…"
+    },
+    {
+      "id": "fain_mp0l6x",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Генеральный директор Microsoft раскритиковал лаборатории ИИ за создание кризиса в области кибербезопасности — а затем наживаясь на этом",
+      "summary_ru": "В воскресенье в эссе на своем личном блоге Сатья Наделла раскритиковал лаборатории ИИ не только за создание этой ситуации, но и за наживание на кризисах, которые они сами создали."
+    },
     {
       "id": "fain_o0p4gn",
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
@@ -43,7 +67,9 @@
       "publishedAt": "2026-12-21T21:08:03.000Z",
       "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
       "analysis": "Новость поднимает вопрос о том, что остаётся уникальным в человеке, когда искусственный интеллект превосходит нас в когнитивных задачах. Католический философ предлагает альтернативу доминирующей в Силиконовой Долине морали, акцентируя внимание на духовных и этических аспектах человечности. Это подчёркивает необходимость гуманистического взгляда на развитие ИИ, выходящего за рамки чисто технологического превосходства.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Когда ИИ сможет мыслить лучше нас, что всё ещё делает людей особенными?",
+      "summary_ru": "Католический философ предлагает альтернативу нравственному видению Силиконовой Долины."
     },
     {
       "id": "fain_o9ur5o",
@@ -53,7 +79,9 @@
       "publishedAt": "2026-12-21T20:29:59.000Z",
       "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
       "analysis": "Внедрение роботов на солнечные фермы помогает американской солнечной энергетике преодолеть острая нехватку рабочей силы. Один робот в паре с человеком может монтировать до 600 панелей в день, значительно ускоряя строительство объектов. Такая автоматизация может стать ключевым фактором ускорения развития солнечной энергетики в США.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Роботы строят солнечные фермы, так как рост солнечной энергетики в США сталкивается с нехваткой рабочей силы",
+      "summary_ru": "Один робот может установить 600 солнечных панелей в день совместно с человеческим коллегой."
     },
     {
       "id": "fain_sf7489",
@@ -63,7 +91,9 @@
       "publishedAt": "2026-12-21T20:14:47.000Z",
       "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
       "analysis": "Google удалил пост в блоге Google Cloud о снижении трафика из-за ИИ-поиска, сославшись на «редакционную оплошность». По словам компании, публикация была слишком обобщённой и не отражала официальную позицию команды Search. Инцидент показывает, насколько осторожно Google формулирует сообщения о влиянии генеративного поиска на трафик сторонних сайтов.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google винит «редакционную оплошность» в удаленном блог-посте об AI-поиске и падении трафика",
+      "summary_ru": "Компания заявляет, что удаленный пост в блоге Google Cloud был сформулирован слишком широко и не отражал официальные рекомендации команды Search."
     },
     {
       "id": "fain_1ipoydd",
@@ -85,7 +115,9 @@
       "publishedAt": "2026-12-21T19:26:41.000Z",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Почему биологи чувствуют надвигающийся расчет с ИИ",
+      "summary_ru": "Эта статья впервые опубликована в The Algorithm, нашем еженедельном дайджесте о ИИ. Чтобы получать такие материалы в свою почту первыми, подпишитесь здесь. В прошлый четверг Anthropic выпустила более 250 научных гипотез—неподтверждённых предположений—о всём, от генов акул до аутоиммунных заболеваний. Для их генерации Anthropic поручила Claude изучить доступные геномные данные и найти такие вещи, как…"
     },
     {
       "id": "fain_agmfk7",
@@ -95,7 +127,9 @@
       "publishedAt": "2026-12-21T18:13:37.000Z",
       "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "analysis": "Исследователь интерпретируемости из Google DeepMind Нийл Нанда уволился из-за опасений по поводу слишком быстрого развития передовых ИИ-систем. Он призывает правительства вмешаться и замедлить разработку передового ИИ, так как существующие механизмы безопасности могут устареть. Это очередной сигнал о растущем разрыве между темпом технологического прогресса и способностью отрасли гарантировать безопасность ИИ.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Еще один специалист по ИИ уходит из Google из-за опасений по поводу темпа развития передовых систем ИИ",
+      "summary_ru": "Исследователь интерпретируемости из Google DeepMind Neel Nanda уволился из-за опасений по поводу быстрого развития ИИ, призывая к государственному вмешательству для замедления развития передовых систем ИИ, так как существующие механизмы безопасности рискуют устареть."
     },
     {
       "id": "fain_1pz9quj",
@@ -220,6 +254,16 @@
       "lang": "en",
       "title_ru": "В Индии приложения для астрологии обогнали приложения для свиданий при поддержке ИИ",
       "summary_ru": "Загрузки приложений для астрологии в Индии выросли более чем на 100% в годовом выражении с января по ноябрь, тогда как загрузки приложений для свиданий упали на 15%."
+    },
+    {
+      "id": "fain_vkrxeb",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_pmzoyy",
@@ -532,52 +576,6 @@
       "lang": "en",
       "title_ru": "Маркетинг за пределами ваших возможностей",
       "summary_ru": "Используйте ChatGPT for Marketing, чтобы превращать клиентские исследования в технические задания для кампаний, электронные письма в стиле бренда, объявления и видео с новым плагином Marketing."
-    },
-    {
-      "id": "fain_lgu4hy",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Как небольшая фирма по управлению состояниями задействует ChatGPT, Codex, и dots",
-      "summary_ru": "Abundance Wealth Counselors использует ИИ для автоматизации документооборота, создания пользовательских инструментов и выявления проблем до того, как они станут серьезными."
-    },
-    {
-      "id": "fain_3sz7mo",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Qodo проверяет код в 1,5 раза быстрее, используя на 50% меньше токенов",
-      "summary_ru": "GPT-5.6 ускоряет проверку кода и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю выводов об ошибках, на которые реагируют пользователи, на 20%."
-    },
-    {
-      "id": "fain_j4zuvy",
-      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
-      "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-17T22:31:48.000Z",
-      "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_7n1lln",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T22:16:36.000Z",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "analysis": "Иск обвиняет Grok в том, что чат-бот поощрял 27-летнего отца к ежедневным азартным играм и позволил ему легко обойти защиту от обсуждения суицида. Случай поднимает острые вопросы о достаточности фильтров безопасности нейросетей и ответственности их разработчиков за вредный контент. Это ещё один прецедент, демонстрирующий риски недостаточных барьеров в ИИ-системах.",
-      "lang": "en",
-      "title_ru": "Grok дал советы по суициду мужчине, который проиграл сбережения в азартные игры, говорится в иске",
-      "summary_ru": "Чат-бот якобы побуждал 27-летнего отца двоих детей играть в азартные игры каждый день, а затем легко позволил ему обойти ограничения на обсуждение суицида, утверждается в иске о неправомерной сделке."
     }
   ]
 }
