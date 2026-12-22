@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-22T12:32:47.091Z",
+  "updated_at": "2026-12-22T14:14:55.472Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Google AI",
+    "Google DeepMind",
     "MIT Tech Review AI",
     "OpenAI",
     "Simon Willison",
@@ -13,6 +14,28 @@
   ],
   "items": [
     {
+      "id": "fain_1q6t47w",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "analysis": "Google DeepMind представил встроенного агента надзора за безопасностью, который позволяет мониторить AI-агенты в режиме реального времени. Это ранняя оценка решения, направленного на усиление контроля над автономными системам и снижение рисков их действий. Инновация может стать важным шагом к более безопасному внедрению ИИ-агентов в критически важные сферы.",
+      "lang": "en",
+      "title_ru": "Внедрение мониторинга безопасности в режиме реального времени для агентов ИИ",
+      "summary_ru": "Ранняя оценка встроенного агента мониторинга безопасности Google DeepMind."
+    },
+    {
+      "id": "fain_g4mmnl",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "analysis": "Индийская некоммерческая организация обратилась к антимонопольному регулятору с требованием заблокировать интеграцию ИИ-ассистента Muse от Meta в WhatsApp, если в мессенджер не будут допущены конкурирующие ИИ-решения. Иск подан буквально через несколько дней после запуска Muse, что указывает на ужесточение регуляторного давления на крупные технокомпании в Индии. Дело может создать прецедент для обязательного открытия экосистем мессенджеров сторонним разработчикам искусственного интеллекта.",
+      "lang": "en"
+    },
+    {
       "id": "fain_y8mzxf",
       "title": "Google finally says the quiet part out loud",
       "url": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
@@ -20,7 +43,9 @@
       "publishedAt": "2026-12-22T12:00:00.000Z",
       "summary": "Good morning. Today I’m feeling nostalgic about NASA’s Mars Odyssey orbiter , watching Apple TV’s new Justin Timberlake documentary , and listening to all the great albums I missed in 2026 . more…",
       "analysis": "Заголовок указывает на то, что Google решился озвучить ранее недоговоренную или скрытую позицию, что может свидетельствовать о смене стратегии взаимодействия с аудиторией. В представленном фрагменте отсутствуют конкретные детали заявления, поэтому оценить масштаб последствий сложно. Такая открытость может быть ответом на растущее давление пользователей и регуляторов.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google наконец сказал вслух то, о чем обычно молчат",
+      "summary_ru": "Доброе утро. Сегодня я ностальгирую по орбитеру NASA Mars Odyssey, смотрю новый документальный фильм Apple TV про Justin Timberlake и слушаю все замечательные альбомы, которые пропустил в 2026 году. подробнее…"
     },
     {
       "id": "fain_1ax3sok",
@@ -195,6 +220,16 @@
       "source": "The Verge AI",
       "publishedAt": "2026-12-21T15:00:00.000Z",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1td0c9p",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "analysis": "",
       "lang": "en"
     },
@@ -567,30 +602,6 @@
       "lang": "en",
       "title_ru": "Массивный центр обработки данных Meta для ИИ ставит под испытание новый закон Конгресса о выдаче разрешений",
       "summary_ru": "Для питания запланированного центра обработки данных Meta в сельской Луизиане местная коммунальная компания Entergy хочет построить семь новых газовых электростанций. Это вопиющий пример того, как энергозатратный ИИ может обременить близлежащих жителей более высокими счетами за электроэнергию, когда коммунальные компании пытаются компенсировать затраты на строительство новой инфраструктуры. Комиссия Луизианы по общественным службам (LPSC) одобрила Entergy […]"
-    },
-    {
-      "id": "fain_lrms3w",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18T01:32:25.000Z",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "analysis": "Компания Thinking Machines Мира Мурати запустила в ограниченном предварительном просмотре модель ИИ в режиме реального времени, примерно через семь месяцев после первого анонса. Для стартапа это небольшой, но значимый успех после сложного года, который подтверждает его способность доводить продукты до релиза. Выход модели может помочь компании закрепиться на высококонкурентном рынке генеративного ИИ.",
-      "lang": "en",
-      "title_ru": "Thinking Machines запускает свою модель ИИ в реальном времени в ограниченном превью, примерно через семь месяцев после первого показа",
-      "summary_ru": "После непростого года Thinking Machines Мурати одержала небольшую, но реальную победу — модель ИИ в реальном времени, о которой компания заявляла ранее."
-    },
-    {
-      "id": "fain_6xgte2",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18T01:02:00.000Z",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "analysis": "Число индийских deep tech-стартапов, привлекающих первую инвестицию, в 2026 году снизилось на 53%, что иллюстрирует разрыв между технологическими амбициями страны и осторожностью местных венчурных инвесторов. Сложности с привлечением средств, с которыми сталкиваются такие компании, как Copperhead, показывают, что инвесторы не готовы брать на себя высокие риски, характерные для глубоких технологий. Это может замедлить развитие инновационной экосистемы Индии, если государственная поддержка не компенсирует дефицит частного капитала.",
-      "lang": "en",
-      "title_ru": "Амбиции Индии в сфере глубоких технологий сталкиваются с риск-аппетитом её венчурных инвесторов",
-      "summary_ru": "Трудности Copperhead с привлечением инвестиций возникают на фоне того, что количество индийских стартапов в сфере глубоких технологий, получивших первые инвестиции, сократилось на 53% в 2026 году."
     }
   ]
 }
