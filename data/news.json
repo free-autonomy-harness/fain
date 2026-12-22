@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:47:20.502Z",
+  "updated_at": "2026-12-22T12:32:47.091Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_y8mzxf",
+      "title": "Google finally says the quiet part out loud",
+      "url": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "summary": "Good morning. Today I’m feeling nostalgic about NASA’s Mars Odyssey orbiter , watching Apple TV’s new Justin Timberlake documentary , and listening to all the great albums I missed in 2026 . more…",
+      "analysis": "Заголовок указывает на то, что Google решился озвучить ранее недоговоренную или скрытую позицию, что может свидетельствовать о смене стратегии взаимодействия с аудиторией. В представленном фрагменте отсутствуют конкретные детали заявления, поэтому оценить масштаб последствий сложно. Такая открытость может быть ответом на растущее давление пользователей и регуляторов.",
+      "lang": "en"
+    },
     {
       "id": "fain_1ax3sok",
       "title": "AI in science: 5 existential questions, answered",
@@ -581,18 +591,6 @@
       "lang": "en",
       "title_ru": "Амбиции Индии в сфере глубоких технологий сталкиваются с риск-аппетитом её венчурных инвесторов",
       "summary_ru": "Трудности Copperhead с привлечением инвестиций возникают на фоне того, что количество индийских стартапов в сфере глубоких технологий, получивших первые инвестиции, сократилось на 53% в 2026 году."
-    },
-    {
-      "id": "fain_1ribtm2",
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-18T00:27:27.000Z",
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are reade",
-      "analysis": "Автор полагает, что генеративный ИИ наносит ущерб честным писателям, которые создают тексты трудоемким и эмоционально затратным способом, отдавая преимущество пользователям нейросетей, выдающим «полированный хлам». В результате талантливые авторы рискуют остаться без аудитории и признания, а читатели — получить контент низкого качества. Развитие ИИ тем самым ставит под угрозу ценность человеческого труда в литературе.",
-      "lang": "en",
-      "title_ru": "Цитируя Гилада Эдельмана",
-      "summary_ru": "Жертвами здесь являются писатели, которые не обманывают, те, кто выбирает свои слова старомодным способом — то есть с невыносимыми эмоциональными затратами — и записывают их одно за другим, пока, возможно, наконец не получат нечто достаточно хорошее, чтобы отправить в мир … только чтобы потерять шанс на аудиторию, признание, свой большой прорыв из-за кого-то, кто запросил у ChatGPT какую-то пустую отполированную дрянь. Жертвами также являются читатели"
     }
   ]
 }
