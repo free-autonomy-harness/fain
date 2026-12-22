@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:14:55.472Z",
+  "updated_at": "2026-12-22T16:05:30.622Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -14,6 +14,40 @@
   ],
   "items": [
     {
+      "id": "fain_3fback",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "analysis": "Meta видит будущее социальных сетей в взаимодействии ИИ-агентов пользователей, которые будут самостоятельно устанавливать связи и договариваться о встречах от имени людей. Такой подход перекладывает инициативу в построении отношений с человека на алгоритмы, что может упростить общение, но поставить под вопрос его подлинность. Компания тем самым переводит соцсети с модели прямого общения на автоматизированное посредничество через ИИ.",
+      "lang": "en",
+      "title_ru": "Пусть ваш Muse поговорит с моим Muse, и мы что-нибудь запланируем",
+      "summary_ru": "Видение Meta будущего социальных сетей заключается в том, что ваш агент ИИ будет устанавливать связи с агентами ваших друзей и членов семьи."
+    },
+    {
+      "id": "fain_qevxdc",
+      "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
+      "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-22T15:25:36.000Z",
+      "summary": "After Samsung’s new mobile division head set out the firm’s plans for mobile in the coming year, Samsung Electronics CEO TM Roh followed up with a published note outlining plans for Agentic AI and more. more…",
+      "analysis": "Samsung под руководством генерального директора ТМ Ро расширяет стратегию Agentic AI за пределы смартфонов, распространяя её на телевизоры и бытовую технику. При этом компания не называет конкретных продуктов, что указывает на раннюю стадию построения единой экосистемы автономных ИИ-агентов для дома. Такой шаг может усилить позиции бренда на рынке умных устройств через более глубокую интеграцию ИИ в повседневную технику.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_19nu7ce",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "analysis": "Ведущие лаборатории ИИ ввели ограничения на криптоанализ, что вызвало недовольство американского криптографического сообщества. Эксперты рассматривают это как новый виток давней борьбы за контроль над шифрованием. Подобные меры могут ослабить независимую проверку безопасности криптографических систем и усилить централизованный контроль.",
+      "lang": "en",
+      "title_ru": "Находимся ли мы сейчас в разгаре следующей криптографической войны?",
+      "summary_ru": "Недавно введенные ведущими лабораториями ИИ ограничения на криptoанализ вызвали недовольство в американском криптографическом сообществе. Многие рассматривают это как последнюю итерацию в длительной борьбе за контроль над шифрованием."
+    },
+    {
       "id": "fain_1q6t47w",
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -24,6 +58,16 @@
       "lang": "en",
       "title_ru": "Внедрение мониторинга безопасности в режиме реального времени для агентов ИИ",
       "summary_ru": "Ранняя оценка встроенного агента мониторинга безопасности Google DeepMind."
+    },
+    {
+      "id": "fain_hhak9d",
+      "title": "A gift guide for the tech nerd who already has everything",
+      "url": "https://9to5google.com/2026/12/22/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-22T13:45:00.000Z",
+      "summary": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products, many of which are still on sale, to help you fill out those empty spots under the Christmas tree. more…",
+      "analysis": "9to5Google опубликовала рождественский гид по подаркам для ценителей техники, у которых уже есть практически всё необходимое. В подборке собраны популярные гаджеты, многие из которых сейчас продаются со скидкой. Материал поможет подобрать подходящий презент для сложных в выборе техноэнтузиастов.",
+      "lang": "en"
     },
     {
       "id": "fain_g4mmnl",
@@ -220,16 +264,6 @@
       "source": "The Verge AI",
       "publishedAt": "2026-12-21T15:00:00.000Z",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1td0c9p",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T14:52:36.000Z",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "analysis": "",
       "lang": "en"
     },
@@ -554,54 +588,6 @@
       "lang": "en",
       "title_ru": "Защитные стёкла для iPhone идеально подходят для Honor Magic 9 Pro Max, и это удивительно смешно",
       "summary_ru": "Найти аксессуары для некоторых брендов может быть непросто, но для новейшего флагмана Honor это больше не проблема."
-    },
-    {
-      "id": "fain_10ddd9l",
-      "title": "Pixel 11a may have just been leaked by an Australian electronics store",
-      "url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-18T12:49:19.000Z",
-      "summary": "The phone looks visually similar to the Pixel 10a, but it features a processor upgrade and a surprising change to the camera ring. more…",
-      "analysis": "Появились первые сведения о Google Pixel 11a, внешне напоминающего Pixel 10a. Основные новшества — обновлённый процессор и изменённое кольцо камеры. Это свидетельствует об эволюционном развитии бюджетной линейки Google без кардинальных переработок дизайна.",
-      "lang": "en",
-      "title_ru": "Pixel 11a, возможно, только что утекла из австралийского магазина электроники",
-      "summary_ru": "Телефон визуально похож на Pixel 10a, но имеет обновление процессора и неожиданное изменение кольца камеры."
-    },
-    {
-      "id": "fain_f9m3rq",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Оставаться в курсе: измерение человеческого надзора за исследованием ИИ с участием агентов",
-      "summary_ru": "OpenAI измеряет человеческий надзор в исследовании ИИ, отслеживая решения Codex при проектировании экспериментов и как часто исследователи могут их идентифицировать."
-    },
-    {
-      "id": "fain_1na1spa",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-18T08:03:51.000Z",
-      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu , with the perfect illustration of working",
-      "analysis": "ИИ-инструменты для дизайна переворачивают привычный подход: вместо постепенного роста от простого MVP к сложному продукту они сразу генерируют широкий и избыточный функционал, который приходится урезать. Дизайнер всё реже решает, что создать, и всё чаще выбирает, что удалить из предложенного ИИ. В итоге роль специалиста смещается от созидания к деконструкции и фильтрации сгенерированных идей.",
-      "lang": "en",
-      "title_ru": "Цитата Hang Xu",
-      "summary_ru": "В отличие от предыдущих методов создания продуктов от простых MVP до больших и сложных продуктов, инструменты Al-дизайна сначала охватывают широкий и сложный функционал, поэтому дизайнеру приходится активно сокращать их. [...] Вместо того чтобы решать, что создавать, дизайнеры будут принимать решения о том, какие функции, сгенерированные инструментом Al, удалить. Иронично, но дизайнеры станут деконструкторами, а не «строителями». — Hang Xu, с идеальной иллюстрацией работы"
-    },
-    {
-      "id": "fain_rrszxz",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-18T02:01:55.000Z",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-      "analysis": "Строительство огромного центра обработки данных Meta в сельской Луизиане заставило местную компанию Entergy запросить одобрение семи новых газовых электростанций, что становится первым серьезным испытанием для нового разрешительного закона Конгресса. Эксперты предупреждают, что энергозатратные ИИ-проекты могут обременить ближайших жителей более высокими счетами за электроэнергию из-за расходов на новую инфраструктуру. Случай иллюстрирует растущее напряжение между развитием искусственного интеллекта и интересами местных сообществ.",
-      "lang": "en",
-      "title_ru": "Массивный центр обработки данных Meta для ИИ ставит под испытание новый закон Конгресса о выдаче разрешений",
-      "summary_ru": "Для питания запланированного центра обработки данных Meta в сельской Луизиане местная коммунальная компания Entergy хочет построить семь новых газовых электростанций. Это вопиющий пример того, как энергозатратный ИИ может обременить близлежащих жителей более высокими счетами за электроэнергию, когда коммунальные компании пытаются компенсировать затраты на строительство новой инфраструктуры. Комиссия Луизианы по общественным службам (LPSC) одобрила Entergy […]"
     }
   ]
 }
