@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:58:09.239Z",
+  "updated_at": "2026-12-22T10:47:20.502Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1ax3sok",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "analysis": "История робота Adam, способного автономно проводить научные исследования, иллюстрирует переход ИИ от вспомогательного инструмента к полноценному агенту открытий. Это ставит перед научным сообществом экзистенциальные вопросы об авторстве, ответственности и роли человека в создании нового знания. Такое развитие требует пересмотра границ взаимодействия между исследователями и интеллектуальными машинами.",
+      "lang": "en"
+    },
     {
       "id": "fain_ejbe4w",
       "title": "How AI is changing AI research",
@@ -583,18 +593,6 @@
       "lang": "en",
       "title_ru": "Цитируя Гилада Эдельмана",
       "summary_ru": "Жертвами здесь являются писатели, которые не обманывают, те, кто выбирает свои слова старомодным способом — то есть с невыносимыми эмоциональными затратами — и записывают их одно за другим, пока, возможно, наконец не получат нечто достаточно хорошее, чтобы отправить в мир … только чтобы потерять шанс на аудиторию, признание, свой большой прорыв из-за кого-то, кто запросил у ChatGPT какую-то пустую отполированную дрянь. Жертвами также являются читатели"
-    },
-    {
-      "id": "fain_dnidhv",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Маркетинг за пределами ваших возможностей",
-      "summary_ru": "Используйте ChatGPT for Marketing, чтобы превращать клиентские исследования в технические задания для кампаний, электронные письма в стиле бренда, объявления и видео с новым плагином Marketing."
     }
   ]
 }
