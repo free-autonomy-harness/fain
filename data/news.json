@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:05:30.622Z",
+  "updated_at": "2026-12-22T16:51:04.859Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -13,6 +13,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1owde7r",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "analysis": "Cognition запустила своего ИИ-агента для кодирования Devin на iPhone и iPad, позволяя разработчикам делегировать задачи, проверять pull-запросы и вливать код без использования компьютера. Этот шаг расширяет автономию ИИ в программной разработке и снижает зависимость от стационарных рабочих станций. Мобильный доступ упрощает дистанционное управление кодом в реальном времени.",
+      "lang": "en",
+      "title_ru": "Cognition запускает своего агента ИИ для кодирования Devin на iPhone и iPad",
+      "summary_ru": "Разработчики теперь могут поручать задачи по кодированию, просматривать pull-запросы и вливать код, не сидя за компьютером."
+    },
     {
       "id": "fain_3fback",
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -67,7 +79,9 @@
       "publishedAt": "2026-12-22T13:45:00.000Z",
       "summary": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products, many of which are still on sale, to help you fill out those empty spots under the Christmas tree. more…",
       "analysis": "9to5Google опубликовала рождественский гид по подаркам для ценителей техники, у которых уже есть практически всё необходимое. В подборке собраны популярные гаджеты, многие из которых сейчас продаются со скидкой. Материал поможет подобрать подходящий презент для сложных в выборе техноэнтузиастов.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Подарочный гид для фаната технологий, у которого уже есть всё",
+      "summary_ru": "Дарить подарки — определенно больше искусство, чем наука, поэтому мы подобрали несколько наших любимых продуктов, многие из которых всё еще по скидке, чтобы помочь вам заполнить пустые места под елкой."
     },
     {
       "id": "fain_g4mmnl",
@@ -77,7 +91,9 @@
       "publishedAt": "2026-12-22T13:33:18.000Z",
       "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
       "analysis": "Индийская некоммерческая организация обратилась к антимонопольному регулятору с требованием заблокировать интеграцию ИИ-ассистента Muse от Meta в WhatsApp, если в мессенджер не будут допущены конкурирующие ИИ-решения. Иск подан буквально через несколько дней после запуска Muse, что указывает на ужесточение регуляторного давления на крупные технокомпании в Индии. Дело может создать прецедент для обязательного открытия экосистем мессенджеров сторонним разработчикам искусственного интеллекта.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Индийская некоммерческая организация просит антимонопольный регулятор заблокировать Muse в WhatsApp, если не будут разрешены конкурирующие ИИ-ассистенты",
+      "summary_ru": "Muse компании Meta сталкивается с антимонопольным вызовом в Индии всего через несколько дней после дебюта"
     },
     {
       "id": "fain_y8mzxf",
@@ -264,6 +280,16 @@
       "source": "The Verge AI",
       "publishedAt": "2026-12-21T15:00:00.000Z",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1td0c9p",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "analysis": "",
       "lang": "en"
     },
@@ -576,18 +602,6 @@
       "lang": "en",
       "title_ru": "Google: итоги 2026 года: прорывы в исследованиях для агентной эры",
       "summary_ru": "Оглянемся на год прогресса в Google, который трансформировал то, как люди работают, создают и решают проблемы."
-    },
-    {
-      "id": "fain_19az7m8",
-      "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
-      "url": "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-18T15:00:32.000Z",
-      "summary": "Accessories can be hard to find for some brands, but that’s no longer a problem for Honor’s latest flagship. more…",
-      "analysis": "Неожиданная совместимость защитных стёкол для iPhone с Honor Magic 9 Pro Max показывает, что экраны устройств почти идентичны по размерам и изгибу. Это неожиданно решает проблему дефицита аксессуаров для флагмана Honor, открывая пользователям доступ к обширному ассортименту товаров от Apple. Ситуация выглядит комично, но подчёркивает сближение дизайна смартфонов разных брендов.",
-      "lang": "en",
-      "title_ru": "Защитные стёкла для iPhone идеально подходят для Honor Magic 9 Pro Max, и это удивительно смешно",
-      "summary_ru": "Найти аксессуары для некоторых брендов может быть непросто, но для новейшего флагмана Honor это больше не проблема."
     }
   ]
 }
