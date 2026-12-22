@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-22T16:51:04.859Z",
+  "updated_at": "2026-12-22T20:40:12.302Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
     "Ars Technica AI",
-    "Google AI",
     "Google DeepMind",
     "MIT Tech Review AI",
     "OpenAI",
@@ -13,6 +12,40 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_17p3nrr",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+      "analysis": "Математики призвали OpenAI и Anthropic подтвердить свои заявления о решении сложнейших задач, представив подробные рассуждения и методы. Компании избегают принципа «покажи свою работу» и не оформляют открытия надлежащим образом, что подрывает доверие к результатам. Без публикации данных продемонстрировать достоверность и воспроизвести прорыв научному сообществу невозможно.",
+      "lang": "en",
+      "title_ru": "Математики бросили вызов OpenAI: покажите свои доказательства",
+      "summary_ru": "OpenAI и Anthropic утверждают, что решили некоторые из крупнейших математических проблем в мире. Однако они, похоже, неохотно следуют главному правилу области — «покажите свою работу», базовому шагу, который должен знать любой серьёзный специалист, — и, похоже, даже отказались от должного объявления своих открытий (последние […]"
+    },
+    {
+      "id": "fain_10t4eft",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-22T17:20:26.000Z",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "analysis": "Конгресс США принял наиболее жесткий в истории пакет экспортных контролов, что существенно сужает пространство для маневра администрации Трампа в поддержании торгового перемирия с Китаем. Пекин уже qualifieровал эти шаги как принуждение, что повышает вероятность эскалации технологического и торгового конфликта. Таким образом, законодательное давление снижает гибкость Белого дома и может подорвать хрупкие договорённости между двумя странами.",
+      "lang": "en",
+      "title_ru": "Конгресс значительно усложнил Трампу сохранение торгового перемирия с Китаем",
+      "summary_ru": "Конгресс называет это «самым мощным пакетом экспортных контролов за все времена». Китай называет это «давлением»."
+    },
+    {
+      "id": "fain_1k0kr6l",
+      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-22T16:58:32.000Z",
+      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_1owde7r",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -280,16 +313,6 @@
       "source": "The Verge AI",
       "publishedAt": "2026-12-21T15:00:00.000Z",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1td0c9p",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T14:52:36.000Z",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "analysis": "",
       "lang": "en"
     },
@@ -566,42 +589,6 @@
       "lang": "en",
       "title_ru": "Рой дронов общается как дельфины, чтобы скрыть военную связь при охоте на подводные лодки",
       "summary_ru": "Европа покупает дроны Greyshark для охраны подводных интернет-кабелей и составления карт морских мин."
-    },
-    {
-      "id": "fain_1ddljqi",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-18T17:00:22.000Z",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "analysis": "Anthropic запустила программу на сумму до 100 млн долларов для проверки биологических гипотез, сгенерированных ИИ Claude. Инициатива направлена на ускорение научных открытий за счёт сотрудничества между искусственным интеллектом и исследователями. Подход может существенно изменить методы работы в биологических науках.",
-      "lang": "en",
-      "title_ru": "Anthropic хочет решить биологию. Ей нужна помощь ученых.",
-      "summary_ru": "Новая программа предлагает до 100 миллионов долларов на изучение биологических гипотез, сгенерированных Claude."
-    },
-    {
-      "id": "fain_1exhlvq",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "summary": "The feature is powered by a new model called GPT-Live-1.2",
-      "analysis": "OpenAI добавила в ChatGPT возможность видеосвязи в реальном времени, делая общение с ИИ более наглядным и интерактивным. Функция работает на новой модели GPT-Live-1.2, специализированной на обработке видеопотока. Это шаг к дальнейшему развитию мультимодальных ассистентов и укреплению позиций компании на рынке.",
-      "lang": "en",
-      "title_ru": "OpenAI добавляет видеосвязь в реальном времени в ChatGPT",
-      "summary_ru": "Функция работает на новой модели под названием GPT-Live-1.2"
-    },
-    {
-      "id": "fain_pda5eb",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Google: итоги 2026 года: прорывы в исследованиях для агентной эры",
-      "summary_ru": "Оглянемся на год прогресса в Google, который трансформировал то, как люди работают, создают и решают проблемы."
     }
   ]
 }
