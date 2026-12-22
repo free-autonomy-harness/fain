@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-22T01:28:51.580Z",
+  "updated_at": "2026-12-22T08:39:02.393Z",
   "sources": [
     "9to5Google",
+    "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Google AI",
     "MIT Tech Review AI",
@@ -11,6 +12,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_ejbe4w",
+      "title": "How AI is changing AI research",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-22T00:03:23.000Z",
+      "summary": "How AI is changing AI research Anthropic",
+      "analysis": "Использование ИИ для автоматизации исследований в области ИИ ускоряет создание новых моделей и гипотез, снижая зависимость от ручной работы людей. Однако это может создать риски снижения прозрачности и воспроизводимости результатов без тщательного надзора. Anthropic демонстрирует переход к этапу, когда ИИ становится не только объектом, но и инструментом научных открытий.",
+      "lang": "en",
+      "title_ru": "Как ИИ меняет исследования в области ИИ",
+      "summary_ru": "Как ИИ меняет исследования в области ИИ. Anthropic"
+    },
     {
       "id": "fain_1a87h33",
       "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
@@ -173,7 +186,9 @@
       "publishedAt": "2026-12-21T14:34:10.000Z",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "OpenAI считает, что «perplexity» поможет ограничить скорость развития ИИ. Исследователи видят некоторые слепые зоны",
+      "summary_ru": "Perplexity предлагает способ точно измерять возможности передовых моделей ИИ — но это не так просто, как кажется."
     },
     {
       "id": "fain_17fx9n9",
@@ -217,7 +232,9 @@
       "publishedAt": "2026-12-21T06:00:00.000Z",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "GPT-Ada помогает физикам продвинуться в решении проблем, длящихся десятилетиями",
+      "summary_ru": "В двух препринтах физики описывают, как GPT-Ada помог им смоделировать ускоряющуюся Вселенную и приблизиться к моделированию Standard Model в реальном времени."
     },
     {
       "id": "fain_s0u3a7",
@@ -263,7 +280,9 @@
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Hebbia получает правильный ответ за 40% меньше шагов с GPT-6.3",
+      "summary_ru": "С GPT-6.3 Astra Hebbia помогает командам по сделкам тратить меньше времени на сбор чисел и больше времени на оценку их значения."
     },
     {
       "id": "fain_pmzoyy",
