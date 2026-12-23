@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:57:33.050Z",
+  "updated_at": "2026-12-23T14:06:34.411Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_eo2jgp",
+      "title": "No human in the loop",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+      "analysis": "Новость описывает продукт Timeback и школу Alpha, которые позиционируются как альтернатива традиционной системе K-12 и способны сделать её устаревшей. Акцент на обучении без участия человека («No human in the loop») вызывает вопросы о качестве образования и рисках полной замены педагогов алгоритмами. При этом ориентация на обеспеченные семьи может усилить неравенство в доступе к таким технологиям.",
+      "lang": "en"
+    },
     {
       "id": "fain_vug5xf",
       "title": "Quoting Boris Cherny",
@@ -33,7 +43,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -44,7 +54,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Выпуск: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот выпуск догоняет последнюю реализацию Starlette, включая запуск задач сжатия для больших ответов в потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4. Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот релиз догонивает самую последнюю реализацию Starlette, включая запуск задач сжатия для больших ответов в потоке (кроме Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -424,7 +434,9 @@
       "publishedAt": "2026-12-21T12:00:00.000Z",
       "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
       "analysis": "Анализ показывает, что дискуссии об ИИ часто становятся зеркалом собственных амбиций и страхов людей, а не объективной оценки технологий. Видения лидеров отрасли — от автоматизации личной жизни Цукерберга до «божественной машины» Альтмана и Амодеи — отражают желание власти, контроля и исключительности. В результате развитие ИИ определяется не столько его реальными возможностями, сколько проекциями человеческого эго.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Когда мы смотрим на AI, мы видим только себя",
+      "summary_ru": "В большинстве случаев, когда люди говорят о AI, единственное, что они видят, — это они сами. Поэтому Mark Zuckerberg представляет себе автоматизацию своей личной и семейной жизни; поэтому Dario Amodei и Sam Altman представляют себе богомашину, которая, не случайно, делает их самыми могущественными людьми на Земле; поэтому Jensen Huang настаивает на продаже чипов Nvidia […]"
     },
     {
       "id": "fain_1xx0fro",
@@ -581,18 +593,6 @@
       "lang": "en",
       "title_ru": "Конечно, AI не может создать GTA VI",
       "summary_ru": "Самое большое и влиятельное культурное явление этого года примечательно прежде всего тем, что оно создано людьми. Grand Theft Auto VI, который имел крупнейший запуск любой видеоигры в истории в США, — огромное техническое достижение, но также оно наполнено тщательно проработанными деталями, которые […]"
-    },
-    {
-      "id": "fain_1i5z03v",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "analysis": "Этот выпуск рассылки Installer от The Verge представляет собой развлекательный обзор любимых вещей и трендов 2026 года. В тексте упоминаются ИИ-компьютеры и Мира Мурати, подчёркивая интерес редакции к искусственному интеллекту и технологической культуре. Материал сочетает личные рекомендации с элементами поп-культуры и адресован постоянным читателям издания.",
-      "lang": "en",
-      "title_ru": "Наши любимые вещи Installer в 2026 году",
-      "summary_ru": "Привет, друзья! Добро пожаловать в Installer № 156, ваш гид по лучшему и самому «Verge-ному» контенту в мире. (Если вы здесь впервые, добро пожаловать, согрейтесь, а также можете прочитать все старые выпуски на главной странице Installer.) На этой неделе я читал о Мира Мурати и компьютерах с ИИ и профессиональных метателях камней, смотрел Gary […]"
     }
   ]
 }
