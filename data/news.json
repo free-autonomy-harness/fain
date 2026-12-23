@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:49:12.767Z",
+  "updated_at": "2026-12-23T17:22:33.202Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,82 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1ewz5kc",
+      "title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
+      "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T17:15:00.000Z",
+      "summary": "According to a new leak, Oppo’s Find N7 foldable will be launching globally early next year with its new design in tow. more…",
+      "analysis": "Оppo намерен запустить складной смартфон Find N7 на глобальном рынке в начале 2027 года, что усилит позиции бренда вне Азии. Устройство получит широкий форм-фактор, напоминающий Samsung Galaxy Z Fold и предполагаемый iPhone Duo, что может сместить акцент в пользу более универсальных folding-устройств. Это усилит конкуренцию в сегменте флагманских смартфонов с гибким экраном.",
+      "lang": "en",
+      "title_ru": "Ожидается, что Oppo Find N7 выйдет на глобальный рынок в начале 2027 года с широким дизайном в стиле Fold 8 и iPhone Duo",
+      "summary_ru": "Согласно новой утечке, складной смартфон Oppo Find N7 выйдет на глобальный рынок в начале следующего года с новым дизайном."
+    },
+    {
+      "id": "fain_2sgefn",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "analysis": "Отсутствие доступа местных следователей к федеральным кадрам видеонаблюдения затрудняет расследование смертей мигрантов на границе США с Мексикой, как в случае с Эдсоном Рамиресом. Это ограничивает возможности установить точные обстоятельства гибели и получить ответы для семей погибших. Непрозрачность в предоставлении таких материалов подрывает доверие к расследованиям и актуализирует вопрос подотчетности пограничных служб.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_xzjlhl",
+      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
+      "analysis": "Долгосрочный обзор Pixel 11 Pro показывает смешанные результаты: смартфон стареет лучше многих конкурентов, но при этом остаётся предсказуемым и мало чем отличается от предыдущих поколений. Редакция отмечает как достоинства, так и недостатки устройства, указывая на наличие потенциала для улучшений. В целом, Pixel 11 Pro подойдёт консервативным пользователям, но не ожидает от него радикальных изменений.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_8xyp2m",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "analysis": "Резкий рост на 3000% обращений в службу реагирования Cloudflare в декабре свидетельствует о массовом внедрении инструментов кибератак на основе искусственного интеллекта. Это дает возможность как отдельным хакерам, так и государственным акторам ускорять кампании и эксплуатировать ранее игнорируемые уязвимости. Компаниям необходимо усилить автоматизацию защиты и пересмотреть подходы к обнаружению угроз, чтобы поспевать за растущей скоростью атак.",
+      "lang": "en",
+      "title_ru": "Cloudflare сообщает о росте количества вызовов по реагированию на кибератаки на 3,000% в декабре по мере развития взлома с помощью ИИ",
+      "summary_ru": "Инструменты для взлома на базе ИИ позволяют атакующим, включая государства, ускорять свои кампании и использовать упущенные уязвимости в безопасности."
+    },
+    {
+      "id": "fain_mjt0bh",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica AI",
+      "publishedAt": "2026-12-23T16:01:07.000Z",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_13fw4r5",
+      "title": "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription",
+      "url": "https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T15:51:00.000Z",
+      "summary": "I’ve been using the Aivela Ring Pro for the last 5 weeks, and it’s given me plenty of reasons to keep wearing it daily. more…",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Это умное кольцо за $249 делает всё, что мне нужно, с Google Health Connect и без подписки",
+      "summary_ru": "Я использую Aivela Ring Pro уже 5 недель, и она дала мне много причин носить её ежедневно. подробнее…"
+    },
+    {
+      "id": "fain_idg3d3",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-23T15:13:22.000Z",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_eo2jgp",
       "title": "No human in the loop",
@@ -33,6 +109,18 @@
       "lang": "en",
       "title_ru": "Цитата Бориса Черного",
       "summary_ru": "Когда Claude Code запустили в феврале 2025 года, Claude написал единицы процентов кода, слитого в Anthropic. Через пятнадцать месяцев он написал более 80%. Сегодня это почти 100%, и я не писал ни строки вручную более года. [...] Когда я создал команду Claude Code, мы составили шестимесячные дорожные карты, чтобы определить курс развития продукта. Наша первая дорожная карта заняла 4–6 месяцев; следующая заняла 2–3 месяца; затем о"
+    },
+    {
+      "id": "fain_jcvg3m",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Оживление миров",
+      "summary_ru": "Более подробный обзор того, как художники могут использовать AI для создания и улучшения полностью редактируемых анимаций."
     },
     {
       "id": "fain_1uxaxed",
@@ -103,6 +191,16 @@
       "lang": "en",
       "title_ru": "Конгресс значительно усложнил Трампу сохранение торгового перемирия с Китаем",
       "summary_ru": "Конгресс называет это «самым мощным пакетом экспортных контролов за все времена». Китай называет это «давлением»."
+    },
+    {
+      "id": "fain_1k0kr6l",
+      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-22T16:58:32.000Z",
+      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1owde7r",
@@ -381,6 +479,16 @@
       "summary_ru": "Это интервью легко отредактировано по объёму и для ясности. Грег Отт: Здравствуйте и добро пожаловать в Decoder, шоу Нилай Пателя о больших идеях и других проблемах. Я Грег Отт, старший продюсер программы, вместе с Ником Статтом, нашим отважным старшим продюсером здесь, в шоу, и нашим сегодняшним гостем, Нилай Пателем, […]"
     },
     {
+      "id": "fain_1td0c9p",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_821vtm",
       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -487,102 +595,6 @@
       "lang": "en",
       "title_ru": "Hebbia получает правильный ответ за 40% меньше шагов с GPT-6.3",
       "summary_ru": "С GPT-6.3 Astra Hebbia помогает командам по сделкам тратить меньше времени на сбор чисел и больше времени на оценку их значения."
-    },
-    {
-      "id": "fain_pmzoyy",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-20T21:48:42.000Z",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "analysis": "Режиссёр «Дюны» заявил, что фильм создавался без участия искусственного интеллекта, подчёркивая приоритет человеческого творчества. Он считает, что проблема возникает тогда, когда ИИ начинает заменять человеческий креатив вместо того, чтобы помогать ему.",
-      "lang": "en",
-      "title_ru": "Режиссер Dune говорит, что «в фильме нет ИИ»",
-      "summary_ru": "«Если это заменяет человеческое творчество, тогда это проблема.»"
-    },
-    {
-      "id": "fain_1nwmd2t",
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-20T21:05:06.000Z",
-      "summary": "The House could take up the bill on Monday.",
-      "analysis": "Сенат США одобрил новые ограничения на экспорт чипов, что может ужесточить контроль над поставками передовых полупроводников. Если Палата представителей поддержит законопроект в понедельник, вступят в силу более жесткие правила для технологических компаний. Это усилит геополитическую конкуренцию и может повлиять на глобальные цепочки поставок полупроводников.",
-      "lang": "en",
-      "title_ru": "Сенат США принял новые правила контроля экспорта чипов",
-      "summary_ru": "Палата представителей может рассмотреть законопроект в понедельник."
-    },
-    {
-      "id": "fain_kvjp96",
-      "title": "2026 was the year Google caught up",
-      "url": "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-20T16:56:26.000Z",
-      "summary": "Ben is offline this week (he walked you through how he set up his Pixel to unplug last Sunday), so I’m borrowing his chair. Given the craziness of this year, I figured it would be fun to recount some of the biggest stories, both from 9to5Google as well as the wider world of technology. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "2026 год стал годом, когда Google догнал",
-      "summary_ru": "Ben на этой неделе не на связи (он в прошлые воскресенье объяснил, как настроил свой Pixel, чтобы отключиться), поэтому я занял его кресло. Учитывая безумие этого года, я решил, что будет интересно пересказать несколько из самых крупных историй как из 9to5Google, так и из более широкого мира технологий. подробнее…"
-    },
-    {
-      "id": "fain_1gmxlvm",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-20T11:59:15.000Z",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-      "analysis": "OpenAI заявила о решении одной из задач тысячелетия, что представляет собой потенциальный прорыв в применении искусственного интеллекта к сложнейшим математическим проблемам. Если результат подтвердится независимыми экспертами, это радикально изменит подход к доказательству теорем и поставит перед сообществом задачу интеграции ИИ в научную практику. Пока же ключевым остается верификация утверждения, поскольку математическое сообщество требует строгой проверки подобных заявлений.",
-      "lang": "en",
-      "title_ru": "OpenAI утверждает, что решила еще одну престижную задачу тысячелетия по математике",
-      "summary_ru": "OpenAI заявляет, что решила одну из самых коварных открытых задач математики, преодолев вызов, который десятилетиями ускользал от некоторых из лучших математиков мира. Если это подтвердится, это пополнит растущий ряд прорывных достижений ИИ, которые быстро перевернули эту область и заставили математиков lutaть, чтобы не отставать. В неформальном […]"
-    },
-    {
-      "id": "fain_1evw1q5",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-19T21:53:24.000Z",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard",
-      "analysis": "Анализ выявилsharp разрыв в отношении к ИИ между специалистами, активно использующими его в работе (кодинг, обработка данных), и представителями гуманитарных и социальных наук. Первые считают ИИ трансформационной технологией, в то время как вторые склонны воспринимать его как переоцененный инструмент, порождающий нарушения авторских прав и посредственные студенческие работы. Таким образом, оценка потенциала ИИ во многом зависит от предметной области и опыта прямого взаимодействия с системами.",
-      "lang": "en",
-      "title_ru": "Цитата Максиеца Цегловского",
-      "summary_ru": "Существовал резкий раскол между участниками, которые использовали ИИ-ассистенты для кодирования в своей работе, и теми, кто взаимодействовал с ними только в тексте. Любой, кто писал код или обрабатывал данные с помощью ИИ, был полностью убежден, что ИИ — трансформационная технология, в то время как участники из гуманитарных и социальных наук больше склонны были отвергать ИИ как переоцененный движок для превращения массовых нарушений авторских прав в плохие студенческие сочинения. Это было сложно"
-    },
-    {
-      "id": "fain_1ousaa6",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-19T20:43:28.000Z",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "analysis": "Поспешное внедрение системы SMART в управление воздушным движением вызвало недопонимание и недовольство среди диспетчеров FAA. Это подчёркивает риски ускоренной интеграции ИИ в критически важную инфраструктуру без достаточного обучения и тестирования. Подобная ситуация может угрожать безопасности полётов и требовать пересмотра сроков 도입 новых технологий.",
-      "lang": "en",
-      "title_ru": "Разоблачитель из FAA говорит, что внедрение ИИ оставляет диспетчеров воздушного движения сбитыми с толку и разочарованными",
-      "summary_ru": "Диспетчер воздушного движения из Federal Aviation Administration сказал, что «поспешная интеграция» инструмента на основе ИИ под названием SMART system оставила его коллег сбитыми с толку и разочарованными."
-    },
-    {
-      "id": "fain_ol253h",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-19T20:05:57.000Z",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "analysis": "Anthropic признала, что её решение ограничить исследования в области ИИ может быть непопулярным, что указывает на осознанный компромисс между безопасностью и коммерческими интересами. С одной стороны, компания может стремиться предотвратить риски развития передовых моделей, с другой — такие шаги могут ослабить 경쟁ников и укрепить собственные позиции на рынке.",
-      "lang": "en",
-      "title_ru": "Ограничивает ли Anthropic исследования в области ИИ ради безопасности — или чтобы «придушить» своих конкурентов?",
-      "summary_ru": "Anthropic заявила: «Мы ожидаем, что этот подход будет непопулярен.»"
-    },
-    {
-      "id": "fain_1b2pz6z",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-19T14:00:00.000Z",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-      "analysis": "Искусственный интеллект пока не способен создать настолько масштабное и детализированное культурное явление, как GTA VI. Успех игры доказывает, что ключевую роль в таких проектах играют люди с их тщательно проработанными идеями и вниманием к деталям. ИИ может стать полезным инструментом разработчиков, но полноценно заменить человеческих создателей в индустрии игр он не может.",
-      "lang": "en",
-      "title_ru": "Конечно, AI не может создать GTA VI",
-      "summary_ru": "Самое большое и влиятельное культурное явление этого года примечательно прежде всего тем, что оно создано людьми. Grand Theft Auto VI, который имел крупнейший запуск любой видеоигры в истории в США, — огромное техническое достижение, но также оно наполнено тщательно проработанными деталями, которые […]"
     }
   ]
 }
