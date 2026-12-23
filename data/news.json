@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:01:03.012Z",
+  "updated_at": "2026-12-23T10:09:27.814Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -81,16 +81,6 @@
       "lang": "en",
       "title_ru": "Конгресс значительно усложнил Трампу сохранение торгового перемирия с Китаем",
       "summary_ru": "Конгресс называет это «самым мощным пакетом экспортных контролов за все времена». Китай называет это «давлением»."
-    },
-    {
-      "id": "fain_1k0kr6l",
-      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
-      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-22T16:58:32.000Z",
-      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_1owde7r",
@@ -367,16 +357,6 @@
       "lang": "en",
       "title_ru": "Нилай Патель отвечает на ваши вопросы о Билле Гейтсе, Илоне Маске и ИИ",
       "summary_ru": "Это интервью легко отредактировано по объёму и для ясности. Грег Отт: Здравствуйте и добро пожаловать в Decoder, шоу Нилай Пателя о больших идеях и других проблемах. Я Грег Отт, старший продюсер программы, вместе с Ником Статтом, нашим отважным старшим продюсером здесь, в шоу, и нашим сегодняшним гостем, Нилай Пателем, […]"
-    },
-    {
-      "id": "fain_1td0c9p",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T14:52:36.000Z",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_821vtm",
