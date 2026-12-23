@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:09:27.814Z",
+  "updated_at": "2026-12-23T11:57:33.050Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -13,6 +13,18 @@
   ],
   "items": [
     {
+      "id": "fain_vug5xf",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then o",
+      "analysis": "Доля кода, написанного Claude Code в Anthropic, за 15 месяцев выросла с единиц процентов до почти 100%, а руководитель команды более года не пишет код вручную. Одновременно сроки дорожных карт сжались с полугода до нескольких месяцев, что подтверждает резкое ускорение разработки под влиянием ИИ. Это иллюстрирует быстрый переход к массовой автоматизации программной инженерии в ведущих AI-компаниях.",
+      "lang": "en",
+      "title_ru": "Цитата Бориса Черного",
+      "summary_ru": "Когда Claude Code запустили в феврале 2025 года, Claude написал единицы процентов кода, слитого в Anthropic. Через пятнадцать месяцев он написал более 80%. Сегодня это почти 100%, и я не писал ни строки вручную более года. [...] Когда я создал команду Claude Code, мы составили шестимесячные дорожные карты, чтобы определить курс развития продукта. Наша первая дорожная карта заняла 4–6 месяцев; следующая заняла 2–3 месяца; затем о"
+    },
+    {
       "id": "fain_1uxaxed",
       "title": "llm-anthropic 0.32",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
@@ -21,7 +33,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -359,6 +371,16 @@
       "summary_ru": "Это интервью легко отредактировано по объёму и для ясности. Грег Отт: Здравствуйте и добро пожаловать в Decoder, шоу Нилай Пателя о больших идеях и других проблемах. Я Грег Отт, старший продюсер программы, вместе с Ником Статтом, нашим отважным старшим продюсером здесь, в шоу, и нашим сегодняшним гостем, Нилай Пателем, […]"
     },
     {
+      "id": "fain_1td0c9p",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_821vtm",
       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -571,18 +593,6 @@
       "lang": "en",
       "title_ru": "Наши любимые вещи Installer в 2026 году",
       "summary_ru": "Привет, друзья! Добро пожаловать в Installer № 156, ваш гид по лучшему и самому «Verge-ному» контенту в мире. (Если вы здесь впервые, добро пожаловать, согрейтесь, а также можете прочитать все старые выпуски на главной странице Installer.) На этой неделе я читал о Мира Мурати и компьютерах с ИИ и профессиональных метателях камней, смотрел Gary […]"
-    },
-    {
-      "id": "fain_12fr53x",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18T23:43:27.000Z",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "analysis": "Мартин Касадо из Andreessen Horowitz считает, что угроза кибербезопасности в связи с развитием ИИ не стоит среди его главных опасений. Несмотря на наличие других рисков, он не верит в сценарий «кибер-апокалипсиса» и призывает не преувеличивать угрозы в этой сфере.",
-      "lang": "en",
-      "title_ru": "a16z звезда Мартин Касадо о том, почему не стоит бояться апокалипсиса в сфере безопасности ИИ",
-      "summary_ru": "Инвестор в сферу ИИ из Andreessen Horowitz Мартин Касадо говорит, что из всего, что беспокоит его в ИИ (а у него есть свой список), кибербезопасность его не пугает."
     }
   ]
 }
