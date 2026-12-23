@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:25:17.581Z",
+  "updated_at": "2026-12-23T06:50:35.990Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -21,7 +21,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -31,7 +31,8 @@
       "publishedAt": "2026-12-22T23:49:26.000Z",
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
-      "lang": "en"
+      "lang": "en",
+      "summary_ru": "Выпуск: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот выпуск догоняет последнюю реализацию Starlette, включая запуск задач сжатия для больших ответов в потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -82,16 +83,6 @@
       "summary_ru": "Конгресс называет это «самым мощным пакетом экспортных контролов за все времена». Китай называет это «давлением»."
     },
     {
-      "id": "fain_1k0kr6l",
-      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
-      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-22T16:58:32.000Z",
-      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_1owde7r",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -123,7 +114,9 @@
       "publishedAt": "2026-12-22T15:25:36.000Z",
       "summary": "After Samsung’s new mobile division head set out the firm’s plans for mobile in the coming year, Samsung Electronics CEO TM Roh followed up with a published note outlining plans for Agentic AI and more. more…",
       "analysis": "Samsung под руководством генерального директора ТМ Ро расширяет стратегию Agentic AI за пределы смартфонов, распространяя её на телевизоры и бытовую технику. При этом компания не называет конкретных продуктов, что указывает на раннюю стадию построения единой экосистемы автономных ИИ-агентов для дома. Такой шаг может усилить позиции бренда на рынке умных устройств через более глубокую интеграцию ИИ в повседневную технику.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Глава Samsung ТМ Роу намекнул на агентный ИИ для телевизоров и бытовой техники, не называя продуктов",
+      "summary_ru": "После того как новый глава мобильного подразделения Samsung изложил планы компании на предстоящий год в мобильном направлении, генеральный директор Samsung Electronics ТМ Роу опубликовал запись, в которой осветил планы по агентному ИИ и многому другому."
     },
     {
       "id": "fain_19nu7ce",
@@ -501,7 +494,9 @@
       "publishedAt": "2026-12-20T16:56:26.000Z",
       "summary": "Ben is offline this week (he walked you through how he set up his Pixel to unplug last Sunday), so I’m borrowing his chair. Given the craziness of this year, I figured it would be fun to recount some of the biggest stories, both from 9to5Google as well as the wider world of technology. more…",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "2026 год стал годом, когда Google догнал",
+      "summary_ru": "Ben на этой неделе не на связи (он в прошлые воскресенье объяснил, как настроил свой Pixel, чтобы отключиться), поэтому я занял его кресло. Учитывая безумие этого года, я решил, что будет интересно пересказать несколько из самых крупных историй как из 9to5Google, так и из более широкого мира технологий. подробнее…"
     },
     {
       "id": "fain_1gmxlvm",
