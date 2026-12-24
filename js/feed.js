@@ -1,4 +1,4 @@
-import { markNewsIdAsRead, t } from "./data.js";
+import { ALL_SOURCES_VALUE, markNewsIdAsRead, t } from "./data.js";
 
 const BUCKET_KEYS = ["today", "yesterday", "week", "month"];
 
@@ -66,6 +66,58 @@ export function showEmptyFeedStatus() {
     const dict = t();
     feedEl.innerHTML = `<div class="status-line">${dict.emptyFeed}</div>`;
   }
+}
+
+// Заполняет select фильтра источниками из данных; возвращает выбранный value.
+// Опции строятся через createElement/textContent — безопасно для имён с «&»
+// («Anthropic & Claude Radar»). Валидный выбор сохраняется, исчезнувший
+// источник сбрасывается на «все источники», пустой список скрывает select.
+export function populateSourceFilter(selectEl, sources, currentValue = ALL_SOURCES_VALUE) {
+  if (!selectEl) return ALL_SOURCES_VALUE;
+
+  const available = Array.isArray(sources)
+    ? sources.filter(name => typeof name === "string" && name.trim() !== "")
+    : [];
+
+  if (available.length === 0) {
+    selectEl.hidden = true;
+    selectEl.innerHTML = "";
+    return ALL_SOURCES_VALUE;
+  }
+
+  const validSelection = available.includes(currentValue) ? currentValue : ALL_SOURCES_VALUE;
+
+  selectEl.innerHTML = "";
+  const dict = t();
+
+  const allOption = document.createElement("option");
+  allOption.value = ALL_SOURCES_VALUE;
+  allOption.textContent = dict.allSources;
+  selectEl.appendChild(allOption);
+
+  for (const name of available) {
+    const option = document.createElement("option");
+    option.value = name;
+    option.textContent = name;
+    selectEl.appendChild(option);
+  }
+
+  selectEl.value = validSelection;
+  selectEl.hidden = false;
+  return validSelection;
+}
+
+// Пустое состояние выбранного источника: непрочитанных новостей нет
+export function showEmptySourceStatus() {
+  const feedEl = document.getElementById("news-feed");
+  if (!feedEl) return;
+
+  const line = document.createElement("div");
+  line.className = "status-line";
+  line.textContent = t().emptySource;
+
+  feedEl.innerHTML = "";
+  feedEl.appendChild(line);
 }
 
 export function updateFooterTimestamp(isoDate) {
