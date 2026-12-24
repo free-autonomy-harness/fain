@@ -1,0 +1,3 @@
+npm notice run harness-fain@1.0.0 build
+npm notice run node scripts/build.mjs
+build: скопировано 7 из 7 в dist/
