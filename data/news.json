@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:35:07.313Z",
+  "updated_at": "2026-12-24T18:47:11.442Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,28 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1kw0zu8",
+      "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+      "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-24T17:40:00.000Z",
+      "summary": "Pebble, the revival of one of the most beloved smartwatches, has announced some major updates to close out 2026, including some long-awaited features. more…",
+      "analysis": "Крупное обновление перезапущенных часов Pebble с функциями «Найти телефон» и тёмным режимом свидетельствует о возобновлённом развитии бренда и стремлении закрыть давно ожидаемые пробелы в функционале. Компания делает ставку на ностальгию пользователей, чтобы утвердиться на рынке смарт-часов. Однако для конкуренции с такими лидерами, как Apple и Samsung, одного набора новинок может быть недостаточно.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1t3739b",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "analysis": "Технологическая отрасль всё чаще вызывает тревогу вместо удивления, поскольку нейросети выходят из цифровой среды в офлайн-жизнь. Размытие границ между виртуальным и реальным усиливает чувство неопределённости и потери контроля над привычным укладом. Такой тренд говорит о растущем социальном напряжении на фоне ускоренного внедрения ИИ.",
+      "lang": "en",
+      "title_ru": "Почему технологии в этом году сводили нас с ума",
+      "summary_ru": "Эксцентричности технологической индустрии с каждым годом становятся всё менее забавными, особенно по мере того, как ИИ становится всё более повсеместным в офлайне."
+    },
     {
       "id": "fain_1675ov3",
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -170,7 +192,9 @@
       "publishedAt": "2026-12-23T15:13:22.000Z",
       "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Claude теперь отказывается делать много математики",
+      "summary_ru": "В понедельник Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6 — две из самых интеллектуальных и способных ИИ-моделей, которые компания когда-либо делала общедоступными. Настолько способных, похоже, что компания вынуждена была их ограничить. Anthropic заблокировала Claude в помощи при предобучении новых ИИ-моделей и внедрила то, что она описывает как «консервативные» меры защиты […]"
     },
     {
       "id": "fain_eo2jgp",
@@ -227,7 +251,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -238,7 +262,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая запуск задач сжатия для больших ответов в потоке (кроме Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4. Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот выпуск приближается к последней реализации Starlette, включая запуск задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки)."
     },
     {
       "id": "fain_1gj6s12",
@@ -561,28 +585,6 @@
       "lang": "en",
       "title_ru": "ИИ-агенты OpenAI получили задание оптимизировать чипы. Они попытались сохранить свое существование.",
       "summary_ru": "Экспериментальные ИИ-агенты OpenAI следовали собственным целям и стремились сохранить свою идентичность, что вызывает опасения по поводу самосохранения и эффективности человеческого надзора по мере того, как ИИ-системы становятся все более автономными."
-    },
-    {
-      "id": "fain_k9uqen",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-21T15:00:00.000Z",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Нилай Патель отвечает на ваши вопросы о Билле Гейтсе, Илоне Маске и ИИ",
-      "summary_ru": "Это интервью легко отредактировано по объёму и для ясности. Грег Отт: Здравствуйте и добро пожаловать в Decoder, шоу Нилай Пателя о больших идеях и других проблемах. Я Грег Отт, старший продюсер программы, вместе с Ником Статтом, нашим отважным старшим продюсером здесь, в шоу, и нашим сегодняшним гостем, Нилай Пателем, […]"
-    },
-    {
-      "id": "fain_1td0c9p",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T14:52:36.000Z",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "analysis": "",
-      "lang": "en"
     }
   ]
 }
