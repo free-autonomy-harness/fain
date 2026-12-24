@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:31:59.325Z",
+  "updated_at": "2026-12-24T13:47:43.580Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,26 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_hf6siw",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-24T13:08:03.000Z",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_kfp0tq",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+      "analysis": "SpaceX намерена разместить дата-центры на орбите, чтобы обойти протесты против строительства подобных объектов в жилых районах. Идея удовлетворяет растущий спрос на вычислительную мощность, но создаёт новые риски для астрономии, экологии космоса и регулирования околоземного пространства. Превращение ночного неба в «серверную ферму» может обострить проблемы светового загрязнения и космического мусора.",
+      "lang": "en"
+    },
     {
       "id": "fain_1xovvr",
       "title": "AI is giving people an extreme case of future shock",
@@ -203,7 +223,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -263,6 +283,16 @@
       "lang": "en",
       "title_ru": "Конгресс значительно усложнил Трампу сохранение торгового перемирия с Китаем",
       "summary_ru": "Конгресс называет это «самым мощным пакетом экспортных контролов за все времена». Китай называет это «давлением»."
+    },
+    {
+      "id": "fain_1k0kr6l",
+      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-22T16:58:32.000Z",
+      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1owde7r",
@@ -541,6 +571,16 @@
       "summary_ru": "Это интервью легко отредактировано по объёму и для ясности. Грег Отт: Здравствуйте и добро пожаловать в Decoder, шоу Нилай Пателя о больших идеях и других проблемах. Я Грег Отт, старший продюсер программы, вместе с Ником Статтом, нашим отважным старшим продюсером здесь, в шоу, и нашим сегодняшним гостем, Нилай Пателем, […]"
     },
     {
+      "id": "fain_1td0c9p",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_821vtm",
       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -551,30 +591,6 @@
       "lang": "en",
       "title_ru": "OpenAI считает, что «perplexity» поможет ограничить скорость развития ИИ. Исследователи видят некоторые слепые зоны",
       "summary_ru": "Perplexity предлагает способ точно измерять возможности передовых моделей ИИ — но это не так просто, как кажется."
-    },
-    {
-      "id": "fain_17fx9n9",
-      "title": "YouTube TV message warns that Multiview support is ending on more devices",
-      "url": "https://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-21T12:15:00.000Z",
-      "summary": "YouTube TV’s Multiview feature is one of its biggest selling points, but you might not be able to use it on some devices going forward, as YouTube TV appears to be preparing to cut off more legacy devices. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "YouTube TV предупреждает, что поддержка Multiview завершается на всё большем количестве устройств",
-      "summary_ru": "Функция Multiview в YouTube TV — один из основных преимуществ сервиса, но в будущем вы, возможно, не сможете использовать её на некоторых устройствах, поскольку YouTube TV, по-видимому, готовится прекратить поддержку всё большего количества устаревших устройств. подробнее…"
-    },
-    {
-      "id": "fain_1gftxsp",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-21T12:00:51.000Z",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "analysis": "Местное сопротивление строительству центров обработки данных в США создаёт существенные барьеры для масштабирования ИИ-инфраструктуры к 2027 году. Компаниям придётся искать альтернативные площадки, инвестировать в энергоэффективность или переносить вычисления в более лояльные регионы. Это может трансформировать географию развития искусственного интеллекта и ускорить переход к менее ресурсоёмким решениям.",
-      "lang": "en",
-      "title_ru": "«Ответ — нет»: Что будет дальше после того, как американцы проголосовали против центров обработки данных?",
-      "summary_ru": "После того как американцы помешали строительству центров обработки данных, перед 2027 годом встают крупные вопросы, касающиеся ИИ."
     }
   ]
 }
