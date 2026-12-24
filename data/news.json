@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:58:08.844Z",
+  "updated_at": "2026-12-24T10:37:33.145Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -13,6 +13,16 @@
   ],
   "items": [
     {
+      "id": "fain_1xovvr",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "analysis": "Статья MIT Tech Review описывает «будущий шок», который люди испытывают из-за ускоренного внедрения ИИ в повседневную жизнь. Пример профессора, отдыхающего пока Claude самостоятельно организует конференцию на 1600 человек, иллюстрирует передачу сложных организационных функций автономным агентам. Это размывает границы между человеческим трудом и отдыхом, заставляя пересмотреть привычные модели работы и взаимодействия с технологиями.",
+      "lang": "en"
+    },
+    {
       "id": "fain_1s86fl2",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -20,17 +30,9 @@
       "publishedAt": "2026-12-23T22:19:38.000Z",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "analysis": "Сам Альтман предложил создать федеральное агентство по безопасности ИИ, заявив, что эта проблема требует вмешательства государства. По его словам, нейросети уже превосходят людей в некоторых важных направлениях, что усиливает потенциальные риски. Инициатива подчеркивает растущую необходимость в государственном регулировании быстро развивающихся искусственных интеллектов.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_1btlmfi",
-      "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-      "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T19:15:00.000Z",
-      "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update. more…",
-      "analysis": "Lawnchair получил крупное обновление с поддержкой дизайна M3E, а также оптимизацией для планшетов и гибких смартфонов. Это делает популярную альтернативу Pixel Launcher ещё более универсальной для устройств с разными форм-факторами. Обновление расширяет аудиторию лаунчера за пределами линейки Pixel и улучшает адаптивность интерфейса на больших экранах.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Сэм Алтман предлагает создать новое федеральное агентство, говорит, что безопасность ИИ «требует внимания федерального правительства»",
+      "summary_ru": "«Модели теперь умнее людей в некоторых важных аспектах», — написал Алтман в посте в X."
     },
     {
       "id": "fain_1wtsm3b",
@@ -76,7 +78,9 @@
       "publishedAt": "2026-12-23T17:00:00.000Z",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
       "analysis": "Отсутствие доступа местных следователей к федеральным кадрам видеонаблюдения затрудняет расследование смертей мигрантов на границе США с Мексикой, как в случае с Эдсоном Рамиресом. Это ограничивает возможности установить точные обстоятельства гибели и получить ответы для семей погибших. Непрозрачность в предоставлении таких материалов подрывает доверие к расследованиям и актуализирует вопрос подотчетности пограничных служб.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Федеральное видео наблюдения может раскрыть правду о смертях на границе. Но местные следователи не видят его.",
+      "summary_ru": "После смерти сына Армандо Рамирес получил звонок из San Diego County Medical Examiner’s Office. Следователь по телефону провел Рамиреса через результаты вскрытия. Рамирес знал, что его сын Edson пересек границу US-Mexico пешком в сентябре 2022 года, что агенты Border Patrol нашли его тело в…"
     },
     {
       "id": "fain_xzjlhl",
@@ -249,16 +253,6 @@
       "lang": "en",
       "title_ru": "Конгресс значительно усложнил Трампу сохранение торгового перемирия с Китаем",
       "summary_ru": "Конгресс называет это «самым мощным пакетом экспортных контролов за все времена». Китай называет это «давлением»."
-    },
-    {
-      "id": "fain_1k0kr6l",
-      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
-      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-22T16:58:32.000Z",
-      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_1owde7r",
@@ -581,18 +575,6 @@
       "lang": "en",
       "title_ru": "«Ответ — нет»: Что будет дальше после того, как американцы проголосовали против центров обработки данных?",
       "summary_ru": "После того как американцы помешали строительству центров обработки данных, перед 2027 годом встают крупные вопросы, касающиеся ИИ."
-    },
-    {
-      "id": "fain_1kkhzyf",
-      "title": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
-      "analysis": "Анализ показывает, что дискуссии об ИИ часто становятся зеркалом собственных амбиций и страхов людей, а не объективной оценки технологий. Видения лидеров отрасли — от автоматизации личной жизни Цукерберга до «божественной машины» Альтмана и Амодеи — отражают желание власти, контроля и исключительности. В результате развитие ИИ определяется не столько его реальными возможностями, сколько проекциями человеческого эго.",
-      "lang": "en",
-      "title_ru": "Когда мы смотрим на AI, мы видим только себя",
-      "summary_ru": "В большинстве случаев, когда люди говорят о AI, единственное, что они видят, — это они сами. Поэтому Mark Zuckerberg представляет себе автоматизацию своей личной и семейной жизни; поэтому Dario Amodei и Sam Altman представляют себе богомашину, которая, не случайно, делает их самыми могущественными людьми на Земле; поэтому Jensen Huang настаивает на продаже чипов Nvidia […]"
     }
   ]
 }

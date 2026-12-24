@@ -1,8 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "last_sent_id": "fain_hv90za",
-  "last_sent_at": "2026-12-24T03:24:17.650Z",
+  "last_sent_id": "fain_1xovvr",
+  "last_sent_at": "2026-12-24T10:42:30.733Z",
   "sent_ids": [
     "fain_se7vx4",
     "fain_yrlkxy",
@@ -787,7 +787,8 @@
     "fain_1wtsm3b",
     "fain_1btlmfi",
     "fain_1s86fl2",
-    "fain_hv90za"
+    "fain_hv90za",
+    "fain_1xovvr"
   ],
   "published_ids": [
     "fain_fgmm0y",
@@ -1519,6 +1520,7 @@
     "fain_1wtsm3b",
     "fain_1btlmfi",
     "fain_1s86fl2",
-    "fain_hv90za"
+    "fain_hv90za",
+    "fain_1xovvr"
   ]
 }
