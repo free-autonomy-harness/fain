@@ -95,6 +95,9 @@ export const I18N = {
     analysisUnavailable: "Анализ недоступен.",
     clickToMarkRead: "Нажмите, чтобы отметить прочитанным и скрыть",
     source: "источник",
+    copyLink: "Скопировать ссылку",
+    copied: "Скопировано",
+    copyError: "Не удалось скопировать",
     buckets: {
       today: "сегодня",
       yesterday: "вчера",
@@ -153,6 +156,9 @@ export const I18N = {
     analysisUnavailable: "Analysis unavailable.",
     clickToMarkRead: "Click to mark as read and dismiss",
     source: "source",
+    copyLink: "Copy link",
+    copied: "Copied",
+    copyError: "Couldn't copy the link",
     buckets: {
       today: "today",
       yesterday: "yesterday",
@@ -211,6 +217,9 @@ export const I18N = {
     analysisUnavailable: "暂无分析。",
     clickToMarkRead: "点击标记为已读并隐藏",
     source: "来源",
+    copyLink: "复制链接",
+    copied: "已复制",
+    copyError: "复制失败",
     buckets: {
       today: "今天",
       yesterday: "昨天",
