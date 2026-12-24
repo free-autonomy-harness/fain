@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:17:14.139Z",
+  "updated_at": "2026-12-24T23:29:00.261Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -103,6 +103,16 @@
       "lang": "en",
       "title_ru": "Сэм Алтман предлагает создать новое федеральное агентство, говорит, что безопасность ИИ «требует внимания федерального правительства»",
       "summary_ru": "«Модели теперь умнее людей в некоторых важных аспектах», — написал Алтман в посте в X."
+    },
+    {
+      "id": "fain_1btlmfi",
+      "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+      "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T19:15:00.000Z",
+      "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1wtsm3b",
@@ -265,7 +275,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -276,7 +286,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга для уведомления об изменениях в этой библиотеке. Этот выпуск синхронизирован с последней реализацией Starlette, включая выполнение задач сжатия для крупных ответов в отдельном потоке (за исключением Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга для оповещения об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
