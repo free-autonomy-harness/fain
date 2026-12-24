@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:47:43.580Z",
+  "updated_at": "2026-12-24T15:35:07.313Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1675ov3",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "analysis": "Популярное приложение для управления задачами Things интегрировалось с ChatGPT и Claude, что позволяет пользователям делегировать создание задач, планирование проектов и расписаний искусственному интеллекту. Это расширяет автоматизацию личной продуктивности, объединяя традиционный менеджмент задач с возможностями больших языковых моделей. Новый функционал делает Things более конкурентным на рынке умных планировщиков.",
+      "lang": "en",
+      "title_ru": "Популярное приложение для задач Things теперь работает с ChatGPT и Claude",
+      "summary_ru": "Пользователи теперь могут попросить своего предпочтительного ИИ-ассистента создавать задачи, организовывать проекты и управлять своим расписанием в Things."
+    },
     {
       "id": "fain_hf6siw",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -30,7 +42,9 @@
       "publishedAt": "2026-12-24T12:00:00.000Z",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
       "analysis": "SpaceX намерена разместить дата-центры на орбите, чтобы обойти протесты против строительства подобных объектов в жилых районах. Идея удовлетворяет растущий спрос на вычислительную мощность, но создаёт новые риски для астрономии, экологии космоса и регулирования околоземного пространства. Превращение ночного неба в «серверную ферму» может обострить проблемы светового загрязнения и космического мусора.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Ночное небо — не ваша серверная ферма",
+      "summary_ru": "Все ненавидят центры обработки данных. Или, по крайней мере, все ненавидят, когда центры обработки данных находятся рядом с ними. Но мы все, судя по всему, хотим всё больше и больше вычислительной мощности, так что какое решение? Почему бы просто не вынести центры обработки данных туда, где никто не живет? Поместить их на орбиту. Проблема решена. Именно это планирует сделать SpaceX, недавно получив […]"
     },
     {
       "id": "fain_1xovvr",
@@ -53,16 +67,6 @@
       "lang": "en",
       "title_ru": "Сэм Алтман предлагает создать новое федеральное агентство, говорит, что безопасность ИИ «требует внимания федерального правительства»",
       "summary_ru": "«Модели теперь умнее людей в некоторых важных аспектах», — написал Алтман в посте в X."
-    },
-    {
-      "id": "fain_1btlmfi",
-      "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-      "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T19:15:00.000Z",
-      "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_1wtsm3b",
@@ -223,7 +227,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -579,18 +583,6 @@
       "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_821vtm",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T14:34:10.000Z",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "OpenAI считает, что «perplexity» поможет ограничить скорость развития ИИ. Исследователи видят некоторые слепые зоны",
-      "summary_ru": "Perplexity предлагает способ точно измерять возможности передовых моделей ИИ — но это не так просто, как кажется."
     }
   ]
 }
