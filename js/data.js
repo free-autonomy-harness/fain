@@ -85,6 +85,9 @@ export const I18N = {
     allRead: "все новости прочитаны",
     emptyFeed: "нет свежих новостей",
     updated: "обновлено:",
+    searchPlaceholder: "Поиск по новостям…",
+    searchAria: "Поиск по новостям",
+    searchNoResults: "Ничего не найдено",
     time: {
       justNow: "только что",
       minutes: ["минута назад", "минуты назад", "минут назад"],
@@ -143,6 +146,9 @@ export const I18N = {
     allRead: "all news read",
     emptyFeed: "no recent news",
     updated: "updated:",
+    searchPlaceholder: "Search news…",
+    searchAria: "Search news",
+    searchNoResults: "Nothing found",
     time: {
       justNow: "just now",
       minutes: "minutes ago",
@@ -201,6 +207,9 @@ export const I18N = {
     allRead: "所有资讯已读",
     emptyFeed: "暂无最新资讯",
     updated: "更新于:",
+    searchPlaceholder: "搜索新闻…",
+    searchAria: "搜索新闻",
+    searchNoResults: "未找到任何结果",
     time: {
       justNow: "刚刚",
       minutes: "分钟前",

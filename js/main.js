@@ -1,12 +1,23 @@
 import { applyUserPreferences, initAsciiSineWaves, initTopPanel } from "./ui.js";
 import { getLocalCacheState, fetchAndSyncNews, t } from "./data.js";
 import { renderFeed, showEmptyFeedStatus, updateFooterTimestamp } from "./feed.js";
+import {
+  getNewsSearchInput,
+  initNewsSearch,
+  resolveSearchView
+} from "./search.js";
+
+// Текущее состояние ленты для повторного рендера при поиске
+let currentItems = [];
+let currentReadMap = {};
+let searchInput = null;
 
 document.addEventListener("DOMContentLoaded", () => {
   applyUserPreferences();
   applyStaticTranslations();
   initTopPanel();
   initAsciiSineWaves();
+  initNewsSearchControl();
   initNewsFeed();
 });
 
@@ -29,6 +40,47 @@ function applyStaticTranslations() {
   if (updatedLabel) {
     updatedLabel.textContent = dict.updated;
   }
+
+  const searchField = document.getElementById("news-search");
+  if (searchField) {
+    searchField.placeholder = dict.searchPlaceholder;
+    searchField.setAttribute("aria-label", dict.searchAria);
+  }
+}
+
+// Поле поиска: на каждый ввод — перерисовка ленты с учётом запроса
+function initNewsSearchControl() {
+  searchInput = getNewsSearchInput();
+  initNewsSearch({
+    inputEl: searchInput,
+    onQueryChange: () => applySearchFilter()
+  });
+}
+
+// Рендер ленты с запоминанием состояния и применением активного запроса
+function renderWithSearch(items, readMap) {
+  currentItems = items;
+  currentReadMap = readMap;
+  applySearchFilter();
+}
+
+function applySearchFilter() {
+  const query = searchInput ? searchInput.value : "";
+  const view = resolveSearchView(currentItems, currentReadMap, query);
+
+  if (view.hasQuery && view.isEmptyResult) {
+    renderSearchNoResults();
+    return;
+  }
+
+  renderFeed(view.items, currentReadMap);
+}
+
+function renderSearchNoResults() {
+  const feedEl = document.getElementById("news-feed");
+  if (feedEl) {
+    feedEl.innerHTML = `<div class="status-line">${t().searchNoResults}</div>`;
+  }
 }
 
 async function initNewsFeed() {
@@ -39,7 +91,7 @@ async function initNewsFeed() {
 
   // Мгновенно показываем закэшированные непрочитанные новости
   if (cachedItems.length > 0) {
-    renderFeed(cachedItems, readMap);
+    renderWithSearch(cachedItems, readMap);
     updateFooterTimestamp(lastUpdated);
     renderedFromCache = true;
   }
@@ -52,7 +104,7 @@ async function initNewsFeed() {
       now
     );
     if (updatedItems.length > 0) {
-      renderFeed(updatedItems, readMap);
+      renderWithSearch(updatedItems, readMap);
       updateFooterTimestamp(newTimestamp);
     } else if (!renderedFromCache) {
       // Пустой JSON — честный empty-state, а не «все новости прочитаны»
