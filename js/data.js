@@ -12,11 +12,77 @@ export const STORAGE_KEYS = {
   THEME: "fain_theme_v1",
   ASCII: "fain_ascii_v1",
   CUSTOM_CSS: "fain_custom_css_v1",
-  SETTINGS_SECTIONS: "fain_settings_sections_v1"
+  SETTINGS_SECTIONS: "fain_settings_sections_v1",
+  SOURCE_FILTER: "fain_source_filter_v1"
 };
 
 export function getCacheKey(base, lang) {
   return `${base}_${lang}`;
+}
+
+// Значение опции «Все источники» в фильтре ленты.
+export const ALL_SOURCES_VALUE = "__all__";
+
+// Список источников строится только из данных: объединяем заявленные
+// в data/news.json (sources) и реально встречающиеся в item.source.
+export function collectSources(items, declaredSources = []) {
+  const set = new Set();
+
+  if (Array.isArray(declaredSources)) {
+    for (const name of declaredSources) {
+      if (typeof name === "string" && name.trim() !== "") set.add(name);
+    }
+  }
+
+  if (Array.isArray(items)) {
+    for (const item of items) {
+      if (item && typeof item.source === "string" && item.source.trim() !== "") {
+        set.add(item.source);
+      }
+    }
+  }
+
+  return [...set].sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
+}
+
+// Возвращает копию: при «Все источники» — вся лента в исходном порядке.
+export function filterItemsBySource(items, source) {
+  if (!Array.isArray(items)) return [];
+  if (!source || source === ALL_SOURCES_VALUE) return [...items];
+  return items.filter(item => item && item.source === source);
+}
+
+// Выбор валиден, только если источник ещё есть в данных; иначе — «Все источники».
+export function normalizeSelectedSource(selected, sources) {
+  const list = Array.isArray(sources) ? sources : [];
+  if (
+    typeof selected === "string" &&
+    selected !== "" &&
+    selected !== ALL_SOURCES_VALUE &&
+    list.includes(selected)
+  ) {
+    return selected;
+  }
+  return ALL_SOURCES_VALUE;
+}
+
+export function loadSelectedSource() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.SOURCE_FILTER);
+    return typeof raw === "string" && raw !== "" ? raw : ALL_SOURCES_VALUE;
+  } catch {
+    return ALL_SOURCES_VALUE;
+  }
+}
+
+export function saveSelectedSource(source) {
+  try {
+    if (!source || source === ALL_SOURCES_VALUE) {
+      localStorage.removeItem(STORAGE_KEYS.SOURCE_FILTER);
+    } else {
+      localStorage.setItem(STORAGE_KEYS.SOURCE_FILTER, source);
+    }
+  } catch {}
 }
 
 export function normalizePreferences(preferences = {}, fallbackLang = "ru") {
@@ -84,6 +150,9 @@ export const I18N = {
     syncing: "синхронизация потока...",
     allRead: "все новости прочитаны",
     emptyFeed: "нет свежих новостей",
+    allSources: "все источники",
+    sourceEmpty: "в источнике «{source}» пока нет новостей",
+    sourceFilterAria: "фильтр ленты по источнику",
     updated: "обновлено:",
     time: {
       justNow: "только что",
@@ -142,6 +211,9 @@ export const I18N = {
     syncing: "synchronizing feed...",
     allRead: "all news read",
     emptyFeed: "no recent news",
+    allSources: "all sources",
+    sourceEmpty: "no news in {source} yet",
+    sourceFilterAria: "filter the feed by source",
     updated: "updated:",
     time: {
       justNow: "just now",
@@ -200,6 +272,9 @@ export const I18N = {
     syncing: "正在同步资讯流...",
     allRead: "所有资讯已读",
     emptyFeed: "暂无最新资讯",
+    allSources: "全部来源",
+    sourceEmpty: "「{source}」暂无资讯",
+    sourceFilterAria: "按来源筛选资讯流",
     updated: "更新于:",
     time: {
       justNow: "刚刚",
@@ -370,7 +445,11 @@ export async function fetchAndSyncNews(cachedItems, readMap, now = Date.now(), p
     }
   } catch {}
 
-  return { updatedItems, lastUpdated };
+  return {
+    updatedItems,
+    lastUpdated,
+    sources: Array.isArray(remoteData.sources) ? remoteData.sources : []
+  };
 }
 
 export function markNewsIdAsRead(id) {
