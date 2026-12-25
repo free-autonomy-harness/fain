@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:29:00.261Z",
+  "updated_at": "2026-12-25T01:10:01.058Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -90,7 +90,9 @@
       "publishedAt": "2026-12-24T10:00:00.000Z",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
       "analysis": "Статья MIT Tech Review описывает «будущий шок», который люди испытывают из-за ускоренного внедрения ИИ в повседневную жизнь. Пример профессора, отдыхающего пока Claude самостоятельно организует конференцию на 1600 человек, иллюстрирует передачу сложных организационных функций автономным агентам. Это размывает границы между человеческим трудом и отдыхом, заставляя пересмотреть привычные модели работы и взаимодействия с технологиями.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "ИИ вызывает у людей острый шок будущего",
+      "summary_ru": "В августе прошлого года Луис Хайман, профессор истории Университета Джонса Хопкинса, отдыхал на пляже в Оушен-Сити (шт. Мэриленд) и играл с сыном. Пока Хайман наслаждался отдыхом, программное обеспечение Anthropic Claude работало над организацией конференции по ИИ и… на более чем 1600 человек."
     },
     {
       "id": "fain_1s86fl2",
@@ -275,7 +277,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -286,7 +288,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга для оповещения об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот выпуск догоняет последнюю реализацию Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
