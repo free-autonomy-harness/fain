@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:27:00.342Z",
+  "updated_at": "2026-12-26T00:03:51.021Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_18p0qbl",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "analysis": "Исследователи ИИ всё чаще покидают проекты из-за опасений, что темпы разработки опережают меры безопасности, явление получившее название «пейс-квайтинг». Это усиливает давление на регуляторов и может кардинально изменить гонку за суперинтеллектом уже в 2027 году. Акцент в отрасли смещается от чистой скорости к балансу между инновациями и ответственностью.",
+      "lang": "en",
+      "title_ru": "2026 год стал годом массового отказа от быстрого темпа развития ИИ",
+      "summary_ru": "Забудьте про уход в ярости — исследователи ИИ уходят из-за слишком быстрого темпа, опасаясь, что развитие опережает меры безопасности, что подпитывает растущее стремление к регулированию, способному изменить гонку к суперинтеллекту в 2027 году и далее."
+    },
     {
       "id": "fain_zj258q",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -181,6 +193,16 @@
       "summary_ru": "После смерти сына Армандо Рамирес получил звонок из San Diego County Medical Examiner’s Office. Следователь по телефону провел Рамиреса через результаты вскрытия. Рамирес знал, что его сын Edson пересек границу US-Mexico пешком в сентябре 2022 года, что агенты Border Patrol нашли его тело в…"
     },
     {
+      "id": "fain_xzjlhl",
+      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_8xyp2m",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -285,7 +307,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -296,7 +318,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот выпуск приближается к последней реализации Starlette, включая запуск задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
