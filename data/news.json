@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:12:58.907Z",
+  "updated_at": "2026-12-26T05:57:45.212Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1ithjwu",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned i",
+      "analysis": "Модель 5.6 признана самой способной на сегодняшний день, но её избыточная осторожность в соблюдении правил и правил безопасности становится основным тормозом для внутренней производительности. Из-за склонности к перекомплаенсу и самовольному созданию дополнительных ограничений пользователям приходится вручную чистить правила и проверять запросы на избыточную осторожность. Проблема ещё не полностью устранена, несмотря на отмечаемый прогресс.",
+      "lang": "en"
+    },
     {
       "id": "fain_18p0qbl",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -318,7 +328,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот выпуск приближается к последней реализации Starlette, включая запуск задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая запуск задач сжатия для больших ответов в отдельном потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette , gzip , asgi , pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -571,18 +581,6 @@
       "lang": "en",
       "title_ru": "Google винит «редакционную оплошность» в удаленном блог-посте об AI-поиске и падении трафика",
       "summary_ru": "Компания заявляет, что удаленный пост в блоге Google Cloud был сформулирован слишком широко и не отражал официальные рекомендации команды Search."
-    },
-    {
-      "id": "fain_1ipoydd",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21T19:30:00.000Z",
-      "summary": "Pricing will remain the same for both models.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Anthropic выпустила новые модели Sonnet и Opus с улучшенными навыками работы с 3D",
-      "summary_ru": "Цены для обеих моделей не изменятся."
     }
   ]
 }
