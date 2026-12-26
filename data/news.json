@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:30:08.710Z",
+  "updated_at": "2026-12-26T21:53:47.484Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_wq2srf",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "analysis": "Северокорейские хакеры всё чаще применяют искусственный интеллект и социальную инженерию для проникновения в криптовалютные биржи, компрометируя компьютеры их сотрудников. Инцидент с Binance показывает, что такие атаки могут привести к масштабным хищениям средств и приостановке работы платформ. Сочетание ИИ с традиционными методами обмана делает угрозу более эффективной и сложной для обнаружения.",
+      "lang": "en",
+      "title_ru": "Северокорейские взломы криптовалют, как сообщается, осуществляются с помощью ИИ и социальной инженерии",
+      "summary_ru": "Даже до того как взлом на $6,3 млрд заставил Binance приостановить вывод средств на несколько дней этой осенью, северокорейские хакеры, как сообщается, взломали компьютеры как минимум пяти сотрудников криптобиржи."
+    },
     {
       "id": "fain_1ithjwu",
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -55,7 +67,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Выпуск: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео . Теги: datasette"
+      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -214,16 +226,6 @@
       "summary_ru": "После смерти сына Армандо Рамирес получил звонок из San Diego County Medical Examiner’s Office. Следователь по телефону провел Рамиреса через результаты вскрытия. Рамирес знал, что его сын Edson пересек границу US-Mexico пешком в сентябре 2022 года, что агенты Border Patrol нашли его тело в…"
     },
     {
-      "id": "fain_xzjlhl",
-      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_8xyp2m",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -328,7 +330,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -339,7 +341,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4. Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз догоняет последнюю реализацию Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -510,6 +512,16 @@
       "summary_ru": "Как ИИ меняет исследования в области ИИ. Anthropic"
     },
     {
+      "id": "fain_go6jld",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models c",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_1a87h33",
       "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
       "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
@@ -556,18 +568,6 @@
       "lang": "en",
       "title_ru": "OpenAI ослабляет ограничения на свои модели для специалистов по кибербезопасности",
       "summary_ru": "В ответ на жалобы корпоративных клиентов OpenAI выпустила новую модель для кибербезопасности, предназначенную помочь защитникам быстрее устранять уязвимости в своих системах."
-    },
-    {
-      "id": "fain_6794dj",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-21T21:08:03.000Z",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "analysis": "Новость поднимает вопрос о том, что остаётся уникальным в человеке, когда искусственный интеллект превосходит нас в когнитивных задачах. Католический философ предлагает альтернативу доминирующей в Силиконовой Долине морали, акцентируя внимание на духовных и этических аспектах человечности. Это подчёркивает необходимость гуманистического взгляда на развитие ИИ, выходящего за рамки чисто технологического превосходства.",
-      "lang": "en",
-      "title_ru": "Когда ИИ сможет мыслить лучше нас, что всё ещё делает людей особенными?",
-      "summary_ru": "Католический философ предлагает альтернативу нравственному видению Силиконовой Долины."
     }
   ]
 }
