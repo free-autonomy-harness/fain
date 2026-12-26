@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:11:49.737Z",
+  "updated_at": "2026-12-26T16:00:12.055Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -45,6 +45,27 @@
       "lang": "en",
       "title_ru": "Дженсен Хуан и тёмная сторона мифа о основателе",
       "summary_ru": "Это была настолько очевидно плохая идея — вернуть Дженсена Хуана к управлению Nvidia, что меня забавляло, что кто-то может за это выступать, и я удивился, что совет директоров действительно пошел на это. Но сам Хуан этого хотел — его пост о готовности вернуться сигнализировал о его сожалении об уходе, и он […]"
+    },
+    {
+      "id": "fain_znbcb0",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-25T08:57:27.000Z",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "analysis": "",
+      "lang": "en",
+      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
+    },
+    {
+      "id": "fain_1th6nug",
+      "title": "What new Google Messages features are rolling out [December 2026]",
+      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-25T01:15:00.000Z",
+      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_a34o2p",
@@ -317,7 +338,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -577,18 +598,6 @@
       "lang": "en",
       "title_ru": "Когда ИИ сможет мыслить лучше нас, что всё ещё делает людей особенными?",
       "summary_ru": "Католический философ предлагает альтернативу нравственному видению Силиконовой Долины."
-    },
-    {
-      "id": "fain_o9ur5o",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-21T20:29:59.000Z",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "analysis": "Внедрение роботов на солнечные фермы помогает американской солнечной энергетике преодолеть острая нехватку рабочей силы. Один робот в паре с человеком может монтировать до 600 панелей в день, значительно ускоряя строительство объектов. Такая автоматизация может стать ключевым фактором ускорения развития солнечной энергетики в США.",
-      "lang": "en",
-      "title_ru": "Роботы строят солнечные фермы, так как рост солнечной энергетики в США сталкивается с нехваткой рабочей силы",
-      "summary_ru": "Один робот может установить 600 солнечных панелей в день совместно с человеческим коллегой."
     }
   ]
 }
