@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:45:18.761Z",
+  "updated_at": "2026-12-27T22:51:25.989Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -12,6 +12,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_wz0kk3",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "analysis": "Трамп предупредил республиканцев, что новые ограничения на экспорт чипов могут сделать атаку на Тайвань «неизбежной» и привести к Третьей мировой войне. Заявление подчёркивает растущую политизацию технологического регулирования и сохраняющее влияние бывшего президента на внешнеторговую позицию партии. Это усиливает опасения по поводу эскалации напряжённости между США и КНР вокруг Тайваня.",
+      "lang": "en"
+    },
     {
       "id": "fain_gkqzdo",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -91,7 +101,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_1th6nug",
@@ -374,7 +384,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -564,18 +574,6 @@
       "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models c",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_1a87h33",
-      "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
-      "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-21T23:45:00.000Z",
-      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
-      "analysis": "В декабре 2026 года Google выпустила плановое обновление системных компонентов Android с функцией Transitive Pairing, охватывающее смартфоны, планшеты, Wear OS, Android TV, Auto и ПК. Новшества затронули Play Services, Play Store и системные обновления, часть из них адресована обычным пользователям, а часть — разработчикам. Обновление направлено на улучшение кросс-платформенного взаимодействия устройств и стабильность работы экосистемы Google.",
-      "lang": "en",
-      "title_ru": "Что нового в обновлениях системы Google для Android за декабрь 2026 года [U: Transitive Pairing]",
-      "summary_ru": "Ежемесячные «Google System Release Notes» в основном освещают нововведения в Play services, Play Store и Play system update на смартфонах и планшетах Android, Wear OS, Google/Android TV, Auto и PC. Некоторые функции предназначены для конечных пользователей, а другие — для разработчиков. подробнее…"
     }
   ]
 }
