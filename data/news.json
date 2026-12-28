@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:51:25.989Z",
+  "updated_at": "2026-12-28T01:11:05.491Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -33,6 +33,16 @@
       "lang": "en",
       "title_ru": "Google добавляет защитные ограничения, чтобы предотвратить ослабление криптографии Gemini",
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
+    },
+    {
+      "id": "fain_1ie20yo",
+      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-27T18:35:44.000Z",
+      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+      "analysis": "Google внедряет защиту от криптоанализа в модели Gemini Neon и Carbon, ориентированную на постквантовую криптографию. Это позволит защищать данные от потенциальных атак квантовых компьютеров в будущем. Шаг подчёркивает растущее внимание технологических гигантов к устойчивости шифрования в эру квантовых вычислений.",
+      "lang": "en"
     },
     {
       "id": "fain_16k0rf",
@@ -101,7 +111,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_1th6nug",
@@ -395,7 +405,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Release: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга для оповещения об изменениях в этой библиотеке. Этот выпуск соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4. Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга для оповещения об изменениях в этой библиотеке. Этот релиз синхронизирован с последней реализацией Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -444,6 +454,18 @@
       "lang": "en",
       "title_ru": "Конгресс значительно усложнил Трампу сохранение торгового перемирия с Китаем",
       "summary_ru": "Конгресс называет это «самым мощным пакетом экспортных контролов за все времена». Китай называет это «давлением»."
+    },
+    {
+      "id": "fain_1k0kr6l",
+      "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+      "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-22T16:58:32.000Z",
+      "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Motorola Moto AI Pin, попавший в утечку, использует физическую крышку для блокировки камеры",
+      "summary_ru": "Согласно новой утечке, к растущему списку запусков Motorola в начале нового года добавляется носимое устройство ИИ — Moto AI Pin."
     },
     {
       "id": "fain_1owde7r",
