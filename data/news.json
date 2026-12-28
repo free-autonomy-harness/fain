@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:48:38.901Z",
+  "updated_at": "2026-12-28T22:57:24.859Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "fain_ob95xm",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "analysis": "ИИ пока не привёл к массовым сокращениям, но уже сужает возможности для junior-программистов, одновременно усиливая спрос на специалистов по кибербезопасности. К 2027 году основным вызовом для работников может стать не безработица, а рост объёма работы по исправлению уязвимостей в коде, связанному с применением искусственного интеллекта.",
+      "lang": "en",
+      "title_ru": "Подарок ИИ работникам в 2027 году может заключаться в большем количестве уязвимостей, которые нужно исправить",
+      "summary_ru": "ИИ пока не принес апокалипсиса на рынке труда, но давит на младших программистов, одновременно создавая работу в строительной сфере и, потенциально, увеличивая спрос на людей, защищающих от киберугроз."
+    },
+    {
       "id": "fain_1drjriy",
       "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
       "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
@@ -21,6 +33,16 @@
       "lang": "en",
       "title_ru": "Последний 200-мегапиксельный сенсор камеры Samsung на 40% больше, чем в Galaxy S26 Ultra",
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
+    },
+    {
+      "id": "fain_1uxp9u7",
+      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
+      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-28T17:25:53.000Z",
+      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1ijsp1r",
@@ -107,16 +129,6 @@
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
     },
     {
-      "id": "fain_1ie20yo",
-      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-27T18:35:44.000Z",
-      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_16k0rf",
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -183,7 +195,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -400,6 +412,18 @@
       "summary_ru": "В понедельник Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6 — две из самых интеллектуальных и способных ИИ-моделей, которые компания когда-либо делала общедоступными. Настолько способных, похоже, что компания вынуждена была их ограничить. Anthropic заблокировала Claude в помощи при предобучении новых ИИ-моделей и внедрила то, что она описывает как «консервативные» меры защиты […]"
     },
     {
+      "id": "fain_i6y2dq",
+      "title": "The last-minute gift guide for a tech nerd who already has everything",
+      "url": "https://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T13:41:30.000Z",
+      "summary": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products, many of which are still on sale, to help you fill out those empty spots under the Christmas tree. more…",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Подарочный гид в последнюю минуту для фаната техники, у которого уже есть всё",
+      "summary_ru": "Дарить подарки — это определенно больше искусство, чем наука, поэтому мы подобрали несколько наших любимых продуктов, многие из которых всё ещё со скидкой, чтобы помочь вам заполнить пустые места под рождественской ёлкой."
+    },
+    {
       "id": "fain_eo2jgp",
       "title": "No human in the loop",
       "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
@@ -467,7 +491,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Выпуск: asgi-gzip 0.4. Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью метода скрапинга для уведомления меня об изменениях в этой библиотеке. Этот выпуск сравнялся с последней реализацией Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -552,30 +576,6 @@
       "lang": "en",
       "title_ru": "Пусть ваш Muse поговорит с моим Muse, и мы что-нибудь запланируем",
       "summary_ru": "Видение Meta будущего социальных сетей заключается в том, что ваш агент ИИ будет устанавливать связи с агентами ваших друзей и членов семьи."
-    },
-    {
-      "id": "fain_qevxdc",
-      "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
-      "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-22T15:25:36.000Z",
-      "summary": "After Samsung’s new mobile division head set out the firm’s plans for mobile in the coming year, Samsung Electronics CEO TM Roh followed up with a published note outlining plans for Agentic AI and more. more…",
-      "analysis": "Samsung под руководством генерального директора ТМ Ро расширяет стратегию Agentic AI за пределы смартфонов, распространяя её на телевизоры и бытовую технику. При этом компания не называет конкретных продуктов, что указывает на раннюю стадию построения единой экосистемы автономных ИИ-агентов для дома. Такой шаг может усилить позиции бренда на рынке умных устройств через более глубокую интеграцию ИИ в повседневную технику.",
-      "lang": "en",
-      "title_ru": "Глава Samsung ТМ Роу намекнул на агентный ИИ для телевизоров и бытовой техники, не называя продуктов",
-      "summary_ru": "После того как новый глава мобильного подразделения Samsung изложил планы компании на предстоящий год в мобильном направлении, генеральный директор Samsung Electronics ТМ Роу опубликовал запись, в которой осветил планы по агентному ИИ и многому другому."
-    },
-    {
-      "id": "fain_19nu7ce",
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-      "analysis": "Ведущие лаборатории ИИ ввели ограничения на криптоанализ, что вызвало недовольство американского криптографического сообщества. Эксперты рассматривают это как новый виток давней борьбы за контроль над шифрованием. Подобные меры могут ослабить независимую проверку безопасности криптографических систем и усилить централизованный контроль.",
-      "lang": "en",
-      "title_ru": "Находимся ли мы сейчас в разгаре следующей криптографической войны?",
-      "summary_ru": "Недавно введенные ведущими лабораториями ИИ ограничения на криptoанализ вызвали недовольство в американском криптографическом сообществе. Многие рассматривают это как последнюю итерацию в длительной борьбе за контроль над шифрованием."
     }
   ]
 }
