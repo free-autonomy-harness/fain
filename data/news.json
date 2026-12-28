@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-28T19:07:34.293Z",
+  "updated_at": "2026-12-28T20:48:38.901Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
-    "Google DeepMind",
     "MIT Tech Review AI",
     "OpenAI",
     "Simon Willison",
@@ -12,14 +11,16 @@
   ],
   "items": [
     {
-      "id": "fain_1uxp9u7",
-      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
+      "id": "fain_1drjriy",
+      "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+      "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
       "source": "9to5Google",
-      "publishedAt": "2026-12-28T17:25:53.000Z",
-      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
-      "analysis": "Samsung готовит аксессуары к запуску Galaxy S27, и утечка Galaxy Buds Active подтверждает эти планы. Наушники получили привычный спортивный дизайн, ориентированный на пользователей, занимающихся фитнесом. Такой традиционный формат поможет устройству укрепить позиции на рынке тренировочных TWS-наушников.",
-      "lang": "en"
+      "publishedAt": "2026-12-28T20:11:42.000Z",
+      "summary": "The Samsung ISOCELL HPU introduces 0.7µm pixels, 360FPS video capture, and a massive 1/1.1-inch size. more…",
+      "analysis": "Новый 200-мегапиксельный сенсор Samsung ISOCELL HPU увеличен на 40% по сравнению с модулем Galaxy S26 Ultra и имеет размер 1/1,1 дюйма с пикселями 0,7 мкм. Поддержка съёмки видео со скоростью 360 кадров в секунду указывает на ориентацию на профессиональную мобильную видеосъёмку. Увеличенный физический размер сенсора может повысить качество снимков при слабом освещении, но усложнить интеграцию в тонкие корпуса смартфонов.",
+      "lang": "en",
+      "title_ru": "Последний 200-мегапиксельный сенсор камеры Samsung на 40% больше, чем в Galaxy S26 Ultra",
+      "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
     },
     {
       "id": "fain_1ijsp1r",
@@ -70,6 +71,18 @@
       "summary_ru": "Чего бы мы ни стремились достичь с помощью ИИ, кажется, мы делаем это недостаточно быстро. Мы так много слышим о великой гонке в сфере ИИ — прекрасном универсальном предлоге для всего: от трат колоссальных сумм на вычислительные ресурсы и выпуска потоков низкопробного контента до ослабления стандартов безопасности и ускорения развития […]"
     },
     {
+      "id": "fain_i2k6q7",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T08:55:00.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Сможет ли игра в угадывание слов держать ИИ под контролем?",
+      "summary_ru": "Perplexity предлагает способ точно измерять возможности передовых моделей ИИ — но всё не так просто, как кажется."
+    },
+    {
       "id": "fain_wz0kk3",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -92,6 +105,16 @@
       "lang": "en",
       "title_ru": "Google добавляет защитные ограничения, чтобы предотвратить ослабление криптографии Gemini",
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
+    },
+    {
+      "id": "fain_1ie20yo",
+      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-27T18:35:44.000Z",
+      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_16k0rf",
@@ -160,17 +183,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал, записывая это видео. Теги: datasette"
-    },
-    {
-      "id": "fain_1th6nug",
-      "title": "What new Google Messages features are rolling out [December 2026]",
-      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-25T01:15:00.000Z",
-      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
-      "analysis": "",
-      "lang": "en"
+      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -443,7 +456,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -454,7 +467,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот выпуск соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
+      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -563,30 +576,6 @@
       "lang": "en",
       "title_ru": "Находимся ли мы сейчас в разгаре следующей криптографической войны?",
       "summary_ru": "Недавно введенные ведущими лабораториями ИИ ограничения на криptoанализ вызвали недовольство в американском криптографическом сообществе. Многие рассматривают это как последнюю итерацию в длительной борьбе за контроль над шифрованием."
-    },
-    {
-      "id": "fain_1q6t47w",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "analysis": "Google DeepMind представил встроенного агента надзора за безопасностью, который позволяет мониторить AI-агенты в режиме реального времени. Это ранняя оценка решения, направленного на усиление контроля над автономными системам и снижение рисков их действий. Инновация может стать важным шагом к более безопасному внедрению ИИ-агентов в критически важные сферы.",
-      "lang": "en",
-      "title_ru": "Внедрение мониторинга безопасности в режиме реального времени для агентов ИИ",
-      "summary_ru": "Ранняя оценка встроенного агента мониторинга безопасности Google DeepMind."
-    },
-    {
-      "id": "fain_hhak9d",
-      "title": "A gift guide for the tech nerd who already has everything",
-      "url": "https://9to5google.com/2026/12/22/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-22T13:45:00.000Z",
-      "summary": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products, many of which are still on sale, to help you fill out those empty spots under the Christmas tree. more…",
-      "analysis": "9to5Google опубликовала рождественский гид по подаркам для ценителей техники, у которых уже есть практически всё необходимое. В подборке собраны популярные гаджеты, многие из которых сейчас продаются со скидкой. Материал поможет подобрать подходящий презент для сложных в выборе техноэнтузиастов.",
-      "lang": "en",
-      "title_ru": "Подарочный гид для фаната технологий, у которого уже есть всё",
-      "summary_ru": "Дарить подарки — определенно больше искусство, чем наука, поэтому мы подобрали несколько наших любимых продуктов, многие из которых всё еще по скидке, чтобы помочь вам заполнить пустые места под елкой."
     }
   ]
 }
