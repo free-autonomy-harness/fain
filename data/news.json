@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-28T11:49:16.733Z",
+  "updated_at": "2026-12-28T14:28:46.148Z",
   "sources": [
     "9to5Google",
-    "Anthropic & Claude Radar",
     "Ars Technica AI",
     "Google DeepMind",
     "MIT Tech Review AI",
@@ -12,6 +11,38 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_tiv75f",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "analysis": "Пользователи все больше устают от ручного управления почтой и постоянного потока спама и рассылок. Это сигнализирует о растущем спросе на делегирование рутинных цифровых задач ИИ-агентам. Однако передача доступа к личной переписке вызывает вопросы приватности и контроля над коммуникациями.",
+      "lang": "en",
+      "title_ru": "Я готов доверить свой почтовый ящик AI",
+      "summary_ru": "Я больше никогда не хочу заглядывать в свою почту. Я удаляю письма, а они возвращаются на следующий день. Я отписываюсь от рассылки, а потом каким-то образом снова оказываюсь подписанным. Управление почтовым ящиком — это рутина, которая редко стоит затраченных усилий. Но я думаю, что время близко […]"
+    },
+    {
+      "id": "fain_12m8edv",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_fxefqm",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+      "analysis": "Статья из The Verge критикует бездумную гонку в сфере ИИ, в которой компании гонятся за скоростью разработки, не понимая конечной цели. Автор отмечает, что эта гонка ведёт к огромным тратам на вычисления, распространению низкокачественного контента и ослаблению стандартов безопасности. В итоге остаётся неясным, к чему на самом деле ведёт текущее ускорение развития искусственного интеллекта.",
+      "lang": "en"
+    },
     {
       "id": "fain_wz0kk3",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -103,7 +134,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал при записи этого видео . Теги: datasette"
+      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, созданный во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -376,7 +407,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -387,7 +418,7 @@
       "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
-      "summary_ru": "Выпуск: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью техники скрейпинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот выпуск догоняет последнюю реализацию Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки)."
+      "summary_ru": "Релиз: asgi-gzip 0.4 Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью скрапинга, чтобы уведомлять меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (кроме Pyodide, так как эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     },
     {
       "id": "fain_1gj6s12",
@@ -544,40 +575,6 @@
       "lang": "en",
       "title_ru": "Google наконец сказал вслух то, о чем обычно молчат",
       "summary_ru": "Доброе утро. Сегодня я ностальгирую по орбитеру NASA Mars Odyssey, смотрю новый документальный фильм Apple TV про Justin Timberlake и слушаю все замечательные альбомы, которые пропустил в 2026 году. подробнее…"
-    },
-    {
-      "id": "fain_1ax3sok",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-      "analysis": "История робота Adam, способного автономно проводить научные исследования, иллюстрирует переход ИИ от вспомогательного инструмента к полноценному агенту открытий. Это ставит перед научным сообществом экзистенциальные вопросы об авторстве, ответственности и роли человека в создании нового знания. Такое развитие требует пересмотра границ взаимодействия между исследователями и интеллектуальными машинами.",
-      "lang": "en",
-      "title_ru": "ИИ в науке: 5 экзистенциальных вопросов, на которые даны ответы",
-      "summary_ru": "Первый робот, спроектированный для самостоятельного проведения научных исследований, назывался Adam. Ни в коем случае не андроид с фиговым листом, он имел три механических руки, центрифугу и ИИ-мозг, загруженный научными фактами. В середине нулевых, когда его попросили изучить неизвестные грани генетики дрожжей, Adam справился превосходно: Он сгенерировал…"
-    },
-    {
-      "id": "fain_ejbe4w",
-      "title": "How AI is changing AI research",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
-      "source": "Anthropic & Claude Radar",
-      "publishedAt": "2026-12-22T00:03:23.000Z",
-      "summary": "How AI is changing AI research Anthropic",
-      "analysis": "Использование ИИ для автоматизации исследований в области ИИ ускоряет создание новых моделей и гипотез, снижая зависимость от ручной работы людей. Однако это может создать риски снижения прозрачности и воспроизводимости результатов без тщательного надзора. Anthropic демонстрирует переход к этапу, когда ИИ становится не только объектом, но и инструментом научных открытий.",
-      "lang": "en",
-      "title_ru": "Как ИИ меняет исследования в области ИИ",
-      "summary_ru": "Как ИИ меняет исследования в области ИИ. Anthropic"
-    },
-    {
-      "id": "fain_go6jld",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-21T23:47:39.000Z",
-      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models c",
-      "analysis": "",
-      "lang": "en"
     }
   ]
 }
