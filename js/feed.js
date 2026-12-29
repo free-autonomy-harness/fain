@@ -21,6 +21,7 @@ export function renderFeed(allItems, readMap) {
 
   if (unreadItems.length === 0) {
     feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
+    updateFeedCount(0, allItems.length);
     return;
   }
 
@@ -58,6 +59,8 @@ export function renderFeed(allItems, readMap) {
 
     feedEl.appendChild(groupSection);
   }
+
+  updateFeedCount(unreadItems.length, allItems.length);
 }
 
 export function showEmptyFeedStatus() {
@@ -65,6 +68,7 @@ export function showEmptyFeedStatus() {
   if (feedEl) {
     const dict = t();
     feedEl.innerHTML = `<div class="status-line">${dict.emptyFeed}</div>`;
+    updateFeedCount(0, 0);
   }
 }
 
@@ -86,6 +90,75 @@ function plural(n, forms) {
   if (mod10 === 1) return forms[0];
   if (mod10 >= 2 && mod10 <= 4) return forms[1];
   return forms[2];
+}
+
+// Чистая функция форматирования счётчика новостей.
+// visible — количество отрисованных карточек (после фильтров),
+// total — размер текущей выборки, dict — словарь I18N текущего языка.
+// При visible === 0 возвращает пустую строку: счётчик скрыт, а не «0 новостей».
+// ru — склонения через plural (слово после «из» согласуется с total),
+// en/zh — простая форма из словаря dict.
+export function formatNewsCount(visible, total, dict) {
+  if (!visible) return "";
+
+  const word = n =>
+    dict.locale === "ru-RU" ? plural(n, dict.newsCount) : String(dict.newsCount);
+
+  let text;
+  if (dict.locale === "ru-RU") {
+    text = `${visible} ${word(visible)}`;
+  } else if (dict.locale === "zh-CN") {
+    text = `${visible}${word(visible)}`;
+  } else {
+    // en и остальные: простая форма из словаря
+    text = `${visible} ${word(visible)}`;
+  }
+
+  if (total && total > visible) {
+    const totalWord = word(total);
+    if (dict.locale === "zh-CN") {
+      text = `${text} / ${total}${totalWord}`;
+    } else {
+      const joiner = dict.locale === "ru-RU" ? " из " : " of ";
+      text = `${visible}${joiner}${total} ${totalWord}`;
+    }
+  }
+
+  return text;
+}
+
+// Вставляет (лениво) панель #feed-toolbar с элементом #feed-count над лентой,
+// не перезаписывая уже существующие элементы с такими id, и обновляет текст
+// счётчика через textContent. При нуле news счётчик скрывается (display: none).
+// aria-hidden="true" на #feed-count, чтобы не дублировать объявления
+// aria-live ленты скринридеру.
+export function updateFeedCount(visible, total) {
+  const dict = t();
+  const text = formatNewsCount(visible, total, dict);
+
+  let toolbar = document.getElementById("feed-toolbar");
+  if (!toolbar) {
+    toolbar = document.createElement("div");
+    toolbar.id = "feed-toolbar";
+    toolbar.className = "feed-toolbar";
+    const feedEl = document.getElementById("news-feed");
+    if (feedEl && feedEl.parentNode) {
+      feedEl.parentNode.insertBefore(toolbar, feedEl);
+    } else {
+      document.body.appendChild(toolbar);
+    }
+  }
+
+  let countEl = document.getElementById("feed-count");
+  if (!countEl) {
+    countEl = document.createElement("span");
+    countEl.id = "feed-count";
+    countEl.setAttribute("aria-hidden", "true");
+    toolbar.appendChild(countEl);
+  }
+
+  countEl.textContent = text;
+  countEl.style.display = text ? "" : "none";
 }
 
 function getRelativeTime(isoDate, dict) {
@@ -233,5 +306,7 @@ function markAsReadAndRemove(id, articleEl) {
       const dict = t();
       feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
     }
+    const remaining = feedEl ? feedEl.querySelectorAll(".news-item").length : 0;
+    updateFeedCount(remaining, remaining);
   }, 340);
 }
