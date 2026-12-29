@@ -401,6 +401,14 @@ html, body {
   text-decoration: underline;
 }
 
+/* Время публикации в карточке новости: относительное или абсолютная дата */
+.news-relative {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
 /* Терминальная анимация удаления прочитанной новости */
 .news-item.terminal-collapse {
   position: relative;
