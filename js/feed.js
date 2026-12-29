@@ -2,11 +2,61 @@ import { markNewsIdAsRead, t } from "./data.js";
 
 const BUCKET_KEYS = ["today", "yesterday", "week", "month"];
 
+export const FEED_ORDER_NEW_FIRST = "newFirst";
+export const FEED_ORDER_OLD_FIRST = "oldFirst";
+
+// Состояние переключателя порядка не сохраняется в localStorage по условию задачи:
+// по умолчанию — «сначала новые», сбрасывается при перезагрузке страницы.
+let feedOrder = FEED_ORDER_NEW_FIRST;
+// Последний набор карточек и карта прочтения, которыми рисовалась лента —
+// переключатель перерисовывает ту же ленту без повторной загрузки данных.
+let lastFeedItems = [];
+let lastReadMap = {};
+
+/**
+ * Чистая сортировка карточек новостей внутри одной временной группы.
+ * - «сначала новые» — по убыванию publishedAt (по умолчанию).
+ * - «сначала старые» — по возрастанию publishedAt.
+ * - пустые, отсутствующие и битые publishedAt уходят в конец, сохраняя свою
+ *   относительную последовательность.
+ * Сортировка стабильна: равные даты и пустые даты сохраняют порядок вхождения.
+ * Входной массив не меняется.
+ *
+ * @param {Array} items
+ * @param {"newFirst"|"oldFirst"} [order]
+ * @returns {Array} новый массив с теми же элементами в отсортированном порядке
+ */
+export function sortItemsByDate(items, order = FEED_ORDER_NEW_FIRST) {
+  const ascending = order === FEED_ORDER_OLD_FIRST;
+  const dated = [];
+  const undated = [];
+
+  for (const item of items) {
+    const publishedAt = item && item.publishedAt;
+    const ts =
+      typeof publishedAt === "string" ? new Date(publishedAt).getTime() : NaN;
+    if (Number.isFinite(ts)) {
+      dated.push({ item, ts });
+    } else {
+      undated.push(item);
+    }
+  }
+
+  // Array.prototype.sort стабилен: равные даты сохраняют порядок вхождения.
+  dated.sort((a, b) => (ascending ? a.ts - b.ts : b.ts - a.ts));
+
+  return [...dated.map(entry => entry.item), ...undated];
+}
+
 export function renderFeed(allItems, readMap) {
   const feedEl = document.getElementById("news-feed");
   if (!feedEl) return;
 
+  lastFeedItems = allItems;
+  lastReadMap = readMap;
+
   const dict = t();
+  ensureFeedToolbar(dict, feedEl);
 
   // Сохраняем ID карточек, у которых уже был открыт блок ИИ-анализа
   const openAnalysisIds = new Set();
@@ -39,7 +89,7 @@ export function renderFeed(allItems, readMap) {
   feedEl.innerHTML = "";
 
   for (const key of BUCKET_KEYS) {
-    const itemsInBucket = grouped[key];
+    const itemsInBucket = sortItemsByDate(grouped[key], feedOrder);
     if (!itemsInBucket || itemsInBucket.length === 0) continue;
 
     const groupSection = document.createElement("div");
@@ -234,4 +284,54 @@ function markAsReadAndRemove(id, articleEl) {
       feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
     }
   }, 340);
+}
+
+/**
+ * Лениво создаёт панель управления над #news-feed (id="feed-toolbar").
+ * Если панель уже есть в DOM, не пересоздаёт её и не трогает её содержимое.
+ * Панель вставляется перед #news-feed, поэтому перерисовка ленты
+ * (feedEl.innerHTML = "") никогда не удаляет переключатель.
+ */
+function ensureFeedToolbar(dict, feedEl) {
+  const existing = document.getElementById("feed-toolbar");
+  if (existing) return existing;
+
+  const toolbar = document.createElement("div");
+  toolbar.id = "feed-toolbar";
+  toolbar.className = "feed-toolbar";
+
+  const label = document.createElement("label");
+  label.htmlFor = "feed-order-select";
+  label.textContent = dict.feedOrder?.label || "// порядок";
+  toolbar.appendChild(label);
+
+  const select = document.createElement("select");
+  select.id = "feed-order-select";
+  select.name = "feed-order";
+  select.setAttribute(
+    "aria-label",
+    dict.feedOrder?.aria || "Порядок новостей в группе"
+  );
+
+  const newFirst = document.createElement("option");
+  newFirst.value = FEED_ORDER_NEW_FIRST;
+  newFirst.textContent = dict.feedOrder?.newFirst || "сначала новые";
+
+  const oldFirst = document.createElement("option");
+  oldFirst.value = FEED_ORDER_OLD_FIRST;
+  oldFirst.textContent = dict.feedOrder?.oldFirst || "сначала старые";
+
+  select.appendChild(newFirst);
+  select.appendChild(oldFirst);
+  select.value = feedOrder;
+
+  toolbar.appendChild(select);
+  feedEl.parentElement.insertBefore(toolbar, feedEl);
+
+  select.addEventListener("change", () => {
+    feedOrder = select.value;
+    renderFeed(lastFeedItems, lastReadMap);
+  });
+
+  return toolbar;
 }
