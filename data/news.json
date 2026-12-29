@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:04:45.401Z",
+  "updated_at": "2026-12-29T13:39:03.563Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -10,6 +10,28 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_14bkfx4",
+      "title": "The Galaxy Z Fold 8 returns to Black Friday pricing with this New Year’s deal",
+      "url": "https://9to5google.com/2026/12/29/the-galaxy-z-fold-8-returns-to-black-friday-pricing-with-this-new-years-deal/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-29T13:07:22.000Z",
+      "summary": "What better way to ring in the New Year than with a fantastic new phone? more…",
+      "analysis": "Samsung снизила цену на Galaxy Z Fold 8 до уровня «Чёрной пятницы» в рамках новогодней акции, что делает премиальный складной смартфон более доступным. Такая стратегия указывает на активную борьбу производителя за долю рынка в сегменте флагманских фолдов и стремление поддержать спрос после праздничного сезона.",
+      "lang": "en",
+      "title_ru": "Galaxy Z Fold 8 возвращается к ценам Black Friday с новогодней сделкой",
+      "summary_ru": "Что может быть лучше встретить Новый год с замечательным новым телефоном? more…"
+    },
+    {
+      "id": "fain_1vh4kff",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "analysis": "Введение офисного пакета Claude от Anthropic — логичный шаг для удержания корпоративных пользователей, которые уже привыкли работать с чат-ботом в рамках трудового дня. Вместе с тем прямая встройка инструментов создания документов в интерфейс ИИ ускоряет появление массового, шаблонного и часто низкокачественного контента в офисах. Это иллюстрирует риск «засорения» рабочих процессов однотипными материалами, генерируемыми нейросетями.",
+      "lang": "en"
+    },
     {
       "id": "fain_ob95xm",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -374,16 +396,6 @@
       "summary_ru": "После смерти сына Армандо Рамирес получил звонок из San Diego County Medical Examiner’s Office. Следователь по телефону провел Рамиреса через результаты вскрытия. Рамирес знал, что его сын Edson пересек границу US-Mexico пешком в сентябре 2022 года, что агенты Border Patrol нашли его тело в…"
     },
     {
-      "id": "fain_xzjlhl",
-      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_8xyp2m",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -500,7 +512,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm , anthropic , claude"
     },
     {
       "id": "fain_gd8hdc",
@@ -572,30 +584,6 @@
       "lang": "en",
       "title_ru": "Motorola Moto AI Pin, попавший в утечку, использует физическую крышку для блокировки камеры",
       "summary_ru": "Согласно новой утечке, к растущему списку запусков Motorola в начале нового года добавляется носимое устройство ИИ — Moto AI Pin."
-    },
-    {
-      "id": "fain_1owde7r",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "analysis": "Cognition запустила своего ИИ-агента для кодирования Devin на iPhone и iPad, позволяя разработчикам делегировать задачи, проверять pull-запросы и вливать код без использования компьютера. Этот шаг расширяет автономию ИИ в программной разработке и снижает зависимость от стационарных рабочих станций. Мобильный доступ упрощает дистанционное управление кодом в реальном времени.",
-      "lang": "en",
-      "title_ru": "Cognition запускает своего агента ИИ для кодирования Devin на iPhone и iPad",
-      "summary_ru": "Разработчики теперь могут поручать задачи по кодированию, просматривать pull-запросы и вливать код, не сидя за компьютером."
-    },
-    {
-      "id": "fain_3fback",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "analysis": "Meta видит будущее социальных сетей в взаимодействии ИИ-агентов пользователей, которые будут самостоятельно устанавливать связи и договариваться о встречах от имени людей. Такой подход перекладывает инициативу в построении отношений с человека на алгоритмы, что может упростить общение, но поставить под вопрос его подлинность. Компания тем самым переводит соцсети с модели прямого общения на автоматизированное посредничество через ИИ.",
-      "lang": "en",
-      "title_ru": "Пусть ваш Muse поговорит с моим Muse, и мы что-нибудь запланируем",
-      "summary_ru": "Видение Meta будущего социальных сетей заключается в том, что ваш агент ИИ будет устанавливать связи с агентами ваших друзей и членов семьи."
     }
   ]
 }
