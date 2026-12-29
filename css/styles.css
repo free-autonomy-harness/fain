@@ -713,3 +713,57 @@ select:focus {
   color: var(--text-dim);
   letter-spacing: 0.06em;
 }
+
+/* Кнопка «наверх» — только страница ленты (index.html) */
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 24px;
+  z-index: 40;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--panel-bg);
+  color: var(--text-main);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 0.24s ease, transform 0.24s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.back-to-top--visible {
+  display: inline-flex;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background-color: var(--text-main);
+  color: var(--bg);
+}
+
+.back-to-top:focus-visible {
+  outline: 2px solid var(--text-main);
+  outline-offset: 3px;
+}
+
+/* На узких экранах кнопка остаётся видимой, но не наезжает на футер и навигацию */
+@media (max-width: 480px) {
+  .back-to-top {
+    right: 12px;
+    bottom: 20px;
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
+  }
+}

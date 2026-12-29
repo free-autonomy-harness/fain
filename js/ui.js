@@ -1,4 +1,4 @@
-import { getUserPreferences } from "./data.js";
+import { getUserPreferences, t } from "./data.js";
 
 const CUSTOM_STYLE_ID = "fain-custom-css";
 
@@ -126,4 +126,76 @@ export function initAsciiSineWaves() {
   // Мгновенный первый кадр без ожидания следующего тика анимации
   drawWaves();
   requestAnimationFrame(renderFrame);
+}
+
+// Кнопка «наверх» на странице ленты
+
+export const BACK_TO_TOP_THRESHOLD = 400;
+export const BACK_TO_TOP_HYSTERESIS = 60;
+const BACK_TO_TOP_ID = "back-to-top";
+
+// Чистый предикат: должна ли кнопка «наверх» быть видна при данной прокрутке.
+// Гистерезис реализуется вызывающим кодом через текущее состояние видимости,
+// поэтому здесь одно условие — строго больше порога — без дёржания на границе.
+export function shouldShowBackToTop(scrollY, threshold = BACK_TO_TOP_THRESHOLD) {
+  return scrollY > threshold;
+}
+
+function prefersReducedMotion() {
+  return typeof window.matchMedia === "function"
+    ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    : false;
+}
+
+export function initBackToTop() {
+  const btn = document.getElementById(BACK_TO_TOP_ID);
+  if (!btn) return;
+
+  const label = t().backToTop;
+  btn.setAttribute("aria-label", label);
+  btn.setAttribute("title", label);
+
+  let visible = false;
+
+  function setVisible(nextVisible) {
+    if (nextVisible === visible) return;
+    visible = nextVisible;
+    btn.classList.toggle("back-to-top--visible", visible);
+    if (visible) {
+      btn.removeAttribute("tabindex");
+      btn.removeAttribute("aria-hidden");
+    } else {
+      btn.setAttribute("tabindex", "-1");
+      btn.setAttribute("aria-hidden", "true");
+    }
+  }
+
+  function isNearBottom() {
+    return window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 80;
+  }
+
+  function onScroll() {
+    const y = window.scrollY;
+    const atBottom = isNearBottom();
+    // Показ — по порогу 400 px, скрытие — с гистерезисом (порог − 60 px),
+    // поэтому кнопка не дёргается на границе и гарантированно прячется в начале страницы.
+    let nextVisible;
+    if (visible) {
+      nextVisible = !atBottom && y > BACK_TO_TOP_THRESHOLD - BACK_TO_TOP_HYSTERESIS;
+    } else {
+      nextVisible = !atBottom && shouldShowBackToTop(y);
+    }
+    setVisible(nextVisible);
+  }
+
+  function onClick() {
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "instant" : "smooth" });
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  btn.addEventListener("click", onClick);
+
+  // Первая сверка: в самом верху кнопка остаётся скрытой,
+  // при загрузке посередине страницы — показывается сразу.
+  onScroll();
 }
