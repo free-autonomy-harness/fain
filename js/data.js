@@ -95,6 +95,11 @@ export const I18N = {
     analysisUnavailable: "Анализ недоступен.",
     clickToMarkRead: "Нажмите, чтобы отметить прочитанным и скрыть",
     source: "источник",
+    feedSort: {
+      label: "Порядок новостей в группе",
+      new: "сначала новые",
+      old: "сначала старые"
+    },
     buckets: {
       today: "сегодня",
       yesterday: "вчера",
@@ -153,6 +158,11 @@ export const I18N = {
     analysisUnavailable: "Analysis unavailable.",
     clickToMarkRead: "Click to mark as read and dismiss",
     source: "source",
+    feedSort: {
+      label: "News order in group",
+      new: "newest first",
+      old: "oldest first"
+    },
     buckets: {
       today: "today",
       yesterday: "yesterday",
@@ -211,6 +221,11 @@ export const I18N = {
     analysisUnavailable: "暂无分析。",
     clickToMarkRead: "点击标记为已读并隐藏",
     source: "来源",
+    feedSort: {
+      label: "新闻分组顺序",
+      new: "先显示新的",
+      old: "先显示旧的"
+    },
     buckets: {
       today: "今天",
       yesterday: "昨天",

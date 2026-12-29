@@ -1,6 +1,15 @@
 import { applyUserPreferences, initAsciiSineWaves, initTopPanel } from "./ui.js";
 import { getLocalCacheState, fetchAndSyncNews, t } from "./data.js";
-import { renderFeed, showEmptyFeedStatus, updateFooterTimestamp } from "./feed.js";
+import {
+  renderFeed,
+  showEmptyFeedStatus,
+  updateFooterTimestamp,
+  ensureFeedToolbar,
+  SORT_ORDER_NEW
+} from "./feed.js";
+
+let currentItems = [];
+let currentOrder = SORT_ORDER_NEW;
 
 document.addEventListener("DOMContentLoaded", () => {
   applyUserPreferences();
@@ -32,14 +41,30 @@ function applyStaticTranslations() {
 }
 
 async function initNewsFeed() {
+  // Панель управления порядком новостей над лентой (создаётся лениво)
+  ensureFeedToolbar();
+
   const now = Date.now();
   const { cachedItems, readMap, lastUpdated } = getLocalCacheState(now);
 
   let renderedFromCache = false;
 
+  // Текущий порядок из переключателя панели (по умолчанию — сначала новые)
+  const orderSelect = document.getElementById("feed-order-select");
+  if (orderSelect) {
+    currentOrder = orderSelect.value || SORT_ORDER_NEW;
+    orderSelect.addEventListener("change", () => {
+      currentOrder = orderSelect.value;
+      // Перерисовка набора без перезагрузки страницы:
+      // readMap (fain_read_ids_v1) не меняется, ИИ-анализы не открываются.
+      renderFeed(currentItems, readMap, { order: currentOrder });
+    });
+  }
+
   // Мгновенно показываем закэшированные непрочитанные новости
   if (cachedItems.length > 0) {
-    renderFeed(cachedItems, readMap);
+    currentItems = cachedItems;
+    renderFeed(cachedItems, readMap, { order: currentOrder });
     updateFooterTimestamp(lastUpdated);
     renderedFromCache = true;
   }
@@ -52,7 +77,8 @@ async function initNewsFeed() {
       now
     );
     if (updatedItems.length > 0) {
-      renderFeed(updatedItems, readMap);
+      currentItems = updatedItems;
+      renderFeed(updatedItems, readMap, { order: currentOrder });
       updateFooterTimestamp(newTimestamp);
     } else if (!renderedFromCache) {
       // Пустой JSON — честный empty-state, а не «все новости прочитаны»

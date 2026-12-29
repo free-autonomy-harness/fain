@@ -2,7 +2,37 @@ import { markNewsIdAsRead, t } from "./data.js";
 
 const BUCKET_KEYS = ["today", "yesterday", "week", "month"];
 
-export function renderFeed(allItems, readMap) {
+export const SORT_ORDER_NEW = "new"; // сначала новые (по умолчанию)
+export const SORT_ORDER_OLD = "old"; // сначала старые
+
+/**
+ * Чистая сортировка карточек одной временной группы по publishedAt.
+ * - order "new" — сначала новые (по убыванию), "old" — сначала старые (по возрастанию);
+ * - пустые, отсутствующие и невалидные publishedAt уходят в конец в обоих порядках,
+ *   сохраняя их порядок во входном массиве;
+ * - не мутирует входной массив, возвращает новый массив.
+ */
+export function sortItemsByDate(items, order = SORT_ORDER_NEW) {
+  const ascending = order === SORT_ORDER_OLD;
+  const dated = [];
+  const undated = [];
+
+  for (const item of Array.isArray(items) ? items : []) {
+    const ts =
+      item && typeof item.publishedAt === "string"
+        ? new Date(item.publishedAt).getTime()
+        : NaN;
+    const entry = { item, ts };
+    if (Number.isNaN(ts)) undated.push(entry);
+    else dated.push(entry);
+  }
+
+  dated.sort((a, b) => (ascending ? a.ts - b.ts : b.ts - a.ts));
+
+  return [...dated.map(entry => entry.item), ...undated.map(entry => entry.item)];
+}
+
+export function renderFeed(allItems, readMap, { order = SORT_ORDER_NEW } = {}) {
   const feedEl = document.getElementById("news-feed");
   if (!feedEl) return;
 
@@ -51,7 +81,7 @@ export function renderFeed(allItems, readMap) {
     divider.textContent = dict.buckets[key] || dict.buckets.week || key;
     groupSection.appendChild(divider);
 
-    for (const item of itemsInBucket) {
+    for (const item of sortItemsByDate(itemsInBucket, order)) {
       const isOpen = openAnalysisIds.has(item.id);
       groupSection.appendChild(createNewsCard(item, dict, isOpen));
     }
@@ -66,6 +96,49 @@ export function showEmptyFeedStatus() {
     const dict = t();
     feedEl.innerHTML = `<div class="status-line">${dict.emptyFeed}</div>`;
   }
+}
+
+/**
+ * Лениво создаёт панель управления над лентой (#feed-toolbar) в том же
+ * родителе, что и #news-feed, и сразу перед ней. Если панель уже есть —
+ * не перезаписывает и не дублирует содержащиеся в ней элементы.
+ * Возвращает элемент панели (или null, если #news-feed не найден).
+ */
+export function ensureFeedToolbar({ initialOrder = SORT_ORDER_NEW } = {}) {
+  const feedEl = document.getElementById("news-feed");
+  if (!feedEl) return null;
+
+  let toolbar = document.getElementById("feed-toolbar");
+  if (!toolbar) {
+    toolbar = document.createElement("div");
+    toolbar.id = "feed-toolbar";
+    toolbar.className = "feed-toolbar";
+    feedEl.parentNode.insertBefore(toolbar, feedEl);
+  }
+
+  if (toolbar.querySelector("select")) return toolbar;
+
+  const dict = t();
+  const sortDict = dict.feedSort || {};
+
+  const select = document.createElement("select");
+  select.id = "feed-order-select";
+  select.setAttribute("aria-label", sortDict.label || "Порядок новостей в группе");
+
+  const optNew = document.createElement("option");
+  optNew.value = SORT_ORDER_NEW;
+  optNew.textContent = sortDict.new || "сначала новые";
+
+  const optOld = document.createElement("option");
+  optOld.value = SORT_ORDER_OLD;
+  optOld.textContent = sortDict.old || "сначала старые";
+
+  select.appendChild(optNew);
+  select.appendChild(optOld);
+  select.value = initialOrder;
+
+  toolbar.appendChild(select);
+  return toolbar;
 }
 
 export function updateFooterTimestamp(isoDate) {
