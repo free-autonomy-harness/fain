@@ -21,6 +21,7 @@ export function renderFeed(allItems, readMap) {
 
   if (unreadItems.length === 0) {
     feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
+    updateFeedCount(0, allItems.length);
     return;
   }
 
@@ -58,6 +59,8 @@ export function renderFeed(allItems, readMap) {
 
     feedEl.appendChild(groupSection);
   }
+
+  updateFeedCount(unreadItems.length, allItems.length);
 }
 
 export function showEmptyFeedStatus() {
@@ -65,7 +68,79 @@ export function showEmptyFeedStatus() {
   if (feedEl) {
     const dict = t();
     feedEl.innerHTML = `<div class="status-line">${dict.emptyFeed}</div>`;
+    updateFeedCount(0, 0);
   }
+}
+
+let lastFeedTotal = 0;
+
+// Чистая функция форматирования счётчика: «12 новостей» / «12 новостей из 20».
+// visible — отрисованные карточки (после фильтров), total — всего в текущей выборке.
+// ru — склонения через тот же plural, что и прочие тексты в feed.js;
+// en/zh — простая форма из словаря dict. visible === 0 -> пустая строка.
+export function formatNewsCount(visible, total, dict) {
+  if (!visible) return "";
+
+  const forms = dict && dict.newsCount;
+  let text;
+  if (Array.isArray(forms)) {
+    text = `${visible} ${plural(visible, forms)}`;
+  } else if (typeof forms === "string") {
+    text = `${visible} ${forms}`;
+  } else {
+    text = String(visible);
+  }
+
+  if (total && total > visible) {
+    const totalLabel = dict && dict.newsCountTotal;
+    text += typeof totalLabel === "string"
+      ? ` ${totalLabel.replace("%s", String(total))}`
+      : ` ${total}`;
+  }
+
+  return text;
+}
+
+// Элемент счётчика создаётся лениво: уже существующий #feed-toolbar/#feed-count
+// в разметке переиспользуется, а не перезаписывается. Счётчик — сосед
+// #news-feed (не внутри aria-live зоны) с aria-hidden, чтобы не дублировать
+// объявления ленты скринридеру.
+function ensureFeedCountElement() {
+  let toolbar = document.getElementById("feed-toolbar");
+  if (!toolbar) {
+    toolbar = document.createElement("div");
+    toolbar.id = "feed-toolbar";
+    toolbar.setAttribute("aria-hidden", "true");
+    const feedEl = document.getElementById("news-feed");
+    if (feedEl && feedEl.parentNode) {
+      feedEl.parentNode.insertBefore(toolbar, feedEl);
+    } else {
+      document.body.appendChild(toolbar);
+    }
+  }
+  let countEl = toolbar.querySelector("#feed-count");
+  if (!countEl) {
+    countEl = document.createElement("span");
+    countEl.id = "feed-count";
+    countEl.setAttribute("aria-hidden", "true");
+    toolbar.appendChild(countEl);
+  }
+  return { toolbar, countEl };
+}
+
+export function updateFeedCount(visible, total) {
+  lastFeedTotal = total;
+  const text = formatNewsCount(visible, total, t());
+
+  if (!text) {
+    const toolbar = document.getElementById("feed-toolbar");
+    if (toolbar) toolbar.hidden = true;
+    return;
+  }
+
+  const { toolbar, countEl } = ensureFeedCountElement();
+  countEl.textContent = text;
+  toolbar.hidden = false;
 }
 
 export function updateFooterTimestamp(isoDate) {
@@ -233,5 +308,9 @@ function markAsReadAndRemove(id, articleEl) {
       const dict = t();
       feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
     }
+
+    // Счётчик пересчитывается после скрытия карточки — без перезагрузки страницы.
+    const remaining = feedEl ? feedEl.querySelectorAll(".news-item").length : 0;
+    updateFeedCount(remaining, lastFeedTotal);
   }, 340);
 }
