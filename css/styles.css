@@ -401,6 +401,16 @@ html, body {
   text-decoration: underline;
 }
 
+/* Относительное время публикации в карточке новости */
+.news-relative {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  letter-spacing: 0.05em;
+  margin-left: 8px;
+  white-space: nowrap;
+  cursor: default;
+}
+
 /* Терминальная анимация удаления прочитанной новости */
 .news-item.terminal-collapse {
   position: relative;

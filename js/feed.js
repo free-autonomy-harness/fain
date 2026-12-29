@@ -88,10 +88,12 @@ function plural(n, forms) {
   return forms[2];
 }
 
-function getRelativeTime(isoDate, dict) {
+export function getRelativeTime(isoDate, dict, now = Date.now()) {
+  if (isoDate == null) return "";
   const d = new Date(isoDate);
-  const now = new Date();
-  const diffMs = now - d;
+  if (Number.isNaN(d.getTime())) return "";
+  const nowMs = now instanceof Date ? now.getTime() : now;
+  const diffMs = nowMs - d.getTime();
   const diffMin = Math.floor(diffMs / 60000);
   const diffHour = Math.floor(diffMin / 60);
   const diffDay = Math.floor(diffHour / 24);
@@ -205,6 +207,24 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   sourceLink.textContent = dict.source;
 
   metaRow.appendChild(sourceLink);
+
+  // Время публикации в карточке: относительное ("5 минут назад"), момент рендера,
+  // без таймера и без собственного клика (не отмечает новость прочитанной).
+  const timeEl = document.createElement("time");
+  timeEl.className = "news-relative";
+  timeEl.setAttribute("datetime", item.publishedAt);
+  timeEl.textContent = getRelativeTime(item.publishedAt, dict);
+  const published = new Date(item.publishedAt);
+  if (!Number.isNaN(published.getTime())) {
+    timeEl.title = published.toLocaleString(dict.locale || "ru-RU", {
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+  }
+  metaRow.appendChild(timeEl);
 
   article.appendChild(titleLink);
   article.appendChild(analysisWrap);
