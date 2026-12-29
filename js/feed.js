@@ -7,6 +7,7 @@ export function renderFeed(allItems, readMap) {
   if (!feedEl) return;
 
   const dict = t();
+  const now = Date.now();
 
   // Сохраняем ID карточек, у которых уже был открыт блок ИИ-анализа
   const openAnalysisIds = new Set();
@@ -53,7 +54,7 @@ export function renderFeed(allItems, readMap) {
 
     for (const item of itemsInBucket) {
       const isOpen = openAnalysisIds.has(item.id);
-      groupSection.appendChild(createNewsCard(item, dict, isOpen));
+      groupSection.appendChild(createNewsCard(item, dict, isOpen, now));
     }
 
     feedEl.appendChild(groupSection);
@@ -88,10 +89,14 @@ function plural(n, forms) {
   return forms[2];
 }
 
-function getRelativeTime(isoDate, dict) {
+export function getRelativeTime(isoDate, dict, now) {
+  if (!isoDate) return "";
   const d = new Date(isoDate);
-  const now = new Date();
-  const diffMs = now - d;
+  if (Number.isNaN(d.getTime())) return "";
+
+  const nowMs =
+    typeof now === "number" ? now : now instanceof Date ? now.getTime() : Date.now();
+  const diffMs = nowMs - d.getTime();
   const diffMin = Math.floor(diffMs / 60000);
   const diffHour = Math.floor(diffMin / 60);
   const diffDay = Math.floor(diffHour / 24);
@@ -138,7 +143,7 @@ function getTimeBucketKey(publishedAtIso) {
   return "month";
 }
 
-function createNewsCard(item, dict, isAnalysisOpen = false) {
+function createNewsCard(item, dict, isAnalysisOpen = false, now = Date.now()) {
   const article = document.createElement("article");
   article.className = "news-item";
   article.dataset.id = item.id;
@@ -205,6 +210,23 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   sourceLink.textContent = dict.source;
 
   metaRow.appendChild(sourceLink);
+
+  const published = new Date(item.publishedAt);
+  if (!Number.isNaN(published.getTime())) {
+    const timeEl = document.createElement("time");
+    timeEl.className = "news-relative";
+    timeEl.setAttribute("datetime", item.publishedAt);
+    timeEl.textContent = getRelativeTime(item.publishedAt, dict, now);
+    timeEl.title = published.toLocaleString(dict.locale || "ru-RU", {
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+    // Клик по времени не отмечает новость прочитанной: у элемента нет обработчика.
+    metaRow.appendChild(timeEl);
+  }
 
   article.appendChild(titleLink);
   article.appendChild(analysisWrap);
