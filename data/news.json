@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:12:28.668Z",
+  "updated_at": "2026-12-29T06:20:24.466Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -33,6 +33,16 @@
       "lang": "en",
       "title_ru": "Последний 200-мегапиксельный сенсор камеры Samsung на 40% больше, чем в Galaxy S26 Ultra",
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
+    },
+    {
+      "id": "fain_1uxp9u7",
+      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
+      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-28T17:25:53.000Z",
+      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_1ijsp1r",
@@ -185,7 +195,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -470,7 +480,7 @@
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
       "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
       "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm, anthropic, claude"
+      "summary_ru": "Релиз: llm-anthropic 0.32. Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110. Теги: llm, anthropic, claude"
     },
     {
       "id": "fain_gd8hdc",
