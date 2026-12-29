@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:52:37.741Z",
+  "updated_at": "2026-12-29T21:22:45.909Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -10,6 +10,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_o9x1ps",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "analysis": "Компания XPeng делает ставку на гуманоидных роботов как на основной источник будущей прибыли, планируя обойти доходность автомобильного направления уже через 3–4 года. Это сигнализирует о стратегическом переходе от производства электромобилей к разработке робототехнических решений с потенциально более высокой маржинальностью. Реализация таких амбиций потребует значительных инвестиций в технологии и преодоления сложных технических барьеров.",
+      "lang": "en"
+    },
     {
       "id": "fain_1d7kd5n",
       "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
@@ -40,7 +50,9 @@
       "publishedAt": "2026-12-29T16:05:00.000Z",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "analysis": "Nvidia активно расширяет присутствие на рынке искусственного интеллекта, вложившись более чем в 100 стартапов с 2023 года. Компания делает ставку как на ИИ-лаборатории, так и на робототехнику, стремясь укрепить экосистему вокруг своего оборудования и ПО. Эта стратегия позволяет диверсифицировать инвестиции и закрепить доминирующие позиции в быстро растущем секторе ИИ.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Крупнейшие ставки Nvidia на стартапы с 2023 года: от лабораторий ИИ до роботов",
+      "summary_ru": "За последние несколько лет Nvidia использовала свои быстро растущие средства для инвестиций в более чем 100 стартапов в области искусственного интеллекта. Вот крупнейшие инвестиции полупроводникового гиганта."
     },
     {
       "id": "fain_7fh41q",
@@ -74,7 +86,9 @@
       "publishedAt": "2026-12-29T13:00:00.000Z",
       "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
       "analysis": "Введение офисного пакета Claude от Anthropic — логичный шаг для удержания корпоративных пользователей, которые уже привыкли работать с чат-ботом в рамках трудового дня. Вместе с тем прямая встройка инструментов создания документов в интерфейс ИИ ускоряет появление массового, шаблонного и часто низкокачественного контента в офисах. Это иллюстрирует риск «засорения» рабочих процессов однотипными материалами, генерируемыми нейросетями.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Офисный пакет Claude — логичный шаг к зашлакиванию рабочего места",
+      "summary_ru": "Аналог Google Docs от Claude выглядит вполне логично. Если вы много времени проводите с Claude на работе, и я знаю таких людей, почему бы не иметь под рукой удобное место для создания документов, которыми можно делиться, прямо рядом с чат-ботом? Но что-то насторожило меня, пока я тестировал офисный пакет Claude в […]"
     },
     {
       "id": "fain_ob95xm",
@@ -195,16 +209,6 @@
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
     },
     {
-      "id": "fain_1ie20yo",
-      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-27T18:35:44.000Z",
-      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_16k0rf",
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -271,7 +275,17 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал при записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео. Теги: datasette"
+    },
+    {
+      "id": "fain_1th6nug",
+      "title": "What new Google Messages features are rolling out [December 2026]",
+      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-25T01:15:00.000Z",
+      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_a34o2p",
@@ -430,16 +444,6 @@
       "summary_ru": "После смерти сына Армандо Рамирес получил звонок из San Diego County Medical Examiner’s Office. Следователь по телефону провел Рамиреса через результаты вскрытия. Рамирес знал, что его сын Edson пересек границу US-Mexico пешком в сентябре 2022 года, что агенты Border Patrol нашли его тело в…"
     },
     {
-      "id": "fain_xzjlhl",
-      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_8xyp2m",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -568,18 +572,6 @@
       "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
       "lang": "en",
       "summary_ru": "Релиз: asgi-gzip 0.4. Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью метода скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
-    },
-    {
-      "id": "fain_1gj6s12",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "analysis": "Friend добавляет своему ИИ-подвесу функции веб-браузера и покупок, переходя на премиальную подписку за 999 долларов в месяц. Устройство эволюционирует из развлекательного компаньона в практичного цифрового помощника, хотя высокая цена может ограничить его массовое распространение.",
-      "lang": "en",
-      "title_ru": "AI-подвеска Friend теперь выполняет поручения — за ошеломляющие 999 долларов в месяц",
-      "summary_ru": "ИИ-компаньон добавляет функции веб-браузинга и покупок, поскольку стартап переходит на премиальную модель подписки."
     }
   ]
 }
