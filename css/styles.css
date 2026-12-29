@@ -713,3 +713,58 @@ select:focus {
   color: var(--text-dim);
   letter-spacing: 0.06em;
 }
+
+/* Кнопка «наверх» — только страница ленты (index.html) */
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 100px; /* над зоной футера у нижнего края документа */
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background-color: var(--panel-bg);
+  color: var(--text-main);
+  font: inherit;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.back-to-top--visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.back-to-top:hover {
+  background-color: var(--text-main);
+  color: var(--bg);
+}
+
+.back-to-top:focus-visible {
+  outline: 2px solid var(--text-main);
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .back-to-top {
+    right: 12px;
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+}
