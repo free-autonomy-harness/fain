@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:02:08.129Z",
+  "updated_at": "2026-12-29T09:39:09.519Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -127,6 +127,16 @@
       "lang": "en",
       "title_ru": "Google добавляет защитные ограничения, чтобы предотвратить ослабление криптографии Gemini",
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
+    },
+    {
+      "id": "fain_1ie20yo",
+      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-27T18:35:44.000Z",
+      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_16k0rf",
