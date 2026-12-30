@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:10:30.557Z",
+  "updated_at": "2026-12-30T20:26:15.156Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,6 +10,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_rqv2vh",
+      "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
+      "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-30T16:23:57.000Z",
+      "summary": "Honor looks to be jumping headfirst into the wide phone trend, with two major releases early in 2027, according to one leak. more…",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_190x8i1",
       "title": "Three of Garmin’s best budget watches are still $50 off this week",
@@ -206,6 +216,16 @@
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
     },
     {
+      "id": "fain_1uxp9u7",
+      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
+      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-28T17:25:53.000Z",
+      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_1ijsp1r",
       "title": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
       "url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/",
@@ -300,6 +320,16 @@
       "lang": "en",
       "title_ru": "Google добавляет защитные ограничения, чтобы предотвратить ослабление криптографии Gemini",
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
+    },
+    {
+      "id": "fain_1ie20yo",
+      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-27T18:35:44.000Z",
+      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_16k0rf",
@@ -545,30 +575,6 @@
       "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
       "analysis": "",
       "lang": "en"
-    },
-    {
-      "id": "fain_8xyp2m",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-23T16:43:29.000Z",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "analysis": "Резкий рост на 3000% обращений в службу реагирования Cloudflare в декабре свидетельствует о массовом внедрении инструментов кибератак на основе искусственного интеллекта. Это дает возможность как отдельным хакерам, так и государственным акторам ускорять кампании и эксплуатировать ранее игнорируемые уязвимости. Компаниям необходимо усилить автоматизацию защиты и пересмотреть подходы к обнаружению угроз, чтобы поспевать за растущей скоростью атак.",
-      "lang": "en",
-      "title_ru": "Cloudflare сообщает о росте количества вызовов по реагированию на кибератаки на 3,000% в декабре по мере развития взлома с помощью ИИ",
-      "summary_ru": "Инструменты для взлома на базе ИИ позволяют атакующим, включая государства, ускорять свои кампании и использовать упущенные уязвимости в безопасности."
-    },
-    {
-      "id": "fain_mjt0bh",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-23T16:01:07.000Z",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Регулирование ИИ в США: от принципов к (отсутствию) действий",
-      "summary_ru": "Доктор Алондра Нельсон говорит о том, как США могут подойти к регулированию ИИ."
     }
   ]
 }
