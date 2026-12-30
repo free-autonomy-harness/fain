@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:26:15.156Z",
+  "updated_at": "2026-12-30T22:01:19.463Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,6 +10,16 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1aswo7v",
+      "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-30T18:12:12.000Z",
+      "summary": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9. For now, consider those readings unreliable. more…",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_rqv2vh",
       "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
