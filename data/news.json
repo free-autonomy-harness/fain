@@ -1,15 +1,24 @@
 {
-  "updated_at": "2026-12-30T00:42:34.976Z",
+  "updated_at": "2026-12-30T02:44:08.306Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
     "MIT Tech Review AI",
-    "OpenAI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_x5h5c5",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
+      "lang": "en"
+    },
     {
       "id": "fain_fvubxu",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -18,7 +27,9 @@
       "publishedAt": "2026-12-30T00:02:26.000Z",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Meta продавала оптимистичную историю о ИИ, но в закрытом режиме её директор по ИИ представил иную картину",
+      "summary_ru": "Если вам кажется, что что-то ещё остаётся приватным, спросите у Alexandr Wang, как проходит его день."
     },
     {
       "id": "fain_1iw9k4v",
@@ -145,16 +156,6 @@
       "lang": "en",
       "title_ru": "Последний 200-мегапиксельный сенсор камеры Samsung на 40% больше, чем в Galaxy S26 Ultra",
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
-    },
-    {
-      "id": "fain_1uxp9u7",
-      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-28T17:25:53.000Z",
-      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_1ijsp1r",
@@ -317,7 +318,17 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал, записывая это видео. Теги: datasette"
+    },
+    {
+      "id": "fain_1th6nug",
+      "title": "What new Google Messages features are rolling out [December 2026]",
+      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-25T01:15:00.000Z",
+      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_a34o2p",
@@ -568,18 +579,6 @@
       "lang": "en",
       "title_ru": "Цитата Бориса Черного",
       "summary_ru": "Когда Claude Code запустили в феврале 2025 года, Claude написал единицы процентов кода, слитого в Anthropic. Через пятнадцать месяцев он написал более 80%. Сегодня это почти 100%, и я не писал ни строки вручную более года. [...] Когда я создал команду Claude Code, мы составили шестимесячные дорожные карты, чтобы определить курс развития продукта. Наша первая дорожная карта заняла 4–6 месяцев; следующая заняла 2–3 месяца; затем о"
-    },
-    {
-      "id": "fain_jcvg3m",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Оживление миров",
-      "summary_ru": "Более подробный обзор того, как художники могут использовать AI для создания и улучшения полностью редактируемых анимаций."
     }
   ]
 }
