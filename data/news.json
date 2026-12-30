@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:23:24.895Z",
+  "updated_at": "2026-12-30T16:10:30.557Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,6 +10,36 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_190x8i1",
+      "title": "Three of Garmin’s best budget watches are still $50 off this week",
+      "url": "https://9to5google.com/2026/12/30/three-of-garmins-best-budget-watches-are-still-50-off-this-week/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-30T15:57:29.000Z",
+      "summary": "The Garmin Forerunner 70, Forerunner 170, and Forerunner 170 Music are still on sale, giving you a great reason to begin your 2027 fitness journey early. more…",
+      "analysis": "Скидка в 50 долларов на три модели бюджетных часов Garmin (Forerunner 70, 170 и 170 Music) делает их более привлекательными для пользователей, начинающих активный образ жизни. Это хорошая возможность приобрести надежные спортивные часы с возможностью отслеживания тренировок по сниженной цене. Акция ограничена по времени и подходит тем, кто планирует начать спортивный сезон заранее.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_8xd73u",
+      "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+      "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-30T15:24:39.000Z",
+      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…",
+      "analysis": "Согласно утечке, Samsung может провести презентацию линейки Galaxy S27 уже в середине февраля, что станет первым мероприятием Galaxy Unpacked после летнего запуска Z Fold 8. Такой срок указывает на ускорение выхода флагманских смартфонов и начало нового сезона гаджетов сразу после праздничных распродаж. Это может усилить конкуренцию на рынке премиальных устройств в первом квартале.",
+      "lang": "en"
+    },
+    {
+      "id": "fain_13ohd3m",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+      "analysis": "",
+      "lang": "en"
+    },
     {
       "id": "fain_haumcc",
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -29,7 +59,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я описываю простой 3D-объект вслух, а затем он моделирует его и отправляет на принтер, — самый по-настоящему «Тони Старк Jarvis» опыт, который у меня когда-либо был. Теги: generative-ai, openai, 3d-printing, ai, llms"
+      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, когда я описываю простой 3D-объект вслух, а он затем моделирует его и отправляет на принтер, — самый по-настоящему Тони Старка Jarvis-опыт, который у меня когда-либо был."
     },
     {
       "id": "fain_fvubxu",
@@ -338,7 +368,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_1th6nug",
@@ -539,42 +569,6 @@
       "lang": "en",
       "title_ru": "Регулирование ИИ в США: от принципов к (отсутствию) действий",
       "summary_ru": "Доктор Алондра Нельсон говорит о том, как США могут подойти к регулированию ИИ."
-    },
-    {
-      "id": "fain_13fw4r5",
-      "title": "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription",
-      "url": "https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T15:51:00.000Z",
-      "summary": "I’ve been using the Aivela Ring Pro for the last 5 weeks, and it’s given me plenty of reasons to keep wearing it daily. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Это умное кольцо за $249 делает всё, что мне нужно, с Google Health Connect и без подписки",
-      "summary_ru": "Я использую Aivela Ring Pro уже 5 недель, и она дала мне много причин носить её ежедневно. подробнее…"
-    },
-    {
-      "id": "fain_idg3d3",
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-23T15:13:22.000Z",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Claude теперь отказывается делать много математики",
-      "summary_ru": "В понедельник Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6 — две из самых интеллектуальных и способных ИИ-моделей, которые компания когда-либо делала общедоступными. Настолько способных, похоже, что компания вынуждена была их ограничить. Anthropic заблокировала Claude в помощи при предобучении новых ИИ-моделей и внедрила то, что она описывает как «консервативные» меры защиты […]"
-    },
-    {
-      "id": "fain_i6y2dq",
-      "title": "The last-minute gift guide for a tech nerd who already has everything",
-      "url": "https://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T13:41:30.000Z",
-      "summary": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products, many of which are still on sale, to help you fill out those empty spots under the Christmas tree. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Подарочный гид в последнюю минуту для фаната техники, у которого уже есть всё",
-      "summary_ru": "Дарить подарки — это определенно больше искусство, чем наука, поэтому мы подобрали несколько наших любимых продуктов, многие из которых всё ещё со скидкой, чтобы помочь вам заполнить пустые места под рождественской ёлкой."
     }
   ]
 }
