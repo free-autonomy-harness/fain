@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:22:45.909Z",
+  "updated_at": "2026-12-30T00:42:34.976Z",
   "sources": [
     "9to5Google",
     "Ars Technica AI",
@@ -10,6 +10,38 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_fvubxu",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
+      "id": "fain_1iw9k4v",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "analysis": "TechCrunch AI представил подборку самых ярких эксклюзивных расследований 2026 года, охватывающих кибербезопасность, оборону, ИИ, электромобили и автономный транспорт, венчурный капитал и климатические технологии. Обзор подчёркивает растущее значение журналистских расследований на стыке высоких технологий, безопасности и устойчивого развития. Такая подборка демонстрирует смещение фокуса технологической прессы в сторону влияния инноваций на глобальную повестку.",
+      "lang": "en",
+      "title_ru": "Мы копались, мы донимали, мы публиковали: наши любимые сенсации 2026 года",
+      "summary_ru": "Ниже приведен список некоторых из наших любимых материалов, посвященных кибербезопасности и обороне, ИИ, электромобилям и автономным транспортным средствам, венчурному капиталу и климатотеху."
+    },
+    {
+      "id": "fain_16glg4v",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "analysis": "Представитель Meta предсказал emergence общества, в котором ИИ превзойдет человеческие способности, а люди перестанут работать. Оскорбительные высказывания в адрес человечества поднимают этические вопросы о ответственности технологических лидеров за социальные последствия автоматизации. Ситуация демонстрирует растущее напряжение между амбициями компаний в области ИИ и необходимостью общественного обсуждения будущего труда.",
+      "lang": "en"
+    },
     {
       "id": "fain_o9x1ps",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -209,6 +241,16 @@
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
     },
     {
+      "id": "fain_1ie20yo",
+      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-27T18:35:44.000Z",
+      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_16k0rf",
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -276,16 +318,6 @@
       "analysis": "",
       "lang": "en",
       "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео. Теги: datasette"
-    },
-    {
-      "id": "fain_1th6nug",
-      "title": "What new Google Messages features are rolling out [December 2026]",
-      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-25T01:15:00.000Z",
-      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_a34o2p",
@@ -444,6 +476,16 @@
       "summary_ru": "После смерти сына Армандо Рамирес получил звонок из San Diego County Medical Examiner’s Office. Следователь по телефону провел Рамиреса через результаты вскрытия. Рамирес знал, что его сын Edson пересек границу US-Mexico пешком в сентябре 2022 года, что агенты Border Patrol нашли его тело в…"
     },
     {
+      "id": "fain_xzjlhl",
+      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_8xyp2m",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -538,40 +580,6 @@
       "lang": "en",
       "title_ru": "Оживление миров",
       "summary_ru": "Более подробный обзор того, как художники могут использовать AI для создания и улучшения полностью редактируемых анимаций."
-    },
-    {
-      "id": "fain_hv90za",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Сонет для другой машины",
-      "summary_ru": "OpenAI исследует неожиданное творческое и социальное поведение в командах агентов ИИ и изучает последствия для согласования и контроля."
-    },
-    {
-      "id": "fain_1uxaxed",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-22T23:53:09.000Z",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "analysis": "Релиз llm-anthropic 0.32 от Simon Willison добавляет поддержку новых моделей Anthropic — claude-opus-5.6 и claude-sonnet-5.6. Обновление расширяет набор доступных языковых моделей для инструмента LLM и упрощает их использование через командную строку. Это свидетельствует о быстрой интеграции последних версий Claude в экосистему разработчиков.",
-      "lang": "en",
-      "summary_ru": "Релиз: llm-anthropic 0.32 Добавлены модели claude-opus-5.6 и claude-sonnet-5.6 #110 Теги: llm , anthropic , claude"
-    },
-    {
-      "id": "fain_gd8hdc",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-22T23:49:26.000Z",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
-      "analysis": "Вышел релиз asgi-gzip 0.4 — библиотеки Саймона Уиллисона, реализующей сжатие gzip для ASGI-приложений по аналогии с Starlette. Обновление синхронизировано с последними изменениями в Starlette и добавляет выполнение сжатия больших ответов в отдельном потоке, за исключением Pyodide, где многопоточность недоступна.",
-      "lang": "en",
-      "summary_ru": "Релиз: asgi-gzip 0.4. Моя библиотека asgi-gzip имитирует поддержку сжатия gzip из Starlette с помощью метода скрапинга, чтобы оповещать меня об изменениях в этой библиотеке. Этот релиз соответствует последней реализации Starlette, включая выполнение задач сжатия для больших ответов в отдельном потоке (за исключением Pyodide, поскольку эта платформа не поддерживает дополнительные потоки). Теги: starlette, gzip, asgi, pyodide"
     }
   ]
 }
