@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-30T06:22:04.117Z",
+  "updated_at": "2026-12-30T07:57:20.710Z",
   "sources": [
     "9to5Google",
+    "Anthropic & Claude Radar",
     "Ars Technica AI",
     "MIT Tech Review AI",
     "Simon Willison",
@@ -18,7 +19,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — это самый настоящий опыт «Tony Stark Jarvis», который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac: я описываю простой 3D-объект вслух, а затем он моделирует его и отправляет на принтер — это самый по-настоящему Tony Stark Jarvis опыт, который у меня когда-либо был. Tags: generative-ai , openai , 3d-printing , ai , llms"
     },
     {
       "id": "fain_fvubxu",
@@ -165,6 +166,16 @@
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
     },
     {
+      "id": "fain_1uxp9u7",
+      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
+      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-28T17:25:53.000Z",
+      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_1ijsp1r",
       "title": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
       "url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/",
@@ -225,6 +236,18 @@
       "summary_ru": "Perplexity предлагает способ точно измерять возможности передовых моделей ИИ — но всё не так просто, как кажется."
     },
     {
+      "id": "fain_1qif0g",
+      "title": "A review of Claude AI",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43SzUwWXdBS3d3aXB0OVJlN01aX1Y4aGtwZWNQdDJ3RHczc0dabXRkSFdpSmd5TkxzcmRKcWFRWWZyWS1reEEyelVhWW5RZmNfcDI3SW9xMERDbGozLTF5X2RwSGk5MHdNNHdOTHdB?oc=5",
+      "source": "Anthropic & Claude Radar",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "summary": "A review of Claude AI OODA Loop",
+      "analysis": "",
+      "lang": "en",
+      "title_ru": "Обзор Claude AI",
+      "summary_ru": "Обзор Claude AI OODA Loop"
+    },
+    {
       "id": "fain_wz0kk3",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -247,6 +270,16 @@
       "lang": "en",
       "title_ru": "Google добавляет защитные ограничения, чтобы предотвратить ослабление криптографии Gemini",
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
+    },
+    {
+      "id": "fain_1ie20yo",
+      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-27T18:35:44.000Z",
+      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_16k0rf",
@@ -315,7 +348,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал при записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал, записывая это видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -544,18 +577,6 @@
       "lang": "en",
       "title_ru": "Нет человека в цикле",
       "summary_ru": "Timeback — «лучший продукт, который я когда-либо создал за четыре десятилетия, и безусловно», — Джо Лимандт, август 2025, интервью для Colossus. Представьте, что вы только что поступили в начальные классы в Alpha School, школу, которая, как утверждает её владелец, настолько продвинута, что делает текущую модель K-12 устаревшей. Ваша семья, вероятно, обеспечена […]"
-    },
-    {
-      "id": "fain_vug5xf",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "source": "Simon Willison",
-      "publishedAt": "2026-12-23T10:29:47.000Z",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then o",
-      "analysis": "Доля кода, написанного Claude Code в Anthropic, за 15 месяцев выросла с единиц процентов до почти 100%, а руководитель команды более года не пишет код вручную. Одновременно сроки дорожных карт сжались с полугода до нескольких месяцев, что подтверждает резкое ускорение разработки под влиянием ИИ. Это иллюстрирует быстрый переход к массовой автоматизации программной инженерии в ведущих AI-компаниях.",
-      "lang": "en",
-      "title_ru": "Цитата Бориса Черного",
-      "summary_ru": "Когда Claude Code запустили в феврале 2025 года, Claude написал единицы процентов кода, слитого в Anthropic. Через пятнадцать месяцев он написал более 80%. Сегодня это почти 100%, и я не писал ни строки вручную более года. [...] Когда я создал команду Claude Code, мы составили шестимесячные дорожные карты, чтобы определить курс развития продукта. Наша первая дорожная карта заняла 4–6 месяцев; следующая заняла 2–3 месяца; затем о"
     }
   ]
 }
