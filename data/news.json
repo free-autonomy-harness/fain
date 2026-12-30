@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:57:20.710Z",
+  "updated_at": "2026-12-30T09:40:44.668Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -19,7 +19,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac: я описываю простой 3D-объект вслух, а затем он моделирует его и отправляет на принтер — это самый по-настоящему Tony Stark Jarvis опыт, который у меня когда-либо был. Tags: generative-ai , openai , 3d-printing , ai , llms"
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac — описание простого 3D-объекта вслух, который затем моделируется и отправляется на принтер, — это самый Тони Старковский Jarvis-опыт, который я когда-либо испытывал. Теги: генеративный ИИ, OpenAI, 3D-печать, ИИ, LLM"
     },
     {
       "id": "fain_fvubxu",
@@ -164,16 +164,6 @@
       "lang": "en",
       "title_ru": "Последний 200-мегапиксельный сенсор камеры Samsung на 40% больше, чем в Galaxy S26 Ultra",
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
-    },
-    {
-      "id": "fain_1uxp9u7",
-      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-28T17:25:53.000Z",
-      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_1ijsp1r",
@@ -348,7 +338,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал, записывая это видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я разработал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -505,6 +495,16 @@
       "lang": "en",
       "title_ru": "Федеральное видео наблюдения может раскрыть правду о смертях на границе. Но местные следователи не видят его.",
       "summary_ru": "После смерти сына Армандо Рамирес получил звонок из San Diego County Medical Examiner’s Office. Следователь по телефону провел Рамиреса через результаты вскрытия. Рамирес знал, что его сын Edson пересек границу US-Mexico пешком в сентябре 2022 года, что агенты Border Patrol нашли его тело в…"
+    },
+    {
+      "id": "fain_xzjlhl",
+      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and there’s room for improvement. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_8xyp2m",
