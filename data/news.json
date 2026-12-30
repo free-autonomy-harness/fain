@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:40:44.668Z",
+  "updated_at": "2026-12-30T11:24:48.354Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -11,6 +11,16 @@
   ],
   "items": [
     {
+      "id": "fain_haumcc",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+      "analysis": "Google удаляет функцию Camera Coach с Pixel 10 и Pixel 11, несмотря на то что активно рекламировала её при запуске смартфонов. Это уже не первый отказ компании от обещанных ИИ-возможностей после релиза, что может подорвать доверие пользователей к анонсам бренда. Ситуация свидетельствует о нестабильности дорожной карты ИИ-фич в линейке Pixel.",
+      "lang": "en"
+    },
+    {
       "id": "fain_x5h5c5",
       "title": "Jarvis",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -19,7 +29,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac — описание простого 3D-объекта вслух, который затем моделируется и отправляется на принтер, — это самый Тони Старковский Jarvis-опыт, который я когда-либо испытывал. Теги: генеративный ИИ, OpenAI, 3D-печать, ИИ, LLM"
+      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, которое затем моделирует и отправляет на принтер, — самый по-настоящему «Тони Старк Jarvis» опыт, который у меня когда-либо был."
     },
     {
       "id": "fain_fvubxu",
@@ -262,16 +272,6 @@
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
     },
     {
-      "id": "fain_1ie20yo",
-      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-27T18:35:44.000Z",
-      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_16k0rf",
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -338,7 +338,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я разработал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал при записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -565,18 +565,6 @@
       "lang": "en",
       "title_ru": "Подарочный гид в последнюю минуту для фаната техники, у которого уже есть всё",
       "summary_ru": "Дарить подарки — это определенно больше искусство, чем наука, поэтому мы подобрали несколько наших любимых продуктов, многие из которых всё ещё со скидкой, чтобы помочь вам заполнить пустые места под рождественской ёлкой."
-    },
-    {
-      "id": "fain_eo2jgp",
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
-      "analysis": "Новость описывает продукт Timeback и школу Alpha, которые позиционируются как альтернатива традиционной системе K-12 и способны сделать её устаревшей. Акцент на обучении без участия человека («No human in the loop») вызывает вопросы о качестве образования и рисках полной замены педагогов алгоритмами. При этом ориентация на обеспеченные семьи может усилить неравенство в доступе к таким технологиям.",
-      "lang": "en",
-      "title_ru": "Нет человека в цикле",
-      "summary_ru": "Timeback — «лучший продукт, который я когда-либо создал за четыре десятилетия, и безусловно», — Джо Лимандт, август 2025, интервью для Colossus. Представьте, что вы только что поступили в начальные классы в Alpha School, школу, которая, как утверждает её владелец, настолько продвинута, что делает текущую модель K-12 устаревшей. Ваша семья, вероятно, обеспечена […]"
     }
   ]
 }
