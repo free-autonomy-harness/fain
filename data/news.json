@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:48:28.938Z",
+  "updated_at": "2026-12-31T18:14:55.343Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -18,7 +18,9 @@
       "publishedAt": "2026-12-31T14:15:00.000Z",
       "summary": "The problem with most New Year’s resolutions is that they’re designed for a version of January where you have plenty of time. Then school starts again, the first meeting gets moved up, and the water bottle you meant to take with you is still sitting by the sink. If drinking more water is one of your goals for 2027, start with something you already do. Fill your bottle while breakfast cooks. Put a pitcher on your desk before your first meeting. Ma",
       "analysis": "Статья предлагает не полагаться на силу воли, а привязать привычку пить больше воды к уже существующим ежедневным ритуалам. Например, наполнять бутылку во время приготовления завтрака или ставить кувшин на стол перед первой встречей. Такой подход помогает сохранить цель даже в наиболее загруженный период января.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Одно улучшение на кухне, которое поможет вашей привычке пить воду в Новый год закрепиться",
+      "summary_ru": "Проблема большинства новогодних обещаний в том, что они рассчитаны на вариант января, когда у вас много времени. Затем занятия в школе начинаются снова, первая встреча переносится на более раннее время, а бутылка с водой, которую вы собирались взять с собой, всё ещё стоит у раковине. Если пить больше воды — одна из ваших целей на 2027 год, начните с того, что вы уже делаете. Наполняйте бутылку, пока готовится завтрак. Поставьте кувшин на стол перед первой встречей. Ma"
     },
     {
       "id": "fain_1ezijgh",
@@ -89,7 +91,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — самый по-настоящему Тони Старк Jarvis-опыт, который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, после чего он моделируется и отправляется на принтер, — самый по-настоящему Тони Старка Jarvis-опыт, который у меня был когда-либо."
     },
     {
       "id": "fain_fvubxu",
@@ -400,17 +402,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
-    },
-    {
-      "id": "fain_1th6nug",
-      "title": "What new Google Messages features are rolling out [December 2026]",
-      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-25T01:15:00.000Z",
-      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
-      "analysis": "",
-      "lang": "en"
+      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
