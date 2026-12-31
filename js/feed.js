@@ -2,7 +2,30 @@ import { markNewsIdAsRead, t } from "./data.js";
 
 const BUCKET_KEYS = ["today", "yesterday", "week", "month"];
 
-export function renderFeed(allItems, readMap) {
+export function sortItemsByDate(items, order = "newest") {
+  if (!Array.isArray(items)) return [];
+
+  const validItems = [];
+  const invalidItems = [];
+
+  for (const item of items) {
+    const ts = item?.publishedAt ? new Date(item.publishedAt).getTime() : NaN;
+    if (Number.isFinite(ts)) {
+      validItems.push({ item, ts });
+    } else {
+      invalidItems.push(item);
+    }
+  }
+
+  validItems.sort((a, b) => {
+    const diff = a.ts - b.ts;
+    return order === "oldest" ? diff : -diff;
+  });
+
+  return [...validItems.map(v => v.item), ...invalidItems];
+}
+
+export function renderFeed(allItems, readMap, sortOrder = "newest") {
   const feedEl = document.getElementById("news-feed");
   if (!feedEl) return;
 
@@ -15,6 +38,11 @@ export function renderFeed(allItems, readMap) {
     if (wrap && wrap.classList.contains("open") && card.dataset.id) {
       openAnalysisIds.add(card.dataset.id);
     }
+  });
+
+  // Создаём/обновляем панель инструментов над лентой
+  ensureFeedToolbar(sortOrder, (newOrder) => {
+    renderFeed(allItems, readMap, newOrder);
   });
 
   const unreadItems = allItems.filter(item => !readMap[item.id]);
@@ -39,8 +67,11 @@ export function renderFeed(allItems, readMap) {
   feedEl.innerHTML = "";
 
   for (const key of BUCKET_KEYS) {
-    const itemsInBucket = grouped[key];
+    let itemsInBucket = grouped[key];
     if (!itemsInBucket || itemsInBucket.length === 0) continue;
+
+    // Сортируем элементы внутри группы по дате
+    itemsInBucket = sortItemsByDate(itemsInBucket, sortOrder);
 
     const groupSection = document.createElement("div");
     groupSection.className = "time-group";
@@ -234,4 +265,60 @@ function markAsReadAndRemove(id, articleEl) {
       feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
     }
   }, 340);
+}
+
+function ensureFeedToolbar(currentOrder, onChange) {
+  let toolbar = document.getElementById("feed-toolbar");
+
+  if (!toolbar) {
+    toolbar = document.createElement("div");
+    toolbar.id = "feed-toolbar";
+    toolbar.className = "feed-toolbar";
+
+    const feedEl = document.getElementById("news-feed");
+    if (feedEl && feedEl.parentNode) {
+      feedEl.parentNode.insertBefore(toolbar, feedEl);
+    }
+  }
+
+  const dict = t();
+  const labelId = "feed-sort-label";
+
+  if (!toolbar.querySelector(`#${labelId}`)) {
+    const label = document.createElement("label");
+    label.id = labelId;
+    label.className = "feed-toolbar-label";
+    label.setAttribute("aria-label", dict.feedSortLabel || "Порядок сортировки новостей");
+    label.htmlFor = "feed-sort-select";
+
+    const select = document.createElement("select");
+    select.id = "feed-sort-select";
+    select.className = "feed-toolbar-select";
+    select.setAttribute("aria-labelledby", labelId);
+
+    const options = [
+      { value: "newest", label: dict.feedSortNewest || "Сначала новые" },
+      { value: "oldest", label: dict.feedSortOldest || "Сначала старые" }
+    ];
+
+    for (const opt of options) {
+      const option = document.createElement("option");
+      option.value = opt.value;
+      option.textContent = opt.label;
+      if (opt.value === currentOrder) option.selected = true;
+      select.appendChild(option);
+    }
+
+    select.addEventListener("change", (e) => {
+      onChange(e.target.value);
+    });
+
+    label.appendChild(select);
+    toolbar.appendChild(label);
+  } else {
+    const select = toolbar.querySelector("#feed-sort-select");
+    if (select) {
+      select.value = currentOrder;
+    }
+  }
 }
