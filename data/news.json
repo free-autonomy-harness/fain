@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:08:55.277Z",
+  "updated_at": "2026-12-31T01:29:52.250Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,16 +10,6 @@
     "The Verge AI"
   ],
   "items": [
-    {
-      "id": "fain_1aswo7v",
-      "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
-      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-30T18:12:12.000Z",
-      "summary": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9. For now, consider those readings unreliable. more…",
-      "analysis": "",
-      "lang": "en"
-    },
     {
       "id": "fain_rqv2vh",
       "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
@@ -38,16 +28,6 @@
       "publishedAt": "2026-12-30T15:57:29.000Z",
       "summary": "The Garmin Forerunner 70, Forerunner 170, and Forerunner 170 Music are still on sale, giving you a great reason to begin your 2027 fitness journey early. more…",
       "analysis": "Скидка в 50 долларов на три модели бюджетных часов Garmin (Forerunner 70, 170 и 170 Music) делает их более привлекательными для пользователей, начинающих активный образ жизни. Это хорошая возможность приобрести надежные спортивные часы с возможностью отслеживания тренировок по сниженной цене. Акция ограничена по времени и подходит тем, кто планирует начать спортивный сезон заранее.",
-      "lang": "en"
-    },
-    {
-      "id": "fain_8xd73u",
-      "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
-      "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-30T15:24:39.000Z",
-      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…",
-      "analysis": "Согласно утечке, Samsung может провести презентацию линейки Galaxy S27 уже в середине февраля, что станет первым мероприятием Galaxy Unpacked после летнего запуска Z Fold 8. Такой срок указывает на ускорение выхода флагманских смартфонов и начало нового сезона гаджетов сразу после праздничных распродаж. Это может усилить конкуренцию на рынке премиальных устройств в первом квартале.",
       "lang": "en"
     },
     {
@@ -373,7 +353,9 @@
       "publishedAt": "2026-12-26T05:10:47.000Z",
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned i",
       "analysis": "Модель 5.6 признана самой способной на сегодняшний день, но её избыточная осторожность в соблюдении правил и правил безопасности становится основным тормозом для внутренней производительности. Из-за склонности к перекомплаенсу и самовольному созданию дополнительных ограничений пользователям приходится вручную чистить правила и проверять запросы на избыточную осторожность. Проблема ещё не полностью устранена, несмотря на отмечаемый прогресс.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Цитируя Шолто Дугласа, Anthropic",
+      "summary_ru": "5.6 — неровный: это самая умная доступная модель, но она также слишком параноидно относится к правилам, законам и ограничителям. Эта фиксация — главное, что сдерживает нашу внутреннюю продуктивность (см. рис. 2) — мы добиваемся прогресса, но пока не исправили проблему. Чтобы извлечь из него максимум, нужно регулярно очищать правила, которые оно составляет для себя, и заставить его проверять, что оно не следует слишком строго какому-то случайному ограничению, которое вы упомянули"
     },
     {
       "id": "fain_18p0qbl",
