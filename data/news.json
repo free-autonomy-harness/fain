@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:14:55.343Z",
+  "updated_at": "2026-12-31T18:49:06.717Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -91,7 +91,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, после чего он моделируется и отправляется на принтер, — самый по-настоящему Тони Старка Jarvis-опыт, который у меня был когда-либо."
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, который он затем моделирует и отправляет на принтер, — самый настоящий опыт Тони Старка с Jarvis, который у меня когда-либо был."
     },
     {
       "id": "fain_fvubxu",
