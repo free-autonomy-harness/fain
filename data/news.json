@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:58:18.531Z",
+  "updated_at": "2026-12-31T23:06:37.748Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -115,7 +115,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — самый настоящий опыт «Тони Старк Jarvis», который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — это самый похожий на Тони Старка Jarvis опыт, который у меня когда-либо был."
     },
     {
       "id": "fain_fvubxu",
@@ -426,7 +426,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
