@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:29:52.250Z",
+  "updated_at": "2026-12-31T02:46:17.984Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -18,7 +18,9 @@
       "publishedAt": "2026-12-30T16:23:57.000Z",
       "summary": "Honor looks to be jumping headfirst into the wide phone trend, with two major releases early in 2027, according to one leak. more…",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Honor 800 и Honor Magic V7 попали в утечку, и оба выглядят довольно широкими",
+      "summary_ru": "Honor, похоже, с головой погружается в тренд на широкие смартфоны: по данным одной утечки, два крупных релиза ожидаются в начале 2027 года. подробнее…"
     },
     {
       "id": "fain_190x8i1",
@@ -28,7 +30,9 @@
       "publishedAt": "2026-12-30T15:57:29.000Z",
       "summary": "The Garmin Forerunner 70, Forerunner 170, and Forerunner 170 Music are still on sale, giving you a great reason to begin your 2027 fitness journey early. more…",
       "analysis": "Скидка в 50 долларов на три модели бюджетных часов Garmin (Forerunner 70, 170 и 170 Music) делает их более привлекательными для пользователей, начинающих активный образ жизни. Это хорошая возможность приобрести надежные спортивные часы с возможностью отслеживания тренировок по сниженной цене. Акция ограничена по времени и подходит тем, кто планирует начать спортивный сезон заранее.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Три лучших бюджетных наручных часов Garmin всё еще со скидкой $50 на этой неделе",
+      "summary_ru": "Часы Garmin Forerunner 70, Forerunner 170 и Forerunner 170 Music всё еще в продаже со скидкой, что дает отличный повод начать свой фитнес-путь в 2027 году раньше. подробнее…"
     },
     {
       "id": "fain_13ohd3m",
@@ -38,7 +42,9 @@
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
       "analysis": "",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Год, когда ИИ взломал всё",
+      "summary_ru": "2026 год стал годом fibermaxxing, вездесущности Роберта Паттинсона и исторического чемпионского выступления «Никс». Это также, безусловно, стал годом катастроф в сфере безопасности ИИ — и людей, пытающихся их остановить. Начиная с апреля, сбои в кибербезопасности ИИ следовали один за другим в быстром темпе, с новыми заголовками или раскрытиями информации каждый месяц, если не каждую неделю […]"
     },
     {
       "id": "fain_haumcc",
@@ -48,7 +54,9 @@
       "publishedAt": "2026-12-30T11:00:48.000Z",
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
       "analysis": "Google удаляет функцию Camera Coach с Pixel 10 и Pixel 11, несмотря на то что активно рекламировала её при запуске смартфонов. Это уже не первый отказ компании от обещанных ИИ-возможностей после релиза, что может подорвать доверие пользователей к анонсам бренда. Ситуация свидетельствует о нестабильности дорожной карты ИИ-фич в линейке Pixel.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Google удаляет еще одну функцию Pixel AI, которую рекламировала при запуске",
+      "summary_ru": "После того как Camera Coach появилась на Pixel 10 в прошлом году, Google теперь отменяет эту функцию, предназначенную помочь пользователям делать лучшие снимки. В письме, отправленном пользователям Pixel, Google сообщает, что Camera Coach будет автоматически удалена из приложения Камера на устройствах Pixel 10 и Pixel 11 31 января, […]"
     },
     {
       "id": "fain_x5h5c5",
@@ -59,7 +67,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, когда я описываю простой 3D-объект вслух, а он затем моделирует его и отправляет на принтер, — самый по-настоящему Тони Старка Jarvis-опыт, который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — самый по-настоящему Тони Старка Jarvis-опыт, который у меня когда-либо был."
     },
     {
       "id": "fain_fvubxu",
@@ -206,16 +214,6 @@
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
     },
     {
-      "id": "fain_1uxp9u7",
-      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-28T17:25:53.000Z",
-      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_1ijsp1r",
       "title": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
       "url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/",
@@ -312,16 +310,6 @@
       "summary_ru": "Для технологических компаний ограничение возможностей моделей ИИ во имя безопасности может быть сложным решением."
     },
     {
-      "id": "fain_1ie20yo",
-      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-27T18:35:44.000Z",
-      "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_16k0rf",
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -390,7 +378,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео. Теги: datasette"
     },
     {
       "id": "fain_1th6nug",
