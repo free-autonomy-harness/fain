@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:49:06.717Z",
+  "updated_at": "2026-12-31T20:58:18.531Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -10,6 +10,30 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1prg4co",
+      "title": "Honor confirms its wide foldable will debut at MWC 2027",
+      "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-31T19:09:24.000Z",
+      "summary": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for. more…",
+      "analysis": "Honor подтвердил запуск первого широкого складного смартфона на MWC 2027, который, скорее всего, получит название Magic V7. Компания отходит от привычного для серии удлинённого форм-фактора, переходя к более широкому книжному дизайну. Это указывает на смену стратегии Honor в сегменте флагманских складных устройств и готовность усилить конкуренцию.",
+      "lang": "en",
+      "title_ru": "Honor подтвердила, что широкий складной смартфон дебютирует на MWC 2027",
+      "summary_ru": "Ожидается, что первый широкий складной смартфон Honor назовут Magic V7, заменив более высокий форм-фактор, которым славилась серия."
+    },
+    {
+      "id": "fain_1rj9gdc",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "analysis": "Статья TechCrunch фиксирует растущий список неудач в сфере ИИ: даже крупные игроки вроде Apple и OpenAI сталкиваются с задержками и провалами запусков. Это свидетельствует о том, что рынок искусственного интеллекта входит в фазу жёсткой проверки, где медийная шумиха больше не гарантирует коммерческий успех. Многие стартапы и проекты закрываются, не оправдав ожиданий инвесторов и пользователей.",
+      "lang": "en",
+      "title_ru": "Кладбище ИИ: текущий список проектов и стартапов, которые не взлетели",
+      "summary_ru": "От многократно откладываемого Siri AI от Apple до неудачного запуска «суперприложения» OpenAI — обзор ИИ-проектов, которые закрылись или не оправдали ожиданий."
+    },
     {
       "id": "fain_19019xa",
       "title": "The one kitchen upgrade that can help your New Year’s water habit stick",
@@ -91,7 +115,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, который он затем моделирует и отправляет на принтер, — самый настоящий опыт Тони Старка с Jarvis, который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — самый настоящий опыт «Тони Старк Jarvis», который у меня когда-либо был."
     },
     {
       "id": "fain_fvubxu",
@@ -402,7 +426,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -523,30 +547,6 @@
       "lang": "en",
       "title_ru": "«Избегайте американизмов»: Тонущий в жалобах на ИИ, британский судья предлагает более качественные промпты",
       "summary_ru": "Без хороших промптов ИИ пишет слишком много слов слишком быстро."
-    },
-    {
-      "id": "fain_184w90m",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-23T17:22:03.000Z",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "analysis": "Эксперты прогнозируют обострение кризиса с чипами к 2027 году на фоне угроз крупномасштабной торговой войны со стороны США. Ключевым риском стало возможное ужестчение Китаем контроля над редкоземельными металлами, что может замедлить производство полупроводников по всему миру. Это создает серьезные угрозы для глобальных цепочек поставок электроники и технологических компаний.",
-      "lang": "en",
-      "title_ru": "Дефицит чипов, как ожидается, усилится в 2027 году, поскольку Трамп предупреждает о «крупномасштабной торговой войне»",
-      "summary_ru": "Опасаемое ужесточение Китаем контроля над редкоземельными металлами может замедлить производство чипов по всему миру."
-    },
-    {
-      "id": "fain_1ewz5kc",
-      "title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
-      "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T17:15:00.000Z",
-      "summary": "According to a new leak, Oppo’s Find N7 foldable will be launching globally early next year with its new design in tow. more…",
-      "analysis": "Оppo намерен запустить складной смартфон Find N7 на глобальном рынке в начале 2027 года, что усилит позиции бренда вне Азии. Устройство получит широкий форм-фактор, напоминающий Samsung Galaxy Z Fold и предполагаемый iPhone Duo, что может сместить акцент в пользу более универсальных folding-устройств. Это усилит конкуренцию в сегменте флагманских смартфонов с гибким экраном.",
-      "lang": "en",
-      "title_ru": "Ожидается, что Oppo Find N7 выйдет на глобальный рынок в начале 2027 года с широким дизайном в стиле Fold 8 и iPhone Duo",
-      "summary_ru": "Согласно новой утечке, складной смартфон Oppo Find N7 выйдет на глобальный рынок в начале следующего года с новым дизайном."
     }
   ]
 }
