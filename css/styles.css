@@ -423,6 +423,54 @@ html, body {
   letter-spacing: 0.08em;
 }
 
+/* Панель инструментов ленты (сортировка) */
+.feed-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 8px 0 16px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.feed-toolbar-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  letter-spacing: 0.1em;
+  text-transform: lowercase;
+  cursor: pointer;
+}
+
+.feed-toolbar-select {
+  background-color: var(--analysis-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  padding: 5px 24px 5px 10px;
+  font-family: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239a9a9a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 6px center;
+  background-size: 12px;
+}
+
+.feed-toolbar-select:hover {
+  border-color: var(--text-dim);
+}
+
+.feed-toolbar-select:focus {
+  outline: none;
+  border-color: var(--text-main);
+  box-shadow: 0 0 0 2px var(--panel-bg);
+}
+
 /* Страница настроек */
 .settings-block {
   padding: 22px 0;
