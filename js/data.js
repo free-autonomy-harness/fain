@@ -112,6 +112,9 @@ export const I18N = {
       "announce": "#анонс",
       "research": "#исследование"
     },
+    newsCount: {
+      forms: ["новость", "новости", "новостей"]
+    },
     settings: {
       langLabel: "// язык",
       themeLabel: "// тема оформления",
@@ -173,6 +176,10 @@ export const I18N = {
       "announce": "#announce",
       "research": "#research"
     },
+    newsCount: {
+      singular: "news item",
+      plural: "news items"
+    },
     settings: {
       langLabel: "// language",
       themeLabel: "// color theme",
@@ -233,6 +240,9 @@ export const I18N = {
       "release": "#发布",
       "announce": "#预告",
       "research": "#研究"
+    },
+    newsCount: {
+      unit: "条资讯"
     },
     settings: {
       langLabel: "// 语言 / language",
