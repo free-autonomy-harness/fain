@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:53:13.541Z",
+  "updated_at": "2027-01-01T21:29:59.441Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_ai4nhm",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "analysis": "Компания Plaud сообщила о взломе своей системы, в результате которого хакер мог получить доступ к приватным записям, расшифровкам и AI-резюме разговоров пользователей. Инцидент создаёт серьёзную угрозу конфиденциальности тех, чьи беседы фиксировались популярными автономными диктофонами бренда. Владельцам устройств рекомендуется сменить пароли и проверить аккаунты на наличие подозрительной активности.",
+      "lang": "en",
+      "title_ru": "Plaud говорит, что хакер мог получить доступ к вашим приватным записям и разговорам",
+      "summary_ru": "Записывали ли вас когда-либо с помощью голосового регистратора Plaud AI? Возможно, что хакер теперь имеет полную запись, расшифровку и/или AI-резюме того, что вы говорили. Plaud только что объявил о утечке данных, при которой хакер действительно получил доступ к данным. Plaud является одним из самых популярных брендов автономных […]"
+    },
     {
       "id": "fain_1ll9bao",
       "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
@@ -66,7 +78,7 @@
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native",
       "analysis": "un kernel — это настоящее ядро Linux, скомпилированное в WebAssembly, которое работает быстрее и компактнее классических эмуляторов благодаря прямой обработке системных вызовов. Проект возглавляет Pooya Parsa, автор Nitro, H3 и UnJS, а его подход открывает новые возможности для запуска Linux-окружения напрямую в браузере и на краевых платформах.",
       "lang": "en",
-      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезный опыт разработки с открытым исходным кодом в качестве сопровождающего/создателя Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, в то время как unkernel предлагает более компактный и быстрый механизм, где системные вызовы обрабатываются напрямую ядром, работающим в нативном режиме."
+      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьёзный опыт в проектах с открытым исходным кодом в качестве мейнтейнера/создателя Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, в то время как unkernel предлагает более компактный и быстрый механизм, где системные вызовы обрабатываются напрямую ядром, выполняемым как нативный код."
     },
     {
       "id": "fain_niod9x",
@@ -185,7 +197,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, который затем моделируется и отправляется на принтер, — самый по-настоящему Тони Старка Jarvis-опыт, который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, который он затем моделирует и отправляет на принтер, — самый по-настоящему «Тони Старк Jarvis» опыт, который у меня когда-либо был. Tags: generative-ai , openai , 3d-printing , ai , llms"
     },
     {
       "id": "fain_fvubxu",
@@ -330,16 +342,6 @@
       "lang": "en",
       "title_ru": "Последний 200-мегапиксельный сенсор камеры Samsung на 40% больше, чем в Galaxy S26 Ultra",
       "summary_ru": "Samsung ISOCELL HPU предлагает пиксели 0.7 мкм, видеозапись со скоростью 360 FPS и огромный размер 1/1,1 дюйма."
-    },
-    {
-      "id": "fain_1uxp9u7",
-      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-28T17:25:53.000Z",
-      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more familiar experience as true workout earbuds. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_1ijsp1r",
@@ -506,7 +508,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
@@ -543,18 +545,6 @@
       "lang": "en",
       "title_ru": "Почему технологии в этом году сводили нас с ума",
       "summary_ru": "Эксцентричности технологической индустрии с каждым годом становятся всё менее забавными, особенно по мере того, как ИИ становится всё более повсеместным в офлайне."
-    },
-    {
-      "id": "fain_1675ov3",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "analysis": "Популярное приложение для управления задачами Things интегрировалось с ChatGPT и Claude, что позволяет пользователям делегировать создание задач, планирование проектов и расписаний искусственному интеллекту. Это расширяет автоматизацию личной продуктивности, объединяя традиционный менеджмент задач с возможностями больших языковых моделей. Новый функционал делает Things более конкурентным на рынке умных планировщиков.",
-      "lang": "en",
-      "title_ru": "Популярное приложение для задач Things теперь работает с ChatGPT и Claude",
-      "summary_ru": "Пользователи теперь могут попросить своего предпочтительного ИИ-ассистента создавать задачи, организовывать проекты и управлять своим расписанием в Things."
     }
   ]
 }
