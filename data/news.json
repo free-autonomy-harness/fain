@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:14:02.731Z",
+  "updated_at": "2027-01-01T08:25:50.227Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -30,7 +30,7 @@
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native",
       "analysis": "un kernel — это настоящее ядро Linux, скомпилированное в WebAssembly, которое работает быстрее и компактнее классических эмуляторов благодаря прямой обработке системных вызовов. Проект возглавляет Pooya Parsa, автор Nitro, H3 и UnJS, а его подход открывает новые возможности для запуска Linux-окружения напрямую в браузере и на краевых платформах.",
       "lang": "en",
-      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезные заслуги в разработке открытого ПО как сопровождающий и создатель Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, в то время как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, работающим как нативный код."
+      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезный опыт в открытом исходном коде как создатель и мейнтейнер Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, тогда как unkernel предлагает более компактный и быстрый механизм, где системные вызовы обрабатываются непосредственно ядром, работающим в нативном режиме."
     },
     {
       "id": "fain_niod9x",
@@ -117,6 +117,16 @@
       "summary_ru": "Часы Garmin Forerunner 70, Forerunner 170 и Forerunner 170 Music всё еще в продаже со скидкой, что дает отличный повод начать свой фитнес-путь в 2027 году раньше. подробнее…"
     },
     {
+      "id": "fain_8xd73u",
+      "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+      "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-30T15:24:39.000Z",
+      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_13ohd3m",
       "title": "The year AI hacked it all",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
@@ -149,7 +159,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — самый по-настоящему Тони Старка опыт с Jarvis, который у меня когда-либо был. Tags: generative-ai, openai, 3d-printing, ai, llms"
+      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на печать, — самый настоящий опыт «Тони Старка Jarvis», который у меня когда-либо был. Теги: generative-ai, OpenAI, 3d-printing, ai, llms"
     },
     {
       "id": "fain_fvubxu",
@@ -460,7 +470,17 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал при записи этого видео. Теги: datasette"
+    },
+    {
+      "id": "fain_1th6nug",
+      "title": "What new Google Messages features are rolling out [December 2026]",
+      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-25T01:15:00.000Z",
+      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_a34o2p",
