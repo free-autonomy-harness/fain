@@ -11,6 +11,42 @@ export function plural(n, forms) {
   return forms[2];
 }
 
+export function formatNewsCount(visible, total, dict) {
+  if (visible === 0) return "";
+
+  const locale = dict?.locale || "ru-RU";
+
+  if (locale.startsWith("ru")) {
+    const forms = dict?.newsCount?.forms || ["новость", "новости", "новостей"];
+    const visibleStr = `${visible} ${plural(visible, forms)}`;
+    if (total > visible) {
+      return `${visibleStr} из ${total}`;
+    }
+    return visibleStr;
+  }
+
+  if (locale.startsWith("en")) {
+    const singular = dict?.newsCount?.singular || "news item";
+    const pluralForm = dict?.newsCount?.plural || "news items";
+    const visibleStr = visible === 1 ? `1 ${singular}` : `${visible} ${pluralForm}`;
+    if (total > visible) {
+      return `${visibleStr} of ${total}`;
+    }
+    return visibleStr;
+  }
+
+  if (locale.startsWith("zh")) {
+    const unit = dict?.newsCount?.unit || "条资讯";
+    const visibleStr = `${visible}${unit}`;
+    if (total > visible) {
+      return `${visibleStr} / ${total}`;
+    }
+    return visibleStr;
+  }
+
+  return String(visible);
+}
+
 export function getRelativeTime(isoDate, dict, now = new Date()) {
   const d = new Date(isoDate);
   const diffMs = now - d;
@@ -88,9 +124,12 @@ export function renderFeed(allItems, readMap, sortOrder = "newest") {
   });
 
   const unreadItems = allItems.filter(item => !readMap[item.id]);
+  const totalItems = allItems.length;
+  const visibleItems = unreadItems.length;
 
   if (unreadItems.length === 0) {
     feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
+    updateFeedCount(0, totalItems);
     return;
   }
 
@@ -126,11 +165,13 @@ export function renderFeed(allItems, readMap, sortOrder = "newest") {
 
     for (const item of itemsInBucket) {
       const isOpen = openAnalysisIds.has(item.id);
-      groupSection.appendChild(createNewsCard(item, dict, isOpen));
+      groupSection.appendChild(createNewsCard(item, dict, isOpen, totalItems));
     }
 
     feedEl.appendChild(groupSection);
   }
+
+  updateFeedCount(visibleItems, totalItems);
 }
 
 export function showEmptyFeedStatus() {
@@ -138,6 +179,7 @@ export function showEmptyFeedStatus() {
   if (feedEl) {
     const dict = t();
     feedEl.innerHTML = `<div class="status-line">${dict.emptyFeed}</div>`;
+    updateFeedCount(0, 0);
   }
 }
 
@@ -168,7 +210,7 @@ function getTimeBucketKey(publishedAtIso) {
   return "month";
 }
 
-function createNewsCard(item, dict, isAnalysisOpen = false) {
+function createNewsCard(item, dict, isAnalysisOpen = false, totalCount = 0) {
   const article = document.createElement("article");
   article.className = "news-item";
   article.dataset.id = item.id;
@@ -220,7 +262,7 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   descEl.textContent = item.summary_ru || item.summary;
 
   descEl.addEventListener("click", () => {
-    markAsReadAndRemove(item.id, article);
+    markAsReadAndRemove(item.id, article, totalCount);
   });
 
   // 4. Ссылка «источник» справа снизу + относительное время публикации
@@ -266,7 +308,7 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
   return article;
 }
 
-function markAsReadAndRemove(id, articleEl) {
+function markAsReadAndRemove(id, articleEl, totalCount = 0) {
   if (articleEl.classList.contains("terminal-collapse")) return;
 
   markNewsIdAsRead(id);
@@ -285,6 +327,10 @@ function markAsReadAndRemove(id, articleEl) {
       const dict = t();
       feedEl.innerHTML = `<div class="status-line">${dict.allRead}</div>`;
     }
+
+    // Обновляем счётчик после удаления
+    const visibleCount = feedEl?.querySelectorAll(".news-item").length || 0;
+    updateFeedCount(visibleCount, totalCount);
   }, 340);
 }
 
@@ -303,6 +349,17 @@ function ensureFeedToolbar(currentOrder, onChange) {
   }
 
   const dict = t();
+
+  // Создаём/обновляем счётчик новостей
+  let countEl = toolbar.querySelector("#feed-count");
+  if (!countEl) {
+    countEl = document.createElement("span");
+    countEl.id = "feed-count";
+    countEl.className = "feed-count";
+    countEl.setAttribute("aria-hidden", "true");
+    toolbar.insertBefore(countEl, toolbar.firstChild);
+  }
+
   const labelId = "feed-sort-label";
 
   if (!toolbar.querySelector(`#${labelId}`)) {
@@ -341,5 +398,20 @@ function ensureFeedToolbar(currentOrder, onChange) {
     if (select) {
       select.value = currentOrder;
     }
+  }
+}
+
+function updateFeedCount(visible, total) {
+  const countEl = document.getElementById("feed-count");
+  if (!countEl) return;
+
+  const dict = t();
+  const text = formatNewsCount(visible, total, dict);
+
+  if (text === "") {
+    countEl.style.display = "none";
+  } else {
+    countEl.style.display = "";
+    countEl.textContent = text;
   }
 }

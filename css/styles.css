@@ -443,6 +443,15 @@ html, body {
   border-bottom: 1px solid var(--border-subtle);
 }
 
+.feed-count {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  letter-spacing: 0.1em;
+  text-transform: lowercase;
+  margin-right: 16px;
+  flex-shrink: 0;
+}
+
 .feed-toolbar-label {
   display: inline-flex;
   align-items: center;
