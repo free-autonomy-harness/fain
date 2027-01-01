@@ -1,4 +1,4 @@
-import { applyUserPreferences, initAsciiSineWaves, initTopPanel } from "./ui.js";
+import { applyUserPreferences, initAsciiSineWaves, initTopPanel, initBackToTop } from "./ui.js";
 import { getLocalCacheState, fetchAndSyncNews, t } from "./data.js";
 import { renderFeed, showEmptyFeedStatus, updateFooterTimestamp } from "./feed.js";
 
@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
   applyStaticTranslations();
   initTopPanel();
   initAsciiSineWaves();
+  initBackToTop();
   initNewsFeed();
 });
 
