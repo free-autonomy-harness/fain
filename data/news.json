@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:00:27.137Z",
+  "updated_at": "2027-01-01T06:17:48.432Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -30,7 +30,7 @@
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native",
       "analysis": "un kernel — это настоящее ядро Linux, скомпилированное в WebAssembly, которое работает быстрее и компактнее классических эмуляторов благодаря прямой обработке системных вызовов. Проект возглавляет Pooya Parsa, автор Nitro, H3 и UnJS, а его подход открывает новые возможности для запуска Linux-окружения напрямую в браузере и на краевых платформах.",
       "lang": "en",
-      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезный опыт в проектах с открытым исходным кодом как сопровождающий/создатель Nitro, H3 и UnJS. Ранее я экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, в то время как unkernel предлагает меньший и более быстрый механизм, где системные вызовы обрабатываются напрямую ядром, работающим как нативный."
+      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, у которого серьёзный опыт в open source как у сопровождающего/создателя Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, тогда как unkernel предлагает более компактный и быстрый механизм, где системные вызовы обрабатываются напрямую ядром, работающим в нативном режиме."
     },
     {
       "id": "fain_niod9x",
@@ -460,7 +460,7 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз: datasette-sparklines 0.1. Плагин, который я создал, записывая это видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал, записывая это видео. Теги: datasette"
     },
     {
       "id": "fain_a34o2p",
