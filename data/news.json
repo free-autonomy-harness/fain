@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:08:13.781Z",
+  "updated_at": "2027-01-01T17:28:39.965Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -9,6 +9,18 @@
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_1ll9bao",
+      "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "source": "9to5Google",
+      "publishedAt": "2027-01-01T16:49:46.000Z",
+      "summary": "Google has kicked off the new year with some new price hikes on the Pixel 11 series, with some variants up by hundreds. more…",
+      "analysis": "Google значительно повышает цены на серию Pixel 11 — некоторые модели подорожают на 350 долларов, что делает линейку одной из самых дорогих в истории бренда. Вероятно, рост связан с удорожанием компонентов, интеграцией новых ИИ-функций и стремлением компании сместить фокус на премиальный сегмент. Такой шаг может снизить доступность смартфонов для массового покупателя и усилить давление со стороны конкурентов с более выгодным соотношением цена/качество.",
+      "lang": "en",
+      "title_ru": "Google повышает цены на Pixel 11 в начале 2027 года на сумму до $350",
+      "summary_ru": "Google начал новый год с новых повышений цен на серию Pixel 11, причем некоторые варианты подорожали на сотни долларов. Читать далее…"
+    },
     {
       "id": "fain_1jhzm57",
       "title": "Meet the new tech laws of 2027",
@@ -54,7 +66,7 @@
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native",
       "analysis": "un kernel — это настоящее ядро Linux, скомпилированное в WebAssembly, которое работает быстрее и компактнее классических эмуляторов благодаря прямой обработке системных вызовов. Проект возглавляет Pooya Parsa, автор Nitro, H3 и UnJS, а его подход открывает новые возможности для запуска Linux-окружения напрямую в браузере и на краевых платформах.",
       "lang": "en",
-      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, имеющего серьезный опыт в открытом ПО как создателя и сопровождающего Nitro, H3 и UnJS. Я раньше экспериментировал с v86 для запуска Linux в WebAssembly, но тот проект эмулирует целый компьютер, тогда как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, работающим нативно."
+      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезный опыт разработки с открытым исходным кодом в качестве мейнтейнера и создателя Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но тот проект эмулирует целый компьютер, тогда как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, работающим в нативном режиме."
     },
     {
       "id": "fain_niod9x",
@@ -117,16 +129,6 @@
       "summary_ru": "В начале года ожидалось, что новый центр обработки данных для ИИ Meta в сельской Луизиане будет потреблять в три раза больше электроэнергии в год, чем использует город Новый Орлеан. Местная коммунальная компания Entergy намеревалась построить три новые газовые электростанции для удовлетворения энергетических потребностей проекта стоимостью 27 миллиардов долларов. Эти планы […]"
     },
     {
-      "id": "fain_1aswo7v",
-      "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
-      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-30T18:12:12.000Z",
-      "summary": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9. For now, consider those readings unreliable. more…",
-      "analysis": "",
-      "lang": "en"
-    },
-    {
       "id": "fain_rqv2vh",
       "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
       "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
@@ -149,6 +151,16 @@
       "lang": "en",
       "title_ru": "Три лучших бюджетных наручных часов Garmin всё еще со скидкой $50 на этой неделе",
       "summary_ru": "Часы Garmin Forerunner 70, Forerunner 170 и Forerunner 170 Music всё еще в продаже со скидкой, что дает отличный повод начать свой фитнес-путь в 2027 году раньше. подробнее…"
+    },
+    {
+      "id": "fain_8xd73u",
+      "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+      "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-30T15:24:39.000Z",
+      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_13ohd3m",
@@ -183,7 +195,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac — когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — это самый настоящий опыт Тони Старка с Jarvis, который у меня когда-либо был. Tags: generative-ai , openai , 3d-printing , ai , llms"
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac: я вслух описываю простой 3D-объект, система моделирует его и отправляет на принтер — это самый настоящий опыт Тони Старка с Jarvis из всего, что у меня когда-либо было."
     },
     {
       "id": "fain_fvubxu",
@@ -543,18 +555,6 @@
       "lang": "en",
       "title_ru": "Популярное приложение для задач Things теперь работает с ChatGPT и Claude",
       "summary_ru": "Пользователи теперь могут попросить своего предпочтительного ИИ-ассистента создавать задачи, организовывать проекты и управлять своим расписанием в Things."
-    },
-    {
-      "id": "fain_hf6siw",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-24T13:08:03.000Z",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Сотрудники Meta знали, что ответы AI могут «отвлекать трафик от издателей»",
-      "summary_ru": "В судебном документе без скрытых фрагментов по делу о нарушении авторских прав между журналом Entrepreneur и Meta прямо цитируются сотрудники Meta, обсуждающие риск, который их модели AI представляли для веб-сайтов, на которых они обучались. Один из них признал, что «мы извлекаем выгоду из их контента, не делясь выгодой($$).» В документе цитируются различные сотрудники Meta, который был […]"
     }
   ]
 }
