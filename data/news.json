@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:47:52.484Z",
+  "updated_at": "2027-01-01T16:08:13.781Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -17,7 +17,9 @@
       "publishedAt": "2027-01-01T13:00:00.000Z",
       "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
       "analysis": "Новые технологические законы 2027 года ужесточают регулирование ИИ и соцсетей в ряде штатов, ориентируясь на защиту психического здоровья пользователей и борьбу с немаркированными дипфейками. Среди мер — запрет алгоритмических лент для детей и требование прозрачности от компаний, разрабатывающих передовые ИИ-модели. Это сигнализирует о переходе к более строгому государственному контролю за цифровыми платформами и их энергопотреблением.",
-      "lang": "en"
+      "lang": "en",
+      "title_ru": "Познакомьтесь с новыми технологическими законами 2027 года",
+      "summary_ru": "Начиная с сегодняшнего дня, пользователи ИИ и социальных сетей во многих штатах живут по новым правилам, направленным на ограничение опасностей для психического здоровья в Интернете, роста затрат на энергию, нераскрытых дипфейков на основе ИИ и многого другого. Законы включают запреты на алгоритмические ленты в социальных сетях для детей, требования прозрачности для компаний, создающих передовые модели ИИ, и ограничения на то, как ИИ [...]"
     },
     {
       "id": "fain_4cwk59",
@@ -52,7 +54,7 @@
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native",
       "analysis": "un kernel — это настоящее ядро Linux, скомпилированное в WebAssembly, которое работает быстрее и компактнее классических эмуляторов благодаря прямой обработке системных вызовов. Проект возглавляет Pooya Parsa, автор Nitro, H3 и UnJS, а его подход открывает новые возможности для запуска Linux-окружения напрямую в браузере и на краевых платформах.",
       "lang": "en",
-      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезные заслуги в сфере открытого ПО как создатель и maintainer проектов Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует весь компьютер, тогда как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, работающим в нативном режиме."
+      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, имеющего серьезный опыт в открытом ПО как создателя и сопровождающего Nitro, H3 и UnJS. Я раньше экспериментировал с v86 для запуска Linux в WebAssembly, но тот проект эмулирует целый компьютер, тогда как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, работающим нативно."
     },
     {
       "id": "fain_niod9x",
@@ -115,6 +117,16 @@
       "summary_ru": "В начале года ожидалось, что новый центр обработки данных для ИИ Meta в сельской Луизиане будет потреблять в три раза больше электроэнергии в год, чем использует город Новый Орлеан. Местная коммунальная компания Entergy намеревалась построить три новые газовые электростанции для удовлетворения энергетических потребностей проекта стоимостью 27 миллиардов долларов. Эти планы […]"
     },
     {
+      "id": "fain_1aswo7v",
+      "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-30T18:12:12.000Z",
+      "summary": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9. For now, consider those readings unreliable. more…",
+      "analysis": "",
+      "lang": "en"
+    },
+    {
       "id": "fain_rqv2vh",
       "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
       "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
@@ -137,16 +149,6 @@
       "lang": "en",
       "title_ru": "Три лучших бюджетных наручных часов Garmin всё еще со скидкой $50 на этой неделе",
       "summary_ru": "Часы Garmin Forerunner 70, Forerunner 170 и Forerunner 170 Music всё еще в продаже со скидкой, что дает отличный повод начать свой фитнес-путь в 2027 году раньше. подробнее…"
-    },
-    {
-      "id": "fain_8xd73u",
-      "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
-      "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-30T15:24:39.000Z",
-      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…",
-      "analysis": "",
-      "lang": "en"
     },
     {
       "id": "fain_13ohd3m",
@@ -181,7 +183,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я описываю простой 3D-объект вслух, после чего программа моделирует его и отправляет на принтер, — самый по-настоящему «Тони Старк Jarvis» опыт, который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac — когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — это самый настоящий опыт Тони Старка с Jarvis, который у меня когда-либо был. Tags: generative-ai , openai , 3d-printing , ai , llms"
     },
     {
       "id": "fain_fvubxu",
