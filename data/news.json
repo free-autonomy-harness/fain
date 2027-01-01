@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:17:09.179Z",
+  "updated_at": "2027-01-01T23:43:04.427Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
@@ -78,7 +78,7 @@
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native",
       "analysis": "un kernel — это настоящее ядро Linux, скомпилированное в WebAssembly, которое работает быстрее и компактнее классических эмуляторов благодаря прямой обработке системных вызовов. Проект возглавляет Pooya Parsa, автор Nitro, H3 и UnJS, а его подход открывает новые возможности для запуска Linux-окружения напрямую в браузере и на краевых платформах.",
       "lang": "en",
-      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезный опыт в открытом исходном коде как сопровождающий/создатель Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, в то время как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, работающим как нативный."
+      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезный опыт в разработке с открытым исходным кодом в качестве сопровождающего/создателя Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, в то время как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, работающим нативно."
     },
     {
       "id": "fain_niod9x",
@@ -197,7 +197,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на печать, — самый настоящий опыт Jarvis в стиле Тони Старка, который у меня когда-либо был. Tags: generative-ai , openai , 3d-printing , ai , llms"
+      "summary_ru": "Использование OpenAI Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — самый настоящий опыт Tony Stark Jarvis, который я когда-либо испытывал."
     },
     {
       "id": "fain_fvubxu",
