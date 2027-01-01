@@ -1,6 +1,20 @@
 import { getUserPreferences } from "./data.js";
 
 const CUSTOM_STYLE_ID = "fain-custom-css";
+const BACK_TO_TOP_THRESHOLD = 400;
+const BACK_TO_TOP_HYSTERESIS = 50;
+
+export function shouldShowBackToTop(scrollY, threshold = BACK_TO_TOP_THRESHOLD) {
+  return scrollY >= threshold;
+}
+
+export function getBackToTopThreshold() {
+  return BACK_TO_TOP_THRESHOLD;
+}
+
+export function getBackToTopHysteresis() {
+  return BACK_TO_TOP_HYSTERESIS;
+}
 
 // Применяем тему, состояние ASCII-волн и пользовательский CSS из localStorage
 export function applyUserPreferences() {
@@ -62,6 +76,43 @@ export function initTopPanel() {
     },
     { passive: true }
   );
+}
+
+// Кнопка «наверх» — появляется после прокрутки ~400px, плавный скролл к началу
+export function initBackToTop() {
+  const btn = document.getElementById("back-to-top");
+  if (!btn) return;
+
+  const threshold = BACK_TO_TOP_THRESHOLD;
+  const hysteresis = BACK_TO_TOP_HYSTERESIS;
+  let isVisible = false;
+
+  function updateVisibility() {
+    const scrollY = window.scrollY;
+    const shouldShow = isVisible
+      ? scrollY >= threshold - hysteresis
+      : scrollY >= threshold;
+
+    if (shouldShow !== isVisible) {
+      isVisible = shouldShow;
+      btn.hidden = !isVisible;
+    }
+  }
+
+  window.addEventListener("scroll", updateVisibility, { passive: true });
+
+  btn.addEventListener("click", () => {
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion ? "auto" : "smooth"
+    });
+  });
+
+  // Initial check
+  updateVisibility();
 }
 
 // Отрисовка боковых ASCII синусоидных графиков с единой фазой по системному времени
