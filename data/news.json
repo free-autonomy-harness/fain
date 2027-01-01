@@ -1,15 +1,37 @@
 {
-  "updated_at": "2026-12-31T23:06:37.748Z",
+  "updated_at": "2027-01-01T00:41:26.296Z",
   "sources": [
     "9to5Google",
     "Anthropic & Claude Radar",
-    "Ars Technica AI",
     "MIT Tech Review AI",
     "Simon Willison",
     "TechCrunch AI",
     "The Verge AI"
   ],
   "items": [
+    {
+      "id": "fain_16g8h77",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-31T23:47:39.000Z",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native",
+      "analysis": "un kernel — это настоящее ядро Linux, скомпилированное в WebAssembly, которое работает быстрее и компактнее классических эмуляторов благодаря прямой обработке системных вызовов. Проект возглавляет Pooya Parsa, автор Nitro, H3 и UnJS, а его подход открывает новые возможности для запуска Linux-окружения напрямую в браузере и на краевых платформах.",
+      "lang": "en",
+      "summary_ru": "unkernel описывает себя как «настоящее ядро Linux, скомпилированное в WebAssembly». Это новый проект от Pooya Parsa, который имеет серьезные заслуги в открытом исходном коде как сопровождающий/создатель Nitro, H3 и UnJS. Я ранее экспериментировал с v86 для запуска Linux в WebAssembly, но этот проект эмулирует целый компьютер, в то время как unkernel предлагает более компактный и быстрый механизм, при котором системные вызовы обрабатываются напрямую ядром, выполняемым нативно."
+    },
+    {
+      "id": "fain_niod9x",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-31T23:33:36.000Z",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it eq",
+      "analysis": "Компания SpaceX Super Intelligence (ранее SpaceXSI) анонсировала модель Grok 5, которая по внутренним тестам превосходит все общедоступные модели на инженерных задачах SpaceX и Tesla. Релиз состоялся в последний день 2026 года одновременно с выпуском модели River-1-Base другой лабораторией, усилив конкуренцию на рынке. Однако точная независимая оценка Grok 5 пока затруднена из-за неполных данных Artificial Analysis.",
+      "lang": "en",
+      "title_ru": "Grok 5 и River-1-Base",
+      "summary_ru": "Последний день 2026 года, и две отдельные лаборатории спешат выпустить одну последнюю модель. SpaceX Super Intelligence (они приняли позор «SI», переименовавшись из SpaceXSI ранее в этом году — название сменилось в их Условиях обслуживания 12 октября) только что объявила о Grok 5. Их внутренние тесты высоко оценивают её: по реальным инженерным тестам SpaceX и Tesla, Grok 5 превосходит все публично доступные модели. Artificial Analysis оценивает её в eq"
+    },
     {
       "id": "fain_1prg4co",
       "title": "Honor confirms its wide foldable will debut at MWC 2027",
@@ -115,7 +137,7 @@
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
       "analysis": "Интеграция голосового управления OpenAI с Bambu Studio позволяет превращать устные описания в готовые 3D-модели и отправлять их на печать без ручного моделирования. Это объединяет генеративный ИИ и цифровое производство, создавая опыт, близкий к вымышленному ассистенту Джарвису. Подобные решения упрощают прототипирование и снижают порог входа в 3D-печать для пользователей без навыков CAD.",
       "lang": "en",
-      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, когда я вслух описываю простой 3D-объект, который затем моделируется и отправляется на принтер, — это самый похожий на Тони Старка Jarvis опыт, который у меня когда-либо был."
+      "summary_ru": "Использование OpenAI's Skydive для голосового управления Bambu Studio на моем Mac, описание простого 3D-объекта вслух, который затем моделируется и отправляется на принтер, — самый настоящий опыт Tony Stark Jarvis, который у меня когда-либо был."
     },
     {
       "id": "fain_fvubxu",
@@ -426,7 +448,17 @@
       "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "analysis": "",
       "lang": "en",
-      "summary_ru": "Релиз datasette-sparklines 0.1. Плагин, который я создал во время записи этого видео. Теги: datasette"
+      "summary_ru": "Релиз: datasette-sparklines 0.1 Плагин, который я создал при записи этого видео. Теги: datasette"
+    },
+    {
+      "id": "fain_1th6nug",
+      "title": "What new Google Messages features are rolling out [December 2026]",
+      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+      "source": "9to5Google",
+      "publishedAt": "2026-12-25T01:15:00.000Z",
+      "summary": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
+      "analysis": "",
+      "lang": "en"
     },
     {
       "id": "fain_a34o2p",
@@ -523,30 +555,6 @@
       "lang": "en",
       "title_ru": "Сэм Алтман предлагает создать новое федеральное агентство, говорит, что безопасность ИИ «требует внимания федерального правительства»",
       "summary_ru": "«Модели теперь умнее людей в некоторых важных аспектах», — написал Алтман в посте в X."
-    },
-    {
-      "id": "fain_1btlmfi",
-      "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-      "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
-      "source": "9to5Google",
-      "publishedAt": "2026-12-23T19:15:00.000Z",
-      "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update. more…",
-      "analysis": "",
-      "lang": "en",
-      "title_ru": "Lawnchair, Pixel Launcher для всех, получает крупное обновление с поддержкой M3E, планшетов и устройств с гибким дисплеем, и многое другое",
-      "summary_ru": "Пиксельный лаунчер Google предлагает чистый интерфейс, но независимо от того, хотите ли вы получить от него больше или использовать на другом устройстве, Lawnchair стал основным выбором в сообществе Android, и сегодня разработчики анонсировали крупное обновление. Подробнее…"
-    },
-    {
-      "id": "fain_1wtsm3b",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "source": "Ars Technica AI",
-      "publishedAt": "2026-12-23T18:30:32.000Z",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "analysis": "Британский судья рекомендует улучшать формулировку промптов, чтобы снизить число жалоб на избыточные тексты с américанизмами, генерируемые ИИ. Без качественных запросов нейросети производят слишком много контента низкого качества, что затрудняет судебную практику. Это подчёркивает растущую важность навыков инжиниринга промптов в профессиональной сфере.",
-      "lang": "en",
-      "title_ru": "«Избегайте американизмов»: Тонущий в жалобах на ИИ, британский судья предлагает более качественные промпты",
-      "summary_ru": "Без хороших промптов ИИ пишет слишком много слов слишком быстро."
     }
   ]
 }
