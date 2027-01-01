@@ -2,6 +2,48 @@ import { markNewsIdAsRead, t } from "./data.js";
 
 const BUCKET_KEYS = ["today", "yesterday", "week", "month"];
 
+export function plural(n, forms) {
+  const mod10 = n % 10;
+  const mod100 = n % 100;
+  if (mod100 >= 11 && mod100 <= 14) return forms[2];
+  if (mod10 === 1) return forms[0];
+  if (mod10 >= 2 && mod10 <= 4) return forms[1];
+  return forms[2];
+}
+
+export function getRelativeTime(isoDate, dict, now = new Date()) {
+  const d = new Date(isoDate);
+  const diffMs = now - d;
+  const diffMin = Math.floor(diffMs / 60000);
+  const diffHour = Math.floor(diffMin / 60);
+  const diffDay = Math.floor(diffHour / 24);
+
+  if (diffMin < 1) return dict.time.justNow;
+
+  if (diffMin < 60) {
+    if (dict.locale === "ru-RU") return `${diffMin} ${plural(diffMin, dict.time.minutes)}`;
+    return `${diffMin} ${dict.time.minutes}`;
+  }
+
+  if (diffHour < 24) {
+    if (dict.locale === "ru-RU") return `${diffHour} ${plural(diffHour, dict.time.hours)}`;
+    return `${diffHour} ${dict.time.hours}`;
+  }
+
+  if (diffDay <= 30) {
+    if (dict.locale === "ru-RU") return `${diffDay} ${plural(diffDay, dict.time.days)}`;
+    return `${diffDay} ${dict.time.days}`;
+  }
+
+  return d.toLocaleString(dict.locale || "ru-RU", {
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit"
+  });
+}
+
 export function sortItemsByDate(items, order = "newest") {
   if (!Array.isArray(items)) return [];
 
@@ -110,49 +152,6 @@ export function updateFooterTimestamp(isoDate) {
   el.textContent = getRelativeTime(isoDate, dict);
 }
 
-function plural(n, forms) {
-  const mod10 = n % 10;
-  const mod100 = n % 100;
-  if (mod100 >= 11 && mod100 <= 14) return forms[2];
-  if (mod10 === 1) return forms[0];
-  if (mod10 >= 2 && mod10 <= 4) return forms[1];
-  return forms[2];
-}
-
-function getRelativeTime(isoDate, dict) {
-  const d = new Date(isoDate);
-  const now = new Date();
-  const diffMs = now - d;
-  const diffMin = Math.floor(diffMs / 60000);
-  const diffHour = Math.floor(diffMin / 60);
-  const diffDay = Math.floor(diffHour / 24);
-
-  if (diffMin < 1) return dict.time.justNow;
-
-  if (diffMin < 60) {
-    if (dict.locale === "ru-RU") return `${diffMin} ${plural(diffMin, dict.time.minutes)}`;
-    return `${diffMin} ${dict.time.minutes}`;
-  }
-
-  if (diffHour < 24) {
-    if (dict.locale === "ru-RU") return `${diffHour} ${plural(diffHour, dict.time.hours)}`;
-    return `${diffHour} ${dict.time.hours}`;
-  }
-
-  if (diffDay <= 30) {
-    if (dict.locale === "ru-RU") return `${diffDay} ${plural(diffDay, dict.time.days)}`;
-    return `${diffDay} ${dict.time.days}`;
-  }
-
-  return d.toLocaleString(dict.locale || "ru-RU", {
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric",
-    hour: "2-digit",
-    minute: "2-digit"
-  });
-}
-
 function getTimeBucketKey(publishedAtIso) {
   const itemDate = new Date(publishedAtIso);
   const now = new Date();
@@ -224,9 +223,31 @@ function createNewsCard(item, dict, isAnalysisOpen = false) {
     markAsReadAndRemove(item.id, article);
   });
 
-  // 4. Ссылка «источник» справа снизу
+  // 4. Ссылка «источник» справа снизу + относительное время публикации
   const metaRow = document.createElement("div");
   metaRow.className = "news-meta";
+
+  // Относительное время публикации
+  if (item.publishedAt) {
+    const timeEl = document.createElement("time");
+    timeEl.className = "news-relative";
+    timeEl.dateTime = item.publishedAt;
+    timeEl.textContent = getRelativeTime(item.publishedAt, dict);
+    // title — абсолютная дата/время в локали
+    const d = new Date(item.publishedAt);
+    if (!Number.isNaN(d.getTime())) {
+      timeEl.title = d.toLocaleString(dict.locale || "ru-RU", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    }
+    // Клик по времени не отмечает новость прочитанной
+    timeEl.addEventListener("click", e => e.stopPropagation());
+    metaRow.appendChild(timeEl);
+  }
 
   const sourceLink = document.createElement("a");
   sourceLink.className = "news-source";

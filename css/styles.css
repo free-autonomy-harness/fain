@@ -381,11 +381,20 @@ html, body {
   color: var(--text-hover);
 }
 
-/* Нижняя строка со ссылкой на источник справа */
+/* Нижняя строка со ссылкой на источник и временем справа */
 .news-meta {
   display: flex;
   justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
   margin-top: 10px;
+}
+
+.news-relative {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  letter-spacing: 0.05em;
+  white-space: nowrap;
 }
 
 .news-source {
@@ -394,6 +403,7 @@ html, body {
   text-decoration: none;
   letter-spacing: 0.05em;
   transition: color 0.15s ease;
+  white-space: nowrap;
 }
 
 .news-source:hover {
